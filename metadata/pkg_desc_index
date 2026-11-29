@@ -1396,7 +1396,7 @@ app-containers/earthly 0.8.16-r1: Build automation tool that executes in contain
 app-containers/flannel 0.26.3: An etcd backed network fabric for containers
 app-containers/grype 0.59.1 0.61.0 0.72.0 0.73.0 0.79.3 0.86.1: A vulnerability scanner for container images and filesystems
 app-containers/img 0.5.11: Standalone daemon-less unprivileged Dockerfile and OCI container image builder
-app-containers/incus 7.0.2 7.0.2-r1 7.5.1 7.6 9999: Modern, secure and powerful system container and virtual machine manager
+app-containers/incus 7.0.2 7.0.2-r1 7.0.2-r2 7.5.1 7.6 9999: Modern, secure and powerful system container and virtual machine manager
 app-containers/k3d 5.8.3 5.9.0: k3d creates k3s clusters in docker
 app-containers/kompose 1.35.0 1.38.0: Tool to move from docker-compose to Kubernetes
 app-containers/lxc 7.0.0 7.0.0-r1: A userspace interface for the Linux kernel containment features
@@ -2577,16 +2577,16 @@ app-i18n/ibus-handwrite 3.0.0-r2: Hand write recognition/input for IBus
 app-i18n/ibus-hangul 1.5.5: Korean Hangul engine for IBus
 app-i18n/ibus-input-pad 1.4.99_pre20140916: Input Pad for IBus
 app-i18n/ibus-libpinyin 1.15.8: Intelligent Pinyin and Bopomofo input methods based on LibPinyin for IBus
-app-i18n/ibus-m17n 1.4.40 1.4.41: M17N engine for IBus
+app-i18n/ibus-m17n 1.4.40 1.4.41 1.4.42: M17N engine for IBus
 app-i18n/ibus-pinyin 1.5.1: Chinese Pinyin and Bopomofo engines for IBus
 app-i18n/ibus-rime 1.5.1 1.6.0 1.6.1: Chinese Rime Input Method Engine for IBus
 app-i18n/ibus-skk 1.4.4: Japanese SKK engine for IBus
-app-i18n/ibus-table 1.18.0 1.19.0: Tables engines for IBus
+app-i18n/ibus-table 1.18.0 1.19.0 1.19.1: Tables engines for IBus
 app-i18n/ibus-table-chinese 1.8.14: Chinese tables for IBus-Table
 app-i18n/ibus-table-extraphrase 1.3.9.20110826-r1: Chinese extra phrases for IBus-Table
 app-i18n/ibus-table-latin 1.2.0.20100305-r1: Latin tables for IBus-Table
 app-i18n/ibus-table-others 1.3.22: Various tables for IBus-Table
-app-i18n/ibus-typing-booster 2.31.1 2.31.2 2.31.4: Completion input method for IBus
+app-i18n/ibus-typing-booster 2.31.2 2.31.4 2.31.5: Completion input method for IBus
 app-i18n/ibus-unikey 0.7.0_beta1: Vietnamese UniKey engine for IBus
 app-i18n/im-chooser 1.7.3: Desktop Input Method configuration tool
 app-i18n/imsettings 1.8.2-r1: Delivery framework for general Input Method configuration
@@ -2602,7 +2602,7 @@ app-i18n/libpinyin 2.8.1 9999: Libraries for handling of Hanyu Pinyin and Zhuyin
 app-i18n/librime 1.16.1 1.17.0: RIME (Rime Input Method Engine) core library
 app-i18n/librime-lua 20240819212322-r1 20250707183812 99999999999999: Lua module for RIME
 app-i18n/libskk 1.1.1: GObject-based library to deal with Japanese kana-to-kanji conversion method
-app-i18n/man-pages-ja 20260915 20261015: Collection of manual pages translated into Japanese
+app-i18n/man-pages-ja 20260915 20261015 20261115: Collection of manual pages translated into Japanese
 app-i18n/man-pages-l10n 4.31.0 4.32.2: A somewhat comprehensive collection of man page translations
 app-i18n/man-pages-ru 5.03.2390.2390.20191017-r1: A collection of Russian translations of Linux manual pages
 app-i18n/man-pages-zh_CN 1.6.4.2-r1: A somewhat comprehensive collection of Chinese Linux man pages
@@ -3991,7 +3991,7 @@ dev-cpp/rapidfuzz-cpp 3.3.4 3.3.5: Rapid fuzzy string matching in C++
 dev-cpp/rapidyaml 0.12.1 0.15.2: Library to parse and emit YAML, and do it fast
 dev-cpp/robin-map 1.3.0 1.4.0-r1 1.4.1 9999: C++ fast hash map and hash set using robin hood hashing
 dev-cpp/scitokens-cpp 1.4.1: C++ implementation of the SciTokens library with a C library interface
-dev-cpp/sdbus-c++ 2.3.1: High-level C++ D-Bus library
+dev-cpp/sdbus-c++ 2.4.0: High-level C++ D-Bus library
 dev-cpp/simdutf 9.3.2 9.3.3: Unicode validation and transcoding at billions of characters per second
 dev-cpp/simpleini 4.27 4.28: C++ library providing a simple API to read and write INI-style files
 dev-cpp/sol2 3.5.0-r1: Header-only C++ <-> Lua API wrapper
@@ -4041,7 +4041,7 @@ dev-db/litecli 1.17.1 9999: CLI for SQLite with auto-completion and syntax highl
 dev-db/litedb 5.0.17-r4 5.0.21: .NET NoSQL Document Store in a single data file
 dev-db/lmdb 0.9.36 1.0.2: An ultra-fast, ultra-compact key-value embedded data store
 dev-db/lmdb++ 1.0.0-r1: C++11 wrapper for the LMDB database library
-dev-db/m17n-db 1.8.14 1.8.15 1.8.16 1.8.17: Database for the m17n library
+dev-db/m17n-db 1.8.14 1.8.15 1.8.16 1.8.17 1.8.19: Database for the m17n library
 dev-db/mariadb 10.11.18 10.11.19 11.4.9-r1 11.4.13-r1 11.8.5-r1 11.8.6 11.8.9-r1 12.3.3-r1: An enhanced, drop-in replacement for MySQL
 dev-db/mariadb-connector-c 3.3.8 3.3.15 3.3.17 3.4.5-r1 3.4.7 3.4.9-r2 9999: C client library for MariaDB/MySQL
 dev-db/mariadb-connector-odbc 3.1.18 3.1.23 3.1.24 3.2.8 3.2.9 3.2.10: MariaDB Connector/ODBC
@@ -5602,7 +5602,7 @@ dev-libs/hiprt 2.5.20250428-r1: A ray tracing library for HIP
 dev-libs/hiredict 1.3.1: Minimalistic C client library for the Redict database
 dev-libs/hiredis 1.0.2-r3 1.1.0-r1 1.1.1 1.2.0 1.2.1 1.3.0 1.3.1 1.4.1: Minimalistic C client library for the Redis database
 dev-libs/http-fetcher 1.1.0-r2: Library for downloading files via HTTP using the GET method
-dev-libs/hyphen 2.8.8-r2: ALTLinux hyphenation library
+dev-libs/hyphen 2.8.8-r2 2.8.10: ALTLinux hyphenation library
 dev-libs/icinga-php-library 0.14.1 0.17.0 1.2.1: Icinga PHP libraries for Icinga Web 2
 dev-libs/icinga-php-thirdparty 0.12.1 0.13.1 0.15.3 1.1.0: Icinga PHP libraries for Icinga Web 2
 dev-libs/icu 78.3: International Components for Unicode
@@ -10768,7 +10768,7 @@ dev-scheme/owl-lisp 0.2.1 0.2.2 9999: Purely functional dialect of Scheme
 dev-scheme/racket 8.16 9.3: General purpose, multi-paradigm Lisp-Scheme programming language
 dev-scheme/scm 5.5.6-r4 5.6.4 5.6.4-r1: SCM is a Scheme implementation from the author of slib
 dev-scheme/scmxlate 20090410-r2: Scmxlate is a configuration tool for software packages written in Scheme
-dev-scheme/sigscheme 0.9.6 1.0.0: SigScheme is an R5RS Scheme interpreter for embedded use
+dev-scheme/sigscheme 1.0.0 1.0.1: SigScheme is an R5RS Scheme interpreter for embedded use
 dev-scheme/skribilo 0.10.0-r101: Document production tool written in Guile Scheme
 dev-scheme/slib 3.3.1-r100: Portable Scheme library for all standard Scheme implementations
 dev-scheme/stklos 2.10 26.0: Fast and light Scheme implementation
@@ -11753,7 +11753,7 @@ games-fps/tribes2 25034: Tribes 2 - Team Combat on an Epic Scale
 games-fps/turtlearena 0.6.1-r2: A turtle featuring free and open source third-person action game (ioq3 engine)
 games-fps/unreal 227k_p15: Modern build of the original Unreal engine
 games-fps/unreal-gold-data 226b: Data files for Unreal and Return to Na Pali
-games-fps/unreal-tournament 469f_rc6: Modern build of the Unreal Tournament (99) engine
+games-fps/unreal-tournament 469f_rc7: Modern build of the Unreal Tournament (99) engine
 games-fps/unreal-tournament-data 436_p4: Data files for Unreal Tournament (99)
 games-fps/urbanterror 4.3.4_p20211208: Hollywood tactical shooter based on the ioquake3 engine
 games-fps/urbanterror-data 4.3.4: Data files for UrbanTerror
@@ -12804,9 +12804,9 @@ mail-client/mutt-wizard 3.3.1 9999: A system for automatically configuring neomu
 mail-client/neomutt 20260616-r1 99999999: A small but very powerful text-based mail client
 mail-client/roundcube 1.6.19 1.6.21 1.6.22 1.7.6 1.7.7 9999: Browser-based multilingual IMAP client with an application-like user interface
 mail-client/s-nail 14.9.25 14.9.25-r1: Enhanced mailx-compatible mail client based on Heirloom mailx (nail)
-mail-client/thunderbird 153.6.0 153.7.0 153.8.0 159.0 160.0 161.0: Thunderbird Mail Client
-mail-client/thunderbird-bin 153.6.0 153.7.0 153.8.0 159.0 160.0 161.0: Thunderbird Mail Client
-mail-client/thunderbird-l10n 153.6.0 153.7.0 153.8.0 159.0 160.0 161.0: Thunderbird mail client's translation files
+mail-client/thunderbird 153.8.0 161.0: Thunderbird Mail Client
+mail-client/thunderbird-bin 153.8.0 161.0: Thunderbird Mail Client
+mail-client/thunderbird-l10n 153.8.0 161.0: Thunderbird mail client's translation files
 mail-filter/MailScanner 4.84.5.2: Free Anti-Virus and Anti-Spam Filter
 mail-filter/amavisd-milter 1.7.2-r1: sendmail milter for amavisd-new
 mail-filter/amavisd-new 2.13.1-r1 2.14.0-r1 2.15.0: High-performance interface between the MTA and content checkers
@@ -18478,9 +18478,9 @@ www-client/elinks 0.18.0 0.19.0 0.19.1 9999: Advanced and well-established text-
 www-client/epiphany 49.8.1 50.6: GNOME webbrowser based on Webkit
 www-client/falkon 26.08.3: Cross-platform web browser using QtWebEngine
 www-client/fetch 1.0-r4: HTTP download tool built atop the HTTP fetcher library
-www-client/firefox 153.6.0 153.7.0 153.8.0 159.0 159.0.1 160.0 160.0.1 161.0: Firefox Web Browser
-www-client/firefox-bin 153.6.0 153.7.0 153.8.0 159.0 159.0.1 160.0 160.0.1 161.0: Firefox Web Browser
-www-client/firefox-l10n 153.6.0 153.7.0 153.8.0 159.0 159.0.1 160.0 160.0.1 161.0: Firefox Web Browser's translation files
+www-client/firefox 153.8.0 161.0: Firefox Web Browser
+www-client/firefox-bin 153.8.0 161.0: Firefox Web Browser
+www-client/firefox-l10n 153.8.0 161.0: Firefox Web Browser's translation files
 www-client/google-chrome 157.0.8103.50 158.0.8127.36 158.0.8127.88: The web browser from Google
 www-client/google-chrome-beta 158.0.8127.2 159.0.8154.6 159.0.8154.13: The web browser from Google
 www-client/google-chrome-unstable 159.0.8130.0 160.0.8157.0 160.0.8171.0: The web browser from Google
