@@ -995,7 +995,7 @@ app-admin/graylog 4.2.7: Free and open source log management
 app-admin/gtkdiskfree 2.0.4_p20200224-r2 2.0.4_p20200224-r3: Graphical tool to show free disk space like df
 app-admin/hardinfo 0.6_alpha_pre20240320: System information and benchmark tool for Linux systems
 app-admin/haskell-updater 1.3.2-r1 1.3.3 1.4.0.0 1.4.1.0 1.5.0.0 9999: Rebuild Haskell dependencies in Gentoo
-app-admin/hcloud 1.65.0 1.70.1: A command-line interface for Hetzner Cloud
+app-admin/hcloud 1.65.0 1.71.0: A command-line interface for Hetzner Cloud
 app-admin/hddtemp 0.3_beta15-r29: A simple utility to read the temperature of SMART capable hard drives
 app-admin/helm 3.17.2 3.18.6 3.19.0 3.19.2 4.2.4: Kubernetes Package Manager
 app-admin/ide-smart 1.4-r3: A tool to read SMART information from harddiscs
@@ -1383,11 +1383,11 @@ app-containers/devcontainer 0.89.0 0.90.0 0.91.0: Reference implementation of th
 app-containers/distrobox 1.8.2.5 1.8.2.6 9999: Use any Linux distribution inside your terminal (powered by docker/podman)
 app-containers/distrobuilder 2.1 3.0-r1 3.1 3.2 3.3.1 3.4.0: System container image builder for LXC and incus
 app-containers/dive 0.13.1: terminal based UI to manage kubernetes clusters
-app-containers/docker 28.4.0 29.7.2 29.8.0 29.8.1 29.9.0 29.9.3 29.10.0: The core functions you need to create Docker images and run Docker containers
+app-containers/docker 28.4.0 29.7.2 29.8.0 29.8.1 29.9.0 29.9.3 29.10.0 29.10.1: The core functions you need to create Docker images and run Docker containers
 app-containers/docker-bench-security 1.6.0 1.6.1: Test for best practices around deploying docker containers
 app-containers/docker-buildx 0.36.1 0.37.0 0.37.1 0.38.2 0.39.0 0.39.1 9999: Docker CLI plugin for extended build capabilities with BuildKit
-app-containers/docker-cli 28.4.0 29.7.2 29.8.0 29.8.1 29.9.0 29.9.3 29.10.0: the command line binary for docker
-app-containers/docker-compose 2.40.3 5.5.0 5.5.1 5.6.0 5.7.0 5.7.1 5.8.0: Multi-container orchestration for Docker
+app-containers/docker-cli 28.4.0 29.7.2 29.8.0 29.8.1 29.9.0 29.9.3 29.10.0 29.10.1: the command line binary for docker
+app-containers/docker-compose 2.40.3 5.5.0 5.5.1 5.6.0 5.7.0 5.7.1 5.8.0 5.8.1: Multi-container orchestration for Docker
 app-containers/docker-credential-helpers 0.9.8 0.9.9 0.9.12: Suite of programs to use native stores to keep Docker credentials safe
 app-containers/docker-pushrm 1.9.0: Docker CLI plugin to update container repository documentation
 app-containers/docker-registry 3.0.0_rc2 3.0.0_rc3 3.1.1: Docker Registry 2.0
@@ -1565,7 +1565,7 @@ app-crypt/trousers 0.3.15-r1: An open-source TCG Software Stack (TSS) v1.1 imple
 app-crypt/uacme 1.8.1: A client for the RFC8555 ACMEv2 protocol
 app-crypt/ubuntu-keyring 2023.11.28.1 2026.08.18: GnuPG archive keys of the Ubuntu archive
 app-crypt/veracrypt 1.26.29-r3 1.26.30: Disk encryption with strong security based on TrueCrypt
-app-crypt/xca 2.8.0 2.9.0 2.9.0-r1: A GUI to OpenSSL, RSA public keys, certificates, signing requests etc
+app-crypt/xca 2.9.0-r2: A GUI to OpenSSL, RSA public keys, certificates, signing requests etc
 app-crypt/xor-analyze 0.5-r1: Program for cryptanalyzing xor 'encryption' with variable key length
 app-crypt/yubihsm-connector 3.0.7: Server to expose YubiHSM 2 to network
 app-crypt/yubihsm-shell 2.7.2: Components used to interact with the YubiHSM 2
@@ -2863,7 +2863,7 @@ app-misc/kanatest 0.4.8: Visual flashcard tool for memorizing the Japanese Hirag
 app-misc/khal 0.14.1: A CalDAV based calendar
 app-misc/khard 0.21.0 0.22.0: Console vCard address book
 app-misc/klavaro 3.14: Another free touch typing tutor program
-app-misc/koleo-cli 0.2.137.40: A simple CLI for koleo.pl railway planner
+app-misc/koleo-cli 0.2.137.40 0.2.137.41: A simple CLI for koleo.pl railway planner
 app-misc/kryoflux-dtc 2.6-r3 3.50_p4: KryoFlux Host Software
 app-misc/ktoblzcheck 1.49-r2: Library to check account numbers and bank codes of German banks
 app-misc/lcd4linux 0.11.0_pre20170527-r9: A small program that grabs information and displays it on an external LCD
@@ -4039,10 +4039,10 @@ dev-db/libodbc++ 0.2.5-r3: Provides a subset of the well-known JDBC 2.0(tm) and 
 dev-db/libzdb 3.4.1 3.5.0 3.6.0: A thread safe high level multi-database connection pool library
 dev-db/litecli 1.17.1 9999: CLI for SQLite with auto-completion and syntax highlighting
 dev-db/litedb 5.0.17-r4 5.0.21: .NET NoSQL Document Store in a single data file
-dev-db/lmdb 0.9.36 1.0.2: An ultra-fast, ultra-compact key-value embedded data store
+dev-db/lmdb 0.9.36 0.9.37 1.0.2: An ultra-fast, ultra-compact key-value embedded data store
 dev-db/lmdb++ 1.0.0-r1: C++11 wrapper for the LMDB database library
 dev-db/m17n-db 1.8.14 1.8.15 1.8.16 1.8.17 1.8.19: Database for the m17n library
-dev-db/mariadb 10.11.18 10.11.19 11.4.9-r1 11.4.13-r1 11.8.5-r1 11.8.6 11.8.9-r1 12.3.3-r1: An enhanced, drop-in replacement for MySQL
+dev-db/mariadb 10.11.18 10.11.19 10.11.20 11.4.9-r1 11.4.13-r1 11.4.14 11.8.5-r1 11.8.6 11.8.9-r1 11.8.10 12.3.3-r1 12.3.4: An enhanced, drop-in replacement for MySQL
 dev-db/mariadb-connector-c 3.3.8 3.3.15 3.3.17 3.4.5-r1 3.4.7 3.4.9-r2 9999: C client library for MariaDB/MySQL
 dev-db/mariadb-connector-odbc 3.1.18 3.1.23 3.1.24 3.2.8 3.2.9 3.2.10: MariaDB Connector/ODBC
 dev-db/mongodb 5.0.32 6.0.27 7.0.28 8.0.29 8.0.34 8.3.8 8.3.13: A high-performance, open source, schema-free document-oriented database
@@ -5159,7 +5159,7 @@ dev-java/jclasslib 4.3.1: Java bytecode viewer
 dev-java/jcommander 1.83-r1: Command line parsing framework for Java
 dev-java/jctools-core 4.0.7: Java Concurrency Tools Core Library
 dev-java/jdbc-mysql 9.6.0: JDBC Type 4 driver for MySQL
-dev-java/jdbc-postgresql 42.7.13 42.7.14: Java JDBC 4.2 (JRE 8+) driver for PostgreSQL database
+dev-java/jdbc-postgresql 42.7.13 42.7.14 42.7.15: Java JDBC 4.2 (JRE 8+) driver for PostgreSQL database
 dev-java/jdepend 2.10-r1: Traverses Java class file directories and generates design quality metrics
 dev-java/jdisasm 1.0.6: A disassembler for Java .class files
 dev-java/jdom 1.1.3-r2 2.0.6.1: Java-based solution for accessing, manipulating, and outputting XML data
@@ -5447,7 +5447,7 @@ dev-lang/smlnj 110.99.6.1 110.99.9: Standard ML of New Jersey compiler and libra
 dev-lang/snobol 1.4.1-r1 2.3.5: Phil Budne's port of Macro SNOBOL4 in C, for modern machines
 dev-lang/souffle 2.5-r1: Datalog compiler, synthesizes C++ program from logic specification
 dev-lang/spark 2024.01.11-r2: Software development for high-reliability applications
-dev-lang/spidermonkey 128.14.0 140.16.0 140.17.0 153.6.0 153.7.0: Mozilla's JavaScript engine written in C and C++
+dev-lang/spidermonkey 128.14.0 140.16.0 140.17.0 153.6.0 153.7.0 153.8.0: Mozilla's JavaScript engine written in C and C++
 dev-lang/squirrel 3.2: A interpreted language mainly used for games
 dev-lang/swi-prolog 10.0.2 11.0.0: Versatile implementation of the Prolog programming language
 dev-lang/swig 4.1.1-r1 4.2.1 4.3.1 4.4.1 4.5.1: Simplified Wrapper and Interface Generator
@@ -5867,7 +5867,7 @@ dev-libs/libxml2 2.13.9 2.14.6 2.15.0-r1 2.15.1 2.15.2 2.15.2-r1 2.15.3 2.15.4 9
 dev-libs/libxml2-compat 2.13.9: XML C parser and toolkit
 dev-libs/libxmlb 0.3.26 0.3.27 0.3.28 0.3.29 0.3.30: Library to help create and query binary XML blobs
 dev-libs/libxslt 1.1.45 1.1.45-r1 9999: XSLT libraries and tools
-dev-libs/libyaml 0.2.2 0.2.5: YAML 1.1 parser and emitter written in C
+dev-libs/libyaml 0.2.2 0.2.5 0.2.7: YAML 1.1 parser and emitter written in C
 dev-libs/libzia 4.73 4.74 4.75: Platform abstraction code for tucnak package
 dev-libs/libzip 1.12.1: Library for manipulating zip archives
 dev-libs/light 1.2.2-r2: A program to control backlights (and other hardware lights)
@@ -8444,7 +8444,7 @@ dev-python/build 1.6.1: A simple, correct PEP517 package builder
 dev-python/cachebox 6.2.10 6.2.11: The fastest memoizing and caching Python library written in Rust
 dev-python/cachecontrol 0.14.3 0.15.0: httplib2 caching for requests
 dev-python/cachelib 0.17.0 0.17.2: Collection of cache libraries in the same API interface. Extracted from werkzeug
-dev-python/cachetools 7.2.7 7.2.8 7.3.0 8.0.0 8.0.1 8.0.2 8.0.3: Extensible memoizing collections and decorators
+dev-python/cachetools 7.2.7 7.2.8 7.3.0 8.0.0 8.0.1 8.0.2 8.0.3 8.0.4: Extensible memoizing collections and decorators
 dev-python/cairocffi 1.7.1-r1: CFFI-based drop-in replacement for Pycairo
 dev-python/cangjie 1.5.0: Python wrapper for libcangjie
 dev-python/canonicaljson 2.0.0: Canonical JSON
@@ -8510,7 +8510,7 @@ dev-python/construct 2.10.70: A powerful declarative parser for binary data
 dev-python/contourpy 1.3.3-r1 1.4.0: Python library for calculating contours in 2D quadrilateral grids
 dev-python/conway-polynomials 0.10: Python interface to Frank Lübeck's Conway polynomial database
 dev-python/cookies 2.2.1-r2: Friendlier RFC 6265-compliant cookie parser/renderer
-dev-python/coverage 7.17.0 7.17.2 7.17.3 7.17.4 7.17.5: Code coverage measurement for Python
+dev-python/coverage 7.17.0 7.17.2 7.17.3 7.17.4 7.17.5 7.18.0: Code coverage measurement for Python
 dev-python/cppheaderparser 2.7.4-r1: Parse C++ header files and generate a data structure
 dev-python/cppy 1.3.1: C++ header library which makes it easier to write Python extension modules
 dev-python/cramjam 2.14.0: Thin Python bindings to de/compression algorithms in Rust
@@ -8553,7 +8553,7 @@ dev-python/deepdiff 9.1.0 9.2.1: A library for comparing dictionaries, iterables
 dev-python/deepmerge 4.0.0 4.0.1: Tools to handle merging of nested data structures in python
 dev-python/defusedxml 0.8.0_rc2: XML bomb protection for Python stdlib modules, an xml serialiser
 dev-python/denonavr 1.3.3: Automation Library for Denon AVR receivers
-dev-python/dep-logic 0.8.0: Python dependency specifications supporting logical operations
+dev-python/dep-logic 0.8.0 0.8.1: Python dependency specifications supporting logical operations
 dev-python/dependency-groups 1.3.2: A tool for resolving PEP 735 Dependency Group data
 dev-python/deprecated 3.0.1: Python @deprecated decorator to deprecate old API
 dev-python/deprecation 2.1.0-r1: A library to handle automated deprecations
@@ -8625,7 +8625,6 @@ dev-python/ensurepip-pip 26.2.1-r1 26.2.2-r1 26.3: Shared pip wheel for ensurepi
 dev-python/ensurepip-setuptools 79.0.1 84.2.1: Shared setuptools wheel for ensurepip Python module
 dev-python/ensurepip-wheel 0.48.0: Shared wheel wheel for use in pip tests
 dev-python/entrypoint2 1.1: Easy to use command-line interface for python modules
-dev-python/entrypoints 0.4 0.4.2: Discover and load entry points from installed packages
 dev-python/environs 15.2.0: Python library for simplified environment variable parsing
 dev-python/enzyme 0.5.2: Python video metadata parser
 dev-python/ephemeral-port-reserve 1.1.4: Bind to an ephemeral port, force it into the TIME_WAIT state, and unbind it
@@ -8781,7 +8780,7 @@ dev-python/hvac 2.4.0: HashiCorp Vault API client
 dev-python/hypercorn 0.18.0: A ASGI Server based on Hyper libraries and inspired by Gunicorn
 dev-python/hyperframe 6.1.0: HTTP/2 framing layer for Python
 dev-python/hyperlink 21.0.0-r1: A featureful, correct URL for Python
-dev-python/hypothesis 6.170.9 6.170.14 6.170.15 6.170.16 6.170.17 6.170.23: A library for property based testing
+dev-python/hypothesis 6.170.14 6.170.15 6.170.16 6.170.17 6.170.23 6.170.24: A library for property based testing
 dev-python/hypothesis-gentoo 4: Plugin to create 'gentoo' hypothesis profile, disabling health checks
 dev-python/icalendar 7.3.0 7.3.2: RFC 5545 compatible parser and generator of iCalendar files
 dev-python/id 1.6.1: A tool for generating OIDC identities
@@ -8859,7 +8858,7 @@ dev-python/josepy 2.2.0 2.3.0: JOSE protocol implementation in Python
 dev-python/joserfc 1.7.7 1.8.0: A Python library for JOSE RFCs: JWS, JWE, JWK, JWA, JWT
 dev-python/jq 1.13.0: Python bindings for jq
 dev-python/jschema-to-python 1.2.3-r1: Generate source code for Python classes from a JSON schema
-dev-python/json-rpc 1.15.0: JSON-RPC transport implementation for python
+dev-python/json-rpc 1.15.0 1.15.2: JSON-RPC transport implementation for python
 dev-python/json5 0.17.3: A Python implementation of the JSON5 data format
 dev-python/jsondiff 2.2.1: Diff JSON and JSON-like structures in Python
 dev-python/jsonext 0.4.2-r1: Well-structured helpers for serializing commonly encountered structures to JSON
@@ -8957,7 +8956,7 @@ dev-python/loky 3.7.0: Robust and reusable Executor for joblib
 dev-python/looseversion 1.3.0: A backwards/forwards-compatible fork of distutils.version.LooseVersion
 dev-python/lrcalc 2.1-r3: Python bindings for sci-mathematics/lrcalc
 dev-python/lsprotocol 2025.0.0-r1: Language Server Protocol types code generator packages
-dev-python/lxml 6.1.3 6.2.0: A Pythonic binding for the libxml2 and libxslt libraries
+dev-python/lxml 6.1.3 6.2.0 6.2.1: A Pythonic binding for the libxml2 and libxslt libraries
 dev-python/lxml-html-clean 0.4.6 0.4.7: Separate project for HTML cleaning functionalities copied from lxml.html.clean
 dev-python/lz4 4.4.5: LZ4 Bindings for Python
 dev-python/lzallright 0.3.0: Python bindings for lzokay library
@@ -9291,7 +9290,7 @@ dev-python/pylatexenc 2.11: Simple LaTeX parser providing latex-to-unicode and u
 dev-python/pylev 1.4.0-r1: Python Levenshtein implementation
 dev-python/pylibacl 0.7.3: POSIX ACLs (Access Control Lists) for Python
 dev-python/pylibmc 1.6.3-r3 1.7.1 1.8.0: Libmemcached wrapper written as a Python extension
-dev-python/pylint 4.1.3 4.1.4: Python code static checker
+dev-python/pylint 4.1.3 4.1.4 4.1.5: Python code static checker
 dev-python/pylint-venv 3.0.4: Init-hook to use the same Pylint with different virtual environments
 dev-python/pylru 1.3.3: A least recently used (LRU) cache for Python
 dev-python/pyls-spyder 0.4.0-r4: Spyder extensions for the python language server
@@ -9501,7 +9500,6 @@ dev-python/python-xmp-toolkit 2.1.0: Library for working with XMP metadata
 dev-python/python3-discogs-client 2.10 9999: Continuation of the official Python API client for Discogs
 dev-python/python3-lxc 7.0.0: Python bindings for LXC
 dev-python/python3-xapp 3.0.2: Python bindings for x11-libs/xapp
-dev-python/pythondialog 3.5.3: A Python module for making simple text/console-mode user interfaces
 dev-python/pythonnet 3.1.0: Nearly seamless integration with the .NET Common Language Runtime
 dev-python/pythran 0.18.1 0.19.0: Ahead of Time compiler for numeric kernels
 dev-python/pytidylib 0.3.2-r2: Python wrapper for HTML Tidy (tidylib)
@@ -9526,7 +9524,7 @@ dev-python/pyyaml 6.0.3 6.0.4: YAML parser and emitter for Python
 dev-python/pyzbar 0.1.9: Read one-dimensional barcodes and QR codes from Python
 dev-python/pyzmq 27.2.0 27.3.0: Lightweight and super-fast messaging library built on top of the ZeroMQ library
 dev-python/pyzotero 1.17.0: A Python client for the Zotero API
-dev-python/pyzstd 0.20.0: Support for Zstandard (zstd) compression
+dev-python/pyzstd 0.20.0 0.20.1: Support for Zstandard (zstd) compression
 dev-python/qdarkstyle 3.2.3: A dark style sheet for QtWidgets application
 dev-python/qemu-qmp 0.0.6: QEMU Monitor Protocol library
 dev-python/qpageview 1.0.4-r1: Page-based viewer widget for Qt6/PyQt5
@@ -9800,7 +9798,6 @@ dev-python/tinycss2 1.5.1: A complete yet simple CSS parser for Python
 dev-python/tinyhtml5 2.1.0: HTML parser based on the WHATWG HTML specification
 dev-python/tldextract 5.4.0: Accurately separate the TLD from the registered domain and subdomains of a URL
 dev-python/tokenize-rt 6.2.0: A wrapper around the stdlib 'tokenize' which roundtrips
-dev-python/toml-fmt-common 1.3.5: Common logic to the TOML formatter
 dev-python/tomli 2.5.0: A lil' TOML parser
 dev-python/tomli-w 1.2.0: A lil' TOML writer
 dev-python/tomlkit 0.15.2 0.15.3: Style preserving TOML library
@@ -9929,7 +9926,7 @@ dev-python/xcffib 1.13.0 1.14.0: A drop in replacement for xpyb, an XCB python b
 dev-python/xdoctest 1.3.2: A rewrite of Python's builtin doctest module but without all the weirdness
 dev-python/xkbcommon 1.5.1: Python bindings for libxkbcommon using cffi
 dev-python/xlrd 2.0.2: Library to extract data from Microsoft Excel spreadsheets
-dev-python/xlsxwriter 3.3.1 3.3.2 3.3.3 3.3.4: Python module for creating Excel XLSX files
+dev-python/xlsxwriter 3.3.1 3.3.2 3.3.3 3.3.4 3.3.5: Python module for creating Excel XLSX files
 dev-python/xlwt 1.3.0-r2: Python library to create spreadsheet files compatible with Excel
 dev-python/xmlschema 4.3.2: An XML Schema validator and decoder
 dev-python/xmlsec 1.3.17-r1 1.3.18: Python bindings for the XML Security Library
@@ -11044,9 +11041,9 @@ dev-util/git-bug 0.12.0: Distributed, offline-first bug tracker embedded in git
 dev-util/git-delta 0.18.2-r3 0.19.2 0.21.2: Syntax-highlighting pager for git
 dev-util/git-fixup 1.6.1: Fighting the copy-paste element of your rebase workflow
 dev-util/gitchangelog 3.2.0: Creates a nicely formatted changelog from git log history
-dev-util/github-cli 2.102.0 2.103.3 9999: GitHub CLI
+dev-util/github-cli 2.102.0 2.103.3 2.106.0 9999: GitHub CLI
 dev-util/gitlab-ci-linter 2.4.0: linter for .gitlab-ci.yml files
-dev-util/gitlab-cli 1.119.0 1.123.0 1.128.0: the official gitlab command line interface
+dev-util/gitlab-cli 1.119.0 1.123.0 1.128.0 1.133.0: the official gitlab command line interface
 dev-util/gitlab-runner 18.6.6 18.7.2 18.8.0: The official GitLab Runner, written in Go
 dev-util/glade 3.40.0-r3: A user interface designer for GTK+ and GNOME
 dev-util/glib-utils 2.88.2 2.88.3 2.88.4: Build utilities for GLib using projects
@@ -11202,7 +11199,7 @@ dev-util/ruff 0.16.5 0.16.10 0.17.2 0.17.3 0.17.4 0.17.5 0.17.6: An extremely fa
 dev-util/runme 2.0.5 3.15.0: Execute your runbooks, docs and READMEs
 dev-util/rustup 1.29.3 9999: Rust toolchain installer
 dev-util/scanmem 0.17: Locate and modify variables in executing processes
-dev-util/sccache 0.16.0 0.17.0 0.18.0: ccache/distcc like tool with support for rust and cloud storage
+dev-util/sccache 0.16.0 0.17.0 0.18.0 0.20.1: ccache/distcc like tool with support for rust and cloud storage
 dev-util/schroot 1.6.13_p7-r2: Utility to execute commands in a chroot environment
 dev-util/sdl-jstest 0.2.2 9999: Simple SDL joystick test application for the console
 dev-util/seer 2.6 2.7 9999: GUI frontend to gdb
@@ -12792,7 +12789,6 @@ lxqt-base/lxqt-session 2.4.0 2.5.0: LXQt Session Manager
 lxqt-base/lxqt-sudo 2.4.0 2.5.0: LXQt GUI frontend for sudo
 lxqt-base/lxqt-wayland-session 0.4.0 0.5.0: LXQt Wayland Session Support
 mail-client/aerc 0.20.1 0.21.0 9999: Email client for your terminal
-mail-client/alot 0.11-r2 9999: Experimental terminal UI for net-mail/notmuch written in Python
 mail-client/alpine 2.26-r5 2.29.9 2.29.99_p20260616: An easy to use text-based based mail and news client
 mail-client/balsa 2.6.4-r2 2.6.4-r3 2.6.5: Email client for GNOME
 mail-client/bower 1.0: Curses terminal client for the Notmuch email system
@@ -13185,7 +13181,6 @@ media-gfx/flam3 3.1.1-r1: Tools and a library for creating flame fractal images
 media-gfx/flameshot 13.3.0 14.0.0 15.0.0: Powerful yet simple to use screenshot software
 media-gfx/fondu 20060102-r1: Utilities for converting between and manipulating mac fonts and unix fonts
 media-gfx/fontforge 20230101-r2: postscript font editor and converter
-media-gfx/fotema 2.4.1: Photo gallery for Linux
 media-gfx/fotocx 26.2-r1 26.8 26.8.1: Program for improving image files made with a digital camera
 media-gfx/fotowall 1.0_p20241107: Qt tool for creating wallpapers
 media-gfx/freecad 1.0.2-r2 1.1.1 1.1.3 9999: Qt based Computer Aided Design application
@@ -13204,7 +13199,7 @@ media-gfx/gozer 0.7-r5: tool for rendering arbitrary text as graphics, using ttf
 media-gfx/gphoto2 2.5.28-r2 2.5.32: Free, redistributable digital camera software application
 media-gfx/gphotofs 0.5-r2 1.0: FUSE file system for interfacing with digital cameras using gphoto2
 media-gfx/gpicview 0.3.1: Lightweight image viewer
-media-gfx/graphicsmagick 1.3.48 9999: Collection of tools and libraries for many image formats
+media-gfx/graphicsmagick 1.3.48 1.3.49 9999: Collection of tools and libraries for many image formats
 media-gfx/graphite2 1.3.14_p20210810-r5: Library providing rendering capabilities for complex non-Roman writing systems
 media-gfx/graphviz 15.1.0 16.1.0: Open Source Graph Visualization Software
 media-gfx/gscan2pdf 2.13.5: Scan documents, perform OCR, produce PDFs and DjVus
@@ -14334,7 +14329,7 @@ media-sound/rawrec 0.9.991: CLI program to play and record audiofiles
 media-sound/rcenter 0.6.2-r1: Rcenter - A program to control the EMU10K Remote Control
 media-sound/reaper-bin 7.86-r3: Digital audio workstation
 media-sound/redoflacs 1.1.0: Bash commandline flac compressor, verifier, organizer, analyzer, retagger
-media-sound/rescrobbled 0.10.0: MPRIS music scrobbler daemon
+media-sound/rescrobbled 0.10.0 0.10.1: MPRIS music scrobbler daemon
 media-sound/rexima 1.4-r2: A curses-based interactive mixer which can also be used from the command-line
 media-sound/rhythmbox 3.4.9-r2 3.5.1: Music management and playback software for GNOME
 media-sound/rip 1.07-r3: Command-line based audio CD ripper and mp3 encoder
@@ -14431,7 +14426,6 @@ media-tv/gtk-v4l 0.4-r1: A GTK+ application for controlling V4L preferences of a
 media-tv/ivtv-utils 1.4.1-r1: IVTV utilities for Hauppauge PVR PCI cards
 media-tv/ivtvplayer 0.1.3-r3: Simple IVTV command line TV and radio player with support of LIRC
 media-tv/kodi 21.3 21.9999 22.0_rc1 22.9999 9999: A free and open source media-player and entertainment hub
-media-tv/linuxtv-dvb-apps 1.1.1.20140321-r3: Small utils for DVB to scan, zap, view signal strength
 media-tv/mythtv 35.0_p20251230 36.0_p20260819: Open Source DVR and media center hub
 media-tv/mythtv-status 1.1.0: Displays the current status of MythTV at the command prompt
 media-tv/plex-media-server 1.43.5.11079: Free media library that is intended for use with a plex client
@@ -14621,7 +14615,7 @@ net-analyzer/driftnet 1.3.0 1.5.0 1.6.0: Watches network traffic and displays me
 net-analyzer/dsniff 2.4_beta1_p34: A collection of tools for network auditing and penetration testing
 net-analyzer/etherape 0.9.20 0.9.21: A graphical network monitor for Unix modeled after etherman
 net-analyzer/ethloop 10-r4: Local simulator for testing Linux QoS disciplines
-net-analyzer/ettercap 0.8.4.1 9999: Suite for man in the middle attacks
+net-analyzer/ettercap 0.8.4.1 0.8.5.2 9999: Suite for man in the middle attacks
 net-analyzer/fail2ban 1.1.0-r6 1.1.0-r7 9999: Scans log files and bans IPs that show malicious signs
 net-analyzer/firewalk 5.0-r3: A tool for determining a firewall's rule set
 net-analyzer/flow-tools 0.68.6-r2: library and programs to process reports from NetFlow data
@@ -15017,7 +15011,6 @@ net-irc/dccserver 0.5-r2: Linux implementation of the mirc dccserver command
 net-irc/eggdrop 1.9.5 1.10.1 1.10.2: An IRC bot extensible with C or TCL
 net-irc/emech 3.0.99_p20221123: UNIX compatible IRC bot programmed in C
 net-irc/ergo 2.17.0 2.18.0: Modern IRC server written in Go
-net-irc/hexchat 2.16.2-r2: Graphical IRC client based on XChat
 net-irc/ii 1.9 2.0 9999: A minimalist FIFO and filesystem-based IRC client
 net-irc/inspircd 4.11.0-r1 4.12.1: Inspire IRCd - The Stable, High-Performance Modular IRCd
 net-irc/ircii 20240111 20240918 20260115: An IRC and ICB client that runs under most UNIX platforms
@@ -15510,7 +15503,6 @@ net-misc/openntpd 6.2_p3-r2 6.2_p3-r3 6.8_p1-r2 7.9_p1-r1: Lightweight NTP serve
 net-misc/openrdap 0.10.2: RDAP command line client
 net-misc/openrsync 0.5.0_p20250127 0.5.0_p20260706 9999: BSD-licensed implementation of rsync
 net-misc/openssh 10.5_p1 10.6_p1 10.6_p2: Port of OpenBSD's free SSH release
-net-misc/openssh-contrib 9.7_p1-r4: Port of OpenBSD's free SSH release with HPN/X509 patches
 net-misc/openssh-legacy 9.9_p2-r1: Old versions of OpenSSH installed separately for legacy machines
 net-misc/openvswitch 3.3.8-r1 3.3.9 3.7.1: Production quality, multilayer virtual switch
 net-misc/owncloud-client 5.3.2.15463 6.0.2.17506 6.0.3.18040: Synchronize files from ownCloud Server with your computer
@@ -15648,7 +15640,7 @@ net-nds/ldap-proxy 0.1.4: A fast, simple, in-memory caching proxy for ldap
 net-nds/ldapvi 1.7_p20101214-r7: Manage LDAP entries with a text editor
 net-nds/led 1.111: A general purpose LDAP editor
 net-nds/nsscache 0.49-r1 0.50: commandline tool to sync directory services to local cache
-net-nds/openldap 2.5.20 2.6.13 2.6.14: LDAP suite of application and development tools
+net-nds/openldap 2.6.13 2.6.14 2.6.16: LDAP suite of application and development tools
 net-nds/phpldapadmin 1.2.6.6 1.2.6.7: phpLDAPadmin is a web-based tool for managing all aspects of your LDAP server
 net-nds/rpcbind 1.2.7 1.2.8 9999: portmap replacement which supports RPC over various protocols
 net-nds/shelldap 1.5.2: A handy shell-like interface for browsing LDAP servers and editing their content
@@ -16510,7 +16502,6 @@ sci-mathematics/gmm 5.4.2: Generic C++ template library for sparse, dense and sk
 sci-mathematics/gmp-ecm 7.0.6-r1 7.0.7: Elliptic Curve Method for Integer Factorization
 sci-mathematics/gp2c 0.0.12 0.0.15: A GP to C translator
 sci-mathematics/gretl 2021d: Regression, econometrics and time-series library
-sci-mathematics/gsl-shell 2.3.5: Lua interactive shell for sci-libs/gsl
 sci-mathematics/highs 1.14.0-r3 1.16.0: Modern solver for linear, quadratic, and mixed-integer programs
 sci-mathematics/jags 4.3.1-r1: Just Another Gibbs Sampler for Bayesian MCMC simulation
 sci-mathematics/kind2 1.9.0-r1: Multi-engine SMT-based automatic model checker
@@ -17481,7 +17472,7 @@ sys-apps/nvme-cli 2.16: NVM-Express user space tooling for Linux
 sys-apps/onerng 3.7-r1: Software for the Open Hardware Random Number Generator called OneRNG
 sys-apps/opal-utils 7.0 7.1: OPAL firmware utilities
 sys-apps/openrazer 3.12.4 3.12.5: Drivers and user-space daemon to control Razer devices on GNU/Linux
-sys-apps/openrc 0.63.3 0.64 0.64.1 0.64.1-r1 0.64.3 9999: OpenRC manages the services, startup and shutdown of a host
+sys-apps/openrc 0.63.3 0.64 0.64.1 0.64.1-r1 0.64.4 9999: OpenRC manages the services, startup and shutdown of a host
 sys-apps/osinfo-db 20251212 20260812: Osinfo database for virtualization provisioning tools
 sys-apps/osinfo-db-tools 1.11.0-r1 1.12.0-r1: Tools for managing the osinfo database
 sys-apps/pandora_box 0.22.0 0.24.0: Syd's log inspector & profile writer
@@ -18190,7 +18181,7 @@ sys-process/daemontools 0.76-r12: Collection of tools for managing UNIX services
 sys-process/daemontools-encore 1.11-r2: Collection of tools for managing UNIX services
 sys-process/dcron 4.6: Dillon's lightweight and minimalist cron daemon
 sys-process/dumb-init 1.2.5-r1: A minimal init system for Linux containers
-sys-process/evisum 2.0.12 2.0.16: System and process monitor written with EFL
+sys-process/evisum 2.0.12 2.0.16 2.0.18: System and process monitor written with EFL
 sys-process/fcron 3.4.1: A command scheduler with extended capabilities over cron and anacron
 sys-process/ftop 1.0-r2: Monitor open files and filesystems
 sys-process/glances 4.1.2.1 4.3.1 4.5.4 4.5.6: CLI curses based monitoring tool
@@ -18499,7 +18490,6 @@ www-client/microsoft-edge-dev 159.0.4378.0 159.0.4393.0 160.0.4408.0: The web br
 www-client/netrik 1.16.1-r3: A text based web browser with no ssl support
 www-client/netsurf 3.11-r1 9999: A free, open source web browser
 www-client/opera 140.0.6074.36: A fast and secure web browser
-www-client/opera-beta 124.0.5705.51 126.0.5750.11 126.0.5750.30: A fast and secure web browser
 www-client/opera-developer 140.0.6072.0 141.0.6079.0 141.0.6087.0: A fast and secure web browser
 www-client/opera-gx 139.0.6053.42 139.0.6053.63 140.0.6074.48: Opera, but for 'gamers'
 www-client/pybugz 0.14 0.15 9999: Command line interface to (Gentoo) Bugzilla
@@ -18527,7 +18517,7 @@ www-misc/quixotic 0.12-r1: Feed fake content to bots and robots.txt-ignoring LLM
 www-misc/urlwatch 2.29: A tool for monitoring webpages for updates
 www-misc/vdradmin-am 3.6.10-r2 3.6.14 3.6.15: WWW Admin for the Video Disk Recorder
 www-misc/visitors 0.7-r2: Fast web log analyzer
-www-nginx/ngx-acme 0.3.1 0.3.1-r1: An NGINX module with the implementation of the ACMEv2 protocol
+www-nginx/ngx-acme 0.3.1 0.3.1-r1 0.4.2: An NGINX module with the implementation of the ACMEv2 protocol
 www-nginx/ngx-auth-ldap 0.1_p20240424: LDAP authentication module for NGINX
 www-nginx/ngx-authpam 1.5.5: NGINX module using PAM for simple HTTP authentication
 www-nginx/ngx-brotli 1.0.0_rc_p20231109: NGINX module for Brotli compression
