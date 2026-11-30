@@ -2470,8 +2470,8 @@ app-emulation/wine-desktop-common 20150204-r2: Various desktop menu items and ic
 app-emulation/wine-gecko 2.47.3 2.47.4: Mozilla Gecko based version of Internet Explorer for Wine
 app-emulation/wine-mono 7.4.0 8.1.0 9.3.1 9.4.0 10.0.0 10.3.0 10.4.1 11.0.0 11.1.0 11.2.0 11.3.0: Replacement for the .NET runtime and class libraries in Wine
 app-emulation/wine-proton 9.0.4-r2 10.0.4 11.0.2e 11.0.3-r1 9999: Valve Software's fork of Wine
-app-emulation/wine-staging 11.0 11.18 11.19 11.20 11.21 11.22 9999: Free implementation of Windows(tm) on Unix, with Wine-Staging patchset
-app-emulation/wine-vanilla 9.0.1-r1 10.0-r2 11.0 11.18 11.19 11.20 11.21 11.22 11.23 9999: Free implementation of Windows(tm) on Unix, without external patchsets
+app-emulation/wine-staging 11.0 11.20 11.21 11.22 11.23 9999: Free implementation of Windows(tm) on Unix, with Wine-Staging patchset
+app-emulation/wine-vanilla 9.0.1-r1 10.0-r2 11.0 11.20 11.21 11.22 11.23 9999: Free implementation of Windows(tm) on Unix, without external patchsets
 app-emulation/winetricks 20260125 99999999: Easy way to install DLLs needed to work around problems in Wine
 app-emulation/x48 0.6.4-r3: HP48 Calculator Emulator
 app-emulation/xcpc 0.37.0-r1: XCPC is a portable Amstrad CPC 464/664/6128 emulator written in C
@@ -2744,7 +2744,7 @@ app-misc/broot 1.59.0 1.61.0: A new way to see and navigate directory trees
 app-misc/btail 0.3-r1: Bayesian logfile filter
 app-misc/byobu 5.133-r1: A set of profiles for the GNU Screen console window manager (app-misc/screen)
 app-misc/c_rehash 1.7-r1: c_rehash script from OpenSSL
-app-misc/ca-certificates 20260816.3.131.1 20260816.3.131.1-r1: Common CA Certificates PEM files
+app-misc/ca-certificates 20260816.3.131.1 20260816.3.131.1-r1 20261123.3.134: Common CA Certificates PEM files
 app-misc/cadubi 1.3.4: An application that allows you to draw ASCII-Art images
 app-misc/calamares-gentoo-livecd 3.3.14_p20250918 3.3.14_p20260210 3.3.14_p20260506: Gentoo Linux Calamares installer configuration for LiveCD
 app-misc/calendar 0.9.1-r2: Standard unix calendar program for Linux, ported from OpenBSD
@@ -3333,7 +3333,7 @@ app-text/lcdf-typetools 2.110: Font utilities for eg manipulating OTF
 app-text/lesspipe 2.11-r1 2.12 2.13: Preprocessor for less
 app-text/letterize 1.4: Generate English-plausible alphabetic mnemonics for a phone number
 app-text/libabw 0.1.4: Library parsing abiword documents
-app-text/libebook 0.1.4: Library parsing various ebook formats
+app-text/libebook 0.1.4 0.1.5: Library parsing various ebook formats
 app-text/libepubgen 0.1.1-r1 0.1.2: EPUB generator for librevenge
 app-text/libetonyek 0.1.13 0.1.15 9999: Library parsing Apple Keynote presentations
 app-text/libexttextcat 3.4.8-r1 3.4.9-r1: Library implementing N-gram-based text categorization
@@ -5325,7 +5325,7 @@ dev-java/xpp2 2.1.10-r4: A streaming pull XML parser used to quickly process inp
 dev-java/xpp3 1.1.4c-r6: An implementation of XMLPULL V1 API
 dev-java/xsdlib 2022.7-r1: XML Schema datatypes library
 dev-java/xz-java 1.12: Implementation of xz data compression in pure java
-dev-java/zstd-jni 1.5.7.6: JNI bindings for Zstd native library
+dev-java/zstd-jni 1.5.7.6 1.6.0.1: JNI bindings for Zstd native library
 dev-java/zxing-core 3.5.1: Core barcode encoding/decoding library
 dev-java/zxing-javase 3.5.1: Core barcode encoding/decoding library
 dev-lang/R 4.5.3 4.6.1 4.6.2: Language and environment for statistical computing and graphics
@@ -5717,7 +5717,7 @@ dev-libs/libgcrypt 1.12.2 1.12.3 1.12.3-r1 1.12.4: General purpose crypto librar
 dev-libs/libgcrypt-compat 1.5.6: Old version of libgcrypt needed by some binaries
 dev-libs/libgdata 0.18.1-r2: GLib-based library for accessing online service APIs using the GData protocol
 dev-libs/libgee 0.20.6-r1 0.20.8: GObject-based interfaces and classes for commonly used data structures
-dev-libs/libghostty-vt 1.0.1: Zero-dependency C library for parsing terminal sequences and managing state
+dev-libs/libghostty-vt 1.0.1 1.0.2: Zero-dependency C library for parsing terminal sequences and managing state
 dev-libs/libgit2 1.9.2 1.9.6 1.9.7: A linkable library for Git
 dev-libs/libgit2-glib 1.2.1-r1: Git library for GLib
 dev-libs/libglib-testing 0.1.1: Libglib-testing is a test library providing test harnesses and mock classes
@@ -12006,7 +12006,7 @@ games-simulation/lincity 1.13.1-r4: City simulation game for X
 games-simulation/lincity-ng 2.9_beta-r1 2.13.1 9999: City simulation game
 games-simulation/micropolis 1.0_p20250628 1.0_p20250710: Free version of the well-known city building simulation
 games-simulation/openrct2 0.5.4 0.5.6 0.5.7: An open source re-implementation of Chris Sawyer's RollerCoaster Tycoon 2
-games-simulation/openttd 15.2 15.3 15.3-r2 9999: A clone of Transport Tycoon Deluxe
+games-simulation/openttd 15.3 15.3-r2 9999: A clone of Transport Tycoon Deluxe
 games-simulation/pmars-sdl 0.9.2e-r2: Portable redcode simulator's sdl port for core war
 games-simulation/searchandrescue 1.7.0-r1: Helicopter based air rescue flight simulator
 games-simulation/senken 0.3.0-r2: City simulation game
@@ -12258,8 +12258,6 @@ gnustep-libs/renaissance 0.9.0-r2: GNUstep Renaissance allows to describe user i
 gnustep-libs/sope 5.12.7 5.12.8: A set of frameworks forming a complete Web application server environment
 gnustep-libs/sqlclient 1.9.0: GNUstep lightweight database abstraction layer
 gui-apps/deskflow 1.26.0 1.27.0 9999: Share a mouse and keyboard between computers (FOSS version of Synergy)
-gui-apps/foot 1.16.2 1.17.0 1.17.1 1.17.2 1.18.0 1.18.1 1.19.0 1.20.0 1.20.1-r1 1.20.2 1.20.2-r2 1.21.0 1.22.0 1.22.3 1.23.0 1.23.1 1.24.0 1.25.0 1.26.1 1.27.0 1.28.0: Fast, lightweight and minimalistic Wayland terminal emulator
-gui-apps/foot-terminfo 1.16.2 1.17.0 1.17.1 1.17.2 1.18.0 1.18.1 1.19.0 1.20.0 1.20.1 1.20.2 1.21.0 1.22.0 1.22.3 1.23.0 1.23.1 1.24.0 1.25.0 1.26.1 1.27.0 1.28.0: Terminfo for foot, a fast, lightweight and minimal Wayland terminal emulator
 gui-apps/gnome-console 49.2 50.0: A simple user-friendly terminal emulator for the GNOME desktop
 gui-apps/grim 1.5.0 9999: Grab images from a Wayland compositor
 gui-apps/gtkgreet 0.8 9999: gtk based greeter for greetd
@@ -12329,6 +12327,12 @@ gui-libs/wlroots 0.17.4-r1 0.18.2 0.19.0 0.19.1 0.19.2 0.20.0 0.20.1 0.20.2 9999
 gui-libs/wpebackend-fdo 1.16.0 1.16.1: WPE backend designed for Linux desktop systems
 gui-libs/xdg-desktop-portal-lxqt 1.4.0 1.5.0: Backend implementation for xdg-desktop-portal using Qt/KF5/libfm-qt
 gui-libs/xdg-desktop-portal-wlr 0.8.1-r1 0.8.5 9999: xdg-desktop-portal backend for wlroots
+gui-terms/alacritty 0.16.1 0.17.0 9999: GPU-accelerated terminal emulator
+gui-terms/foot 1.19.0 1.24.0 1.25.0 1.26.1 1.28.0: Fast, lightweight and minimalistic Wayland terminal emulator
+gui-terms/foot-terminfo 1.19.0 1.24.0 1.25.0 1.26.1 1.28.0: Terminfo for foot, a fast, lightweight and minimal Wayland terminal emulator
+gui-terms/ghostty 1.3.1 1.4.0-r2: Fast, feature-rich, and cross-platform terminal emulator
+gui-terms/ghostty-terminfo 1.3.1 1.4.0: Terminfo for ghostty, a fast, feature-rich, and cross-platform terminal emulator
+gui-terms/ptyxis 48.5 49.3: A terminal for a container-oriented desktop
 gui-wm/dwl 0.5-r1 0.6 0.7 0.8 0.9 9999: dwm for Wayland
 gui-wm/gamescope 3.16.28 3.16.31 3.17.0: Efficient micro-compositor for running games
 gui-wm/labwc 0.20.2 0.20.3 9999: Openbox alternative for wayland
@@ -14851,7 +14855,7 @@ net-dialup/rp-pppoe 4.0 9999: A user-mode PPPoE client and server suite for Linu
 net-dialup/sendpage 1.1.1: Dialup alphapaging software
 net-dialup/sercd 3.0.0-r3: RFC2217-compliant serial port redirector
 net-dialup/speedtouch-usb 3.0.1.2-r4: Firmware and configuration instructions for Alcatel SpeedTouch USB modems
-net-dialup/wvdial 1.61-r1: Excellent program to automatically configure PPP sessions
+net-dialup/wvdial 1.61-r1 1.61_p10: Excellent program to automatically configure PPP sessions
 net-dialup/xl2tpd 1.3.20-r2: A modern version of the Layer 2 Tunneling Protocol (L2TP) daemon
 net-dns/avahi 0.9_rc2-r3 0.9_rc3 0.9_rc5: System which facilitates service discovery on a local network
 net-dns/bind 9.20.27 9.20.29 9.20.30: Berkeley Internet Name Domain - Name Server
@@ -15172,7 +15176,7 @@ net-libs/libtelnet 0.23-r2: Simple RFC-compliant TELNET implementation as a C li
 net-libs/libtirpc 1.3.6 1.3.7 1.3.7-r2: Transport Independent RPC library (SunRPC replacement)
 net-libs/libtlsrpt 0.5.0 0.5.1 9999: library to implement TLSRPT
 net-libs/libtorrent 0.15.7 0.16.28-r1 0.16.29 9999: BitTorrent library written in C++ for *nix
-net-libs/libtorrent-rasterbar 2.0.10 2.0.15 2.1.2: C++ BitTorrent implementation focusing on efficiency and scalability
+net-libs/libtorrent-rasterbar 2.0.10 2.0.15 2.0.16 2.1.2 2.1.3: C++ BitTorrent implementation focusing on efficiency and scalability
 net-libs/libtrace 4.0.21 4.0.22 4.0.26 4.0.28: A library and tools for trace processing
 net-libs/libupnp 1.18.5 22.1.8 22.1.10 22.2.4: An Portable Open Source UPnP Development Kit
 net-libs/libupnpp 1.0.3 1.0.4: The libupnpp C++ library wraps libupnp for easier use by upmpdcli and upplay
@@ -15227,7 +15231,7 @@ net-libs/wallet-engine-telegram 0.0.7_p20261002: Cross-platform wallet engine fo
 net-libs/wandio 4.2.3_p1-r1 4.2.3_p1-r2 4.2.4 4.2.6: C library for simple and efficient file IO
 net-libs/webkit-gtk 2.48.5-r410 2.48.5-r411 2.48.5-r600 2.48.5-r601 2.52.6-r410 2.52.6-r600 2.54.3-r410 2.54.3-r600: Open source web browser engine
 net-libs/wslay 1.1.1_p20210115: WebSocket library in C
-net-libs/wvstreams 4.6.1_p14-r2 4.6.1_p14-r3: A network programming library in C++
+net-libs/wvstreams 4.6.1_p14-r2 4.6.1_p14-r3 4.6.1_p19: Network programming library in C++
 net-libs/xdp-tools 1.6.2 1.6.3-r1: The libxdp library and various tools for use with XDP
 net-libs/xrootd 5.8.2 5.9.9 6.2.0 6.2.1 9999: Extended ROOT remote file server
 net-libs/zeromq 4.3.5-r1: High-performance asynchronous messaging library
@@ -15452,7 +15456,7 @@ net-misc/lldpd 1.0.22 1.0.23: Implementation of IEEE 802.1ab (LLDP)
 net-misc/magic-wormhole-rust 0.8.1: Rust implementation of Magic Wormhole, with new features and enhancements
 net-misc/mcproxy 1.1.1-r2: Multicast proxy for IGMP/MLD
 net-misc/megatools 1.11.4 1.11.5: Command line tools and C library for accessing Mega cloud storage
-net-misc/memcached 1.6.45 1.6.45-r1: High-performance, distributed memory object caching system
+net-misc/memcached 1.6.45 1.6.45-r1 1.6.46: High-performance, distributed memory object caching system
 net-misc/midentd 2.3.1-r3: ident daemon with masquerading and fake replies support
 net-misc/mikutter 5.0.5 5.0.5-r1 9999: Simple, powerful and moeful twitter client
 net-misc/minidlna 1.3.3: DLNA/UPnP-AV compliant media server
@@ -17477,7 +17481,7 @@ sys-apps/nvme-cli 2.16: NVM-Express user space tooling for Linux
 sys-apps/onerng 3.7-r1: Software for the Open Hardware Random Number Generator called OneRNG
 sys-apps/opal-utils 7.0 7.1: OPAL firmware utilities
 sys-apps/openrazer 3.12.4 3.12.5: Drivers and user-space daemon to control Razer devices on GNU/Linux
-sys-apps/openrc 0.63.3 0.64 0.64.1 0.64.1-r1 9999: OpenRC manages the services, startup and shutdown of a host
+sys-apps/openrc 0.63.3 0.64 0.64.1 0.64.1-r1 0.64.3 9999: OpenRC manages the services, startup and shutdown of a host
 sys-apps/osinfo-db 20251212 20260812: Osinfo database for virtualization provisioning tools
 sys-apps/osinfo-db-tools 1.11.0-r1 1.12.0-r1: Tools for managing the osinfo database
 sys-apps/pandora_box 0.22.0 0.24.0: Syd's log inspector & profile writer
@@ -17835,7 +17839,7 @@ sys-devel/distcc 3.4-r4 3.4-r6 3.4-r9: Distribute compilation of C code across s
 sys-devel/dwz 0.16 0.17 9999: DWARF optimization and duplicate removal tool
 sys-devel/elftoolchain 0.7.1_p20210319: Libraries/utilities to handle ELF objects (BSD drop in replacement for libelf)
 sys-devel/flex 2.6.4-r6: The Fast Lexical Analyzer
-sys-devel/gcc 8.5.0-r2 9.5.0 10.5.0 11.5.0 12.5.0 13.2.0 13.4.1_p20260603 13.5.0 14.3.1_p20260604 14.4.0 14.4.1_p20260716 14.4.1_p20261008 14.4.1_p20261029 14.4.1_p20261105 14.4.1_p20261112 14.4.1_p20261119 14.5.9999 15.3.0 15.3.1_p20260717 15.3.1_p20261009 15.3.1_p20261030 15.3.1_p20261106 15.3.1_p20261113 15.3.1_p20261120 15.3.9999 16.2.0 16.2.1_p20260926 16.2.1_p20261031 16.2.1_p20261107 16.2.1_p20261114 16.2.1_p20261121 16.3.9999 17.0.0_p20261025 17.0.0_p20261101 17.0.0_p20261108 17.0.0_p20261115-r1 17.0.0_p20261122 17.0.9999: The GNU Compiler Collection
+sys-devel/gcc 8.5.0-r2 9.5.0 10.5.0 11.5.0 12.5.0 13.2.0 13.4.1_p20260603 13.5.0 14.3.1_p20260604 14.4.0 14.4.1_p20260716 14.4.1_p20261008 14.4.1_p20261029 14.4.1_p20261105 14.4.1_p20261112 14.4.1_p20261119 14.4.1_p20261126 14.5.9999 15.3.0 15.3.1_p20260717 15.3.1_p20261009 15.3.1_p20261030 15.3.1_p20261106 15.3.1_p20261113 15.3.1_p20261120 15.3.1_p20261127 15.3.9999 16.2.0 16.2.1_p20260926 16.2.1_p20261031 16.2.1_p20261107 16.2.1_p20261114 16.2.1_p20261121 16.2.1_p20261128 16.3.9999 17.0.0_p20261025 17.0.0_p20261101 17.0.0_p20261108 17.0.0_p20261115-r1 17.0.0_p20261122 17.0.0_p20261129 17.0.9999: The GNU Compiler Collection
 sys-devel/gcc-config 2.12.1 2.12.2 9999: Utility to manage compilers
 sys-devel/gettext 0.21.1 0.22.5-r2 0.23.1-r1 0.23.2 0.25.1 0.26 1.0: GNU locale utilities
 sys-devel/gnuconfig 20260517 99999999: Updated config.sub and config.guess file from GNU
@@ -18025,7 +18029,7 @@ sys-kernel/gentoo-kernel 6.1.193 6.6.163 6.12.119 6.18.65 7.3.6: Linux kernel bu
 sys-kernel/gentoo-kernel-bin 6.1.193 6.6.163 6.12.119 6.18.65 7.3.6: Pre-built Linux kernel with Gentoo patches
 sys-kernel/gentoo-kernel-modprep 6.1.193 6.6.163 6.12.119 6.18.65 7.3.6: Minimal subset of gentoo-kernel-bin for building modules, for containers
 sys-kernel/gentoo-sources 6.1.192-r2 6.1.193 6.6.162-r2 6.6.163 6.12.118-r1 6.12.119 6.18.64-r1 6.18.65 7.3.5-r1 7.3.6: Full sources including the Gentoo patchset for the 7.3 kernel tree
-sys-kernel/git-sources 7.4_rc1 7.4_rc2 7.4_rc3 7.4_rc4: The very latest -git version of the Linux kernel
+sys-kernel/git-sources 7.4_rc1 7.4_rc2 7.4_rc3 7.4_rc4 7.4_rc5: The very latest -git version of the Linux kernel
 sys-kernel/gnumach 1.8_p20260224 1.8_p20260330 1.8_p20260630 9999: GNU Mach microkernel, for the Hurd
 sys-kernel/hurd 0.9_p20251029 0.9_p20260331 0.9_p20260630 9999: GNU Hurd is the GNU project's replacement for UNIX
 sys-kernel/installkernel 68-r1 70-r1 9999: Gentoo fork of installkernel script from debianutils
@@ -18507,7 +18511,7 @@ www-client/tangram 3.5-r1: Web browser designed to organize and run Web applicat
 www-client/uget 2.2.3 2.2.3-r1 9999: Download manager using gtk+ and libcurl
 www-client/vivaldi 8.3.4191.35 8.3.4191.47: A browser for our friends
 www-client/vivaldi-snapshot 8.4.4226.3 8.4.4241.3: A browser for our friends
-www-client/w3m 0.5.3_p20240916 0.5.6: Text based WWW browser, supports tables and frames
+www-client/w3m 0.5.6: Text based WWW browser, supports tables and frames
 www-client/w3mmee 0.3.2_p24-r13: A variant of w3m with support for multiple character encodings
 www-misc/awstats 7.8-r1: AWStats is short for Advanced Web Statistics
 www-misc/bookmarksync 0.3.4-r3: bookmarksync synchronizes various browser bookmark files
@@ -19212,9 +19216,6 @@ x11-plugins/wmwifi 0.6-r1: wireless network interface monitor dockapp
 x11-plugins/wmwork 0.2.5-r1: a dockapp that lets you easily track time spent on different projects
 x11-plugins/wmxkb 1.2.2-r1: Dockable keyboard layout switcher for Window Maker
 x11-plugins/wmxres 1.2-r1 1.4: Dock application to select your display mode among those possible
-x11-terms/alacritty 0.16.1 0.17.0 9999: GPU-accelerated terminal emulator
-x11-terms/ghostty 1.3.1 1.4.0-r2: Fast, feature-rich, and cross-platform terminal emulator
-x11-terms/ghostty-terminfo 1.3.1 1.4.0: Terminfo for ghostty, a fast, feature-rich, and cross-platform terminal emulator
 x11-terms/gnome-terminal 3.56.3 3.58.0: A terminal emulator for GNOME
 x11-terms/guake 3.10 3.10.1: Drop-down terminal for GNOME
 x11-terms/kitty 0.48.2 0.49.2 0.51.0 0.51.1 9999: Fast, feature-rich, GPU-based terminal
@@ -19223,7 +19224,6 @@ x11-terms/kitty-terminfo 0.48.2 0.49.2 0.51.0 0.51.1 9999: Terminfo for kitty, a
 x11-terms/kterm 6.2.0-r7: Japanese Kanji X Terminal
 x11-terms/mate-terminal 1.28.1: The MATE Terminal
 x11-terms/mlterm 3.9.5 3.9.6: A multi-lingual terminal emulator
-x11-terms/ptyxis 48.5 49.3: A terminal for a container-oriented desktop
 x11-terms/qterminal 2.4.0 2.5.0 9999: Qt-based multitab terminal emulator
 x11-terms/root-tail 1.2-r4: Terminal to display (multiple) log files on the root window
 x11-terms/rxvt-unicode 9.31-r3 9.31-r4: rxvt clone with xft and unicode support
