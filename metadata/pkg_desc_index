@@ -1010,7 +1010,7 @@ app-admin/kpcli 4.1 4.1.3 4.1.3-r1 4.1.3-r2: Command line interface to KeePass d
 app-admin/kube-bench 0.6.8: Kubernetes Bench for Security runs the CIS Kubernetes Benchmark
 app-admin/kubectx 0.9.5 0.11.0: Fast way to switch between clusters and namespaces in kubectl
 app-admin/lib_users 0.15-r2: Check for mapped libs and open files that are marked as deleted
-app-admin/linode-cli 5.68.0 5.69.0 5.70.0: Official command-line interface for interacting with the Linode API
+app-admin/linode-cli 5.69.0 5.70.0: Official command-line interface for interacting with the Linode API
 app-admin/lnav 0.11.2: A curses-based tool for viewing and analyzing log files
 app-admin/logcheck 1.4.3-r2 1.4.3-r5 1.4.7: Mails anomalies in the system logfiles to the administrator
 app-admin/logmon 0.4.4-r2: Split-screen terminal/ncurses based log viewer
@@ -1404,7 +1404,7 @@ app-containers/lxc-templates 3.0.4_p20260719: Old style template scripts for LXC
 app-containers/lxd 5.21.1-r1 5.21.1-r2 5.21.4 5.21.4-r1 6.3 6.3-r1 6.5 6.5-r1 6.9: Modern, secure and powerful system container and virtual machine manager
 app-containers/nerdctl 2.3.3 2.3.4 2.3.5: Docker-compatible CLI for containerd, with support for Compose
 app-containers/netavark 1.17.1 1.17.2 2.0.0 2.1.0 9999: A container network stack
-app-containers/nvidia-container-toolkit 1.18.0 1.19.1 1.20.0-r1 1.20.1-r1 9999: NVIDIA container runtime toolkit
+app-containers/nvidia-container-toolkit 1.18.0 1.20.0-r1 1.20.1-r1 1.20.2 9999: NVIDIA container runtime toolkit
 app-containers/podman 6.1.4 6.2.0 9999: A tool for managing OCI containers and pods with Docker-compatible CLI
 app-containers/podman-compose 1.5.0 1.6.0: A script to run docker-compose.yml using Podman
 app-containers/podman-tui 2.0.0 9999: Terminal UI frontend for Podman
@@ -1490,7 +1490,7 @@ app-crypt/keybase 6.0.2 6.2.4 9999: Keybase client
 app-crypt/keylookup 2.2-r1: A tool to fetch PGP keys from keyservers
 app-crypt/keysmith 26.08.3: OTP client for Plasma Mobile and Desktop
 app-crypt/kstart 4.3: Modified versions of kinit for refreshing kerberos tickets automatically
-app-crypt/lego 5.5.2 5.6.0 5.7.0 9999: Let's Encrypt/ACME client (like certbot or acme.sh) and library written in Go
+app-crypt/lego 5.6.0 5.7.0 9999: Let's Encrypt/ACME client (like certbot or acme.sh) and library written in Go
 app-crypt/libb2 0.98.1-r3: C library providing BLAKE2b, BLAKE2s, BLAKE2bp, BLAKE2sp
 app-crypt/libmd 1.2.0 1.3.0: Message Digest functions from BSD systems
 app-crypt/libscrypt 1.22-r3: Shared library to implement the scrypt algorithm
@@ -1533,7 +1533,7 @@ app-crypt/rhash 1.4.6-r1: Console utility and library for computing and verifyin
 app-crypt/rotix 0.83-r3: Rotix allows you to generate rotational obfuscations
 app-crypt/rpm-sequoia 1.10.0 1.10.2: Implementation of the RPM PGP interface using Sequoia
 app-crypt/sbctl 0.15.4 0.16 0.18: Secure Boot key manager
-app-crypt/sbsigntools 0.9.5 0.9.5_p1: Utilities for signing and verifying files for UEFI Secure Boot
+app-crypt/sbsigntools 0.9.5 0.9.5_p2: Utilities for signing and verifying files for UEFI Secure Boot
 app-crypt/scdrand 0.3.5: Feed kernel entropy pool from smartcard's TRNG
 app-crypt/scrypt 1.3.3: A simple password-based encryption utility using scrypt key derivation function
 app-crypt/scute 1.7.0-r3: A PKCS #11 module for OpenPGP smartcards
@@ -1762,7 +1762,7 @@ app-dicts/stardict-xdict-en-zh-big5 2.4.2-r1: Stardict Dictionary English to Tra
 app-dicts/stardict-xdict-en-zh-gb 2.4.2-r1: Stardict Dictionary English to Simplified Chinese (GB)
 app-dicts/stardict-xdict-zh-en-big5 2.4.2-r1: Stardict Dictionary Traditional Chinese (BIG5) to English
 app-dicts/stardict-xdict-zh-en-gb 2.4.2-r1: Stardict Dictionary Simplified Chinese (GB) to English
-app-dicts/verbiste 0.1.48-r1 0.1.49: French conjugation system
+app-dicts/verbiste 0.1.49: French conjugation system
 app-dicts/wordnet 3.1-r1: A lexical database for the English language
 app-dicts/ydpdict 1.0.5: Translator between english, polish, and german using Collins dictionary
 app-doc/a68-jargon 0_pre20251020 9999: Definitions of many terms in the Algol 68 language context
@@ -1821,7 +1821,7 @@ app-editors/diakonos 0.9.12: A Linux editor for the masses
 app-editors/e3 2.82: Very tiny editor in ASM with emacs, pico, wordstar, and vi keybindings
 app-editors/ecrire 0.2.0-r1: A simple Notepad-like text editor using EFL
 app-editors/ee 1.5.2-r1: An easy to use text editor. A subset of aee
-app-editors/emacs 18.59-r17 27.2-r26 28.2-r24 29.4-r12 30.2-r8 31.1-r4 31.1.90 31.1.9999 31.2_rc1 32.0.50_pre20260831 32.0.50_pre20261031 32.0.9999: The advanced, extensible, customizable, self-documenting editor
+app-editors/emacs 18.59-r17 27.2-r26 28.2-r24 29.4-r12 30.2-r8 31.1-r4 31.1.90 31.1.9999 31.2_rc1 32.0.50_pre20261031 32.0.50_pre20261130 32.0.9999: The advanced, extensible, customizable, self-documenting editor
 app-editors/emact 2.58.0-r1: EmACT, a fork of Conroy's MicroEmacs
 app-editors/enter-tex 3.49.0: TeX/LaTeX text editor
 app-editors/ersatz-emacs 20060515-r1: A very minimal imitation of the famous GNU Emacs editor
@@ -1885,8 +1885,8 @@ app-editors/vim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.132
 app-editors/vim-classic 8.3.0 8.3.1-r1 9999: Long term support Vim text editor
 app-editors/vim-classic-core 8.3.0 8.3.1-r1 9999: vim-classic and gvim-classic shared files
 app-editors/vim-core 9.1.1652-r3 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9999: vim and gvim shared files
-app-editors/vis 0.9 0.9-r2 9999: Modern, legacy free, simple yet efficient vim-like editor
-app-editors/vscode 1.146.0 1.147.0-r1 1.148.0: Multiplatform Visual Studio Code from Microsoft
+app-editors/vis 0.9-r2 9999: Modern, legacy free, simple yet efficient vim-like editor
+app-editors/vscode 1.146.0 1.147.0-r1 1.148.0-r1: Multiplatform Visual Studio Code from Microsoft
 app-editors/vscodium 1.140.06880-r1: A community-driven, freely-licensed binary distribution of Microsoft's VSCode
 app-editors/wily 1.0-r3: An emulation of ACME, Plan9's hybrid window system, shell and editor
 app-editors/wxhexeditor 0.24-r4: A cross-platform hex editor designed specially for large files
@@ -2740,7 +2740,7 @@ app-misc/blink1 1.98-r3: blink(1) USB RGB LED status light control suite
 app-misc/bottlerocket 0.04c-r2: CLI interface to the X-10 Firecracker Kit
 app-misc/boxes 2.3.1: Draw any kind of boxes around your text
 app-misc/brewtarget 4.0.17-r1: Application to create and manage beer recipes
-app-misc/broot 1.59.0 1.61.0: A new way to see and navigate directory trees
+app-misc/broot 1.59.0 1.61.0 1.62.0: A new way to see and navigate directory trees
 app-misc/btail 0.3-r1: Bayesian logfile filter
 app-misc/byobu 5.133-r1: A set of profiles for the GNU Screen console window manager (app-misc/screen)
 app-misc/c_rehash 1.7-r1: c_rehash script from OpenSSL
@@ -2799,7 +2799,7 @@ app-misc/enum 1.1-r1: Replacement for GNU seq and BSD jot
 app-misc/esekeyd 1.2.7-r2: Multimedia key daemon that uses the Linux event interface
 app-misc/evtest 1.35 1.36: Test program for capturing input device events
 app-misc/faq 0.0.7: Format agnostic jQ
-app-misc/fastfetch 0.1.9999 0.2.9999 2.69.0 2.70.0 2.72.0: Fast neofetch-like system information tool
+app-misc/fastfetch 0.1.9999 0.2.9999 2.70.0 2.72.0: Fast neofetch-like system information tool
 app-misc/fdupes 2.3.2 2.4.0 9999: Identify/delete duplicate files residing within specified directories
 app-misc/fdutils 5.6_p2: Utilities for configuring and debugging the Linux floppy driver
 app-misc/fhem 6.3: A GPL'd perl server for house automation
@@ -2907,10 +2907,10 @@ app-misc/ola 0.10.9-r2: Open Lighting Architecture, a framework for lighting con
 app-misc/ondir 0.2.4: Automatically execute scripts as you traverse directories
 app-misc/oneko 1.2_p6_p14-r1: A cat, dog and others which chase the mouse or windows around the screen
 app-misc/openhab-bin 5.2.1 5.2.3 5.2.5: An open-source automation software for your home
-app-misc/openrgb 1.0_rc3_p1 1.0 1.1 9999: Open source RGB lighting control
-app-misc/openrgb-plugin-effects 1.0_rc2-r1 1.0 1.1: Plugin for OpenRGB with various Effects that can be synced across devices
-app-misc/openrgb-plugin-skin 1.0_rc2-r1 1.0: Plugin for OpenRGB that allows you to customize the look and feel of OpenRGB
-app-misc/openrgb-plugin-visualmap 1.0_rc2-r1 1.0: Plugin for OpenRGB to create virtual devices out of multiple real ones
+app-misc/openrgb 1.1 9999: Open source RGB lighting control
+app-misc/openrgb-plugin-effects 1.1: Plugin for OpenRGB with various Effects that can be synced across devices
+app-misc/openrgb-plugin-skin 1.0: Plugin for OpenRGB that allows you to customize the look and feel of OpenRGB
+app-misc/openrgb-plugin-visualmap 1.0: Plugin for OpenRGB to create virtual devices out of multiple real ones
 app-misc/opentmux 0.1 9999: Terminal multiplexer, slop-free fork of app-misc/tmux
 app-misc/pal 0.4.3-r2: Command-line calendar program
 app-misc/pax-utils 1.3.10 1.3.11 9999: ELF utils that can check files for security relevant properties
@@ -2991,7 +2991,7 @@ app-misc/transfolio 1.0.1-r2: Enables data transfer between the PC and the Atari
 app-misc/trash-cli 0.23.11.10 0.24.5.26: Python scripts to manipulate trash cans via the command line
 app-misc/tty-clock 2.3: Displays a simple digital clock on the terminal
 app-misc/ttyload 0.5.3-r1: color-coded graph of load averages over time
-app-misc/ttyrec 1.1.7.1 1.2.0.0: ttyrec provides tools to record and replay a terminal session
+app-misc/ttyrec 1.2.0.0 1.2.0.1: ttyrec provides tools to record and replay a terminal session
 app-misc/tzupdate 3.1.0-r1: Set the system timezone based on IP geolocation
 app-misc/unfoo 1.0.8-r2: Simple bash driven frontend to simplify decompression of files
 app-misc/upterm 0.37.0 0.41.0: Instant Terminal Sharing
@@ -3068,7 +3068,7 @@ app-office/projectlibre-bin 1.9.3: Open source desktop alternative to Microsoft 
 app-office/sc-im 0.8.3-r2 0.8.5-r1: Ncurses based, vim-like spreadsheet calculator
 app-office/scribus 1.7.4 9999: Desktop publishing (DTP) and layout program
 app-office/skrooge 26.8.0: Personal finances manager, aiming at being simple and intuitive
-app-office/texmaker 6.0.1: Powerful LaTeX-IDE
+app-office/texmaker 6.0.1 6.0.2: Powerful LaTeX-IDE
 app-office/texstudio 4.9.5 4.9.6 4.9.9: Free cross-platform LaTeX editor (fork from texmakerX)
 app-office/unoconv 0.9.0-r1: Convert between document formats supported by LibreOffice
 app-office/worklog-assistant-bin 2.3.3900: Hassle-free time tracking for JIRA self-hosted and OnDemand
@@ -3147,7 +3147,7 @@ app-portage/tatt 0.11-r1 0.12 9999: Arch testing tool
 app-portage/time64-prep 1: A tool to prepare for (comparatively) safe time64 transition
 app-portage/ufed 0.96 9999: Gentoo Linux USE flags editor
 app-portage/unsymlink-lib 20: Convert your system to SYMLINK_LIB=no
-app-shells/atuin 18.12.1 18.16.1 18.23.0 18.24.5: Shell history manager supporting encrypted synchronisation
+app-shells/atuin 18.16.1 18.23.0 18.24.5 18.25.1: Shell history manager supporting encrypted synchronisation
 app-shells/autojump 22.5.3-r4: change directory command that learns
 app-shells/bash 2.05b_p13 3.0_p22 3.1_p23 3.2_p57 4.0_p44 4.1_p17 4.2_p53 4.3_p48-r2 4.4_p23-r2 5.0_p18-r3 5.1_p16-r14 5.2_p37-r5 5.3_p9 5.3_p9-r1 5.3_p9-r2 5.3_p12 5.3_p15 5.3_p20 5.3_p20-r1 5.4_alpha_pre20251202-r1 9999: The standard GNU Bourne again shell
 app-shells/bash-completion 2.16.0-r3 2.17.0 2.18.0 9999: Programmable Completion for bash
@@ -3177,7 +3177,7 @@ app-shells/mcfly 0.5.13-r1 0.9.0-r1 0.9.3: Context-aware bash history search rep
 app-shells/mksh 59c 9999: MirBSD Korn Shell
 app-shells/mpibash 1.5 9999: Parallel scripting right from the Bourne-Again Shell (Bash)
 app-shells/nushell 0.110.0 0.114.0 0.115.1 0.116.0: A new type of shell, written in Rust
-app-shells/pdmenu 1.3.6 1.3.6-r1 1.3.6-r2: A simple console menu program
+app-shells/pdmenu 1.3.6-r2: A simple console menu program
 app-shells/pdsh 2.34-r2 2.35 2.36: A high-performance, parallel remote shell utility
 app-shells/peco 0.5.10 9999: Simplistic interactive filtering tool
 app-shells/platyps 0.14.2-r1 1.0.1: Generate PowerShell external help files from Markdown
@@ -3226,7 +3226,7 @@ app-text/bact 0.13-r2: Boosting Algorithm for Classification of Trees
 app-text/barcode 0.99-r2: barcode generator
 app-text/bdf2psf 1.230: Converter to generate console fonts from BDF source fonts
 app-text/bibclean 3.06: BibTeX bibliography prettyprinter and syntax checker
-app-text/bibletime 3.1.1 3.2.0: Qt Bible-study application using the SWORD library
+app-text/bibletime 3.2.0: Qt Bible-study application using the SWORD library
 app-text/bibutils 7.1 7.2: Interconverts between various bibliography formats using common XML intermediate
 app-text/binfind 0.0.3: Search files for a byte sequence specified on the command line
 app-text/blahtexml 1.0-r1: TeX-to-MathML converter
@@ -3414,7 +3414,7 @@ app-text/psmark 2.1: Prints watermark-like text on any PostScript document
 app-text/pspdftool 0.03: Tool for prepress preparation of PDF and PostScript documents
 app-text/pspresent 1.3-r2: A tool to display full-screen PostScript presentations
 app-text/pstotext 1.9-r5: Extract ASCII text from a PostScript or PDF file
-app-text/psutils 1.17-r5 2.09 3.3.11 3.3.15: Utilities for manipulating PostScript documents
+app-text/psutils 2.09 3.3.11 3.3.15 3.3.17: Utilities for manipulating PostScript documents
 app-text/qpdf 12.4.1-r2 12.4.2-r1: Command-line tool for structural, content-preserving transformation of PDF files
 app-text/qpdfview 0.5_p20240423 0.5_p20260701: Tabbed document viewer
 app-text/rarian 0.8.4 0.8.6-r1: A documentation metadata library
@@ -3912,7 +3912,7 @@ dev-cpp/aixlog 1.5.0-r1: Header-only C++ logging library
 dev-cpp/amqp-cpp 4.3.27: AMQP-CPP is a C++ library for communicating with a RabbitMQ message broker
 dev-cpp/antlr-cpp 2.7.7-r2 4.11.1 4.13.2-r1: The ANTLR 4 C++ Runtime
 dev-cpp/argparse 2.9 3.0 3.2: Argument Parser for Modern C++
-dev-cpp/asio 1.30.2 1.34.2 1.36.0 1.38.0 1.38.2: Asynchronous Network Library
+dev-cpp/asio 1.30.2 1.36.0 1.38.0 1.38.2: Asynchronous Network Library
 dev-cpp/atkmm 2.28.4 2.36.3: C++ interface for the ATK library
 dev-cpp/aws-crt-cpp 0.44.2 0.44.3 0.44.4 0.44.6: C++ wrapper around the aws-c-* libraries
 dev-cpp/aws-sdk-cpp 1.11.712 1.11.887 1.11.921 1.11.935-r1: AWS SDK for C++
@@ -3928,7 +3928,7 @@ dev-cpp/cld3 3.0.13_p20220331: Neural network model for language identification
 dev-cpp/clhpp 2024.10.24: Khronos OpenCL C++ bindings
 dev-cpp/cli11 2.6.2 2.7.1 2.7.2: Command line parser for C++11
 dev-cpp/clucene 2.3.3.4-r9 2.3.3.4-r10 2.3.3.4-r11: High-performance, full-featured text search engine based off of lucene in C++
-dev-cpp/cpp-httplib 0.51.0 0.56.0 0.58.0 0.60.1 0.66.0: C++ HTTP/HTTPS server and client library
+dev-cpp/cpp-httplib 0.51.0 0.60.1 0.66.0: C++ HTTP/HTTPS server and client library
 dev-cpp/cppdap 0_pre20230605-r1 0_pre20240802: C++ library for the Debug Adapter Protocol
 dev-cpp/cppgir 2.0_p20260321 2.0_p20260518: GObject-Introspection C++ binding wrapper generator
 dev-cpp/cpptoml 0.1.1-r1: Header-only library for parsing TOML
@@ -4013,7 +4013,7 @@ dev-cpp/wangle 2024.11.04.00 2025.04.14.00: A framework providing common abstrac
 dev-cpp/waylandpp 1.0.1-r1 9999: Wayland C++ bindings
 dev-cpp/websocketpp 0.8.2-r1: C++/Boost Asio based websocket client/server library
 dev-cpp/xsimd 14.3.0: C++ wrappers for SIMD intrinsics
-dev-cpp/yaml-cpp 0.8.0-r2 0.9.0-r1: YAML parser and emitter in C++
+dev-cpp/yaml-cpp 0.9.0-r1: YAML parser and emitter in C++
 dev-db/apgdiff 2.7.0-r1: A simple PostgreSQL diff tool that is useful for schema upgrades
 dev-db/barman 3.15.0 3.16.1 3.17.0 3.20.0: Administration tool for disaster recovery of PostgreSQL servers
 dev-db/bucardo 5.4.1: An asynchronous PostgreSQL replication system
@@ -4040,7 +4040,7 @@ dev-db/libodbc++ 0.2.5-r3: Provides a subset of the well-known JDBC 2.0(tm) and 
 dev-db/libzdb 3.4.1 3.5.0 3.6.0: A thread safe high level multi-database connection pool library
 dev-db/litecli 1.17.1 9999: CLI for SQLite with auto-completion and syntax highlighting
 dev-db/litedb 5.0.17-r4 5.0.21: .NET NoSQL Document Store in a single data file
-dev-db/lmdb 0.9.36 0.9.37 1.0.2: An ultra-fast, ultra-compact key-value embedded data store
+dev-db/lmdb 0.9.36 0.9.37 1.0.3: An ultra-fast, ultra-compact key-value embedded data store
 dev-db/lmdb++ 1.0.0-r1: C++11 wrapper for the LMDB database library
 dev-db/m17n-db 1.8.14 1.8.15 1.8.16 1.8.17 1.8.19: Database for the m17n library
 dev-db/mariadb 10.11.18 10.11.19 10.11.20 11.4.9-r1 11.4.13-r1 11.4.14 11.8.5-r1 11.8.6 11.8.9-r1 11.8.10 12.3.3-r1 12.3.4: An enhanced, drop-in replacement for MySQL
@@ -4134,7 +4134,7 @@ dev-debug/duma 2.5.15-r3: DUMA (Detect Unintended Memory Access) is a memory deb
 dev-debug/gdb 16.3 17.1 17.2 17.2-r1 18.1 18.1-r1 18.1-r3 9999: GNU debugger
 dev-debug/gef 2023.08 2025.01 2026.01 9999: GDB Enhanced Features for exploit devs & reversers
 dev-debug/gfxreconstruct 1.4.350.0 1.4.357.0 9999: Graphics API Capture and Replay Tools
-dev-debug/gprofng-gui 2.0 2.1 2.2 9999: Full-fledged graphical interface to operate gprofng
+dev-debug/gprofng-gui 2.2 2.3 9999: Full-fledged graphical interface to operate gprofng
 dev-debug/hotspot 1.5.1_p20250907-r1 1.6.0 9999: Linux perf GUI for performance analysis
 dev-debug/kdbg 3.1.0_p20250406 3.1.0_p20250406-r1 3.2.0: Graphical debugger interface
 dev-debug/leaktracer 2.4-r3: Trace and analyze memory leaks in C++ programs
@@ -4211,8 +4211,8 @@ dev-embedded/platformio 6.1.19-r2 6.2.0-r1: An open source ecosystem for IoT dev
 dev-embedded/ponyprog 3.1.4_p20250501-r1: EEPROM and microcontroller programmer/flasher
 dev-embedded/powersoftplus-libftdi 0.1.8-r1: Library which includes a table of VIDs and PIDs of Ever UPS devices
 dev-embedded/raspberrypi-utils 0_p20240903 0_p20260527 0_p20261026: Raspberry Pi userspace utilities
-dev-embedded/rpi-eeprom 28.24_p1 28.28 28.30 28.31 28.32 28.36: Updater for Raspberry Pi 4/5 bootloader and the VL805 USB controller
-dev-embedded/sdcc 4.3.0-r1 4.5.0 9999: Small device C compiler (for various microprocessors)
+dev-embedded/rpi-eeprom 28.24_p1 28.32 28.36 28.40: Updater for Raspberry Pi 4/5 bootloader and the VL805 USB controller
+dev-embedded/sdcc 4.5.0 9999: Small device C compiler (for various microprocessors)
 dev-embedded/smdk-dltool 0.20-r4: Tool to communicate with Samsung SMDK boards
 dev-embedded/srecord 1.64-r1: A collection of powerful tools for manipulating EPROM load files
 dev-embedded/stlink 1.8.0 9999: stm32 discovery line linux programmer
@@ -4230,31 +4230,32 @@ dev-erlang/cache_tab 1.0.30 1.0.31 1.0.33 1.0.34: In-memory cache Erlang and Eli
 dev-erlang/eimp 1.0.22 1.0.23 1.0.24 1.0.26 1.0.27: Erlang Image Manipulation Process
 dev-erlang/epam 1.0.12 1.0.14: epam for ejabberd to help with PAM authentication support
 dev-erlang/eredis 1.2.0-r1 1.7.1: Erlang Redis client
-dev-erlang/esip 1.0.52 1.0.54 1.0.55 1.0.56 1.0.57 1.0.59 1.0.60: ProcessOne SIP server component
+dev-erlang/erlydtl 0.15.0: Django Template Language for Erlang
+dev-erlang/esip 1.0.52 1.0.54 1.0.55 1.0.56 1.0.57 1.0.59 1.0.60 1.0.61: ProcessOne SIP server component
 dev-erlang/ezlib 1.0.12 1.0.13 1.0.14 1.0.15 1.0.16: Native zlib driver for Erlang and Elixir
 dev-erlang/fast_tls 1.1.19 1.1.21 1.1.22 1.1.23 1.1.25 1.1.26: TLS/SSL native driver for Erlang and Elixir
-dev-erlang/fast_xml 1.1.51 1.1.52 1.1.53 1.1.55 1.1.56 1.1.57 1.1.60: Fast Expat based Erlang XML parsing library
+dev-erlang/fast_xml 1.1.57 1.1.60 1.1.61: Fast Expat based Erlang XML parsing library
 dev-erlang/fast_yaml 1.0.36 1.0.37 1.0.39 1.0.40: Fast Yaml native library for Erlang and Elixir
 dev-erlang/goldrush 0.2.0-r1: Small Erlang app that provides fast event stream processing
 dev-erlang/hamcrest 0.1.0_p20160709: Erlang port of Hamcrest
 dev-erlang/idna 6.0.0-r2 6.1.1 7.1.0: Erlang IDNA implementation
-dev-erlang/jiffy 1.1.1 1.1.5: JSON NIFs for Erlang
-dev-erlang/jose 1.11.10 1.11.12: JSON Object Signing and Encryption (JOSE) for Erlang and Elixir
-dev-erlang/lager 3.9.1: Logging framework for Erlang/OTP
+dev-erlang/jiffy 1.1.1 1.1.5 1.1.5-r1: JSON NIFs for Erlang
+dev-erlang/jose 1.11.12 1.11.13: JSON Object Signing and Encryption (JOSE) for Erlang and Elixir
+dev-erlang/lager 3.9.1 3.9.2: Logging framework for Erlang/OTP
 dev-erlang/luerl 1.2: Lua in Erlang
-dev-erlang/meck 0.9.2: Mocking library for Erlang
+dev-erlang/meck 0.9.2 1.2.0: Mocking library for Erlang
 dev-erlang/mqtree 1.0.16 1.0.17 1.0.19 1.0.20: Index tree for MQTT topic filters
-dev-erlang/p1_acme 1.0.22 1.0.23 1.0.24 1.0.26 1.0.28 1.0.29 1.0.31: ACME client library for Erlang
+dev-erlang/p1_acme 1.0.28 1.0.29 1.0.31: ACME client library for Erlang
 dev-erlang/p1_mysql 1.0.23 1.0.24 1.0.25 1.0.28: Pure Erlang MySQL driver
 dev-erlang/p1_oauth2 0.6.11 0.6.14: Erlang OAuth 2.0 implementation
 dev-erlang/p1_pgsql 1.1.25 1.1.27 1.1.28 1.1.32 1.1.36 1.1.41: Pure Erlang PostgreSQL driver
-dev-erlang/p1_utils 1.0.25 1.0.26-r1 1.0.27 1.0.28 1.0.29: Erlang utility modules from ProcessOne
-dev-erlang/pkix 1.0.9 1.0.10: PKIX certificates management library for Erlang
-dev-erlang/proper 1.4: QuickCheck-inspired property-based testing tool for Erlang
-dev-erlang/sqlite3 1.1.14 1.1.15: SQLite gen_server port for Erlang
-dev-erlang/stringprep 1.0.29 1.0.30 1.0.31 1.0.33 1.0.34: Fast Stringprep implementation for Erlang and Elixir
-dev-erlang/stun 1.2.12 1.2.14 1.2.15 1.2.17 1.2.21 1.2.22: STUN and TURN library for Erlang and Elixir
-dev-erlang/xmpp 1.8.1 1.8.3 1.9.0 1.10.1 1.11.2 1.13.3 1.13.4: XMPP parsing and serialization library on top of Fast XML
+dev-erlang/p1_utils 1.0.26-r1 1.0.27 1.0.28 1.0.29: Erlang utility modules from ProcessOne
+dev-erlang/pkix 1.0.10: PKIX certificates management library for Erlang
+dev-erlang/proper 1.4 1.5.0: QuickCheck-inspired property-based testing tool for Erlang
+dev-erlang/sqlite3 1.1.15: SQLite gen_server port for Erlang
+dev-erlang/stringprep 1.0.29 1.0.30 1.0.31 1.0.33 1.0.34 1.0.34-r1: Fast Stringprep implementation for Erlang and Elixir
+dev-erlang/stun 1.2.12 1.2.14 1.2.15 1.2.17 1.2.21 1.2.22 1.2.23: STUN and TURN library for Erlang and Elixir
+dev-erlang/xmpp 1.8.1 1.8.3 1.9.0 1.10.1 1.11.2 1.13.3 1.13.4 1.13.5: XMPP parsing and serialization library on top of Fast XML
 dev-erlang/yconf 1.0.15 1.0.16 1.0.18 1.0.22 1.0.23: YAML configuration processor
 dev-games/KXL 1.1.7_p17: Development Library for making games for X
 dev-games/aseprite 1.3.16.1 1.3.18.6: Animated sprite editor & pixel art tool
@@ -5193,7 +5194,7 @@ dev-java/jsch-agent-proxy 0.0.9-r2: a proxy to ssh-agent and Pageant in Java
 dev-java/json 20251224: A reference implementation of a JSON package in Java
 dev-java/json-path 2.10.0: Java JsonPath implementation
 dev-java/json-simple 2.3.1 4.0.1: Java 7+ toolkit to quickly develop RFC 4627 JSON compatible applications
-dev-java/json-smart 1.3.3 2.6.0: JSON Small and Fast Parser
+dev-java/json-smart 1.3.3 2.6.0-r1: JSON Small and Fast Parser
 dev-java/jsonb-api 2.0.0-r1: Jakarta JSON Binding
 dev-java/jsonp-api 2.0.2-r1: Jakarta JSON Processing API
 dev-java/jsonrpc2-base 1.38.2: Represent, parse and serialise JSON-RPC 2.0 messages
@@ -5285,7 +5286,7 @@ dev-java/slf4j-nop 2.0.3: SLF4J NOP Binding
 dev-java/slf4j-reload4j 2.0.3: SLF4J Reload4j Binding
 dev-java/slf4j-simple 2.0.3: SLF4J Simple binding
 dev-java/snakeyaml 2.7: YAML 1.1 parser and emitter for Java
-dev-java/snappy-java 1.1.10.8: Snappy compressor/decompressor for Java
+dev-java/snappy-java 1.1.10.8 1.1.10.12: Snappy compressor/decompressor for Java
 dev-java/sparsebitset 1.3: An efficient sparse bitset implementation for Java
 dev-java/stax2-api 4.2.2: stax2 API is an extension to basic Stax 1.0 API
 dev-java/stringprep 2.4: Stringprep (RFC 3454) Java implementation
@@ -5492,7 +5493,7 @@ dev-libs/aws-c-compression 1.0.0: AWS C Compression cross-platform algorithms
 dev-libs/aws-c-event-stream 1.0.0: Core c99 package for AWS SDK for C
 dev-libs/aws-c-http 1.1.1 1.2.0 1.3.0 1.3.1: AWS C Http: C99 implementation of the HTTP/1.1 and HTTP/2 specifications
 dev-libs/aws-c-io 1.1.0 1.1.1 1.1.2: AWS C IO: It handles all IO and TLS work for application protocols
-dev-libs/aws-c-mqtt 1.1.2 1.1.3 1.1.4: AWS C MQTT: C99 implementation
+dev-libs/aws-c-mqtt 1.1.2 1.1.3 1.1.4 1.1.5: AWS C MQTT: C99 implementation
 dev-libs/aws-c-s3 1.3.1 1.4.1 1.5.0 1.5.1 1.5.2: AWS C S3 async library
 dev-libs/aws-c-sdkutils 1.0.1: AWS C SDKUTILS: C99 library implementing AWS SDK specific utilities
 dev-libs/aws-checksums 1.0.0: Cross-Platform HW accelerated CRC32c and CRC32 with fallback to SW
@@ -5501,8 +5502,8 @@ dev-libs/bcm2835 1.71 1.75: Provides access to GPIO and other IO functions on th
 dev-libs/bemenu 0.6.10-r1 0.6.14 0.6.15 0.6.16 0.6.21 0.6.23 9999: dmenu clone for wayland
 dev-libs/bglibs 2.04-r4 2.04-r5: Bruce Guenter's Libraries Collection
 dev-libs/bitset 2.8.4-r3 2.8.4-r4: A compressed bitset with supporting data structures and algorithms
-dev-libs/bitshuffle 0.3.5-r1: Bitshuffle C library
-dev-libs/blake3 1.8.5 1.8.7: a fast cryptographic hash function
+dev-libs/bitshuffle 0.3.5-r1 0.5.2: Bitshuffle C library
+dev-libs/blake3 1.8.7 1.8.9: a fast cryptographic hash function
 dev-libs/blazesym_c 0.1.8 0.1.10: C bindings for blazesym, a library for address symbolization and related tasks
 dev-libs/boehm-gc 8.2.8 8.2.10 8.2.10-r1 8.2.12: The Boehm-Demers-Weiser conservative garbage collector
 dev-libs/boost 1.90.0-r3 1.91.0-r3 1.91.0-r4 1.92.0-r1: Boost Libraries for C++
@@ -5517,7 +5518,7 @@ dev-libs/c-stdaux 1.6.0: Auxiliary macros and functions for the C standard libra
 dev-libs/cJSON 1.7.19: Ultralightweight JSON parser in ANSI C
 dev-libs/capnproto 1.0.2 1.1.0 1.4.0 1.5.0: RPC/Serialization system with capabilities support
 dev-libs/capstone 5.0.6-r1 5.0.7 5.0.9 6.0.0_alpha4-r1 6.0.0_alpha10 6.0.0_alpha11 9999: disassembly/disassembler framework + bindings
-dev-libs/castxml 0.7.0 0.8.0: C-family abstract syntax tree XML output tool
+dev-libs/castxml 0.8.0: C-family abstract syntax tree XML output tool
 dev-libs/cdk 5.0.20230201 5.0.20230201-r2 5.0.20240331-r1 5.0.20240619-r2 5.0.20250116-r1 5.0.20251014 5.0.20260119: A library of curses widgets
 dev-libs/cereal 1.3.2-r4: Header-only C++11 serialization library
 dev-libs/cgilib 0.7-r2: Simple and lightweight interface to the CGI for C and C++ programs
@@ -5548,7 +5549,7 @@ dev-libs/cyberjack 3.99.5_p17: REINER SCT cyberJack USB chipcard reader user spa
 dev-libs/cyrus-sasl 2.1.28-r4 2.1.28-r5 2.1.28-r6: The Cyrus SASL (Simple Authentication and Security Layer)
 dev-libs/d0_blind_id 1.0_p20201124: Blind-ID library for user identification using RSA blind signatures
 dev-libs/darts 0.32h_pre20181117064816 9999: Darts-clone (Double-ARray Trie System) C++ library
-dev-libs/date 3.0.3: Date and time library based on the C++11/14/17 <chrono> header
+dev-libs/date 3.0.3 3.0.6: Date and time library based on the C++11/14/17 <chrono> header
 dev-libs/dbus-c++ 0.9.0-r5: Provides a C++ API for D-BUS
 dev-libs/dbus-glib 0.114: D-Bus bindings for glib
 dev-libs/dietlibc 0.34 0.35: A libc optimized for small size
@@ -5927,7 +5928,7 @@ dev-libs/openobex 1.7.2-r3: Implementation of the OBEX protocol used for transfe
 dev-libs/openpace 1.1.3 1.1.4-r1: Cryptographic library for EAC version 2
 dev-libs/opensc 0.27.1 0.27.1-r1 9999: Libraries and applications to access smartcards
 dev-libs/openspecfun 0.5.5: A collection of special mathematical functions
-dev-libs/openssl 3.5.9 3.5.9999 3.6.5 3.6.9999 4.1.0 4.1.9999: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
+dev-libs/openssl 3.5.9 3.5.10 3.5.9999 3.6.5 3.6.9999 4.1.0 4.1.1 4.1.9999: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
 dev-libs/openssl-compat 1.0.2u-r2 1.1.1u 1.1.1w 3.6.2 3.6.4 3.6.5: Library-only copy of old dev-libs/openssl for prebuilt binaries
 dev-libs/optix 7.4.0 7.5.0 8.1.0-r1 9.0.0-r1: NVIDIA Ray Tracing Engine
 dev-libs/ossp-uuid 1.6.2-r7 1.6.2-r8 1.6.6: An ISO-C:1999 API with CLI for generating DCE, ISO/IEC and RFC compliant UUID
@@ -5962,7 +5963,7 @@ dev-libs/qr-code-generator 1.8.0-r1: QR Code Generator Library in Multiple Langu
 dev-libs/qtkeychain 0.17.0-r2 0.18.0: Qt API for storing passwords securely
 dev-libs/quazip 1.5 1.7.2: Simple C++ wrapper over Gilles Vollant's ZIP/UNZIP package
 dev-libs/quickjs-ng 0.14.0 0.16.2: QuickJS, the Next Generation: a mighty JavaScript engine
-dev-libs/qxlsx 1.5.0 1.5.1.1: Excel file(*.xlsx) reader/writer library using Qt
+dev-libs/qxlsx 1.5.1.1: Excel file(*.xlsx) reader/writer library using Qt
 dev-libs/raft 0.22.1: C implementation of the Raft consensus protocol
 dev-libs/rapidjson 1.1.0_p20250205 9999: A fast JSON parser/generator for C++ with both SAX/DOM style API
 dev-libs/rasqal 0.9.33-r3 0.9.33-r4 0.9.33-r5: Library that handles Resource Description Framework (RDF)
@@ -6109,7 +6110,7 @@ dev-lisp/flexi-streams 1.0.19: Flexible bivalent streams for Common Lisp
 dev-lisp/gcl 2.6.14 2.6.15_pre3: GNU Common Lisp
 dev-lisp/hyperspec 7.0-r3: Common Lisp ANSI-standard Hyperspec
 dev-lisp/roswell 21.10.14.111 22.12.14.113 23.10.14.114: A lisp installer and launcher for major environment
-dev-lisp/sbcl 2.5.4 2.6.9 2.6.10: Steel Bank Common Lisp (SBCL) is an implementation of ANSI Common Lisp
+dev-lisp/sbcl 2.5.4 2.6.9 2.6.10 2.6.11: Steel Bank Common Lisp (SBCL) is an implementation of ANSI Common Lisp
 dev-lisp/trivial-gray-streams 20170830-r1: A thin compatibility layer between Gray Stream Common Lisp implementations
 dev-lisp/uiop 3.3.5 3.3.7: UIOP is a portability layer spun off ASDF3
 dev-lua/LuaBitOp 1.0.3: Bit Operations Library for the Lua Programming Language
@@ -6117,8 +6118,8 @@ dev-lua/basexx 0.4.1: A base2, base16, base32, base64 and base85 library for Lua
 dev-lua/binaryheap 0.4: Binary heap implementation in pure Lua
 dev-lua/busted 2.3.0: Elegant Lua unit testing
 dev-lua/busted-htest 1.0.0-r1: Pretty output handler for Busted
-dev-lua/compat53 0.14.4-r1 0.15.1: Compatibility module providing Lua-5.3-style APIs for Lua 5.2 and 5.1
-dev-lua/cqueues 20200726_p20241204 20261006: Stackable Continuation Queues
+dev-lua/compat53 0.15.1: Compatibility module providing Lua-5.3-style APIs for Lua 5.2 and 5.1
+dev-lua/cqueues 20261006: Stackable Continuation Queues
 dev-lua/dkjson 2.11: David Kolf's JSON module for Lua
 dev-lua/fifo 0.2: Fifo library for Lua
 dev-lua/inifile 1.1: A simple and complete ini parser for Lua
@@ -8259,7 +8260,7 @@ dev-php/pecl-imagick 3.8.1: PHP wrapper for the ImageMagick library
 dev-php/pecl-mailparse 3.2.0: PHP extension for parsing and working with RFC822 and MIME compliant messages
 dev-php/pecl-memcached 3.4.0-r1: Interface PHP with memcached via libmemcached library
 dev-php/pecl-mongodb 1.16.2-r1: MongoDB database driver for PHP
-dev-php/pecl-parallel 1.2.7-r1 1.2.14 1.2.15: A succint parallel concurrency API for PHP
+dev-php/pecl-parallel 1.2.15 1.2.16: A succint parallel concurrency API for PHP
 dev-php/pecl-radius 1.4.0_beta1-r4: Provides support for RADIUS authentication (RFC 2865) and accounting (RFC 2866)
 dev-php/pecl-raphf 2.0.2: A reusable, persistent handle and resource factory API
 dev-php/pecl-redis 6.3.0: PHP extension for interfacing with Redis
@@ -8278,7 +8279,7 @@ dev-php/phar-io-version 3.1.0: Library for handling version information and cons
 dev-php/phar-utils 1.1.2: PHAR file format utilities, for when PHP phars you up
 dev-php/psr-log 1.1.4: Common interface for logging libraries
 dev-php/reactphp-promise 2.8.0: A lightweight implementation of CommonJS Promises/A for PHP
-dev-php/recaptcha 1.2.4 2.1.0: PHP client library for Google's reCAPTCHA service
+dev-php/recaptcha 2.1.0: PHP client library for Google's reCAPTCHA service
 dev-php/scrypt 2.0.1 9999: A PHP wrapper for the scrypt hashing algorithm
 dev-php/sebastian-code-unit-reverse-lookup 2.0.3: Looks up which function or method a line of code belongs to
 dev-php/sebastian-complexity 2.0.2: Library for calculating the complexity of PHP code units
@@ -8289,7 +8290,7 @@ dev-php/sebastian-resource-operations 2.0.1: Provides a list of PHP built-in fun
 dev-php/sebastian-type 1.1.4: Collection of value objects that represent the types of the PHP type system
 dev-php/sebastian-version 3.0.2: Helps with managing the version number of Git-hosted PHP projects
 dev-php/semver 3.2.6: Semantic versioning utilities, constraint parsing, and checking
-dev-php/smarty 4.3.1 5.8.5: A template engine for PHP
+dev-php/smarty 5.8.5: A template engine for PHP
 dev-php/spdx-licenses 1.5.4: Tools for working with and validating SPDX licenses
 dev-php/symfony-filesystem 3.4.36: Symfony Filesystem Component
 dev-php/symfony-finder 3.4.38: Symfony Finder Component
@@ -8374,7 +8375,7 @@ dev-python/assertpy 2.36.1: Simple assertion library for unit testing in python 
 dev-python/ast-serialize 0.13.1: Python bindings for mypy AST serialization
 dev-python/asteval 1.0.10: Evaluator of Python expression using ast module
 dev-python/astor 0.8.1-r2: Read/rewrite/write Python ASTs
-dev-python/astroid 4.3.4: Abstract Syntax Tree for logilab packages
+dev-python/astroid 4.3.4 4.4.0: Abstract Syntax Tree for logilab packages
 dev-python/asttokens 3.0.2: Annotate Python AST trees with source text and token information
 dev-python/async-lru 2.4.0: Simple lru_cache for asyncio
 dev-python/async-timeout 5.0.1: Timeout context manager for asyncio programs
@@ -8488,7 +8489,7 @@ dev-python/cloudflare 5.10.0: The official Python library for the Cloudflare API
 dev-python/cloudpickle 3.1.2-r1 3.1.3: Extended pickling support for Python objects
 dev-python/cloudscraper 1.2.69-r1: A Python module to bypass Cloudflare's anti-bot page
 dev-python/clr-loader 0.3.1: Generic pure Python loader for .NET runtimes
-dev-python/cmd2 4.2.4 4.3.0 4.3.1 4.4.0 4.4.1 4.4.2 4.4.3: Extra features for standard library's cmd module
+dev-python/cmd2 4.2.4 4.3.0 4.3.1 4.4.0 4.4.1 4.4.2 4.4.3 4.4.4: Extra features for standard library's cmd module
 dev-python/colorama 0.4.6: ANSI escape character sequences for colored terminal text & cursor positioning
 dev-python/colorclass 2.2.2-r1: Colorful worry-free console applications for multiple platforms
 dev-python/colored-traceback 0.4.2: Automatically color Python's uncaught exception tracebacks
@@ -8689,7 +8690,7 @@ dev-python/flit-core 3.12.0 4.2.0: Simplified packaging of Python modules (core 
 dev-python/flit-scm 1.7.0: A PEP 518 build backend combining flit with setuptools_scm
 dev-python/flufl-lock 10.0.0: NFS-safe file locking with timeouts for POSIX systems
 dev-python/fonttools 4.67.0 4.68.0 4.69.1: Library for manipulating TrueType, OpenType, AFM and Type1 fonts
-dev-python/forbiddenfruit 0.1.4-r1 0.1.5: Patch built-in Python objects
+dev-python/forbiddenfruit 0.1.4-r1 0.1.5-r1: Patch built-in Python objects
 dev-python/fpylll 0.6.4-r1: Python bindings for sci-libs/fplll
 dev-python/fqdn 1.6.0: RFC-compliant FQDN validation and manipulation for Python
 dev-python/freetype-py 2.5.1: FreeType Python bindings
@@ -8736,8 +8737,8 @@ dev-python/greenlet 3.5.6: Lightweight in-process concurrent programming
 dev-python/greenstalk 2.1.1: Python 3 client for the beanstalkd work queue
 dev-python/grep-ast 20250508: Grep source code and see useful code context about matching lines
 dev-python/griddataformats 1.2.0: Reading and writing of data on regular grids in Python
-dev-python/grpcio 1.83.1 1.85.1 1.85.1-r1 1.85.3 1.85.4: HTTP/2-based RPC framework
-dev-python/grpcio-status 1.83.1 1.85.1 1.85.3 1.85.4: Reference package for GRPC Python status proto mapping
+dev-python/grpcio 1.83.1 1.85.1 1.85.1-r1 1.85.3 1.85.4 1.86.0: HTTP/2-based RPC framework
+dev-python/grpcio-status 1.83.1 1.85.1 1.85.3 1.85.4 1.86.0: Reference package for GRPC Python status proto mapping
 dev-python/gsd 5.0.1: GSD - file format specification and a library to read and write it
 dev-python/gssapi 1.12.0: Low and high level wrappers around the GSSAPI C libraries
 dev-python/gst-python 1.26.11: A Python Interface to GStreamer
@@ -8772,7 +8773,7 @@ dev-python/httptools 0.9.0: A collection of framework independent HTTP protocol 
 dev-python/httpx 0.28.1-r1 0.29.0: Fully-featured HTTP client which provides sync and async APIs
 dev-python/httpx-aiohttp 0.2.0: Aiohttp transport for HTTPX
 dev-python/httpx-socks 0.13.1: Proxy (HTTP, SOCKS) transports for httpx
-dev-python/httpx2 2.16.0 2.16.2: The next generation HTTP client (Pydantic fork)
+dev-python/httpx2 2.16.0 2.16.2 2.17.0: The next generation HTTP client (Pydantic fork)
 dev-python/httpx2-pytest 2.0.0: Send responses to HTTPX2 using pytest
 dev-python/huawei-lte-api 3.0.0: API For huawei LAN/WAN LTE Modems
 dev-python/humanfriendly 10.0-r2: Human friendly output for text interfaces using Python
@@ -8865,7 +8866,7 @@ dev-python/jsondiff 2.2.1: Diff JSON and JSON-like structures in Python
 dev-python/jsonext 0.4.2-r1: Well-structured helpers for serializing commonly encountered structures to JSON
 dev-python/jsonmerge 1.9.2: Merge a series of JSON documents
 dev-python/jsonpatch 1.38 1.39 1.41 1.44 1.47 1.48: Apply JSON-Patches like http://tools.ietf.org/html/draft-pbryan-json-patch-04
-dev-python/jsonpath-ng 1.15.0 1.16.0: Python JSONPath Next-Generation
+dev-python/jsonpath-ng 1.15.0 1.16.0 1.17.0: Python JSONPath Next-Generation
 dev-python/jsonpickle 4.1.4: Python library for serializing any arbitrary object graph into JSON
 dev-python/jsonpointer 3.6 3.7 3.8 3.10 3.12: Identify specific nodes in a JSON document (according to draft 08)
 dev-python/jsonref 1.1.0: An implementation of JSON Reference for Python
@@ -9031,7 +9032,7 @@ dev-python/mysqlclient 2.2.8 2.3.0 2.3.1 2.3.2: Python interface to MySQL
 dev-python/myst-parser 5.1.0 5.2.0: Extended commonmark compliant parser, with bridges to Sphinx
 dev-python/nagiosplugin 1.4.0: A class library for writing nagios-compatible plugins
 dev-python/nanobind 2.12.0 2.15.0 3.1.0: Tiny and efficient C++/Python bindings
-dev-python/narwhals 2.28.0 2.29.0: Extremely lightweight compatibility layer between dataframe libraries
+dev-python/narwhals 2.28.0 2.29.0 2.30.0: Extremely lightweight compatibility layer between dataframe libraries
 dev-python/natsort 8.4.0: Natural sorting for Python
 dev-python/nautilus-python 4.0.1 4.2.0: Python bindings for the Nautilus file manager
 dev-python/nbclassic 1.3.3: Jupyter Notebook as a Jupyter Server Extension
@@ -9109,7 +9110,7 @@ dev-python/owslib 0.36.0: Library for client programming with Open Geospatial Co
 dev-python/packaging 26.3 26.4: Core utilities for Python packages
 dev-python/paho-mqtt 2.1.0 2.2.0: MQTT version 5.0/3.1.1 client class
 dev-python/pallets-sphinx-themes 2.5.0: Sphinx themes for Pallets and related projects
-dev-python/pandas 3.1.0 3.1.1: Powerful data structures for data analysis and statistics
+dev-python/pandas 3.1.0 3.1.1 3.1.2: Powerful data structures for data analysis and statistics
 dev-python/pandocfilters 1.5.1: Utilities for writing pandoc filters in python
 dev-python/parallax 1.0.8: Execute commands and copy files over SSH to multiple machines at once
 dev-python/parameterized 0.9.0: Parameterized testing with any Python test framework
@@ -9135,7 +9136,7 @@ dev-python/pbkdf2 1.3-r2: Implementation of PBKDF2, specified in RSA PKCS#5 v2.0
 dev-python/pbr 7.1.3: Inject some useful and sensible default behaviors into setuptools
 dev-python/pbs-installer 2026.10.25 2026.11.10 2026.11.23 2026.11.24: Installer for Python Build Standalone
 dev-python/pdfrw 0.4_p1-r1: PDF file reader/writer library
-dev-python/pdm 2.29.7: Python package and dependency manager supporting the latest PEP standards
+dev-python/pdm 2.29.7 2.29.8: Python package and dependency manager supporting the latest PEP standards
 dev-python/pdm-backend 2.5.0: A PEP 517 backend for PDM that supports PEP 621 metadata
 dev-python/peachpy 2022.11.13-r3: Portable Efficient Assembly Code-generator in Higher-level Python
 dev-python/pebble 5.2.3: Threading and multiprocessing eye-candy
@@ -9238,7 +9239,7 @@ dev-python/pycotap 1.3.1: A tiny test runner that outputs TAP results to standar
 dev-python/pycountry 26.2.16: Database of countries, subdivisions, languages, currencies and script
 dev-python/pycparser 3.12: C parser and AST generator written in Python
 dev-python/pycpio 1.7.0 9999: Python CPIO library
-dev-python/pycryptodome 4.0.1 4.1.0 4.2.0 4.3.0 4.4.0 4.5.0 4.6.0: A self-contained cryptographic library for Python
+dev-python/pycryptodome 4.0.1 4.1.0 4.2.0 4.3.0 4.4.0 4.5.0 4.6.0 4.7.0: A self-contained cryptographic library for Python
 dev-python/pycuda 2025.1.3-r1: Python wrapper for NVIDIA CUDA
 dev-python/pycups 2.0.4: Python bindings for the CUPS API
 dev-python/pycurl 7.48.0 7.49.0: Python bindings for curl/libcurl
@@ -9320,7 +9321,7 @@ dev-python/pyparted 3.13.0: Python bindings for sys-block/parted
 dev-python/pypax 0.9.5-r2 9999: Python module to get or set either PT_PAX and/or XATTR_PAX flags
 dev-python/pypdf 6.21.2 6.21.4 7.0.0 7.0.1 7.1.0 7.1.1 7.2.0: Python library to work with PDF files
 dev-python/pyperclip 1.11.0: A cross-platform clipboard module for Python
-dev-python/pyphen 0.18.1: Python module for hyphenation using hunspell dictionaries
+dev-python/pyphen 0.18.1 0.19.0: Python module for hyphenation using hunspell dictionaries
 dev-python/pypi-attestations 0.0.30 0.0.31 0.0.32: Convert between Sigstore Bundles and PEP-740 Attestation objects
 dev-python/pypillowfight 0.3.1: Small library containing various image processing algorithms
 dev-python/pypiserver 2.4.2 2.4.3: Minimal PyPI server
@@ -9478,7 +9479,7 @@ dev-python/python-mpv 1.0.8: Python interface to the mpv media player
 dev-python/python-multipart 0.0.32 0.0.33 0.0.34: A streaming multipart parser for Python
 dev-python/python-neutronclient 14.0.0 14.1.0: A client for the OpenStack Quantum API
 dev-python/python-novaclient 18.13.1: A client for the OpenStack Nova API
-dev-python/python-openstackclient 10.1.0 10.5.0 10.6.0: A client for the OpenStack APIs
+dev-python/python-openstackclient 10.1.0 10.5.0 10.6.0 10.7.0: A client for the OpenStack APIs
 dev-python/python-pam 2.1.1: Python PAM module
 dev-python/python-pkcs11 0.10.1: PKCS#11/Cryptoki support for Python
 dev-python/python-pskc 1.4 9999: Python module for handling Portable Symmetric Key Container files
@@ -9554,7 +9555,7 @@ dev-python/redis 8.1.0 8.2.0: Python client for Redis key-value store
 dev-python/reedsolo 2.1.1_beta1-r2: Python Reed Solomon encoder/decoder
 dev-python/referencing 0.37.0: Cross-specification JSON referencing (JSON Schema, OpenAPI...)
 dev-python/reflink 0.2.2: Python wrapper around the reflink system calls
-dev-python/regex 2026.9.29 2026.11.7 2026.11.9 2026.11.15 2026.11.18 2026.11.19 2026.11.23 2026.11.25: Alternative regular expression module to replace re
+dev-python/regex 2026.9.29 2026.11.7 2026.11.9 2026.11.15 2026.11.18 2026.11.19 2026.11.23 2026.11.25 2026.11.30: Alternative regular expression module to replace re
 dev-python/regress 2026.9.1: Python bindings to the Rust regress crate
 dev-python/rencode 1.0.9: Serialization similar to bencode from the BitTorrent project
 dev-python/reno 4.1.0: Release notes manager, storing release notes in a git repo and building docs
@@ -9640,7 +9641,7 @@ dev-python/setproctitle 1.3.8: Allow customization of the process title
 dev-python/setuptools 79.0.1 84.2.1: Collection of extensions to Distutils
 dev-python/setuptools-gettext 0.1.20: Setuptools plugin for building mo files
 dev-python/setuptools-git 1.2-r3: Setuptools revision control system plugin for Git
-dev-python/setuptools-rust 1.13.0: A plugin for setuptools to build Rust Python extensions
+dev-python/setuptools-rust 1.13.0 1.14.0: A plugin for setuptools to build Rust Python extensions
 dev-python/setuptools-scm 10.3.4: Manage versions by scm tags via setuptools
 dev-python/sexpdata 1.0.2: a simple S-expression parser/serializer
 dev-python/sgmllib3k 1.0.0-r1: Py3k port of sgmllib
@@ -9811,7 +9812,7 @@ dev-python/tpm2-pytss 3.0.0: Python bindings for TSS
 dev-python/tqdm 4.70.1: Add a progress meter to your loops in a second
 dev-python/traitlets 5.16.1: A configuration system for Python applications
 dev-python/trakit 0.4.0 0.5.0 0.6.0: Identify a track from its title
-dev-python/translate-toolkit 3.20.1 3.20.2 3.20.3 3.20.4 3.20.6 3.21.0: Toolkit to convert between many translation formats
+dev-python/translate-toolkit 3.20.1 3.20.2 3.20.3 3.20.4 3.20.6 3.21.0 3.21.1: Toolkit to convert between many translation formats
 dev-python/tree-sitter 0.25.2-r1 0.26.0_p20260816-r1 0.26.1-r1: Python bindings to the Tree-sitter parsing library
 dev-python/treq 26.7.0: A requests-like API built on top of twisted.web's Agent
 dev-python/trimesh 5.2.0 5.2.1 5.2.2: Python library for loading and using triangular meshes
@@ -9882,7 +9883,7 @@ dev-python/vdf 4.0: A module for (de)serialization to and from VDF, Valve's key-
 dev-python/vdirsyncer 0.21.0: Synchronize calendars and contacts
 dev-python/vector 1.9.0: Vector classes and utilities
 dev-python/verboselogs 1.7-r1: Verbose logging for Python's logging module
-dev-python/versioneer 0.29-r1: Easy VCS-based management of project version strings
+dev-python/versioneer 0.29-r1 0.30: Easy VCS-based management of project version strings
 dev-python/versioningit 3.3.0: A setuptools plugin for versioning based on git tags
 dev-python/vine 5.1.0: Python Promises
 dev-python/virtualenv 21.15.2 21.15.6 21.15.9 21.15.11 21.15.12 21.15.14: Virtual Python Environment builder
@@ -10951,7 +10952,7 @@ dev-util/clang-extract 0_pre20251006 9999: Tool to extract code content from sou
 dev-util/claude-code 2.1.325: Claude Code - an agentic coding tool by Anthropic
 dev-util/clazy 1.17.1-r1: Compiler plugin which allows clang to understand Qt semantics
 dev-util/clinfo 3.1.26.09.26 9999: A tool to display info about the system's OpenCL capabilities
-dev-util/clion 2025.3.6.3 2026.2.4 2026.2.4.1: A complete toolset for C and C++ development
+dev-util/clion 2025.3.6.3 2026.2.4 2026.2.4.1-r1: A complete toolset for C and C++ development
 dev-util/cloc 1.96 2.00: Count Lines of Code
 dev-util/clojure-tools 1.12.4.1629 1.12.5.1645 1.12.6.1673: Development tools for the Clojure programming language
 dev-util/cmocka 1.1.8 2.0.2: Unit testing framework for C
@@ -11181,7 +11182,7 @@ dev-util/radare2 5.9.6 6.0.4: unix-like reverse engineering framework and comman
 dev-util/ragel 6.10 7.0.0.12 7.0.4-r3: Compiles finite state machines from regular languages into executable code
 dev-util/rats 2.4-r2: RATS - Rough Auditing Tool for Security
 dev-util/rbtools 5.1.1 5.2 5.2.1 5.3: Command line tools for use with Review Board
-dev-util/re2c 3.1: Tool for generating C-based recognizers from regular expressions
+dev-util/re2c 3.1 4.6: Tool for generating C-based recognizers from regular expressions
 dev-util/rebar 2.6.4-r1 3.22.1-r1 3.23.0 3.24.0 3.27.0: A sophisticated build-tool for Erlang projects that follows OTP principles
 dev-util/redo 0.42d-r1: Smaller, easier, more powerful, and more reliable than make
 dev-util/regexxer 0.10-r2: An interactive tool for performing search and replace operations
@@ -11244,7 +11245,7 @@ dev-util/trace-cmd 3.3.2 3.3.3 3.4 3.4-r1: User-space front-end for Ftrace
 dev-util/tree-sitter-cli 0.24.3-r1 0.25.10 0.26.12 0.27.0 0.27.1: Command-line tool for creating and testing tree-sitter grammars
 dev-util/treecc 0.3.10-r2 0.3.10-r3: Compiler-compiler tool for aspect-oriented programming
 dev-util/txt2regex 0.9: A Regular Expression wizard that converts human sentences to regexs
-dev-util/ty 0.0.85 0.0.108: An extremely fast Python type checker and language server, written in Rust
+dev-util/ty 0.0.85 0.0.108 0.0.113: An extremely fast Python type checker and language server, written in Rust
 dev-util/uftrace 0.19 0.20: Function (graph) tracer for user-space
 dev-util/uglifyjs 3.19.3: JavaScript parser, minifier, compressor and beautifier toolkit
 dev-util/umockdev 0.19.7-r1 0.19.9 0.20.0 9999: Mock hardware devices for creating unit tests
@@ -11328,7 +11329,7 @@ dev-vcs/hub 2.14.2-r1: Command-line wrapper for git that makes you better at Git
 dev-vcs/jj 0.44.0 0.45.1 0.45.1-r1 0.46.0: Jujutsu - an experimental version control system
 dev-vcs/kdesvn 2.1.0_p20260608: Frontend to the subversion vcs
 dev-vcs/lab 0.25.1: Lab wraps Git or Hub, making it simple to interact with repositories on GitLab
-dev-vcs/mercurial 6.7.4-r2 6.7.4-r3 6.8.2 6.9.4 7.0.3 7.1.2-r1 7.2.4 9999: Scalable distributed SCM
+dev-vcs/mercurial 6.7.4-r2 6.7.4-r3 6.8.2 6.9.4 7.0.3 7.1.2-r1 7.2.4 7.2.5 9999: Scalable distributed SCM
 dev-vcs/mergiraf 0.19.1 0.20.0: Syntax-aware git merge driver
 dev-vcs/mr 1.20180726: Multiple Repository management tool
 dev-vcs/pkgcruft-git 0.0.5-r2 9999: QA support for verifying git commits via pkgcruft
@@ -11683,7 +11684,7 @@ games-engines/box2d 2.4.2 2.4.2-r1: C++ engine for simulating rigid bodies in 2D
 games-engines/dMagnetic 0.37: A Magnetic Scrolls Interpreter for playing a collection of old text adventures
 games-engines/devilutionx 1.5.5: Diablo engine for modern operating systems
 games-engines/exult 1.12.0: Ultima 7 game engine that runs on modern operating systems
-games-engines/fheroes2 1.1.17 1.1.18: Recreation of HoMM2 game engine
+games-engines/fheroes2 1.1.18: Recreation of HoMM2 game engine
 games-engines/frotz 2.55-r1: Interpreter for Z-code based text games
 games-engines/gargoyle 2019.1.1: An Interactive Fiction (IF) player supporting all major formats
 games-engines/love 0.7.2-r100 0.8.0-r100 11.4 11.5-r1 9999: A framework for 2D games in Lua
@@ -12260,7 +12261,7 @@ gui-apps/gnome-console 49.2 50.0: A simple user-friendly terminal emulator for t
 gui-apps/grim 1.5.0 9999: Grab images from a Wayland compositor
 gui-apps/gtkgreet 0.8 9999: gtk based greeter for greetd
 gui-apps/kanshi 1.9.0: dynamic display configuration (autorandr for wayland)
-gui-apps/labwc-menu-generator 0.2.0 0.2.2 9999: Simple, lightweight, Labwc/Openbox XML-menu generator
+gui-apps/labwc-menu-generator 0.2.2 9999: Simple, lightweight, Labwc/Openbox XML-menu generator
 gui-apps/labwc-tweaks 0.2.0 9999: Qt configuration tool for labwc
 gui-apps/lavalauncher 2.1.1 9999: Simple launcher for wayland
 gui-apps/liquidshell 1.10.1: Basic desktop shell using QtWidgets
@@ -12299,7 +12300,7 @@ gui-libs/eglexternalplatform 1.2.1: EGL External Platform interface
 gui-libs/gdk-pixbuf-loader-webp 0.2.7: WebP GDK Pixbuf Loader library
 gui-libs/greetd 0.10.0-r1 0.10.3-r1: ipc based login daemon
 gui-libs/gtk 4.18.6-r1 4.20.4-r1 4.22.5-r1: GTK is a multi-platform toolkit for creating graphical user interfaces
-gui-libs/gtk-layer-shell 0.10.0 0.10.1: Library to create desktop components for Wayland using the Layer Shell protocol
+gui-libs/gtk-layer-shell 0.10.1: Library to create desktop components for Wayland using the Layer Shell protocol
 gui-libs/gtk4-layer-shell 1.1.1-r1 1.3.0: A library for using the Layer Shell Wayland protocol with GTK4
 gui-libs/gtksourceview 5.18.0 5.20.0: A text widget implementing syntax highlighting and other features
 gui-libs/kddockwidgets 2.4.1 2.5.1: KDAB's Dock Widget Framework for Qt
@@ -12356,7 +12357,7 @@ kde-apps/blinken 26.08.3: Memory enhancement game based on KDE Frameworks
 kde-apps/bomber 26.08.3: Single player arcade bombing game
 kde-apps/bovo 26.08.3: Five-in-a-row Board Game
 kde-apps/calendarjanitor 26.04.3 26.08.3: Tool to scan calendar data for buggy instances
-kde-apps/calendarsupport 26.04.3-r1 26.04.3-r2 26.08.3-r1: Calendar support library
+kde-apps/calendarsupport 26.04.3-r2 26.08.3-r1: Calendar support library
 kde-apps/cantor 26.08.3: Interface for doing mathematics and scientific computing
 kde-apps/dolphin 26.08.3: Plasma filemanager focusing on usability
 kde-apps/dolphin-plugins-common 26.08.3: Common files for dolphin-plugins
@@ -12365,7 +12366,7 @@ kde-apps/dolphin-plugins-git 26.08.3: Dolphin plugin for Git integration
 kde-apps/dolphin-plugins-mercurial 26.08.3: Dolphin plugin for Mercurial integration
 kde-apps/dolphin-plugins-subversion 26.08.3: Dolphin plugin for Subversion integration
 kde-apps/dragon 26.08.3: Simple video player
-kde-apps/eventviews 26.04.3 26.04.3-r1 26.08.3-r1: Calendar viewer for KDE PIM
+kde-apps/eventviews 26.04.3-r1 26.08.3-r1: Calendar viewer for KDE PIM
 kde-apps/ffmpegthumbs 26.08.3: FFmpeg based thumbnail generator for video files
 kde-apps/filelight 26.08.3: Visualise disk usage with interactive map of concentric, segmented rings
 kde-apps/granatier 26.08.3: KDE Bomberman game
@@ -12524,7 +12525,7 @@ kde-apps/libksieve 26.04.3-r1 26.08.3: Common PIM libraries
 kde-apps/libktnef 26.04.3 26.08.3: Library for handling TNEF data
 kde-apps/lokalize 26.08.3: Localization tool for KDE software and other free and open source software
 kde-apps/lskat 26.08.3: Skat game by KDE
-kde-apps/mailcommon 26.04.3-r1 26.08.3: Common mail library
+kde-apps/mailcommon 26.04.3-r2 26.08.3-r1: Common mail library
 kde-apps/mailimporter 26.04.3 26.08.3: Library to import mail from various sources
 kde-apps/marble 26.08.3: Virtual Globe and World Atlas to learn more about Earth
 kde-apps/mbox-importer 26.04.3 26.08.3: Import mbox email archives from various sources into Akonadi
@@ -12646,84 +12647,84 @@ kde-misc/rsibreak 0.13.0: Small utility which bothers you at certain intervals
 kde-misc/skanlite 26.08.3: Simple image scanning application based on libksane and KDE Frameworks
 kde-misc/tellico 4.3 4.3.1: Collection manager based on KDE Frameworks
 kde-misc/zanshin 26.04.3 26.08.3: Getting things done application by KDE
-kde-plasma/aurorae 6.7.6 6.8.3: Themeable window decoration for KWin
-kde-plasma/bluedevil 6.7.6 6.8.3: Bluetooth stack for KDE Plasma
-kde-plasma/breeze 6.7.6 6.8.3: Breeze visual style for the Plasma desktop
-kde-plasma/breeze-grub 6.7.6 6.8.3: Breeze theme for GRUB
-kde-plasma/breeze-gtk 6.7.6 6.8.3: Official GTK+ port of Plasma's Breeze widget style
-kde-plasma/breeze-plymouth 6.7.6 6.8.3: Breeze theme for Plymouth
-kde-plasma/discover 6.7.6 6.8.3: KDE Plasma resources management GUI
-kde-plasma/drkonqi 6.7.6 6.8.3: Plasma crash handler, gives the user feedback if a program crashed
+kde-plasma/aurorae 6.7.6 6.8.4: Themeable window decoration for KWin
+kde-plasma/bluedevil 6.7.6 6.8.4: Bluetooth stack for KDE Plasma
+kde-plasma/breeze 6.7.6 6.8.4: Breeze visual style for the Plasma desktop
+kde-plasma/breeze-grub 6.7.6 6.8.4: Breeze theme for GRUB
+kde-plasma/breeze-gtk 6.7.6 6.8.4: Official GTK+ port of Plasma's Breeze widget style
+kde-plasma/breeze-plymouth 6.7.6 6.8.4: Breeze theme for Plymouth
+kde-plasma/discover 6.7.6 6.8.4: KDE Plasma resources management GUI
+kde-plasma/drkonqi 6.7.6 6.8.4: Plasma crash handler, gives the user feedback if a program crashed
 kde-plasma/drkonqi-legacy 6.3.80_p20250417: Plasma crash handler, gives the user feedback if a program crashed
-kde-plasma/flatpak-kcm 6.7.6 6.8.3: Flatpak Permissions Management KCM
-kde-plasma/kactivitymanagerd 6.7.6 6.8.3: System service to manage user's activities, track the usage patterns etc.
-kde-plasma/kde-cli-tools 6.7.6 6.8.3: Tools based on KDE Frameworks 6 to better interact with the system
-kde-plasma/kde-cli-tools-common 6.7.6 6.8.3: Common files for kde-cli-tools
-kde-plasma/kde-gtk-config 6.7.6 6.8.3: Syncs KDE Plasma theme settings to GTK applications
-kde-plasma/kdecoration 6.7.6 6.8.3: Plugin based library to create window decorations
-kde-plasma/kdeplasma-addons 6.7.6 6.8.3: Extra Plasma applets and engines
-kde-plasma/kdesu-gui 6.7.6 6.8.3: Graphical frontend for KDE Frameworks' kdesu
-kde-plasma/keditfiletype 6.7.6 6.8.3: File Type Editor
+kde-plasma/flatpak-kcm 6.7.6 6.8.4: Flatpak Permissions Management KCM
+kde-plasma/kactivitymanagerd 6.7.6 6.8.4: System service to manage user's activities, track the usage patterns etc.
+kde-plasma/kde-cli-tools 6.7.6 6.8.4: Tools based on KDE Frameworks 6 to better interact with the system
+kde-plasma/kde-cli-tools-common 6.7.6 6.8.4: Common files for kde-cli-tools
+kde-plasma/kde-gtk-config 6.7.6 6.8.4: Syncs KDE Plasma theme settings to GTK applications
+kde-plasma/kdecoration 6.7.6 6.8.4: Plugin based library to create window decorations
+kde-plasma/kdeplasma-addons 6.7.6 6.8.4: Extra Plasma applets and engines
+kde-plasma/kdesu-gui 6.7.6 6.8.4: Graphical frontend for KDE Frameworks' kdesu
+kde-plasma/keditfiletype 6.7.6 6.8.4: File Type Editor
 kde-plasma/kgamma 6.7.6: Screen gamma values kcontrol module
-kde-plasma/kglobalacceld 6.7.6 6.8.3: Daemon providing Global Keyboard Shortcut (Accelerator) functionality
-kde-plasma/kinfocenter 6.7.6 6.8.3: Utility providing information about the computer hardware
-kde-plasma/kmenuedit 6.7.6 6.8.3: KDE Plasma menu editor
-kde-plasma/knighttime 6.7.6 6.8.3: Helpers for scheduling the dark-light cycle
-kde-plasma/kpipewire 6.7.6 6.8.3: Components relating to Flatpak pipewire use in Plasma
-kde-plasma/krdp 6.7.6 6.8.3: Library and examples for creating an RDP server
-kde-plasma/kscreen 6.7.6 6.8.3: KDE Plasma screen management
-kde-plasma/kscreenlocker 6.7.6 6.8.3: Library and components for secure lock screen architecture
-kde-plasma/ksshaskpass 6.7.6 6.8.3: Implementation of ssh-askpass with KDE Wallet integration
-kde-plasma/ksystemstats 6.7.6 6.8.3: Plugin-based system monitoring daemon
-kde-plasma/kup 6.8.3: Backup scheduler for the Plasma desktop
-kde-plasma/kwallet-pam 6.7.6 6.8.3: PAM module to not enter KWallet password again after login
-kde-plasma/kwayland 6.7.6 6.8.3: Qt-style API to interact with the wayland-client API
-kde-plasma/kwin 6.7.6 6.7.6-r1 6.8.3 6.8.3-r1: Flexible, composited Window Manager for windowing systems on Linux
+kde-plasma/kglobalacceld 6.7.6 6.8.4: Daemon providing Global Keyboard Shortcut (Accelerator) functionality
+kde-plasma/kinfocenter 6.7.6 6.8.4: Utility providing information about the computer hardware
+kde-plasma/kmenuedit 6.7.6 6.8.4: KDE Plasma menu editor
+kde-plasma/knighttime 6.7.6 6.8.4: Helpers for scheduling the dark-light cycle
+kde-plasma/kpipewire 6.7.6 6.8.4: Components relating to Flatpak pipewire use in Plasma
+kde-plasma/krdp 6.7.6 6.8.4: Library and examples for creating an RDP server
+kde-plasma/kscreen 6.7.6 6.8.4: KDE Plasma screen management
+kde-plasma/kscreenlocker 6.7.6 6.8.4: Library and components for secure lock screen architecture
+kde-plasma/ksshaskpass 6.7.6 6.8.4: Implementation of ssh-askpass with KDE Wallet integration
+kde-plasma/ksystemstats 6.7.6 6.8.4: Plugin-based system monitoring daemon
+kde-plasma/kup 6.8.4: Backup scheduler for the Plasma desktop
+kde-plasma/kwallet-pam 6.7.6 6.8.4: PAM module to not enter KWallet password again after login
+kde-plasma/kwayland 6.7.6 6.8.4: Qt-style API to interact with the wayland-client API
+kde-plasma/kwin 6.7.6-r1 6.8.4: Flexible, composited Window Manager for windowing systems on Linux
 kde-plasma/kwin-x11 6.7.6: Flexible, composited X window manager
-kde-plasma/kwrited 6.7.6 6.8.3: KDE Plasma daemon listening for wall and write messages
-kde-plasma/layer-shell-qt 6.7.6 6.8.3: Qt component to allow applications make use of Wayland wl-layer-shell protocol
-kde-plasma/libkscreen 6.7.6 6.8.3: Plasma screen management library
-kde-plasma/libksysguard 6.7.6 6.8.3: Task management and system monitoring library
-kde-plasma/libplasma 6.7.6 6.8.3: Plasma library and runtime components based upon KF6 and Qt6
-kde-plasma/milou 6.7.6 6.8.3: Dedicated search application built on top of Baloo
-kde-plasma/ocean-sound-theme 6.7.6 6.8.3: Ocean Sound Theme for Plasma
-kde-plasma/oxygen 6.7.6 6.8.3: Oxygen visual style for the Plasma desktop
-kde-plasma/oxygen-sounds 6.7.6 6.8.3: Oxygen sound theme for the Plasma desktop
-kde-plasma/plasma-activities 6.7.6 6.8.3: Core components for KDE's Activities System
-kde-plasma/plasma-activities-stats 6.7.6 6.8.3: Library for accessing usage data collected by the activities system
-kde-plasma/plasma-bigscreen 6.7.6 6.8.3: Plasma shell for TVs
-kde-plasma/plasma-browser-integration 6.7.6 6.8.3: Integrate Chrome/Firefox better into Plasma through browser extensions
-kde-plasma/plasma-desktop 6.7.6 6.8.3: KDE Plasma desktop
-kde-plasma/plasma-disks 6.7.6 6.8.3: Monitors S.M.A.R.T. capable devices for imminent failure
-kde-plasma/plasma-firewall 6.7.6 6.8.3: Plasma frontend for Firewalld or UFW
-kde-plasma/plasma-integration 6.7.6 6.8.3: Qt Platform Theme integration plugins for the Plasma workspaces
-kde-plasma/plasma-keyboard 6.7.6 6.8.3: Virtual keyboard based on Qt Virtual Keyboard
-kde-plasma/plasma-login-manager 6.8.3: Plasma Login Manager
+kde-plasma/kwrited 6.7.6 6.8.4: KDE Plasma daemon listening for wall and write messages
+kde-plasma/layer-shell-qt 6.7.6 6.8.4: Qt component to allow applications make use of Wayland wl-layer-shell protocol
+kde-plasma/libkscreen 6.7.6 6.8.4: Plasma screen management library
+kde-plasma/libksysguard 6.7.6 6.8.4: Task management and system monitoring library
+kde-plasma/libplasma 6.7.6 6.8.4: Plasma library and runtime components based upon KF6 and Qt6
+kde-plasma/milou 6.7.6 6.8.4: Dedicated search application built on top of Baloo
+kde-plasma/ocean-sound-theme 6.7.6 6.8.4: Ocean Sound Theme for Plasma
+kde-plasma/oxygen 6.7.6 6.8.4: Oxygen visual style for the Plasma desktop
+kde-plasma/oxygen-sounds 6.7.6 6.8.4: Oxygen sound theme for the Plasma desktop
+kde-plasma/plasma-activities 6.7.6 6.8.4: Core components for KDE's Activities System
+kde-plasma/plasma-activities-stats 6.7.6 6.8.4: Library for accessing usage data collected by the activities system
+kde-plasma/plasma-bigscreen 6.7.6 6.8.4: Plasma shell for TVs
+kde-plasma/plasma-browser-integration 6.7.6 6.8.4: Integrate Chrome/Firefox better into Plasma through browser extensions
+kde-plasma/plasma-desktop 6.7.6 6.8.4: KDE Plasma desktop
+kde-plasma/plasma-disks 6.7.6 6.8.4: Monitors S.M.A.R.T. capable devices for imminent failure
+kde-plasma/plasma-firewall 6.7.6 6.8.4: Plasma frontend for Firewalld or UFW
+kde-plasma/plasma-integration 6.7.6 6.8.4: Qt Platform Theme integration plugins for the Plasma workspaces
+kde-plasma/plasma-keyboard 6.7.6 6.8.4: Virtual keyboard based on Qt Virtual Keyboard
+kde-plasma/plasma-login-manager 6.8.4: Plasma Login Manager
 kde-plasma/plasma-login-sessions 6.7.6: KDE Plasma login sessions
-kde-plasma/plasma-meta 6.7.6 6.8.3: Merge this to pull in all Plasma 6 packages
+kde-plasma/plasma-meta 6.7.6 6.8.4: Merge this to pull in all Plasma 6 packages
 kde-plasma/plasma-mimeapps-list 3: Gentoo curated mimeapps list for KDE Plasma
-kde-plasma/plasma-nano 6.7.6 6.8.3: Minimal Plasma shell package
-kde-plasma/plasma-nm 6.7.6 6.8.3: KDE Plasma applet for NetworkManager
-kde-plasma/plasma-pa 6.7.6 6.8.3: Plasma applet for audio volume management using PulseAudio
-kde-plasma/plasma-sdk 6.7.6 6.8.3: Useful applications for Plasma development
-kde-plasma/plasma-systemmonitor 6.7.6 6.8.3: Monitor system sensors, process information and other system resources
-kde-plasma/plasma-thunderbolt 6.7.6 6.8.3: Plasma integration for controlling Thunderbolt devices
-kde-plasma/plasma-vault 6.7.6 6.8.3: Plasma applet and services for creating encrypted vaults
-kde-plasma/plasma-welcome 6.7.6 6.8.3: Friendly onboarding wizard for Plasma
-kde-plasma/plasma-workspace 6.7.6 6.7.6-r1 6.8.3: KDE Plasma workspace
-kde-plasma/plasma-workspace-wallpapers 6.7.6 6.8.3: Wallpapers for the Plasma workspace
-kde-plasma/plasma5support 6.7.6 6.8.3: Support components for porting from KF5/Qt5 to KF6/Qt6
-kde-plasma/plymouth-kcm 6.7.6 6.8.3: KDE Plasma control module for Plymouth
-kde-plasma/polkit-kde-agent 6.7.6 6.8.3: PolKit agent module for KDE Plasma
-kde-plasma/powerdevil 6.7.6 6.8.3: Power management for KDE Plasma Shell
-kde-plasma/print-manager 6.7.6 6.8.3: Manage CUPS print jobs and printers in Plasma
-kde-plasma/qqc2-breeze-style 6.7.6 6.8.3: Breeze inspired QQC2 Style
-kde-plasma/sddm-kcm 6.7.6 6.8.3: KDE Plasma control module for SDDM
-kde-plasma/spectacle 6.7.6 6.8.3: Screenshot capture utility
-kde-plasma/systemsettings 6.7.6 6.8.3: Control Center to configure KDE Plasma desktop
-kde-plasma/union 6.8.3-r1: Style engine providing a unified style description to separate output styles
+kde-plasma/plasma-nano 6.7.6 6.8.4: Minimal Plasma shell package
+kde-plasma/plasma-nm 6.7.6 6.8.4: KDE Plasma applet for NetworkManager
+kde-plasma/plasma-pa 6.7.6 6.8.4: Plasma applet for audio volume management using PulseAudio
+kde-plasma/plasma-sdk 6.7.6 6.8.4: Useful applications for Plasma development
+kde-plasma/plasma-systemmonitor 6.7.6 6.8.4: Monitor system sensors, process information and other system resources
+kde-plasma/plasma-thunderbolt 6.7.6 6.8.4: Plasma integration for controlling Thunderbolt devices
+kde-plasma/plasma-vault 6.7.6 6.8.4: Plasma applet and services for creating encrypted vaults
+kde-plasma/plasma-welcome 6.7.6 6.8.4: Friendly onboarding wizard for Plasma
+kde-plasma/plasma-workspace 6.7.6-r1 6.8.4: KDE Plasma workspace
+kde-plasma/plasma-workspace-wallpapers 6.7.6 6.8.4: Wallpapers for the Plasma workspace
+kde-plasma/plasma5support 6.7.6 6.8.4: Support components for porting from KF5/Qt5 to KF6/Qt6
+kde-plasma/plymouth-kcm 6.7.6 6.8.4: KDE Plasma control module for Plymouth
+kde-plasma/polkit-kde-agent 6.7.6 6.8.4: PolKit agent module for KDE Plasma
+kde-plasma/powerdevil 6.7.6 6.8.4: Power management for KDE Plasma Shell
+kde-plasma/print-manager 6.7.6 6.8.4: Manage CUPS print jobs and printers in Plasma
+kde-plasma/qqc2-breeze-style 6.7.6 6.8.4: Breeze inspired QQC2 Style
+kde-plasma/sddm-kcm 6.7.6 6.8.4: KDE Plasma control module for SDDM
+kde-plasma/spectacle 6.7.6 6.8.4: Screenshot capture utility
+kde-plasma/systemsettings 6.7.6 6.8.4: Control Center to configure KDE Plasma desktop
+kde-plasma/union 6.8.4: Style engine providing a unified style description to separate output styles
 kde-plasma/wacomtablet 6.7.6: Wacom system settings module that supports different button/pen layout profiles
-kde-plasma/xdg-desktop-portal-kde 6.7.6 6.8.3: Backend implementation for xdg-desktop-portal that is using Qt/KDE Frameworks
+kde-plasma/xdg-desktop-portal-kde 6.7.6 6.8.4: Backend implementation for xdg-desktop-portal that is using Qt/KDE Frameworks
 llvm-core/clang 20.1.8 21.1.8 22.1.8 23.1.6-r1 24.0.0_pre20261115 24.0.0_pre20261121 24.0.0_pre20261128 24.0.0.9999: C language family frontend for LLVM
 llvm-core/clang-common 20.1.8-r1 21.1.8 22.1.8 23.1.6 24.0.0_pre20261115 24.0.0_pre20261121 24.0.0_pre20261128 24.0.0.9999: Common files shared between multiple slots of clang
 llvm-core/clang-linker-config 20 21 22 23 24: Default linker configuration for clang
@@ -12859,7 +12860,7 @@ mail-filter/sqlgrey 1.8.0: A postfix policy service implementing a grey-listing 
 mail-filter/zdkimfilter 3.21 3.22 3.23 3.24: DKIM filter for Courier-MTA
 mail-mta/courier 2.0.9 2.0.10: An MTA designed specifically for maildirs
 mail-mta/esmtp 1.2-r2: User configurable relay-only Mail Transfer Agent with a sendmail-like syntax
-mail-mta/exim 4.100.1 4.100.2: A highly configurable, drop-in replacement for sendmail
+mail-mta/exim 4.100.2 4.100.3: A highly configurable, drop-in replacement for sendmail
 mail-mta/msmtp 1.8.32 1.8.33 1.8.34: An SMTP client and SMTP plugin for mail user agents such as Mutt
 mail-mta/netqmail 1.06-r14 1.06-r16 1.06-r17 1.06-r18: qmail -- a secure, reliable, efficient, simple message transfer agent
 mail-mta/notqmail 1.08-r6 9999: Collaborative open-source successor to qmail
@@ -13272,8 +13273,8 @@ media-gfx/pablodraw 3.3.13_beta-r1 3.3.14_beta: Ansi/Ascii text and RIPscrip vec
 media-gfx/pdf2svg 0.2.3-r2: Convert PDF to SVG files using poppler and cairo
 media-gfx/pencil 0.7.0 0.7.0_p20260127: 2D animation and drawing program based on Qt
 media-gfx/photopc 3.07: Utility to control digital cameras based on Sierra Imaging firmware
-media-gfx/photoqt 5.4 5.4.1: Simple but powerful Qt-based image viewer
-media-gfx/phototonic 3.1.0 3.2.0: Image viewer and organizer
+media-gfx/photoqt 5.4.1: Simple but powerful Qt-based image viewer
+media-gfx/phototonic 3.2.0 3.3.0: Image viewer and organizer
 media-gfx/pinta 3.0 3.1.2: Pinta is a free, open source program for drawing and image editing
 media-gfx/pixels2pgf 0.1-r1 9999: Convert pixel images (e.g. QRCode) to PGF/Tikz rectangles
 media-gfx/plantuml 1.2026.1: Draw UML diagrams using a simple and human readable text description
@@ -13298,7 +13299,7 @@ media-gfx/qiv 3.0.2 3.0.4: Quick Image Viewer
 media-gfx/qrca 26.08.3: Simple barcode scanner and QR code generator
 media-gfx/qrencode 4.1.1-r1: C library for encoding data in a QR Code symbol
 media-gfx/quat 1.20-r4: A 3D quaternionic fractal generator
-media-gfx/rawtherapee 5.11-r2 5.12 5.12-r1 5.13: A powerful cross-platform raw image processing program
+media-gfx/rawtherapee 5.13: A powerful cross-platform raw image processing program
 media-gfx/realesrgan-ncnn-vulkan 0.2.0-r1: NCNN implementation of Real-ESRGAN
 media-gfx/recoverjpeg 2.6.3: Recover JPEG pictures from a possibly corrupted disk image
 media-gfx/renderdoc 1.36-r1: Standalone graphics debugging tool
@@ -13345,7 +13346,7 @@ media-gfx/xfig 3.2.9 3.2.9a 3.2.9a-r1 9999: A menu-driven tool to draw and manip
 media-gfx/xli 1.17.0-r6: X Load Image: view images or load them to root window
 media-gfx/xpaint 3.1.4-r5: Image editor with tiff, jpeg and png support
 media-gfx/xsane 0.999-r6: Graphical scanning frontend
-media-gfx/xv 6.0.1 6.0.2 6.1.0-r1 6.2.0: Interactive image manipulation program supporting a wide variety of formats
+media-gfx/xv 6.2.0: Interactive image manipulation program supporting a wide variety of formats
 media-gfx/zbar 0.23.93-r3: Library and tools for reading barcodes from images or video
 media-libs/Field3D 1.7.3_p20230509: A library for storing voxel data
 media-libs/SoQt 1.6.4-r1: GUI binding for using Coin/Open Inventor with Qt
@@ -13411,7 +13412,7 @@ media-libs/freeimage 3.18.0-r10 3.18.0-r11: Image library supporting many format
 media-libs/freetype 2.15.0 9999: High-quality and portable font engine
 media-libs/freeverb3 3.2.1-r3 3.2.1-r4: Reverb and Impulse Response Convolution plug-ins (Audacious/JACK)
 media-libs/ftgl 2.1.3_rc5-r1 2.1.3_rc5-r3: library to use arbitrary fonts in OpenGL applications
-media-libs/game-music-emu 0.6.4: Video game music file emulators
+media-libs/game-music-emu 0.6.4 0.6.5: Video game music file emulators
 media-libs/ganv 1.8.2: A GTK+ widget for interactive graph-like environments
 media-libs/gavl 1.4.0-r3: Library for handling uncompressed audio and video data
 media-libs/gd 2.3.3-r4: Graphics library for fast image creation
@@ -13962,7 +13963,7 @@ media-plugins/obs-source-clone 0.1.5 0.2.3 9999: Plugin for OBS Studio to clone 
 media-plugins/obs-source-dock 0.4.1 0.5.1 9999: Plugin for OBS Studio to add docks
 media-plugins/obs-source-record 0.4.7 9999: Plugin for OBS Studio to make sources available to record via a filter
 media-plugins/obs-vkcapture 1.5.5 9999: OBS Linux Vulkan/OpenGL game capture
-media-plugins/photoqt-extensions 5.4 5.4.1: Official extensions for PhotoQt
+media-plugins/photoqt-extensions 5.4.1: Official extensions for PhotoQt
 media-plugins/qmmp-plugin-pack 2.3.0 2.3.1 2.4.0: Set of extra plugins for Qmmp
 media-plugins/rev-plugins 0.8.1: REV LADSPA plugins package, stereo reverb plugin based on the well-known greverb
 media-plugins/swh-lv2 1.0.16-r1: Large collection of LV2 audio plugins/effects
@@ -14072,13 +14073,13 @@ media-radio/kochmorse 3.5.1_p20250730: Morse-code tutor using the Koch method
 media-radio/qlog 0.53.0 0.54.2 9999: Amateur radio logbook software
 media-radio/qrq 0.3.5-r2: Yet another CW trainer for Linux/Unix
 media-radio/qsstv 9.5.11_pre20250212: Amateur radio SSTV software
-media-radio/svxlink 25.05.1_p20250929-r1 26.05.1 26.05.2-r1: Multi Purpose Voice Services System, including Qtel for EchoLink
+media-radio/svxlink 26.05.1 26.05.2-r1: Multi Purpose Voice Services System, including Qtel for EchoLink
 media-radio/tlf 1.4.1-r6: Console-mode amateur radio contest logger
 media-radio/tqsl 2.7.3 2.8.6: ARRL Logbook of the World
 media-radio/tucnak 4.73 4.74 4.75: Amateur Radio VHF Contest Logbook
 media-radio/unixcw 3.6.1-r2: Collection of programs that fit together to form a morse code tutor program
 media-radio/wsjtx_improved 3.2.0_p260818-r1 3.2.0_p20260908: Weak signal ham radio communication with improvements
-media-radio/xastir 2.2.2 2.2.4: X Amateur Station Tracking and Information Reporting
+media-radio/xastir 2.2.2: X Amateur Station Tracking and Information Reporting
 media-radio/xdx 2.91: a GTK+ TCP/IP DX-cluster and ON4KST chat client
 media-radio/xlog 2.0.25: An amateur radio logging program
 media-radio/xwxapt 3.4.3-r2: GTK+ linux weather satellite APT image decoder software
@@ -14365,7 +14366,7 @@ media-sound/spek 0.8.5-r2 0.8.5-r3: Analyse your audio files by showing their sp
 media-sound/splay 0.9.5.2-r2: An audio player, primarily for the console
 media-sound/split2flac 122-r1: sh script to split an APE/FLAC/WV/WAV audio image with CUE sheet into tracks
 media-sound/spotify 1.3.4: Spotify is a social music platform
-media-sound/strawberry 1.2.19 1.2.25 1.2.29 1.2.30 1.2.31 9999: Modern music player and library organizer based on Clementine and Qt
+media-sound/strawberry 1.2.30 1.2.31 9999: Modern music player and library organizer based on Clementine and Qt
 media-sound/streamripper 1.64.6-r1: Extracts and records individual MP3 file tracks from shoutcast streams
 media-sound/streamtranscoder 3.1.11-r2: Commandline program to transcode shoutcast/icecast streams to different bitrates
 media-sound/subsonic-bin 6.1.6: Subsonic is a complete, personal media streaming solution
@@ -14375,7 +14376,7 @@ media-sound/synaesthesia 2.4-r2: Nice graphical accompaniment to music
 media-sound/taginfo 1.2-r3: A simple ID3 tag reader for use in shell scripts
 media-sound/tagtool 0.12.3-r2 0.12.3-r3: Audio Tag Tool Ogg/Mp3 Tagger
 media-sound/tap-reverbed 0-r2: Standalone JACK counterpart of LADSPA plugin TAP Reverberator
-media-sound/teamspeak-client 6.0.0_beta4: A client software for quality voice communication via the internet
+media-sound/teamspeak-client 6.0.0_beta4-r1: A client software for quality voice communication via the internet
 media-sound/teamspeak-server 3.13.9: A server software for hosting quality voice communication via the internet
 media-sound/tempest_for_eliza 1.0.5-r2: Listen to music on the radio generated by images on your screen
 media-sound/terminatorx 4.2.0-r3: Realtime audio synthesizer allowing you to 'scratch' on sampled audio data
@@ -14462,7 +14463,7 @@ media-video/cheese 44.1-r1: A cheesy program to take pictures and videos from yo
 media-video/cpvts 1.2-r1: raw copy title sets from a DVD to your harddisc
 media-video/devedeng 4.21.3.1 4.22.0: DevedeNG is a program to create video DVDs and CDs (VCD, sVCD or CVD)
 media-video/dirac 1.0.2-r2: Open Source video codec
-media-video/droidcam 2.1.5 2.1.6 2.1.7: Use your phone or tablet as webcam with a v4l device driver and app
+media-video/droidcam 2.1.5 2.1.6 2.1.7 2.2.0: Use your phone or tablet as webcam with a v4l device driver and app
 media-video/dv2sub 0.3-r2: Extract info or subtitles from DV stream
 media-video/dvbackup 0.0.4-r2: A small utility for creating backups on DV tapes
 media-video/dvbsnoop 1.4.50-r2 1.4.50-r3: DVB/MPEG stream analyzer program
@@ -14768,7 +14769,7 @@ net-analyzer/shodan 1.31.0 9999: The official Python library for Shodan
 net-analyzer/siphon 666-r2: A portable passive network mapping suite
 net-analyzer/slurm 0.4.4: Realtime network interface monitor based on FreeBSD's pppstatus
 net-analyzer/snallygaster 0.0.14 0.0.15: Finds file leaks and other security problems on HTTP servers
-net-analyzer/sngrep 1.8.2 1.9.0: Ncurses SIP Messages flow viewer
+net-analyzer/sngrep 1.8.2 1.9.0 1.10.0: Ncurses SIP Messages flow viewer
 net-analyzer/sniffit 0.5-r1 0.6_p20240924: Interactive Packet Sniffer
 net-analyzer/snmpclitools 0.7.2: Pure-Python SNMP management tools
 net-analyzer/snmptt 1.4.2: SNMP Trap Translator
@@ -14877,8 +14878,8 @@ net-dns/hash-slinger 3.5: Various tools to generate DNS records like SSHFP, TLSA
 net-dns/https_dns_proxy 0_pre20200925 9999: Lightweight DNS-over-HTTPS proxy
 net-dns/idnkit 2.3-r2: Toolkit for Internationalized Domain Names (IDN)
 net-dns/inadyn 2.13.0: Dynamic DNS client with multiple SSL/TLS library support
-net-dns/knot 3.5.8 3.5.10 3.6.0 3.6.2: High-performance authoritative-only DNS server
-net-dns/knot-resolver 5.7.8 5.7.9 6.4.2 6.5.0 6.5.1: Scaleable caching DNS resolver
+net-dns/knot 3.5.10 3.6.2: High-performance authoritative-only DNS server
+net-dns/knot-resolver 5.7.9 6.5.1: Scaleable caching DNS resolver
 net-dns/libidn 1.44: Internationalized Domain Names (IDN) implementation
 net-dns/libidn2 2.3.8: An implementation of the IDNA2008 specifications (RFCs 5890, 5891, 5892, 5893)
 net-dns/maradns 3.5.0036: A security-aware DNS server
@@ -14886,12 +14887,12 @@ net-dns/mdns-repeater 1.11: Multicast DNS repeater
 net-dns/ndu 0.4-r4: DNS serial number incrementer and reverse zone builder
 net-dns/nsd 4.15.2 4.15.3 4.15.4 9999: An authoritative only, high performance, open source name server
 net-dns/opendnssec 2.1.13-r2: An open-source turn-key solution for DNSSEC
-net-dns/openresolv 3.16.5 3.17.0 3.17.3 3.17.4: A framework for managing DNS information
+net-dns/openresolv 3.17.4: A framework for managing DNS information
 net-dns/pdns 5.1.5: The PowerDNS Daemon
 net-dns/pdns-recursor 5.4.9: The PowerDNS Recursor
 net-dns/pdnsd 1.2.9a-r2: Proxy DNS server with permanent caching
 net-dns/rbldnsd 0.998b-r4: DNS server designed to serve blacklist zones
-net-dns/redis-knot 3.5.8 3.5.10 3.6.0 3.6.2: Redis module for Knot DNS
+net-dns/redis-knot 3.5.10 3.6.2: Redis module for Knot DNS
 net-dns/resolv_wrapper 1.1.8: Wrapper for DNS name resolving or DNS faking
 net-dns/resolvconf-symlink 0: Make /etc/resolv.conf a symlink to a runtime-writable location
 net-dns/s6-dns 2.4.1.0 2.4.1.1 2.4.1.2: Suite of DNS client programs and libraries for Unix systems
@@ -14937,7 +14938,7 @@ net-fs/nfs4-acl-tools 0.3.7-r1 0.4.2 0.4.3_rc1: Commandline and GUI tools that d
 net-fs/openafs 1.8.13-r1 1.8.13-r2 1.8.13.1 1.8.13.1-r1 1.8.13.2 1.8.13.2-r1 1.8.14 1.8.15 1.8.16: The OpenAFS distributed file system
 net-fs/s3backer 2.1.3 2.1.6: A filesystem that contains a single file backed by Amazon S3
 net-fs/s3fs 1.95-r1 1.96: Amazon S3 mounting via fuse
-net-fs/samba 4.23.9 4.23.10 4.23.11 4.23.12 4.23.13 4.24.4 4.24.5 4.24.6 4.24.7 4.24.8 4.25.0 4.25.1: Samba Suite Version 4
+net-fs/samba 4.23.9 4.23.10 4.23.11 4.23.12 4.23.13 4.24.4 4.24.5 4.24.6 4.24.7 4.24.8 4.24.8-r1 4.24.9 4.24.9-r1 4.25.0 4.25.1 4.25.2: Samba Suite Version 4
 net-fs/smbnetfs 0.6.3: FUSE filesystem for SMB shares
 net-fs/sshfs 3.7.6: Fuse-filesystem utilizing the sftp service
 net-fs/wdfs 1.4.2-r4: WebDAV filesystem with special features for accessing subversion repositories
@@ -14968,7 +14969,7 @@ net-im/coturn 4.17.2 9999: coturn TURN server project
 net-im/cpop 0.0.4-r2: GTK+ network popup message client. Compatible with the jpop protocol
 net-im/dino 0.5.0 0.5.1 9999: Modern Jabber/XMPP Client using GTK+/Vala
 net-im/discord 1.0.166 1.0.168: All-in-one voice and text chat for gamers
-net-im/ejabberd 25.10 26.04 26.07: Robust, scalable and extensible XMPP server
+net-im/ejabberd 25.10 26.04 26.07 26.09: Robust, scalable and extensible XMPP server
 net-im/element-desktop-bin 1.12.28: A glossy Matrix collaboration client for desktop (binary package)
 net-im/err 6.1.9: Multiprotocol chatbot designed to be easily deployable and maintainable
 net-im/fractal 14.2 14.3: Matrix messaging app for GNOME written in Rust
@@ -15111,7 +15112,7 @@ net-libs/libhackrf 2024.02.1-r1 2026.01.3 9999: library for communicating with H
 net-libs/libhtp 0.5.53: Security-aware parser for the HTTP protocol and the related bits and pieces
 net-libs/libhubbub 0.3.8 9999: HTML5 compliant parsing library, written in C
 net-libs/libident 0.32-r1 0.32-r2: Small library to interface to the Ident protocol server
-net-libs/libiio 0.26-r3 0.26-r5 9999: Library for interfacing with IIO devices
+net-libs/libiio 0.26-r5 9999: Library for interfacing with IIO devices
 net-libs/libircclient 1.10-r1: Small but powerful library implementing the client-server IRC protocol
 net-libs/libiscsi 1.20.0 9999: iscsi client library and utilities
 net-libs/libisds 0.11.2-r1 9999: Client library for accessing ISDS Soap services
@@ -15227,7 +15228,7 @@ net-libs/webkit-gtk 2.48.5-r410 2.48.5-r411 2.48.5-r600 2.48.5-r601 2.52.6-r410 
 net-libs/wslay 1.1.1_p20210115: WebSocket library in C
 net-libs/wvstreams 4.6.1_p14-r2 4.6.1_p14-r3 4.6.1_p19: Network programming library in C++
 net-libs/xdp-tools 1.6.2 1.6.3-r1: The libxdp library and various tools for use with XDP
-net-libs/xrootd 5.8.2 5.9.9 6.2.0 6.2.1 9999: Extended ROOT remote file server
+net-libs/xrootd 5.8.2 5.9.9 6.2.0 6.2.1 6.2.2 9999: Extended ROOT remote file server
 net-libs/zeromq 4.3.5-r1: High-performance asynchronous messaging library
 net-mail/altermime 0.3.12: alterMIME is a small program which is used to alter your mime-encoded mailpacks
 net-mail/amavis-logwatch 1.51.04: A log analyzer for amavisd-new
@@ -15351,7 +15352,7 @@ net-misc/clockspeed 0.62-r9: Simple Network Time Protocol (NTP) client
 net-misc/clusterssh 4.18 4.19 9999: Concurrent Multi-Server Terminal Access
 net-misc/cmst 2023.03.14-r2: Qt GUI for Connman with system tray icon
 net-misc/connect 1.105: SSH Proxy Command
-net-misc/connman 1.43 1.44 1.45 2.0 9999: Provides a daemon for managing internet connections
+net-misc/connman 2.0 9999: Provides a daemon for managing internet connections
 net-misc/connman-gtk 1.1.1-r2: GTK GUI for Connman
 net-misc/connman-json-client 1.0_p20150721-r3: An ncurses UI for connman
 net-misc/connman-notify 0_pre20191003-r3: Desktop notification integration for connman
@@ -15560,7 +15561,7 @@ net-misc/shmux 1.0.3: run the same command across many hosts in parallel
 net-misc/sipcalc 1.1.6-r1: Advanced console-based IPv4/IPv6 subnet calculator
 net-misc/sipp 3.7.7 3.7.9 3.8.0: A free Open Source test tool / traffic generator for the SIP protocol
 net-misc/sipsak 0.9.8.1_p20230215: Small command line tool for testing SIP applications and devices
-net-misc/sitecopy 0.16.6-r4 0.17: Maintain remote web sites with ease
+net-misc/sitecopy 0.16.6-r4 0.17-r1: Maintain remote web sites with ease
 net-misc/sks 1.1.6_p20200624-r3: An OpenPGP keyserver which is decentralized with highly reliable synchronization
 net-misc/smb4k 4.0.8: Advanced network neighborhood browser
 net-misc/smbc 1.2.2-r4: Text mode (ncurses) SMB network commander. Features: resume and UTF-8
@@ -15762,7 +15763,7 @@ net-proxy/squidguard 1.6.0-r1 1.6.0-r2: Combined filter, redirector and access c
 net-proxy/squirm 1.26-r1: A redirector for Squid
 net-proxy/sshuttle 1.3.1: Transparent proxy server that works as a poor man's VPN using ssh
 net-proxy/tayga 0.9.2-r4 0.9.6: Out-of-kernel stateless NAT64 implementation based on TUN
-net-proxy/tinyproxy 1.11.2 1.11.2-r1 1.11.3: A lightweight HTTP/SSL proxy
+net-proxy/tinyproxy 1.11.3: A lightweight HTTP/SSL proxy
 net-proxy/torsocks 2.5.0: Use most socks-friendly applications with Tor
 net-proxy/trojan 1.16.0-r4: An unidentifiable mechanism that helps you bypass GFW
 net-proxy/tsocks 1.8_beta5-r9 1.8_beta5-r10: Transparent SOCKS v4 proxying library
@@ -15843,10 +15844,10 @@ net-wireless/dump1090 11.1 9999: Simple Mode S decoder for RTLSDR devices
 net-wireless/gnome-bluetooth 47.1 47.2: Bluetooth graphical utilities integrated with GNOME
 net-wireless/gnuradio 3.10.12.0-r4 3.10.9999 3.11_pre20260615-r1 9999: Toolkit that provides signal processing blocks to implement software radios
 net-wireless/gobi_loader 0.7-r3: gobi_loader is a firmware loader for Qualcomm Gobi USB chipsets
-net-wireless/gqrx 2.17.2-r1 2.17.6 2.17.7 9999: Software defined radio receiver powered by GNU Radio and Qt
+net-wireless/gqrx 2.17.7 9999: Software defined radio receiver powered by GNU Radio and Qt
 net-wireless/gqrx-scanner 1.0.4: frequency scanner for Gqrx Software Defined Radio receiver
-net-wireless/gr-ieee802154 0.0_p20210719-r5 0.0_p20230828-r1 9999: IEEE 802.15.4 ZigBee Transceiver
-net-wireless/gr-iqbal 0.38.3 0.38.3-r1 9999: gnuradio I/Q balancing
+net-wireless/gr-ieee802154 0.0_p20230828-r1 9999: IEEE 802.15.4 ZigBee Transceiver
+net-wireless/gr-iqbal 0.38.3-r1 9999: gnuradio I/Q balancing
 net-wireless/gr-osmosdr 0.2.6-r2 0.2.6_p20260130 9999: GNU Radio source block for OsmoSDR and rtlsdr and hackrf
 net-wireless/gr-paint 0.0_p20250824-r2: Paints monochrome images into the waterfall of a receiver
 net-wireless/gr-rds 0.0_p20250404-r2 9999: GNU Radio FM RDS Receiver
@@ -15876,7 +15877,7 @@ net-wireless/neard 0.19 0.20: Near Field Communication (NFC) management daemon
 net-wireless/osmo-fl2k 0.2.0 9999: turns FL2000-based USB 3.0 to VGA adapters into low cost DACs
 net-wireless/portapack-firmware 20190405: Firmware and scripts for controlling the Portapack from Sharebrained
 net-wireless/portapack-havoc 0.0_p20180612: Custom firmware for the HackRF SDR + PortaPack H1 addon
-net-wireless/qdmr 0.14.1 0.15.0 0.15.1 9999: GUI application for configuring and programming cheap DMR radios
+net-wireless/qdmr 0.15.1 9999: GUI application for configuring and programming cheap DMR radios
 net-wireless/reaver 1.6.5: Brute force attack against Wifi Protected Setup
 net-wireless/rtl-sdr 2.0.3 9999: Turns your Realtek RTL2832 based DVB dongle into a SDR receiver
 net-wireless/rtl-sdr-blog 1.4.0: Modified Osmocom drivers with enhancements for RTL-SDR Blog V3 and V4 units
@@ -15890,7 +15891,7 @@ net-wireless/soapyplutosdr 0.2.2-r1 0.2.4 9999: Soapy SDR plugin for the Pluto S
 net-wireless/soapyremote 0.5.2 0.5.3 9999: Soapy SDR remote module
 net-wireless/soapyrtlsdr 0.3.3-r3 0.3.4 9999: SoapySDR RTL-SDR Support Module
 net-wireless/soapysdr 0.8.1-r3 0.9.0 9999: vendor and platform neutral SDR support library
-net-wireless/soapysdrplay 0.5.2 0.5.3 9999: Soapy SDR plugin for SDRPlay
+net-wireless/soapysdrplay 0.5.3 9999: Soapy SDR plugin for SDRPlay
 net-wireless/soapyuhd 0.4.1_p20251220-r1 0.4.2 9999: Soapy SDR plugins for UHD supported SDR devices
 net-wireless/suscan 0.3.0_p20251029-r1: a realtime DSP processing library
 net-wireless/suwidgets 0.3.0_p20251029: graphical library containing all SigDigger's custom widgets
@@ -16169,7 +16170,7 @@ sci-electronics/sigrok-cli 0.7.2-r1 9999: Command-line client for the sigrok log
 sci-electronics/spice 3.5.5-r4: general-purpose circuit simulation program
 sci-electronics/splat 1.4.2 1.4.2-r1: RF Signal Propagation, Loss, And Terrain analysis tool
 sci-electronics/systemc 2.3.4-r2 3.0.2: A C++ based modeling platform for VLSI and system-level co-design
-sci-electronics/voacapl 0.7.6-r3 0.7.7: HF propagation prediction tool
+sci-electronics/voacapl 0.7.7: HF propagation prediction tool
 sci-electronics/xcircuit 3.10.30-r2: Circuit drawing and schematic capture program
 sci-electronics/xnec2c 4.4.18: A GTK+ graphical interactive version of nec2c
 sci-electronics/xnecview 1.37: A program for visualizing NEC2 input and output data
@@ -16185,11 +16186,11 @@ sci-geosciences/gmaptool 08220-r1: Program for splitting and merging maps in Gar
 sci-geosciences/gmt 6.4.0-r1: Powerful map generator
 sci-geosciences/gnome-maps 49.5 50.5: A map application for GNOME
 sci-geosciences/gpsbabel 1.9.0-r1 9999: GPS waypoints, tracks and routes converter
-sci-geosciences/gpscorrelate 2.0-r1 2.3: Tool for adjusting EXIF tags of your photos with a recorded GPS trace
+sci-geosciences/gpscorrelate 2.3 2.4: Tool for adjusting EXIF tags of your photos with a recorded GPS trace
 sci-geosciences/gpsd 3.26.1-r1 3.27.5 9999: GPS daemon and library for USB/serial GPS devices and GPS/mapping clients
 sci-geosciences/gpsprune-bin 23.2: An application for viewing, editing and converting GPS data
 sci-geosciences/gpx-viewer 0.4.0-r2: Simple program to visualize a gpx file
-sci-geosciences/gpxsee 16.17 16.19: Viewer and analyzer that supports gpx, tcx, kml, fit, igc and nmea files
+sci-geosciences/gpxsee 16.17 16.19 16.20: Viewer and analyzer that supports gpx, tcx, kml, fit, igc and nmea files
 sci-geosciences/grass 8.4.1-r2 8.4.2 8.5.0_rc1 8.5.0-r1 9999: Free GIS with raster and vector functionality, as well as 3D vizualization
 sci-geosciences/gshhg-gmt 2.3.7: Global Self-consistent, Hierarchical, High-resolution Geography Database
 sci-geosciences/gshhs 1.13-r1: Global Self-consistent, Hierarchical, High-resolution Shoreline programs
@@ -16239,7 +16240,7 @@ sci-libs/buddy 2.4-r1: Binary Decision Diagram Package
 sci-libs/calculix-ccx 2.23: A Free Software Three-Dimensional Structural Finite Element Program (Solver)
 sci-libs/camd 2.4.6-r1 3.3.5-r1: Library to order a sparse matrix prior to Cholesky factorization
 sci-libs/cantera 3.2.0-r2: Object-oriented tool suite for chemical kinetics, thermodynamics, and transport
-sci-libs/cartopy 0.25.0-r1 0.26.0: Python package for geospatial data processing and analysis
+sci-libs/cartopy 0.26.0: Python package for geospatial data processing and analysis
 sci-libs/ccfits 2.5: C++ interface for cfitsio
 sci-libs/ccolamd 2.9.6 3.3.5-r1: Constrained Column approximate minimum degree ordering algorithm
 sci-libs/cdd+ 077a: Another implementation of the double description method
@@ -16336,7 +16337,7 @@ sci-libs/ldl 2.2.6-r1 3.3.3-r1: Simple but educational LDL^T matrix factorizatio
 sci-libs/lemon 1.3.1-r2: C++ template static library of common data structures and algorithms
 sci-libs/levmar 2.6-r1: Levenberg-Marquardt nonlinear least squares C library
 sci-libs/libaec 1.1.4 1.1.7: Adaptive Entropy Coding library
-sci-libs/libbraiding 1.3.1 1.3.2-r1: Expose the functionality of cbraid as a shared library
+sci-libs/libbraiding 1.3.2-r1: Expose the functionality of cbraid as a shared library
 sci-libs/libcerf 1.17-r1 2.5 3.9: Efficient and accurate implementation of complex error functions
 sci-libs/libcifpp 10.0.4: Code to work with mmCIF and PDB files
 sci-libs/libdap 3.20.9-r1 3.21.1: Implementation of a C++ SDK for DAP 2.0 and 3.2
@@ -16345,7 +16346,7 @@ sci-libs/libexcelformat 101016-r1: reading, writing, and editing of XLS (BIFF8 f
 sci-libs/libgeotiff 1.7.1-r3 1.7.3 1.7.4: Library for reading TIFF files with embedded tags for geographic information
 sci-libs/libh2o 0.2.1-r1: Library of routines for IF97 water & steam properties
 sci-libs/libh2oxx 0.2-r1: C++ bindings for libh2o
-sci-libs/libhomfly 1.02.6 1.04: Library to compute the homfly polynomial of a link
+sci-libs/libhomfly 1.04 1.05: Library to compute the homfly polynomial of a link
 sci-libs/libigl 2.5.0: A simple C++ geometry processing library
 sci-libs/libint 1.1.6-r1 2.9.0-r1 2.11.0-r1 2.11.2 2.12.0 2.13.1: Matrix elements (integrals) evaluation over Cartesian Gaussian functions
 sci-libs/libmuscle 3.7-r4: Library for sci-biology/mauve
@@ -16355,7 +16356,7 @@ sci-libs/libpdb 991112-r2: PDB Record I/O Libraries -- c version
 sci-libs/libpdb++ 040728-r2: PDB Record I/O Libraries -- c++ version
 sci-libs/libqalculate 5.8.2 5.9.0 5.10.0 5.12.0: A modern multi-purpose calculator library
 sci-libs/libsc 2.8.6 2.8.7: Support for parallel scientific applications
-sci-libs/libsemigroups 3.6.1: C++ library for semigroups and monoids
+sci-libs/libsemigroups 3.6.3: C++ library for semigroups and monoids
 sci-libs/libsigrok 0.6.0_pre20241020 9999: Basic hardware drivers for logic analyzers and input/output file format support
 sci-libs/libsigrokdecode 0.6.0_pre20241001 9999: Provide (streaming) protocol decoding functionality
 sci-libs/libspatialindex 1.9.3-r2: C++ implementation of R*-tree, an MVR-tree and a TPR-tree with C API
@@ -16365,7 +16366,7 @@ sci-libs/libticalcs2 1.1.9-r1: Library for communication with TI calculators
 sci-libs/libticonv 1.1.5-r1: Charset conversion library for TI calculators
 sci-libs/libtifiles2 1.1.7-r1: Library for TI calculator files
 sci-libs/libxc 5.1.7: A library of exchange-correlation functionals for use in DFT
-sci-libs/linbox 1.7.1 1.7.1-r1: C++ template library for integer and finite-field linear algebra
+sci-libs/linbox 1.7.1-r1: C++ template library for integer and finite-field linear algebra
 sci-libs/linux-gpib 4.3.6-r100 4.3.6-r200 4.3.7 9999: Driver library for GPIB (IEEE 488.2) hardware
 sci-libs/linux-gpib-modules 4.3.6 4.3.7 9999: Kernel modules for GPIB (IEEE 488.2) hardware
 sci-libs/lis 1.6.5-r1 2.1.3: Library of Iterative Solvers for Linear Systems
@@ -16408,7 +16409,7 @@ sci-libs/profnet 1.0.22: Neural network architecture for profacc
 sci-libs/profphd-utils 1.0.10-r1: Additional utils for profphd
 sci-libs/proj 9.4.1 9.6.2 9.7.0 9999: PROJ coordinate transformation software
 sci-libs/punc 1.5-r1: Portable Understructure for Numerical Computing
-sci-libs/pyshp 3.1.6 3.1.7: Pure Python read/write support for ESRI Shapefile format
+sci-libs/pyshp 3.1.7: Pure Python read/write support for ESRI Shapefile format
 sci-libs/qd 2.3.24: Quad-double and double-double float arithmetics
 sci-libs/qfits 6.2.0-r1: ESO stand-alone C library offering easy access to FITS files
 sci-libs/qrupdate 1.1.2-r2 1.1.5 1.2.0: Library for updating of QR and Cholesky decompositions
@@ -16769,7 +16770,7 @@ sec-keys/openpgp-keys-gawk 20220407: OpenPGP keys used by GNU Awk
 sec-keys/openpgp-keys-gdal 20260412: OpenPGP keys used to sign GDAL
 sec-keys/openpgp-keys-gdbm 20220407 20250323: OpenPGP keys used by GNU dbm
 sec-keys/openpgp-keys-gentoo-auth 20260206: Gentoo Authority Keys (GLEP 79)
-sec-keys/openpgp-keys-gentoo-developers 20260323 20260406 20260622 20260727 20261026 99999999: Gentoo Authority Keys (GLEP 79)
+sec-keys/openpgp-keys-gentoo-developers 20260323 20260406 20260622 20260727 20261026 20261130 99999999: Gentoo Authority Keys (GLEP 79)
 sec-keys/openpgp-keys-gentoo-infrastructure 20260202 20260727 99999999: Gentoo Authority Keys (GLEP 79)
 sec-keys/openpgp-keys-gentoo-release 20260125: OpenPGP keys used for Gentoo releases (snapshots, stages)
 sec-keys/openpgp-keys-gettext 20220407 20250608: OpenPGP keys used by GNU gettext
@@ -16818,7 +16819,7 @@ sec-keys/openpgp-keys-keepassxc 20261023: OpenPGP key used for KeePassXC release
 sec-keys/openpgp-keys-kentoverstreet 20241012: OpenPGP keys used by Kent Overstreet
 sec-keys/openpgp-keys-kernel 20250702: OpenPGP keys used to sign Linux kernel releases
 sec-keys/openpgp-keys-khali 20260204: OpenPGP key used by Jean Delvare (khali)
-sec-keys/openpgp-keys-knot 20170710-r1 20260304: OpenPGP keys used by the Knot DNS developers
+sec-keys/openpgp-keys-knot 20260304: OpenPGP keys used by the Knot DNS developers
 sec-keys/openpgp-keys-knot-resolver 20260304: OpenPGP keys used by the Knot Resolver developers
 sec-keys/openpgp-keys-kovidgoyal 20220106: OpenPGP keys used by Kovid Goyal
 sec-keys/openpgp-keys-lassecollin 20230213 20240529 20250313-r1 20260210: OpenPGP keys used by Lasse Collin
@@ -16899,7 +16900,6 @@ sec-keys/openpgp-keys-pam 20230330 20260122: OpenPGP keys used by the linux-pam 
 sec-keys/openpgp-keys-patch 20250206 20261103: OpenPGP keys used by GNU patch
 sec-keys/openpgp-keys-patrick96 20260816: OpenPGP keys used by Patrick Ziegler
 sec-keys/openpgp-keys-pauleggert 20260913: OpenPGP keys used by Paul Eggert
-sec-keys/openpgp-keys-paulhardy 20220319: OpenPGP keys used by Paul Hardy
 sec-keys/openpgp-keys-pevik 20260120: OpenPGP key used by Petr Vorel (pevik)
 sec-keys/openpgp-keys-philiphazel 20220416: OpenPGP keys used by Philip Hazel
 sec-keys/openpgp-keys-plexmediaserver 20240120: OpenPGP keys used by Plex Inc.
@@ -17578,7 +17578,7 @@ sys-apps/usermode-utilities 20070815-r6: Tools for use with Usermode Linux virtu
 sys-apps/uswid 0.6.0: Pure-Python library and CLI tool for processing SBoM metadata
 sys-apps/utempter 0.5.5.6-r2: App that allows non-privileged apps to write utmp (login) info
 sys-apps/util-linux 2.41.5 2.42.2 2.42.3 2.42.4 9999: Various useful Linux utilities
-sys-apps/uutils-coreutils 0.10.0 0.12.0 0.13.0 9999: GNU coreutils rewritten in Rust
+sys-apps/uutils-coreutils 0.13.0 9999: GNU coreutils rewritten in Rust
 sys-apps/uutils-findutils 0.11.0 9999: GNU findutils rewritten in Rust
 sys-apps/vbetool 1.2.2: Run real-mode video BIOS code to alter hw state (i.e. reinitialize video card)
 sys-apps/watchdog 5.16-r1: A software watchdog and /dev/watchdog daemon
@@ -17637,7 +17637,7 @@ sys-auth/polkit-pkla-compat 0.1-r2: Rules for polkit to add compatibility with p
 sys-auth/polkit-qt 0.201.1: Qt wrapper around polkit-1 client libraries
 sys-auth/realtime-base 0.1-r1: Sets up realtime scheduling
 sys-auth/rtkit 0.14: Realtime Policy and Watchdog Daemon
-sys-auth/seatd 0.9.2 0.9.3 0.9.3-r1 9999: Minimal seat management daemon and universal library
+sys-auth/seatd 0.9.3-r1 9999: Minimal seat management daemon and universal library
 sys-auth/skey 1.1.5-r14: Linux Port of OpenBSD Single-key Password System
 sys-auth/ssh-import-id 5.11-r1: Utility to securely retrieve an SSH public key and install it locally
 sys-auth/ssh-ldap-pubkey 1.4.0-r1: Utility to manage SSH public keys stored in LDAP
@@ -17732,11 +17732,11 @@ sys-boot/mbr 1.1.11-r2: A replacement master boot record for IBM-PC compatible c
 sys-boot/milo 2.4.18: The Alpha MIniLOader, for Alpha Machines without SRM
 sys-boot/mokutil 0.7.2: The utility to manipulate machines owner keys which managed in shim
 sys-boot/nettrom 2.3.3-r2: NetWinder ARM bootloader and utilities
-sys-boot/os-prober 1.81-r3 1.82 1.85 9999: Utility to detect other OSs on a set of drives
+sys-boot/os-prober 1.85 9999: Utility to detect other OSs on a set of drives
 sys-boot/palo 2.28 2.29 9999: PALO: PArisc Linux Loader
 sys-boot/plymouth 22.02.122-r4 24.004.60-r1 9999: Graphical boot animation (splash) and logger
 sys-boot/plymouth-openrc-plugin 0.1.3 0.4.0: Plymouth plugin for OpenRC
-sys-boot/raspberrypi-firmware 1.20230106 1.20240902 1.20250915 1.20260408 1.20260824 1.20260907 1.20260915 9999: Raspberry Pi (all versions) bootloader and GPU firmware
+sys-boot/raspberrypi-firmware 1.20230106 1.20240902 1.20260408 1.20260915 9999: Raspberry Pi (all versions) bootloader and GPU firmware
 sys-boot/refind 0.14.2-r4 0.14.2-r5: The UEFI Boot Manager by Rod Smith
 sys-boot/sgibootcd 0.13: Creates burnable CD images for SGI LiveCDs
 sys-boot/shim 15.8 16.1_p7 16.1_p8: Fedora's signed UEFI shim
@@ -17880,7 +17880,7 @@ sys-firmware/tt-s2-6400-firmware 0.5.1: Firmware for the Technotrend S2-6400 DVB
 sys-firmware/vgabios 0.7a 0.7a-r1 0.8a 0.8a-r1: VGA BIOS implementation
 sys-firmware/zd1201-firmware 0.14-r1: Firmware for ZyDAS 1201 based USB 802.11b Network WiFi devices
 sys-firmware/zd1211-firmware 1.5-r1: Firmware for ZyDAS ZD1211 USB-WLAN devices supported by the zd1211rw driver
-sys-fs/android-file-transfer-linux 4.5 4.5-r1 9999: Android File Transfer for Linux
+sys-fs/android-file-transfer-linux 4.5-r1 4.6 9999: Android File Transfer for Linux
 sys-fs/apfsprogs 0_pre20240521: Experimental APFS tools for linux
 sys-fs/archivemount 0.9.1 1b: Mount archives using libarchive and FUSE
 sys-fs/arm-fdisk 3.0.6-r1: edit disk partitions on Acorn machines
@@ -17977,7 +17977,7 @@ sys-fs/multipath-tools 0.14.3: Device mapper target autoconfig
 sys-fs/ncdu 1.22 2.9.1 2.9.2: NCurses Disk Usage
 sys-fs/ncdu-bin 2.9.1: NCurses Disk Usage
 sys-fs/nilfs-utils 2.2.9: A New Implementation of a Log-structured File System for Linux
-sys-fs/ntfs3g 2026.2.25 2026.7.7 2026.9.18-r1 2026.9.28 2026.11.30: Open source read-write NTFS driver that runs under FUSE
+sys-fs/ntfs3g 2026.2.25 2026.7.7 2026.9.18-r1 2026.9.28 2026.11.30-r1: Open source read-write NTFS driver that runs under FUSE
 sys-fs/progsreiserfs 0.3.1_rc8-r1: Library for accessing and manipulating reiserfs partitions
 sys-fs/quota 4.09-r1 4.10 4.11: Linux quota tools
 sys-fs/quotatool 1.6.5: Command-line utility for filesystem quotas
@@ -18034,8 +18034,8 @@ sys-kernel/linux-next 9999: Linux kernel and patches aimed at the next kernel me
 sys-kernel/mips-sources 4.19.325 5.4.294: Kernel.org sources for MIPS-based machines
 sys-kernel/modprobed-db 2.47 2.48: Keeps track of EVERY kernel module ever used - useful for make localmodconfig
 sys-kernel/pf-sources 6.17_p4 6.18_p6 6.19_p5 7.0_p1 7.0_p4 7.1_p6 7.2_p6 7.3_p6: Linux kernel fork that includes the pf-kernel patchset and Gentoo's genpatches
-sys-kernel/raspberrypi-image 6.1.21_p20230405 6.6.28_p20240424 6.6.31_p20240529 6.6.47_p20240902 6.12.47_p20250915 6.12.75_p20260408 6.18.46_p20260824 6.18.48_p20260907 6.18.50_p20260915 9999: Raspberry Pi (all versions) kernel and modules
-sys-kernel/raspberrypi-sources 6.1.21_p20230405 6.6.31_p20240529 6.6.47_p20240902 6.12.47_p20250916 6.12.75_p20260408 6.18.46_p20260824-r1 6.18.48_p20260907 6.18.50_p20260915: Raspberry Pi kernel sources
+sys-kernel/raspberrypi-image 6.1.21_p20230405 6.6.47_p20240902 6.12.75_p20260408 6.18.50_p20260915 9999: Raspberry Pi (all versions) kernel and modules
+sys-kernel/raspberrypi-sources 6.1.21_p20230405 6.6.47_p20240902 6.12.75_p20260408 6.18.50_p20260915 6.18.65_p20261127: Raspberry Pi kernel sources
 sys-kernel/rt-sources 4.14.336_p159 4.19.325_p140 5.4.293_p98 5.10.239_p133 5.15.185_p86 6.0.5_p14 6.1.134_p51 6.1.141_p52 6.5.2_p8 6.6.94_p56 6.12.28_p10: Full Linux 6.12 kernel sources with the CONFIG_PREEMPT_RT patch
 sys-kernel/rumpkernel 0_pre20250111_p6 9999: NetBSD's rumpkernel for the Hurd
 sys-kernel/scx 1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 1.1.5: sched_ext schedulers and tools
@@ -18075,7 +18075,7 @@ sys-libs/libieee1284 0.2.11-r9: Library to query devices using IEEE1284
 sys-libs/libixp 0.5_p20110208-r3: A stand-alone client/server 9P library including ixpc client
 sys-libs/libmodulemd 2.15.2 2.15.3 9999: C Library for manipulating Fedora Modularity metadata files
 sys-libs/libnbd 1.18.1-r3 1.22.5-r1 1.23.9-r1 1.24.0-r1: NBD client library in userspace
-sys-libs/libnvidia-container 1.18.0 1.19.1 1.20.0 1.20.1 9999: NVIDIA container runtime library
+sys-libs/libnvidia-container 1.18.0 1.20.0 1.20.1 1.20.2 9999: NVIDIA container runtime library
 sys-libs/libnvme 1.16.1 1.16.2: C Library for NVM Express on Linux
 sys-libs/libosinfo 1.11.0-r1 1.12.0-r1: GObject library for managing information about real and virtual OSes
 sys-libs/libraw1394 2.1.2-r1: Library that provides direct access to the IEEE 1394 bus
@@ -18110,7 +18110,7 @@ sys-libs/nss-usrfiles 2.18.1: NSS module to read passwd/group files from CoreOS 
 sys-libs/nss_wrapper 1.1.16: Wrapper for the user, group and hosts NSS API
 sys-libs/obstack-standalone 1.2.3: A standalone library to implement GNU libc's obstack
 sys-libs/openipmi 2.0.36-r1 2.0.37-r1: Library interface to IPMI
-sys-libs/pam 1.7.2 1.7.3: Linux-PAM (Pluggable Authentication Modules)
+sys-libs/pam 1.7.2 1.7.3 1.7.4: Linux-PAM (Pluggable Authentication Modules)
 sys-libs/pam_wrapper 1.1.8: A tool to test PAM applications and PAM modules
 sys-libs/pkgcraft 0.0.16-r1 9999: C library for pkgcraft
 sys-libs/pwdb 0.62-r2: Password database
@@ -18122,7 +18122,7 @@ sys-libs/slang 2.3.3-r1 2.3.3-r2: Multi-platform library designed to allow a dev
 sys-libs/snapd-glib 1.67-r1 1.70 1.72: glib library for communicating with snapd
 sys-libs/talloc 2.4.2 2.4.3 2.4.4 2.5.0: Samba talloc library
 sys-libs/tdb 1.4.12 1.4.13 1.4.14 1.4.15: Simple database API
-sys-libs/tevent 0.16.1 0.16.2 0.17.1 0.17.2: Samba tevent library
+sys-libs/tevent 0.16.1 0.16.2 0.17.1 0.17.2 0.17.4: Samba tevent library
 sys-libs/timezone-data 2026e 2026f: Timezone data (/usr/share/zoneinfo) and utilities (tzselect/zic/zdump)
 sys-libs/uid_wrapper 1.3.2: Wrapper to fake privilege separation
 sys-libs/zlib 1.3.1-r1 1.3.2-r1 1.4: Standard (de)compression library
@@ -18511,7 +18511,7 @@ www-misc/fcgiwrap 1.1.0_p20150419-r2 1.1.0_p20150419-r3: Simple FastCGI wrapper 
 www-misc/litmus 0.13-r2: WebDAV server protocol compliance test suite
 www-misc/logswan 2.1.15 2.1.18 9999: Fast Web log analyzer using probabilistic data structures
 www-misc/mergelog 4.5-r4: A utility to merge apache logs in chronological order
-www-misc/monitorix 3.16.0: A lightweight system monitoring tool
+www-misc/monitorix 3.16.0 3.17.0-r1: A lightweight system monitoring tool
 www-misc/multisort 1.1-r2: Merges httpd logfiles in the Common Log Format
 www-misc/profile-sync-daemon 5.75 6.35 6.50 9999: Symlinks and syncs browser profile dirs to RAM
 www-misc/quixotic 0.12-r1: Feed fake content to bots and robots.txt-ignoring LLM scrapers
@@ -18663,7 +18663,7 @@ x11-base/xorg-proto 2025.1 2026.1 9999: X.Org combined protocol headers
 x11-base/xorg-server 21.1.26 26.0.99.903-r1 9999: X.Org X servers
 x11-base/xorg-sgml-doctools 1.12.1: SGML entities and XML/CSS stylesheets used in X.Org docs
 x11-base/xwayland 24.1.15 26.0.99.903 9999: Standalone X server running under Wayland
-x11-drivers/nvidia-drivers 390.157 470.256.02-r2 580.196.07 580.196.11 595.44.16-r2 595.112.07-r2 595.112.13 620.70.06-r2 620.73.04-r2: NVIDIA Accelerated Graphics Driver
+x11-drivers/nvidia-drivers 390.157 470.256.02-r2 580.196.07 580.196.11 595.44.16-r2 595.112.07-r2 595.112.13 620.73.04-r2 620.85.02: NVIDIA Accelerated Graphics Driver
 x11-drivers/xf86-input-elographics 1.4.4: Elographics input driver
 x11-drivers/xf86-input-evdev 2.11.0: Generic Linux input driver
 x11-drivers/xf86-input-joystick 1.6.4: X.Org driver for joystick input devices
@@ -18935,7 +18935,7 @@ x11-misc/seetxt 0.72-r1: Clever, lightweight GUI text file and manual page viewe
 x11-misc/sent 1_p20230110: Simple plaintext presentation tool
 x11-misc/set_opacity 1.0-r1: Tool for set real compositing for windows through window's id, process' pid etc.
 x11-misc/shared-mime-info 2.4-r2 2.4-r3 2.5.1: The Shared MIME-info Database specification
-x11-misc/shutter 0.99.6 0.99.7: Feature-rich screenshot program
+x11-misc/shutter 0.99.7: Feature-rich screenshot program
 x11-misc/simpleswitcher 20191008 99999999: lightweight EWMH window switcher with features and looks of dmenu
 x11-misc/skippy 0.5.0-r2: A full-screen task-switcher providing Apple Expose-like functionality
 x11-misc/slim 1.4.0 9999: Simple Login Manager resurrected
@@ -19221,7 +19221,7 @@ x11-terms/rxvt-unicode 9.31-r3 9.31-r4: rxvt clone with xft and unicode support
 x11-terms/sakura 3.8.9: GTK/VTE based terminal emulator
 x11-terms/st 0.9.2 0.9.3 9999: Simple terminal implementation for X
 x11-terms/st-terminfo 0.9.2 0.9.3 9999: Terminfo for x11-terms/st
-x11-terms/terminator 2.1.5 2.1.6: Multiple GNOME terminals in one window
+x11-terms/terminator 2.1.6: Multiple GNOME terminals in one window
 x11-terms/terminology 1.14.0: Feature rich terminal emulator using the Enlightenment Foundation Libraries
 x11-terms/tilda 1.5.4 2.0.0: A drop down terminal, similar to the consoles found in first person shooters
 x11-terms/wezterm 20260616.002039 20260929.043349: A GPU-accelerated cross-platform terminal emulator and multiplexer
@@ -19387,7 +19387,7 @@ x11-wm/qtile 0.37.1-r1: A full-featured, hackable tiling window manager written 
 x11-wm/ratpoison 1.4.9-r3 9999: window manager without mouse dependency
 x11-wm/selectwm 0.4.1-r2: window manager selector tool
 x11-wm/sithwm 1.2.3: Minimalist Window Manager for X
-x11-wm/spectrwm 3.5.1 3.6.0 3.7.0: Small dynamic tiling window manager for X11
+x11-wm/spectrwm 3.7.0: Small dynamic tiling window manager for X11
 x11-wm/stumpwm 22.05_p20220818: A Window Manager written entirely in Common Lisp
 x11-wm/stumpwm-contrib 20180128-r1: Extension Modules for StumpWM
 x11-wm/treewm 0.4.5-r2: WindowManager that arranges the windows in a tree (not in a list)
