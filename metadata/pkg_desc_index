@@ -234,7 +234,6 @@ acct-group/netdata 0-r3: System group: netdata
 acct-group/netdev 0-r3: group for netdev (avahi)
 acct-group/netperf 0-r2: A group for net-analyzer/netperf
 acct-group/nginx 0-r2: A group for www-servers/nginx
-acct-group/nginx-unit 0-r1: A group for www-servers/nginx-unit
 acct-group/nginx-vts-exporter 0-r3: System group: nginx-vts-exporter
 acct-group/ngircd 0-r2: Group for ngircd (IRC daemon)
 acct-group/ngrep 0-r3: A group for net-analyzer/ngrep
@@ -675,7 +674,6 @@ acct-user/named 0-r3: User for net-dns/bind
 acct-user/netdata 1-r2: user for netdata
 acct-user/netperf 0-r2: A user for net-analyzer/netperf
 acct-user/nginx 0-r2: System user: nginx
-acct-user/nginx-unit 0-r1: System user: nginx-unit
 acct-user/nginx-vts-exporter 0-r3: user for nginx-vts-exporter
 acct-user/ngircd 0-r2: User for ngircd (IRC daemon)
 acct-user/ngrep 0-r3: A user for net-analyzer/ngrep
@@ -893,7 +891,7 @@ acct-user/znc 0-r3: User for net-irc/znc
 acct-user/zookeeper 0-r2: A user for sys-cluster/zookeeper-bin
 app-accessibility/accerciser 3.46.2 3.48.0: Interactive Python accessibility explorer
 app-accessibility/at-spi2-atk 2.46.0: Gtk module for bridging AT-SPI to Atk
-app-accessibility/at-spi2-core 2.58.8 2.60.6 2.60.7: D-Bus accessibility specifications and registration daemon
+app-accessibility/at-spi2-core 2.60.7 2.60.8: D-Bus accessibility specifications and registration daemon
 app-accessibility/brltty 6.7 6.8 6.9 6.9.1: Daemon that provides access to the Linux/Unix console for a blind person
 app-accessibility/caribou 0.4.21-r9: Input assistive technology intended for switch and pointer users
 app-accessibility/edbrowse 3.8.13 3.8.15 3.8.17 3.8.18: Combination editor, browser, and mail client that is 100% text based
@@ -908,7 +906,7 @@ app-accessibility/kontrast 26.08.3: Tool to check contrast for colors to verify 
 app-accessibility/mbrola 3.3-r1: Speech synthesizer based on the concatenation of diphones
 app-accessibility/mbrola-voices 0_pre20200331: mbrola speech synthesizer voices database
 app-accessibility/nfbtrans 7.74-r3: Braille translator from the National Federation of the Blind
-app-accessibility/orca 47.5 49.7 50.2 50.3: Extensible screen reader that provides access to the desktop
+app-accessibility/orca 47.5 50.3: Extensible screen reader that provides access to the desktop
 app-accessibility/sound-icons 0.1: Collection of Sound Icons for speech-dispatcher
 app-accessibility/speech-dispatcher 0.12.1: Speech synthesis interface
 app-accessibility/speech-tools 2.5.0-r2: Speech tools for Festival Text to Speech engine
@@ -940,7 +938,7 @@ app-admin/cancd 0.1.0-r6: CA NetConsole Daemon receives output from the Linux ne
 app-admin/ccze 0.2.1-r5: A flexible and fast logfile colorizer
 app-admin/cdist 7.0.0-r1: A usable configuration management system
 app-admin/checksec 2.7.1-r1 2.7.1-r2: Tool to check properties of executables (e.g. ASLR/PIE, RELRO, PaX, Canaries)
-app-admin/chipass 2026.09.0: A slop-free, Qt6 secure password manager
+app-admin/chipass 2026.09.0 2026.11.1: A slop-free, Qt6 secure password manager
 app-admin/chroot_safe 1.4-r1: Chroot any dynamically linked application in a safe and sane manner
 app-admin/chrootuid 1.3-r2: Run a network service at low privilege level and restricted file system access
 app-admin/chrpath 0.16-r1 0.18: Chrpath can modify the rpath and runpath of ELF executables
@@ -1860,7 +1858,7 @@ app-editors/mousepad 0.6.5-r2 0.7.0: GTK+-based editor for the Xfce Desktop Envi
 app-editors/nano 9.2 9.3 9999: GNU GPL'd Pico clone with more functionality
 app-editors/ne 3.3.3: The nice editor, easy to use for the beginner and powerful for the wizard
 app-editors/nedit 5.7-r1 5.8: Multi-purpose text editor for the X Window System
-app-editors/neovim 0.11.7-r1 0.12.4-r1 0.12.5-r1 0.12.5-r2 0.12.7 9999: Vim-fork focused on extensibility and agility
+app-editors/neovim 0.11.7-r1 0.12.4-r1 0.12.5-r1 0.12.5-r2 0.12.6 0.12.7 9999: Vim-fork focused on extensibility and agility
 app-editors/ng 1.5_beta1-r3: Emacs like micro editor Ng -- based on mg2a
 app-editors/okteta 0.26.60_pre20260628: Hex editor by KDE
 app-editors/padre 1.0.0-r4: Perl Application Development and Refactoring Environment
@@ -2008,7 +2006,7 @@ app-emacs/distel 4.1.1-r2: Distributed Emacs Lisp for Erlang
 app-emacs/docker 2.5.0 2.6.0: Emacs integration for Docker
 app-emacs/dockerfile-mode 1.9: GNU Emacs mode for handling Dockerfiles
 app-emacs/doctest-mode 0.4: An Emacs major mode for editing Python source
-app-emacs/doom-modeline 4.2.1: Fancy and fast mode-line for Emacs inspired by minimalism design
+app-emacs/doom-modeline 4.2.1 4.3.0: Fancy and fast mode-line for Emacs inspired by minimalism design
 app-emacs/doom-themes 2.3.0_p20231208 9999: Opinionated megapack of modern color-themes for GNU Emacs
 app-emacs/doxymacs 1.8.0-r6: Doxygen editing minor mode
 app-emacs/dropdown-list 20120329: Drop-down menu interface
@@ -2181,7 +2179,7 @@ app-emacs/magit-popup 2.13.3-r1: Define prefix-infix-suffix command combos
 app-emacs/mailcrypt 3.5.9-r3: Provides a simple interface to public key cryptography with OpenPGP
 app-emacs/marginalia 2.13: Marginalia in the minibuffer
 app-emacs/markdown-mode 2.8: Major mode for editing Markdown-formatted text files
-app-emacs/mastodon 2.0.7 9999: Emacs client for Mastodon, federated microblogging social network
+app-emacs/mastodon 2.0.7 2.1.9 9999: Emacs client for Mastodon, federated microblogging social network
 app-emacs/math-symbol-lists 1.3: Lists of Unicode mathematical symbols and latex commands
 app-emacs/matlab 6.1_p20241107 8.2.0 9999: Major modes for MATLAB .m and .tlc files
 app-emacs/mediawiki 2.3.1: MediaWiki client for Emacs
@@ -2265,7 +2263,7 @@ app-emacs/pyvenv 1.21: Python virtual environment interface for Emacs
 app-emacs/quack 0.48: Enhances Emacs support for Scheme
 app-emacs/queue 0.2: Queue data structure
 app-emacs/qwerty 1.1: Switch between QWERTY and DVORAK without changing the console keymap
-app-emacs/racket-mode 1_p20260303 9999: Emacs modes for Racket: edit, REPL, check-syntax, debug, profile, and more
+app-emacs/racket-mode 1_p20260303 1_p20261128 9999: Emacs modes for Racket: edit, REPL, check-syntax, debug, profile, and more
 app-emacs/rainbow-delimiters 2.1.5: Highlight nested parentheses, brackets, and braces according to their depth
 app-emacs/rainbow-mode 1.0.6 1.0.7: Colorize strings that represent colors inside Emacs buffers
 app-emacs/raku-mode 0.2.1_p20211121: Major mode for editing Raku code
@@ -2475,9 +2473,9 @@ app-emulation/wine-vanilla 9.0.1-r1 10.0-r2 11.0 11.20 11.21 11.22 11.23 9999: F
 app-emulation/winetricks 20260125 99999999: Easy way to install DLLs needed to work around problems in Wine
 app-emulation/x48 0.6.4-r3: HP48 Calculator Emulator
 app-emulation/xcpc 0.37.0-r1: XCPC is a portable Amstrad CPC 464/664/6128 emulator written in C
-app-emulation/xe-guest-utilities 6.2.0_p1120-r1: XenServer Virtual Machine Tools
-app-emulation/xen 4.20.3 4.20.4 4.22.0: The Xen virtual machine monitor
-app-emulation/xen-tools 4.20.3 4.20.4 4.22.0: Xen tools including QEMU and xl
+app-emulation/xe-guest-utilities 6.2.0_p1120-r1 10.0.1: XenServer / XCP-ng guest agent reporting guest metrics to the host
+app-emulation/xen 4.20.3 4.20.4 4.20.5 4.22.0 4.22.1: The Xen virtual machine monitor
+app-emulation/xen-tools 4.20.3 4.20.4 4.20.5 4.22.0 4.22.1: Xen tools including QEMU and xl
 app-emulation/xtrs 4.9d-r6 4.9d_p20250819: Radio Shack TRS-80 emulator
 app-eselect/eselect-blas 0.1 0.2 0.3: BLAS/CBLAS module for eselect
 app-eselect/eselect-cblas 0.1: C-language BLAS module for eselect
@@ -3280,11 +3278,11 @@ app-text/dvisvgm 2.14-r1 3.0.4 3.1 3.1.2 3.2 3.3 3.4 3.6: Converts DVI files to 
 app-text/ebook-tools 0.2.2-r4: Tools for accessing and converting various ebook file formats
 app-text/ebook2cw 0.8.5: Convert ebooks to Morse MP3s/OGGs
 app-text/editorconfig-core-c 0.12.6 0.12.9 0.12.11 0.12.11-r1: EditorConfig core library written in C
-app-text/enchant 1.6.1-r2 2.6.1-r1 2.8.12 2.8.14 2.8.16: Spellchecker wrapping library
+app-text/enchant 1.6.1-r2 2.8.16 2.8.21: Spellchecker wrapping library
 app-text/enscript 1.6.6-r1 1.6.6-r2: Powerful text-to-postscript converter
 app-text/epspdf 0.6.5.1 0.6.5.2: GUI and command-line converter for [e]ps and pdf
 app-text/epstool 3.09: Creates or extracts preview images in EPS files, fixes bounding boxes
-app-text/evince 48.0-r2 48.1 48.1-r1 48.4: Simple document viewer for GNOME
+app-text/evince 48.4 48.5: Simple document viewer for GNOME
 app-text/expander 2.05-r3: Expander is a utility that acts as a filter for text editors
 app-text/extract_url 1.6.2: extracts URLs from correctly-encoded MIME email messages or plain text
 app-text/fblog 4.10.0-r1: Small command-line JSON Log viewer
@@ -3889,7 +3887,7 @@ dev-build/libtool 2.5.4 2.6.2 9999: A shared library tool for developers
 dev-build/mage 1.13.0 1.15.0: make/rake like tool using go
 dev-build/make 4.4.1-r100 4.4.1-r101 4.4.1-r102 9999: Standard tool to compile source trees
 dev-build/melange 0.18.3: Build APK packages from source code using declarative pipelines
-dev-build/meson 1.9.2 1.10.2 1.11.1 1.11.2 1.12.0 1.12.1 9999: Open source build system
+dev-build/meson 1.9.2 1.10.2 1.11.1 1.11.2 1.12.0 1.12.1 1.13.0_rc2 9999: Open source build system
 dev-build/meson-format-array 0: Format shell expressions into a meson array
 dev-build/muon 0.2.0-r2 0.3.0 0.4.0 0.5.0 0.6.0 0.7.0: A meson-compatible build system
 dev-build/netsurf-buildsystem 1.10 9999: Build system used for netsurf and its libraries
@@ -5055,7 +5053,7 @@ dev-java/eclipse-jdt-annotation 4.37: JDT Annotations for Enhanced Null Analysis
 dev-java/eclipse-osgi 4.31: OSGi System Bundle
 dev-java/emma 2.0.5312-r6: Free Java code coverage tool
 dev-java/error-prone-annotations 2.45.0: Java annotations for the Error Prone static analysis tool
-dev-java/escapevelocity 1.1: A reimplementation of a subset of the Apache Velocity templating system
+dev-java/escapevelocity 1.1-r1: A reimplementation of a subset of the Apache Velocity templating system
 dev-java/fastdoubleparser 2.0.1: A Java port of Daniel Lemire's fast_float project
 dev-java/fastinfoset 2.1.0-r1: Open Source implementation of the Fast Infoset Standard for Binary XML
 dev-java/felix-framework 7.0.5-r3: Implementation of the OSGi R8 core framework specification
@@ -5073,8 +5071,8 @@ dev-java/gnu-regexp 1.1.4-r5: GNU regular expression package for Java
 dev-java/gradle-bin 8.4 8.5 8.7 8.10.2 8.12.1 8.14.2 8.14.3 9.0.0 9.1.0 9.3.1-r1 9.7.0 9.8.1: A project automation and build tool with a Groovy based DSL
 dev-java/greenmail 2.0.0_alpha2: GreenMail - Email Test Servers
 dev-java/gson 2.13.2: Gson JSON library
-dev-java/guava 33.5.0: A collection of Google's core Java libraries
-dev-java/guava-testlib 33.5.0: A set of java classes to assist the tests for Guava itself
+dev-java/guava 33.4.8 33.5.0: A collection of Google's core Java libraries
+dev-java/guava-testlib 33.4.8 33.5.0: A set of java classes to assist the tests for Guava itself
 dev-java/guice 7.0.0: Guice is a lightweight dependency injection framework for Java 6 and above
 dev-java/hamcrest 3.0: Core API and libraries of hamcrest matcher framework
 dev-java/hamcrest-core 1.1-r5 1.3-r3: Core library of matchers for building test expressions
@@ -5392,7 +5390,7 @@ dev-lang/jint 3.1.2 4.5.0: Javascript Interpreter for .NET
 dev-lang/jsonnet 0.21.0 0.22.0: A data templating language for app and tool developers
 dev-lang/julia-bin 1.8.3-r2 1.8.5-r2 1.9.4-r2 1.10.0-r2 1.10.9-r1 1.11.5-r2 1.12.1-r1 9999: High-performance programming language for technical computing
 dev-lang/jwasm 2.19: MASM-compatible TASM-similar assembler (fork of Wasm)
-dev-lang/kotlin-bin 2.4.10 2.4.20 2.4.21: Statically typed language that targets the JVM and JavaScript
+dev-lang/kotlin-bin 2.4.21 2.5.0: Statically typed language that targets the JVM and JavaScript
 dev-lang/lazarus 3.4-r1: feature rich visual programming environment emulating Delphi
 dev-lang/lfe 2.2.0-r1 2.2.2: Lisp-flavoured Erlang, a lisp syntax front-end to the Erlang compiler
 dev-lang/lisaac 0.13.1-r2: An object prototype based language
@@ -5426,8 +5424,9 @@ dev-lang/pcc 1.1.0-r2: pcc portable c compiler
 dev-lang/perl 5.40.2 5.42.0-r1 5.42.2 5.44.0: Larry Wall's Practical Extraction and Report Language
 dev-lang/php 8.2.36 8.3.37 8.4.28 8.5.13: The PHP language runtime engine
 dev-lang/pico8 0.2.7-r1: Fantasy console for making and playing tiny games and other computer programs
+dev-lang/picolisp 26.9: Open source Lisp dialect based on LLVM
 dev-lang/polyml 5.9.1 5.9.2-r1: Poly/ML is a full implementation of Standard ML
-dev-lang/pypy 2.7.8.0.1 3.11.8.0.1 3.12.8.0.1: A fast, compliant alternative implementation of the Python (3.12) language
+dev-lang/pypy 2.7.8.0.1 2.7.8.1.1 3.11.8.0.1 3.12.8.0.1: A fast, compliant alternative implementation of the Python (3.12) language
 dev-lang/pypy3-exe 3.11.8.0.1 3.12.8.0.1: PyPy3.12 executable (build from source)
 dev-lang/pypy3-exe-bin 3.11.8.0.1 3.12.8.0.1: PyPy3.12 executable (pre-built version)
 dev-lang/python 0.3.13.18 0.3.13.18_p1 0.3.13.9999 0.3.14.10 0.3.14.10_p1 0.3.14.9999 0.3.15.2 0.3.15.2_p1 0.3.15.9999 0.3.16.0_alpha2 0.3.16.9999 2.7.18_p16-r2 3.8.20_p7-r1 3.9.25 3.10.22 3.11.18 3.11.9999 3.12.16 3.12.9999 3.13.18 3.13.18_p1 3.13.9999 3.14.10 3.14.10_p1 3.14.9999 3.15.2 3.15.2_p1 3.15.9999 3.16.0_alpha1 3.16.0_alpha2 3.16.9999: An interpreted, interactive, object-oriented programming language
@@ -5492,7 +5491,7 @@ dev-libs/aws-c-common 1.0.3 1.0.5 1.0.6: Core c99 package for AWS SDK for C
 dev-libs/aws-c-compression 1.0.0: AWS C Compression cross-platform algorithms
 dev-libs/aws-c-event-stream 1.0.0: Core c99 package for AWS SDK for C
 dev-libs/aws-c-http 1.1.1 1.2.0 1.3.0 1.3.1: AWS C Http: C99 implementation of the HTTP/1.1 and HTTP/2 specifications
-dev-libs/aws-c-io 1.1.0 1.1.1 1.1.2: AWS C IO: It handles all IO and TLS work for application protocols
+dev-libs/aws-c-io 1.1.0 1.1.1 1.1.2 1.1.3: AWS C IO: It handles all IO and TLS work for application protocols
 dev-libs/aws-c-mqtt 1.1.2 1.1.3 1.1.4 1.1.5: AWS C MQTT: C99 implementation
 dev-libs/aws-c-s3 1.3.1 1.4.1 1.5.0 1.5.1 1.5.2: AWS C S3 async library
 dev-libs/aws-c-sdkutils 1.0.1: AWS C SDKUTILS: C99 library implementing AWS SDK specific utilities
@@ -5816,7 +5815,7 @@ dev-libs/libserdes 5.4.0-r2: Avro SerializationDeserialization w/ Confluent sche
 dev-libs/libserialport 0.1.2-r1 9999: Cross platform serial port access library
 dev-libs/libsigc++ 2.12.1 3.6.0 3.8.0: Typesafe callback system for standard C++
 dev-libs/libsigsegv 2.14-r1 2.15: Library for handling page faults in user mode
-dev-libs/libslz 1.2.0-r1 1.3.1 1.3.2: Stateless, zlib-compatible, and very fast compression library
+dev-libs/libslz 1.2.0-r1 1.3.1 1.3.2 1.4.0: Stateless, zlib-compatible, and very fast compression library
 dev-libs/libsodium 1.0.21_p20260122 1.0.22: Portable fork of NaCl, a higher-level cryptographic library
 dev-libs/libspnav 1.1 1.2: libspnav is a replacement for the magellan library with a cleaner API
 dev-libs/libspt 1.1-r4 1.1-r5: Library for handling root privilege
@@ -8211,7 +8210,6 @@ dev-perl/strictures 2.0.6: Turn on strict and make most warnings fatal
 dev-perl/syntax 0.4.0-r2: Activate syntax extensions
 dev-perl/tkispell 0.200.0: Perl/Tk user interface for ispell
 dev-perl/txt2html 2.530.0: Convert a plain text file to HTML
-dev-php/File_Iterator 3.0.6: FilterIterator implementation that filters files based on criteria
 dev-php/PEAR-Archive_Tar 1.6.0: Tar file management class
 dev-php/PEAR-Auth_SASL 1.2.0: Abstraction of various SASL mechanism responses
 dev-php/PEAR-Console_CommandLine 1.2.6: A full-featured command-line options and arguments parser
@@ -8229,26 +8227,13 @@ dev-php/PEAR-Structures_Graph 1.2.0: Graph datastructure manipulation library
 dev-php/PEAR-XML_Util 1.4.5: XML utility class
 dev-php/PHPMailer 7.1.1: Full-featured email creation and transfer class for PHP
 dev-php/PHP_CodeSniffer 3.6.1: Detect violations of PHP code standards
-dev-php/SabreAMF 1.5.0: SabreAMF is a Flash Remoting server and client for PHP
-dev-php/Text_Template 2.0.4: A simple template engine
 dev-php/adodb 5.22.7 5.22.12: Database abstraction layer for PHP
 dev-php/awl 0.65: Andrew McMillan's Web Libraries
-dev-php/ca-bundle 1.3.1: Find the system CA bundle or fall back to the Mozilla one
-dev-php/cli-prompt 1.0.4: Allows you to prompt for user input on the command line
-dev-php/doctrine 2.6.4: An object relational mapper for PHP
-dev-php/doctrine-instantiator 1.4.0: Utility to instantiate objects in PHP without invoking their constructors
-dev-php/fedora-autoloader 1.0.1: Fedora's Static PSR-4, PSR-0, and classmap autoloader
 dev-php/geos-php 1.0.0_p20220909: A PHP interface to GEOS - Geometry Engine, Open Source
 dev-php/igbinary 3.2.15_p20251126: A fast drop-in replacement for the standard PHP serialize
 dev-php/jpgraph 4.3.5: Object-oriented graphing library for PHP
-dev-php/json-schema 5.2.11: PHP implementation of JSON schema
-dev-php/jsonlint 1.8.3-r1: JSON Lint for PHP
 dev-php/libvirt-php 0.5.8-r2 9999: PHP bindings for libvirt
 dev-php/maxmind-db-reader 1.13.1: PHP reader for the MaxMind database format
-dev-php/metadata-minifier 1.0.0: Small utility library that handles metadata minification and expansion
-dev-php/mmslib 0.97-r1: Encoding, decoding, and sending of MMS:es
-dev-php/myclabs-deepcopy 1.10.2: Create deep copies (clones) of your objects
-dev-php/nikic-php-parser 4.13.2: PHP 5.2 to PHP 8.0 parser written in PHP
 dev-php/pear 1.10.3-r1: PEAR - PHP Extension and Application Repository
 dev-php/pecl-amqp 2.2.0: PHP Bindings for AMQP 0-9-1 compatible brokers
 dev-php/pecl-apcu 5.1.28: Stripped down version of APC supporting only user cache
@@ -8274,39 +8259,13 @@ dev-php/pecl-xdiff 2.1.1: PHP extension for generating diff files
 dev-php/pecl-yaml 2.3.0: YAML 1.1 (YAML Ain't Markup Language) serialization for PHP
 dev-php/pecl-yaz 1.2.4-r1: This extension implements a Z39.50 client for PHP using the YAZ toolkit
 dev-php/pecl-zstd 0.18.0: PHP extension for compression and decompression with Zstandard library
-dev-php/phar-io-manifest 2.0.3: Reading phar.io manifest information from a PHP Archive (PHAR)
-dev-php/phar-io-version 3.1.0: Library for handling version information and constraints
-dev-php/phar-utils 1.1.2: PHAR file format utilities, for when PHP phars you up
-dev-php/psr-log 1.1.4: Common interface for logging libraries
-dev-php/reactphp-promise 2.8.0: A lightweight implementation of CommonJS Promises/A for PHP
 dev-php/recaptcha 2.1.0: PHP client library for Google's reCAPTCHA service
 dev-php/scrypt 2.0.1 9999: A PHP wrapper for the scrypt hashing algorithm
-dev-php/sebastian-code-unit-reverse-lookup 2.0.3: Looks up which function or method a line of code belongs to
-dev-php/sebastian-complexity 2.0.2: Library for calculating the complexity of PHP code units
-dev-php/sebastian-diff 3.0.2: PHP Diff implementation
-dev-php/sebastian-environment 5.1.3: Helps writing PHP code that has runtime-specific execution paths
-dev-php/sebastian-lines-of-code 1.0.3: Library for counting the lines of code in PHP source code
-dev-php/sebastian-resource-operations 2.0.1: Provides a list of PHP built-in functions that operate on resources
-dev-php/sebastian-type 1.1.4: Collection of value objects that represent the types of the PHP type system
-dev-php/sebastian-version 3.0.2: Helps with managing the version number of Git-hosted PHP projects
-dev-php/semver 3.2.6: Semantic versioning utilities, constraint parsing, and checking
 dev-php/smarty 5.8.5: A template engine for PHP
-dev-php/spdx-licenses 1.5.4: Tools for working with and validating SPDX licenses
-dev-php/symfony-filesystem 3.4.36: Symfony Filesystem Component
-dev-php/symfony-finder 3.4.38: Symfony Finder Component
-dev-php/symfony-process 3.4.38: Symfony Process Component
 dev-php/tcpdf 6.2.26: TCPDF is a FLOSS PHP class for generating PDF documents
-dev-php/theseer-Autoload 1.26.3-r1: PHP Autoload Builder
-dev-php/theseer-DirectoryScanner 1.3.3: A recursive directory scanner and filter
-dev-php/theseer-tokenizer 1.2.1: Convert tokenized PHP source code into XML and other formats
-dev-php/twig 1.44.7: PHP templating engine with syntax similar to Django
-dev-php/webmozart-assert 1.10.0: Assertions to validate method input/output with nice error messages
 dev-php/xdebug 3.2.1 3.5.3: A PHP debugging and profiling extension
 dev-php/xdebug-client 2.9.8: Xdebug client for the Common Debugger Protocol (DBGP)
-dev-php/xdebug-handler 2.0.1: Restart a CLI process without loading the xdebug extension
 dev-php/xhprof 2.3.10: A Hierarchical Profiler for PHP
-dev-php/zetacomponents-Base 1.9.3: Base package for any Zeta component
-dev-php/zetacomponents-ConsoleTools 1.7.2-r1: A set of classes to do different actions with the console
 dev-python/a2wsgi 1.10.10: Convert WSGI app to ASGI app or ASGI app to WSGI app
 dev-python/absl-py 2.5.1: Abseil Python Common Libraries
 dev-python/accessible-pygments 0.0.5: A collection of accessible pygments styles
@@ -8375,7 +8334,7 @@ dev-python/assertpy 2.36.1: Simple assertion library for unit testing in python 
 dev-python/ast-serialize 0.13.1: Python bindings for mypy AST serialization
 dev-python/asteval 1.0.10: Evaluator of Python expression using ast module
 dev-python/astor 0.8.1-r2: Read/rewrite/write Python ASTs
-dev-python/astroid 4.3.4 4.4.0: Abstract Syntax Tree for logilab packages
+dev-python/astroid 4.3.4 4.4.0 4.4.1: Abstract Syntax Tree for logilab packages
 dev-python/asttokens 3.0.2: Annotate Python AST trees with source text and token information
 dev-python/async-lru 2.4.0: Simple lru_cache for asyncio
 dev-python/async-timeout 5.0.1: Timeout context manager for asyncio programs
@@ -8387,7 +8346,7 @@ dev-python/attrs 26.1.0: Attributes without boilerplate
 dev-python/audioop-lts 0.2.2: An LTS port of Python's audioop module
 dev-python/audioread 3.0.1-r1: Wrapper for audio file decoding using FFmpeg or GStreamer
 dev-python/authheaders 0.16.3: A library wrapping email authentication header verification and generation
-dev-python/authlib 1.9.10: A Python library in building OAuth and OpenID Connect servers and clients
+dev-python/authlib 1.9.10 1.9.11: A Python library in building OAuth and OpenID Connect servers and clients
 dev-python/authres 1.2.0-r1: Parse and generate Authentication-Results headers
 dev-python/automat 25.4.16: Self-service finite-state machines for the programmer on the go
 dev-python/autopage 0.6.0: A library to provide automatic paging for console output
@@ -8397,7 +8356,7 @@ dev-python/awkward-cpp 59: CPU kernels and compiled extensions for Awkward Array
 dev-python/aws-sam-translator 1.116.0 1.117.0 1.118.0: A library that transform SAM templates into AWS CloudFormation templates
 dev-python/aws-xray-sdk 2.16.0: AWS X-Ray SDK for Python
 dev-python/awscrt 0.38.0 0.38.1 0.38.2: A common runtime for AWS Python projects
-dev-python/b2sdk 2.13.5: Library to access Backblaze B2 cloud storage
+dev-python/b2sdk 2.13.5 2.13.6: Library to access Backblaze B2 cloud storage
 dev-python/babel 2.18.0 2.19.0: Collection of tools for internationalizing Python applications
 dev-python/babelfish 0.6.1: Python library to work with countries and languages
 dev-python/backports-zstd 1.8.0 1.8.1: Backport of PEP-784: adding Zstandard to the standard library
@@ -8489,7 +8448,7 @@ dev-python/cloudflare 5.10.0 5.11.0: The official Python library for the Cloudfl
 dev-python/cloudpickle 3.1.2-r1 3.1.3: Extended pickling support for Python objects
 dev-python/cloudscraper 1.2.69-r1: A Python module to bypass Cloudflare's anti-bot page
 dev-python/clr-loader 0.3.1: Generic pure Python loader for .NET runtimes
-dev-python/cmd2 4.2.4 4.3.0 4.3.1 4.4.0 4.4.1 4.4.2 4.4.3 4.4.4: Extra features for standard library's cmd module
+dev-python/cmd2 4.2.4 4.3.0 4.3.1 4.4.0 4.4.1 4.4.2 4.4.3 4.4.4 4.4.5: Extra features for standard library's cmd module
 dev-python/colorama 0.4.6: ANSI escape character sequences for colored terminal text & cursor positioning
 dev-python/colorclass 2.2.2-r1: Colorful worry-free console applications for multiple platforms
 dev-python/colored-traceback 0.4.2: Automatically color Python's uncaught exception tracebacks
@@ -8571,7 +8530,7 @@ dev-python/distro 1.9.0: Reliable machine-readable Linux distribution informatio
 dev-python/dj-database-url 3.0.1 3.1.2: Use Database URLs in your Django Application
 dev-python/dj-email-url 1.0.6: Use an URL to configure email backend settings in your Django Application
 dev-python/dj-search-url 0.1-r1: Use Search URLs in your Django Haystack Application
-dev-python/django 5.2.19 6.0.10 6.1.3: High-level Python web framework
+dev-python/django 5.2.19 5.2.20 6.0.10 6.0.11 6.1.3 6.1.4: High-level Python web framework
 dev-python/django-auth-ldap 5.4.0: Django LDAP authentication backend
 dev-python/django-cache-url 3.4.6: Use Cache URLs in your Django application
 dev-python/django-configurations 2.5.1-r1: A helper for organizing Django settings
@@ -8645,7 +8604,7 @@ dev-python/expecttest 0.3.0: golden tests
 dev-python/extras 1.0.0-r2: Useful extra bits for Python that should be in the standard library
 dev-python/eyed3 0.9.9: Module for manipulating ID3 (v1 + v2) tags in Python
 dev-python/ezgb 0.2.2: A standalone Python library for working with git-bug repositories
-dev-python/faker 40.38.0 40.43.0 40.44.0 40.54.0 40.63.0: A Python package that generates fake data for you
+dev-python/faker 40.38.0 40.43.0 40.44.0 40.54.0 40.63.0 40.69.0: A Python package that generates fake data for you
 dev-python/fakeredis 2.40.0 2.41.0: Fake implementation of redis API for testing purposes
 dev-python/fastapi 0.163.1: High performance framework, easy to learn, fast to code, ready for production
 dev-python/fastbencode 0.3.12: Implementation of bencode with Rust implementation
@@ -8720,9 +8679,9 @@ dev-python/gitdb 4.0.12: GitDB is a pure-Python git object database
 dev-python/github3-py 4.0.1: A wrapper for the GitHub API written in python
 dev-python/gitpython 3.2.1: Library used to interact with Git repositories
 dev-python/gmpy2 2.3.2 2.4.0_alpha0: Python bindings for GMP, MPC, MPFR and MPIR libraries
-dev-python/google-api-core 2.43.2 2.44.0: Core Library for Google Client Libraries
+dev-python/google-api-core 2.43.2 2.44.0 2.45.0: Core Library for Google Client Libraries
 dev-python/google-api-python-client 2.201.0 2.202.0: Google API Client for Python
-dev-python/google-auth 2.62.0 2.62.1 2.62.2 2.63.0 2.63.1: Google Authentication Library
+dev-python/google-auth 2.62.0 2.62.1 2.62.2 2.63.0 2.63.1 2.63.2: Google Authentication Library
 dev-python/google-auth-httplib2 0.4.4: httplib2 Transport for Google Auth
 dev-python/google-auth-oauthlib 1.5.0: Google Authentication Library
 dev-python/google-i18n-address 3.1.1: Google's i18n address metadata repository
@@ -8753,7 +8712,7 @@ dev-python/hatch-jupyter-builder 0.10.0: A hatch plugin to help build Jupyter pa
 dev-python/hatch-nodejs-version 0.4.0: Hatch plugin for versioning from a package.json file
 dev-python/hatch-vcs 0.5.0: Hatch plugin for versioning with your preferred VCS
 dev-python/hatchling 1.33.0: Modern, extensible Python build backend
-dev-python/hcloud 2.27.0: Official Hetzner Cloud python library
+dev-python/hcloud 2.27.0 2.28.0: Official Hetzner Cloud python library
 dev-python/helpdev 0.7.1-r1: Helping users and developers to get information about the environment
 dev-python/hidapi 0.15.0: A Cython interface to HIDAPI library
 dev-python/hiredis 3.5.0: Python extension that wraps hiredis
@@ -8782,7 +8741,7 @@ dev-python/hvac 2.4.0: HashiCorp Vault API client
 dev-python/hypercorn 0.18.0: A ASGI Server based on Hyper libraries and inspired by Gunicorn
 dev-python/hyperframe 6.1.0: HTTP/2 framing layer for Python
 dev-python/hyperlink 21.0.0-r1: A featureful, correct URL for Python
-dev-python/hypothesis 6.170.14 6.170.15 6.170.16 6.170.17 6.170.23 6.170.24: A library for property based testing
+dev-python/hypothesis 6.170.14 6.170.15 6.170.16 6.170.17 6.170.23 6.170.24 6.170.27: A library for property based testing
 dev-python/hypothesis-gentoo 4: Plugin to create 'gentoo' hypothesis profile, disabling health checks
 dev-python/icalendar 7.3.0 7.3.2: RFC 5545 compatible parser and generator of iCalendar files
 dev-python/id 1.6.1: A tool for generating OIDC identities
@@ -8894,7 +8853,7 @@ dev-python/jupyterlab-lsp 5.3.0: Coding assistance for JupyterLab with Language 
 dev-python/jupyterlab-pygments 0.3.0: Pygments theme making use of JupyterLab CSS variables
 dev-python/jupyterlab-server 2.28.1: Server components for JupyterLab and JupyterLab like applications
 dev-python/jupyterlab-widgets 3.0.16 3.0.17: Jupyter interactive widgets for JupyterLab
-dev-python/jwcrypto 1.6.1 1.6.2: Implements JWK,JWS,JWE specifications using python-cryptography
+dev-python/jwcrypto 1.6.1 1.6.2 1.6.3: Implements JWK,JWS,JWE specifications using python-cryptography
 dev-python/k5test 0.10.4: Library for testing Python applications in Kerberos 5 environments
 dev-python/kaitaistruct 0.11: Kaitai Struct runtime for Python
 dev-python/kaptan 0.6.0: Configuration manager in your pocket
@@ -9153,7 +9112,7 @@ dev-python/pickleshare 0.7.5-r1: A small 'shelve' like datastore with concurrenc
 dev-python/picobox 4.0.0: Dependency injection framework designed with Python in mind
 dev-python/pid 3.0.4-r1: Pidfile featuring stale detection and file-locking
 dev-python/piexif 1.1.3-r4: Exif manipulation with pure Python
-dev-python/pika 1.5.0: Pure-Python implementation of the AMQP
+dev-python/pika 1.5.0 1.5.1: Pure-Python implementation of the AMQP
 dev-python/pikepdf 10.5.1 10.7.3 10.12.0 10.17.0 10.18.0 10.18.1 10.18.2 10.18.3: Python library to work with pdf files based on qpdf
 dev-python/pillow 13.0.0: Python Imaging Library (fork)
 dev-python/pip 26.2.1 26.2.2 26.3-r1: The PyPA recommended tool for installing Python packages
@@ -9315,7 +9274,7 @@ dev-python/pyopencl 2026.1.2: Python wrapper for OpenCL
 dev-python/pyopengl 3.1.10: Python OpenGL bindings
 dev-python/pyopengl-accelerate 3.1.10: Accelerate module for PyOpenGL
 dev-python/pyopenssl 26.4.0 26.5.1: Python interface to the OpenSSL library
-dev-python/pyotp 2.10.0 2.11.2 2.12.0 2.12.1 2.12.2: PyOTP is a Python library for generating and verifying one-time passwords
+dev-python/pyotp 2.10.0 2.11.2 2.12.0 2.12.1 2.12.2 2.12.3: PyOTP is a Python library for generating and verifying one-time passwords
 dev-python/pyparsing 3.3.3: Easy-to-use Python module for text parsing
 dev-python/pyparted 3.13.0: Python bindings for sys-block/parted
 dev-python/pypax 0.9.5-r2 9999: Python module to get or set either PT_PAX and/or XATTR_PAX flags
@@ -9333,8 +9292,8 @@ dev-python/pyproject-api 1.12.2 1.12.3 1.12.4 1.12.5 1.12.6: API to interact wit
 dev-python/pyproject-hooks 1.3.3: Wrappers to build Python packages using PEP 517 hooks
 dev-python/pyproject-metadata 0.12.1: PEP 621 metadata parsing
 dev-python/pypugjs 7.0.0: Pug (Jade) syntax adapter for Django, Jinja2 and Mako templates
-dev-python/pypy-exe 8.0.1: PyPy executable (build from source)
-dev-python/pypy-exe-bin 8.0.1: PyPy executable (pre-built version)
+dev-python/pypy-exe 8.0.1 8.1.1: PyPy executable (build from source)
+dev-python/pypy-exe-bin 8.0.1 8.1.1: PyPy executable (pre-built version)
 dev-python/pyqt-builder 1.21.0: The PEP 517 compliant PyQt build system
 dev-python/pyqt6 6.11.0-r1 6.12.1: Python bindings for the Qt framework
 dev-python/pyqt6-pdf 6.11.0 6.140.1: Python bindings for QtPdf
@@ -9354,7 +9313,7 @@ dev-python/pyscreenshot 3.1: Python screenshot library
 dev-python/pysdl2 0.9.17: Python (ctypes) bindings for SDL2 libraries
 dev-python/pysequoia 0.1.35 0.1.36: Provides OpenPGP facilities using Sequoia-PGP library
 dev-python/pyserial 3.5-r3: Python Serial Port extension
-dev-python/pyside 6.11.3 6.12.0-r1 6.9999: Python bindings for the Qt framework
+dev-python/pyside 6.11.3 6.12.0-r1 6.12.1 6.9999: Python bindings for the Qt framework
 dev-python/pysimdjson 8.0.0: Python bindings for simdjson
 dev-python/pysmi 2.0.0: Pure-Python implementation of SNMP/SMI MIB parsing and conversion library
 dev-python/pysnmp 7.1.30 7.1.32 7.1.33 7.1.34: Python SNMP library
@@ -9366,7 +9325,7 @@ dev-python/pyspectrum2 0.2.0-r2: Implements a protobuf-based interface for Spect
 dev-python/pyspellchecker 0.9.1: Pure python spell checker based on work by Peter Norvig
 dev-python/pyspelling 2.13 2.14: Spell checker automation tool
 dev-python/pyspf 2.0.14-r3: Python implementation of the Sender Policy Framework (SPF)
-dev-python/pyspnego 0.12.4: Library to handle SPNEGO and CredSSP authentication
+dev-python/pyspnego 0.12.4 0.13.0: Library to handle SPNEGO and CredSSP authentication
 dev-python/pysrt 1.1.2-r1 9999: Python library used to edit or create SubRip files
 dev-python/pystache 0.6.8: Updated Python implementation of Mustache templating framework
 dev-python/pysubs2 1.9.1: Python library for editing subtitle files
@@ -9387,7 +9346,7 @@ dev-python/pytest-datadir 1.8.0 1.9.0: Pytest plugin for manipulating test data 
 dev-python/pytest-datafiles 3.0.1: Create a 'tmp_path' containing predefined files/directories
 dev-python/pytest-describe 3.2.0: Describe-style plugin for pytest
 dev-python/pytest-django 4.14.0: A Django plugin for pytest
-dev-python/pytest-env 1.8.3 1.8.5 1.8.6 1.8.7: pytest plugin that allows you to add environment variables
+dev-python/pytest-env 1.8.3 1.8.5 1.8.6 1.8.7 1.8.8: pytest plugin that allows you to add environment variables
 dev-python/pytest-expect 1.1.0-r3: pytest plugin that stores test expectations by saving the set of failing tests
 dev-python/pytest-fixture-classes 1.0.4: Fixtures as classes
 dev-python/pytest-flask 1.3.0: A set of pytest fixtures to test Flask applications
@@ -9445,14 +9404,14 @@ dev-python/python-caja 1.28.0: Python bindings for the Caja file manager
 dev-python/python-cinderclient 9.10.0: A client for the OpenStack Cinder API
 dev-python/python-ctags3 1.6.0-r1: Exuberant Ctags indexing python bindings
 dev-python/python-daemon 3.1.2: Library to implement a well-behaved Unix daemon process
-dev-python/python-dateutil 2.9.0_p0 3.0.0 4.0.0: Extensions to the standard Python datetime module
+dev-python/python-dateutil 2.9.0_p0 3.0.0 4.0.0-r1: Extensions to the standard Python datetime module
 dev-python/python-dbusmock 0.38.1: Easily create mock objects on D-Bus for software testing
 dev-python/python-debian 1.1.1: Python modules to work with Debian-related data formats
-dev-python/python-discovery 1.9.0 1.9.2 1.9.5 1.9.6 1.9.8: Python interpreter discovery
+dev-python/python-discovery 1.9.0 1.9.2 1.9.5 1.9.6 1.9.8 1.9.9: Python interpreter discovery
 dev-python/python-distutils-extra 2.47 3.3: Gettext support, themed icons and scrollkeeper-based documentation in distutils
 dev-python/python-dotenv 1.2.4: Manage .env files
 dev-python/python-editor 1.0.4-r2: Programmatically open an editor, capture the result
-dev-python/python-engineio 4.15.1: Python implementation of the Engine.IO realtime server
+dev-python/python-engineio 4.15.1 4.15.2: Python implementation of the Engine.IO realtime server
 dev-python/python-gammu 3.5.1: Python bindings for Gammu
 dev-python/python-gflags 3.1.2-r2: Google's Python argument parsing library
 dev-python/python-glanceclient 4.13.0 4.14.0: A client for the OpenStack Glance API
@@ -9525,7 +9484,7 @@ dev-python/pyxdg 0.28-r2: A Python module to deal with freedesktop.org specifica
 dev-python/pyyaml 6.0.3 6.0.4: YAML parser and emitter for Python
 dev-python/pyzbar 0.1.9: Read one-dimensional barcodes and QR codes from Python
 dev-python/pyzmq 27.2.0 27.3.0: Lightweight and super-fast messaging library built on top of the ZeroMQ library
-dev-python/pyzotero 1.17.0 1.17.1: A Python client for the Zotero API
+dev-python/pyzotero 1.17.0 1.17.1 1.17.2: A Python client for the Zotero API
 dev-python/pyzstd 0.20.0 0.20.1: Support for Zstandard (zstd) compression
 dev-python/qdarkstyle 3.2.3: A dark style sheet for QtWidgets application
 dev-python/qemu-qmp 0.0.6: QEMU Monitor Protocol library
@@ -9555,7 +9514,7 @@ dev-python/redis 8.1.0 8.2.0: Python client for Redis key-value store
 dev-python/reedsolo 2.1.1_beta1-r2: Python Reed Solomon encoder/decoder
 dev-python/referencing 0.37.0: Cross-specification JSON referencing (JSON Schema, OpenAPI...)
 dev-python/reflink 0.2.2: Python wrapper around the reflink system calls
-dev-python/regex 2026.9.29 2026.11.7 2026.11.9 2026.11.15 2026.11.18 2026.11.19 2026.11.23 2026.11.25 2026.11.30: Alternative regular expression module to replace re
+dev-python/regex 2026.9.29 2026.11.7 2026.11.9 2026.11.15 2026.11.18 2026.11.19 2026.11.23 2026.11.25 2026.11.30 2026.12.2: Alternative regular expression module to replace re
 dev-python/regress 2026.9.1: Python bindings to the Rust regress crate
 dev-python/rencode 1.0.9: Serialization similar to bencode from the BitTorrent project
 dev-python/reno 4.1.0: Release notes manager, storing release notes in a git repo and building docs
@@ -9617,7 +9576,7 @@ dev-python/sabctools 9.6.3 9.7.2 9.7.3: Module providing raw yEnc encoding/decod
 dev-python/sarge 0.1.8: Wrapper for subprocess which provides command pipeline functionality
 dev-python/sarif-om 1.0.4-r1: Classes implementing the SARIF 2.1.0 object model
 dev-python/schema 0.7.8: Simple data validation library
-dev-python/scikit-build 0.19.1: Improved build system generator for Python C/C++/Fortran/Cython extensions
+dev-python/scikit-build 0.19.1 1.0.0: Improved build system generator for Python C/C++/Fortran/Cython extensions
 dev-python/scikit-build-core 1.0.3 1.1.1 1.1.2: Build backend for CMake based projects
 dev-python/scikit-image 0.26.0-r1: Image processing routines for SciPy
 dev-python/scikit-learn 1.8.0 1.9.1: Machine learning library for Python
@@ -9683,7 +9642,7 @@ dev-python/speg 0.3_p20180819-r2: A PEG-based parser interpreter with memoizatio
 dev-python/sphinx 9.2.0: Python documentation generator
 dev-python/sphinx-argparse 0.6.1: Sphinx extension that automatically documents argparse commands and options
 dev-python/sphinx-autoapi 3.8.1 3.9.0: A new approach to API documentation in Sphinx
-dev-python/sphinx-autodoc-typehints 3.13.10 3.17.4 3.17.6: Type hints support for the Sphinx autodoc extension
+dev-python/sphinx-autodoc-typehints 3.13.10 3.17.4 3.17.6 3.17.7: Type hints support for the Sphinx autodoc extension
 dev-python/sphinx-basic-ng 1.0.0_beta2: A modern skeleton for Sphinx themes
 dev-python/sphinx-bootstrap-theme 0.8.1: Sphinx theme integrates the Bootstrap CSS / JavaScript framework
 dev-python/sphinx-celery 2.1.3: Celery Sphinx Theme and Utilities
@@ -9733,7 +9692,7 @@ dev-python/spyder-terminal 1.3.1: Run system terminals inside Spyder
 dev-python/spyder-unittest 0.7.1: Plugin for Spyder to run tests and view the results
 dev-python/sqlalchemy 2.0.55 2.0.57 2.0.58 2.1.6 2.1.8 2.1.9: Python SQL toolkit and Object Relational Mapper
 dev-python/sqlalchemy-rqlite 2.0: A SQLAlchemy dialect for rqlite
-dev-python/sqlglot 30.35.0 30.36.0: An easily customizable SQL parser and transpiler
+dev-python/sqlglot 30.35.0 30.36.0 30.37.0: An easily customizable SQL parser and transpiler
 dev-python/sqlitedict 2.1.0: Persistent dict in Python, backed by SQLite and pickle
 dev-python/sqlparse 0.6.0 0.6.1: A non-validating SQL parser module for Python
 dev-python/srt 3.5.3: Tiny library for parsing, modifying, and composing SRT files
@@ -9805,7 +9764,7 @@ dev-python/tomli-w 1.2.0: A lil' TOML writer
 dev-python/tomlkit 0.15.2 0.15.3: Style preserving TOML library
 dev-python/toolz 1.2.0: List processing tools and functional utilities
 dev-python/toposort 1.10: Implements a topological sort algorithm
-dev-python/tornado 6.6.1: Python web framework and asynchronous networking library
+dev-python/tornado 6.6.1 6.6.2: Python web framework and asynchronous networking library
 dev-python/towncrier 26.9.0: Building newsfiles for your project
 dev-python/tox 4.67.4 4.67.7 4.67.13 4.67.15 4.67.17 4.67.19: virtualenv-based automation of test activities
 dev-python/tpm2-pytss 3.0.0: Python bindings for TSS
@@ -9932,7 +9891,7 @@ dev-python/xlsxwriter 3.3.1 3.3.2 3.3.3 3.3.4 3.3.5: Python module for creating 
 dev-python/xlwt 1.3.0-r2: Python library to create spreadsheet files compatible with Excel
 dev-python/xmlschema 4.3.2: An XML Schema validator and decoder
 dev-python/xmlsec 1.3.17-r1 1.3.18: Python bindings for the XML Security Library
-dev-python/xmltodict 1.0.4: Makes working with XML feel like you are working with JSON
+dev-python/xmltodict 1.0.4 1.0.5: Makes working with XML feel like you are working with JSON
 dev-python/xvfbwrapper 0.2.37 0.2.38: Python wrapper for running a display inside X virtual framebuffer
 dev-python/xxhash 4.0.2 4.1.0: Python binding for the xxHash library
 dev-python/yapf 0.43.0-r1: A formatter for Python files
@@ -11051,7 +11010,7 @@ dev-util/glade 3.40.0-r3: A user interface designer for GTK+ and GNOME
 dev-util/glib-utils 2.88.2 2.88.3 2.88.4: Build utilities for GLib using projects
 dev-util/global 6.6.14 6.6.15: Tag system to find an object location in various sources
 dev-util/glslang 1.4.350.0 1.4.357.0 1.4.363.0 9999: Khronos reference front-end for GLSL and ESSL, and sample SPIR-V generator
-dev-util/gnome-builder 49.1 50.0: An IDE for writing GNOME-based software
+dev-util/gnome-builder 50.0: An IDE for writing GNOME-based software
 dev-util/gnome-devel-docs 40.3: Documentation for developing for the GNOME desktop environment
 dev-util/gob 2.0.20-r1: Preprocessor for making GTK+ objects with inline C code
 dev-util/godcc 1.0: Full-fledged command-line interface to Compiler Explorer instances
@@ -11215,7 +11174,7 @@ dev-util/shake 0.19.8: Build system library, like Make, but more accurate depend
 dev-util/shards 0.20.0: Dependency manager for the Crystal language
 dev-util/shc 4.0.3: A (shell-) script compiler/scrambler
 dev-util/shellcheck 0.11.0: Shell script analysis tool
-dev-util/shellcheck-bin 0.11.0: Shell script analysis tool (binary package)
+dev-util/shellcheck-bin 0.11.0 0.12.0: Shell script analysis tool (binary package)
 dev-util/shelltestrunner 1.11: Easy, repeatable testing of CLI programs/commands
 dev-util/shflags 1.3.0: Command-line flags module for Unix shell scripts
 dev-util/shtool 2.0.8-r2: Set of stable and portable shell scripts
@@ -11329,7 +11288,7 @@ dev-vcs/hub 2.14.2-r1: Command-line wrapper for git that makes you better at Git
 dev-vcs/jj 0.44.0 0.45.1 0.45.1-r1 0.46.0: Jujutsu - an experimental version control system
 dev-vcs/kdesvn 2.1.0_p20260608: Frontend to the subversion vcs
 dev-vcs/lab 0.25.1: Lab wraps Git or Hub, making it simple to interact with repositories on GitLab
-dev-vcs/mercurial 6.7.4-r2 6.7.4-r3 6.8.2 6.9.4 7.0.3 7.1.2-r1 7.2.4 7.2.5 9999: Scalable distributed SCM
+dev-vcs/mercurial 6.7.4-r2 6.7.4-r3 6.8.2 6.9.4 7.0.3 7.1.2-r1 7.2.4 7.2.6 9999: Scalable distributed SCM
 dev-vcs/mergiraf 0.19.1 0.20.0: Syntax-aware git merge driver
 dev-vcs/mr 1.20180726: Multiple Repository management tool
 dev-vcs/pkgcruft-git 0.0.5-r2 9999: QA support for verifying git commits via pkgcruft
@@ -12162,7 +12121,7 @@ gnome-extra/gnome-color-manager 3.36.2-r1: GNOME color profile tools
 gnome-extra/gnome-commander 1.18.4 1.18.6 2.0.3: A graphical, full featured, twin-panel file manager
 gnome-extra/gnome-contacts 49.0-r2 50.0: GNOME contact management application
 gnome-extra/gnome-directory-thumbnailer 0.1.11-r1: Thumbnail generator for directories
-gnome-extra/gnome-firmware 47.0-r1 49.0: Install firmware on devices
+gnome-extra/gnome-firmware 49.0: Install firmware on devices
 gnome-extra/gnome-getting-started-docs 3.38.1: Help a new user get started in GNOME
 gnome-extra/gnome-logs 49.0 50.0: Log viewer for the systemd journal
 gnome-extra/gnome-network-displays 0.97.0-r1 0.98.0 0.99.0: Stream the desktop to Wi-Fi Display capable devices
@@ -12866,7 +12825,7 @@ mail-mta/netqmail 1.06-r14 1.06-r16 1.06-r17 1.06-r18: qmail -- a secure, reliab
 mail-mta/notqmail 1.08-r6 9999: Collaborative open-source successor to qmail
 mail-mta/nullmailer 2.2-r2: Simple relay-only local mail transport agent
 mail-mta/opensmtpd 7.5.0_p0 7.6.0_p1 7.7.0_p0 7.8.0_p1 7.9.0_p0: Lightweight but featured SMTP daemon from OpenBSD
-mail-mta/postfix 3.11.7 3.11.8 3.12_pre20261117: A fast and secure drop-in replacement for sendmail
+mail-mta/postfix 3.11.7 3.11.8 3.12_pre20261201: A fast and secure drop-in replacement for sendmail
 mail-mta/proton-mail-bridge 3.21.2: Serves Proton Mail to IMAP/SMTP clients
 mail-mta/qpsmtpd 0.95-r1 9999: qpsmtpd is a flexible smtpd daemon written in Perl
 mail-mta/sendmail 8.18.2 8.18.2-r1 8.19.0.0-r1 8.19.0.1: Widely-used Mail Transport Agent (MTA)
@@ -13053,7 +13012,7 @@ media-fonts/mplus-fonts 2.2.4-r1: M+ Japanese bitmap fonts
 media-fonts/mplus-outline-fonts 0_pre063_p1: M+ Japanese outline fonts
 media-fonts/nanum 3.0: Korean fonts distributed by Naver
 media-fonts/nanumfont 2.5: Korean monospace font distributed by Naver
-media-fonts/noto 20260901 20261001 20261101: Google's font family that aims to support all the world's languages
+media-fonts/noto 20261101 20261201: Google's font family that aims to support all the world's languages
 media-fonts/noto-cjk 20190416: Google's CJK font family
 media-fonts/noto-emoji 20250912 20250912-r1 20260924: Google Noto Emoji fonts
 media-fonts/nunito 1.0-r1: Sans Serif font with rounded terminals
@@ -13201,7 +13160,7 @@ media-gfx/gozer 0.7-r5: tool for rendering arbitrary text as graphics, using ttf
 media-gfx/gphoto2 2.5.28-r2 2.5.32: Free, redistributable digital camera software application
 media-gfx/gphotofs 0.5-r2 1.0: FUSE file system for interfacing with digital cameras using gphoto2
 media-gfx/gpicview 0.3.1: Lightweight image viewer
-media-gfx/graphicsmagick 1.3.48 1.3.49 9999: Collection of tools and libraries for many image formats
+media-gfx/graphicsmagick 1.3.48 1.3.49 1.3.50 9999: Collection of tools and libraries for many image formats
 media-gfx/graphite2 1.3.14_p20210810-r5: Library providing rendering capabilities for complex non-Roman writing systems
 media-gfx/graphviz 15.1.0 16.1.0: Open Source Graph Visualization Software
 media-gfx/gscan2pdf 2.13.5: Scan documents, perform OCR, produce PDFs and DjVus
@@ -13604,7 +13563,7 @@ media-libs/libsamplerate 0.2.2 9999: Secret Rabbit Code (aka libsamplerate) is a
 media-libs/libsbsms 2.3.0: A library for high quality time and pitch scale modification
 media-libs/libsdl 1.2.68 1.2.78: Simple Direct Media Layer 1.2 compatibility wrapper around SDL2
 media-libs/libsdl2 2.30.7-r1 2.30.11 2.32.0 2.32.2 2.32.4 2.32.6 2.32.8 2.32.10 2.32.72 2.32.74: Simple Direct Media Layer
-media-libs/libsdl3 3.4.18 3.4.20: Simple Direct Media Layer
+media-libs/libsdl3 3.4.18 3.4.20 3.4.22: Simple Direct Media Layer
 media-libs/libsfml 2.6.2 3.0.1 3.1.0-r1: Simple and Fast Multimedia Library (SFML)
 media-libs/libshout 2.4.6-r1: library for connecting and sending data to icecast servers
 media-libs/libshumate 1.6.1 1.6.3: Shumate is a GTK toolkit providing widgets for embedded maps
@@ -13742,7 +13701,7 @@ media-libs/sratom 0.6.16 0.6.18-r1: Library for serialising LV2 atoms to/from RD
 media-libs/stimg 0.1.0-r1: Simple and tiny image loading library
 media-libs/stk 4.6.2: Synthesis ToolKit in C++
 media-libs/stops 0.4.0: Organ stops for aeolus by Fons Adriaensen <fons.adriaensen@skynet.be>
-media-libs/subrandr 1.3.0 1.4.0: Subtitle rendering library for rendering non-ASS subtitles
+media-libs/subrandr 1.4.0 1.5.0: Subtitle rendering library for rendering non-ASS subtitles
 media-libs/suil 0.10.22-r2: Lightweight C library for loading and wrapping LV2 plugin UIs
 media-libs/svt-av1 2.1.2 3.1.2 4.0.1 4.1.0 9999: Scalable Video Technology for AV1 (SVT-AV1 Encoder)
 media-libs/svt-hevc 1.5.1 1.5.1-r1 9999: Scalable Video Technology for HEVC (SVT-HEVC Encoder)
@@ -14474,7 +14433,7 @@ media-video/dvdimagecmp 0.3-r1: Tool to compare a burned DVD with an image to ch
 media-video/dvdstyler 3.2.1-r2 3.2.1-r3: A cross-platform free DVD authoring application
 media-video/dvgrab 3.5-r2: Digital Video (DV) grabber for GNU/Linux
 media-video/ffcast 2.4.8: Record screencasts using ffmpeg
-media-video/ffmpeg 4.4.8 6.1.6-r1 7.1.5-r1 8.1.3-r1 9.0.2-r1 9.1 9999: Complete solution to record/convert/stream audio and video
+media-video/ffmpeg 4.4.8 6.1.6-r1 7.1.5-r1 8.1.3-r1 9.1 9999: Complete solution to record/convert/stream audio and video
 media-video/ffmpeg-chromium 150.0.7871.124 151 152 153 154 155.0.8059.85 156.0.8078.35 157.0.8103.39 158.0.8105.1 160.0.8157.0 9999: FFmpeg built specifically for codec support in Chromium-based browsers
 media-video/ffmpeg-compat 4.4.8 6.1.6-r1 7.1.5-r1 8.1.3-r1: Complete solution to record/convert/stream audio and video
 media-video/ffmpeg-soc-udev-rules 0: Common udev rules for ffmpeg and ffmpeg-compat with USE=soc
@@ -14519,7 +14478,7 @@ media-video/mplay-sh 0.5.3-r1: mplayer wrapper script as backend for vdr-mplayer
 media-video/mplayer 1.5_p20241125-r2 9999: Media Player for Linux
 media-video/mpv 0.41.0-r2 0.42.0 9999: Media player for the command line
 media-video/noad 0.8.8-r1 0.8.10: Mark commercial breaks in VDR recordings
-media-video/obs-studio 32.2.2 33.0.0 33.0.1 33.0.2 9999: Software for Recording and Streaming Live Video Content
+media-video/obs-studio 33.0.1 33.0.2 33.0.3 9999: Software for Recording and Streaming Live Video Content
 media-video/oxine 0.7.1-r6: OSD frontend for Xine
 media-video/parole 4.20.0: A simple Xfce4 media player using GStreamer
 media-video/peek 1.5.1-r2: Simple animated Gif screen recorder
@@ -15041,7 +15000,7 @@ net-irc/rhapsody 0.28b-r1: IRC client intended to be displayed on a text console
 net-irc/scrollz 2.3.1: Advanced IRC client based on ircII
 net-irc/senpai 0.4.1 0.5.0: Modern terminal IRC client. NOTICE me :senpai!
 net-irc/sic 1.3: An extremely simple IRC client
-net-irc/soju 0.9.0 0.10.1 0.11.1: soju is a user-friendly IRC bouncer
+net-irc/soju 0.10.1-r1 0.11.1-r1: soju is a user-friendly IRC bouncer
 net-irc/telepathy-idle 0.2.2: Full-featured IRC connection manager for Telepathy
 net-irc/unrealircd 6.2.7.1: An advanced Internet Relay Chat daemon
 net-irc/weechat 4.7.2-r1 4.9.3 4.9.4 4.10.0 9999: Portable and multi-interface IRC client
@@ -15337,7 +15296,7 @@ net-misc/axel 2.17.14: Light Unix download accelerator
 net-misc/babeld 1.13.1: a loop-free distance-vector routing protocol
 net-misc/balance 3.57-r1: TCP Load Balancing Port Forwarder
 net-misc/batctl 2022.2: BATMAN advanced control and management tool
-net-misc/bgpq4 1.15 1.16 1.17: Generate access-lists for various routers, maintained fork of bgpq3
+net-misc/bgpq4 1.17: Generate access-lists for various routers, maintained fork of bgpq3
 net-misc/bird 2.17.2 2.17.4 2.18.1 2.19.0 3.1.6 3.2.1 3.3.0: A routing daemon implementing OSPF, RIPv2 & BGP for IPv4 & IPv6
 net-misc/bopm 3.1.3-r7: Blitzed Open Proxy Monitor
 net-misc/bridge-utils 1.7.1-r1: Tools for configuring the Linux kernel 802.1d Ethernet Bridge
@@ -15504,7 +15463,7 @@ net-misc/onedrive 2.5.6 2.5.7-r1 2.5.9 2.5.10: Free Client for OneDrive on Linux
 net-misc/openntpd 6.2_p3-r2 6.2_p3-r3 6.8_p1-r2 7.9_p1-r1: Lightweight NTP server ported from OpenBSD
 net-misc/openrdap 0.10.2: RDAP command line client
 net-misc/openrsync 0.5.0_p20250127 0.5.0_p20260706 9999: BSD-licensed implementation of rsync
-net-misc/openssh 10.5_p1 10.6_p1 10.6_p2: Port of OpenBSD's free SSH release
+net-misc/openssh 10.6_p2 10.6_p2-r1: Port of OpenBSD's free SSH release
 net-misc/openssh-legacy 9.9_p2-r1: Old versions of OpenSSH installed separately for legacy machines
 net-misc/openvswitch 3.3.8-r1 3.3.9 3.7.1: Production quality, multilayer virtual switch
 net-misc/owncloud-client 5.3.2.15463 6.0.2.17506 6.0.3.18040: Synchronize files from ownCloud Server with your computer
@@ -15529,6 +15488,7 @@ net-misc/ptpd 2.3.1-r2: Precision Time Protocol daemon
 net-misc/publicsuffix-db 20260907: The Public Suffix List
 net-misc/puf 1.0.0-r2: Download tool for UNIX-like systems
 net-misc/putty 0.85 9999: A Free Telnet/SSH Client
+net-misc/qrl-wallet-bin 1.9.2: Quantum Resistant Ledger desktop wallet
 net-misc/r8125 9.013.02-r1 9.014.01 9.014.01-r1 9.015.00 9.016.00 9.016.01 9.018.00: r8125 vendor driver for Realtek RTL8125 PCI-E NICs
 net-misc/r8152 2.20.1-r1 2.21.4: r8152 driver for Realtek USB FE / GBE / 2.5G Gaming Ethernet Family Controller
 net-misc/r8168 8.056.02 8.057.00: r8168 driver for Realtek 8111/8168 PCI-E NICs
@@ -15741,7 +15701,7 @@ net-proxy/adzapper 20110915-r2: Redirector for squid to intercept advertising, p
 net-proxy/cntlm 0.93_beta5-r4: Cntlm is an NTLM/NTLMv2 authenticating HTTP proxy
 net-proxy/dante 1.4.1-r6 1.4.3 1.4.4: A free socks4,5 and msproxy implementation
 net-proxy/dnsproxy 1.17-r1: The dnsproxy daemon is a proxy for DNS queries
-net-proxy/haproxy 3.0.5 3.0.27 3.0.29 3.0.30 3.0.31 3.0.32 3.0.9999 3.2.23 3.2.25 3.2.26 3.2.27 3.2.28 3.2.9999 3.4.4 3.4.6 3.4.7 3.4.8 3.4.9 3.4.9999 9999: A TCP/HTTP reverse proxy for high availability environments
+net-proxy/haproxy 3.0.5 3.0.27 3.0.32 3.0.9999 3.2.23 3.2.28 3.2.9999 3.4.4 3.4.9 3.4.9999 3.5.0 3.5.9999 9999: A TCP/HTTP reverse proxy for high availability environments
 net-proxy/haproxy-dataplaneapi 3.0.3 3.1.5: haproxy dataplane api / sidecar
 net-proxy/hatop 0.8.2-r1: Ncurses client and real-time monitoring and displaying of HAProxy status
 net-proxy/havp 0.92a-r3: HTTP AntiVirus Proxy
@@ -15815,7 +15775,7 @@ net-vpn/riseup-vpn 0.24.5 0.24.8 0.24.10 0.25.8: Anonymous encrypted VPN client 
 net-vpn/strongswan 6.0.3 6.0.4 6.0.4-r1 6.0.6 6.0.7: IPsec-based VPN solution, supporting IKEv1/IKEv2 and MOBIKE
 net-vpn/tailscale 1.104.4 1.104.5 1.106.1: Tailscale vpn client
 net-vpn/tinc 1.0.36-r1 1.0.37 1.1_pre18-r2: tinc is an easy to configure VPN implementation
-net-vpn/tor 0.4.9.17 0.4.9.17-r3 9999: Anonymizing overlay network for TCP
+net-vpn/tor 0.4.9.17 0.4.9.17-r3 0.4.9.18 9999: Anonymizing overlay network for TCP
 net-vpn/vopono 1.0.1: Launch applications via VPN tunnels using temporary network namespaces
 net-vpn/vpnc 0.5.3_p20240129 9999: IPsec (Cisco/Juniper) VPN concentrator client
 net-vpn/vpnc-scripts 20220510 20250727 99999999: Connect scripts for use with vpnc and openconnect (and similar clients)
@@ -18020,7 +17980,7 @@ sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 9999: Gentoo automatic kernel bu
 sys-kernel/gentoo-kernel 6.1.193 6.6.163 6.12.119 6.12.120 6.18.65 6.18.66 7.3.6 7.3.7: Linux kernel built with Gentoo patches
 sys-kernel/gentoo-kernel-bin 6.1.193 6.6.163 6.12.119 6.12.120 6.18.65 6.18.66 7.3.6 7.3.7: Pre-built Linux kernel with Gentoo patches
 sys-kernel/gentoo-kernel-modprep 6.1.193 6.6.163 6.12.119 6.12.120 6.18.65 6.18.66 7.3.6 7.3.7: Minimal subset of gentoo-kernel-bin for building modules, for containers
-sys-kernel/gentoo-sources 6.1.192-r2 6.1.193 6.6.162-r2 6.6.163 6.12.118-r1 6.12.119 6.12.120 6.18.64-r1 6.18.65 6.18.66 7.3.5-r1 7.3.6 7.3.7: Full sources including the Gentoo patchset for the 7.3 kernel tree
+sys-kernel/gentoo-sources 6.1.193 6.6.163 6.12.119 6.12.120 6.18.65 6.18.66 7.3.6 7.3.7: Full sources including the Gentoo patchset for the 7.3 kernel tree
 sys-kernel/git-sources 7.4_rc1 7.4_rc2 7.4_rc3 7.4_rc4 7.4_rc5: The very latest -git version of the Linux kernel
 sys-kernel/gnumach 1.8_p20260224 1.8_p20260330 1.8_p20260630 9999: GNU Mach microkernel, for the Hurd
 sys-kernel/hurd 0.9_p20251029 0.9_p20260331 0.9_p20260630 9999: GNU Hurd is the GNU project's replacement for UNIX
@@ -18039,7 +17999,7 @@ sys-kernel/raspberrypi-sources 6.1.21_p20230405 6.6.47_p20240902 6.12.75_p202604
 sys-kernel/rt-sources 4.14.336_p159 4.19.325_p140 5.4.293_p98 5.10.239_p133 5.15.185_p86 6.0.5_p14 6.1.134_p51 6.1.141_p52 6.5.2_p8 6.6.94_p56 6.12.28_p10: Full Linux 6.12 kernel sources with the CONFIG_PREEMPT_RT patch
 sys-kernel/rumpkernel 0_pre20250111_p6 9999: NetBSD's rumpkernel for the Hurd
 sys-kernel/scx 1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 1.1.5: sched_ext schedulers and tools
-sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1: DBUS on-demand loader of sched-ext schedulers
+sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1 1.2.0: DBUS on-demand loader of sched-ext schedulers
 sys-kernel/udev-hid-bpf 2.2.0_p20251121: Automatic HID-BPF loader based on udev events for device workarounds
 sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based POSIX initramfs generator with TOML definitions
 sys-kernel/vanilla-kernel 6.1.193 6.1.9999 6.6.163 6.6.9999 6.12.119 6.12.120 6.12.9999 6.18.65 6.18.66 6.18.9999 7.3.6 7.3.7: Linux kernel built from vanilla upstream sources
@@ -18474,9 +18434,9 @@ www-client/elinks 0.18.0 0.19.0 0.19.1 9999: Advanced and well-established text-
 www-client/epiphany 49.8.1 50.6: GNOME webbrowser based on Webkit
 www-client/falkon 26.08.3: Cross-platform web browser using QtWebEngine
 www-client/fetch 1.0-r4: HTTP download tool built atop the HTTP fetcher library
-www-client/firefox 153.8.0 161.0: Firefox Web Browser
-www-client/firefox-bin 153.8.0 161.0: Firefox Web Browser
-www-client/firefox-l10n 153.8.0-r1 161.0-r1: Firefox Web Browser's translation files
+www-client/firefox 153.8.0 161.0 161.0.1: Firefox Web Browser
+www-client/firefox-bin 153.8.0 161.0 161.0.1: Firefox Web Browser
+www-client/firefox-l10n 153.8.0-r1 161.0-r1 161.0.1: Firefox Web Browser's translation files
 www-client/google-chrome 157.0.8103.50 158.0.8127.36 158.0.8127.88: The web browser from Google
 www-client/google-chrome-beta 158.0.8127.2 159.0.8154.6 159.0.8154.13: The web browser from Google
 www-client/google-chrome-unstable 159.0.8130.0 160.0.8157.0 160.0.8171.0: The web browser from Google
