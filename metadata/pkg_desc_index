@@ -2449,7 +2449,7 @@ app-emulation/uxn 0_p20250122: An assembler and emulator for the Uxn stack-machi
 app-emulation/vagrant 2.4.1-r1 2.4.9-r1: A tool for building and distributing development environments
 app-emulation/vendor-reset 0.1.1_pre20221205-r1 0.1.1_pre20221205-r2 9999: Linux kernel vendor specific hardware reset module
 app-emulation/vice 3.10: Versatile Commodore Emulator
-app-emulation/virt-firmware 26.2-r1 26.9 26.10: Tools for ovmf/armvirt firmware volumes
+app-emulation/virt-firmware 26.2-r1 26.10-r1: Tools for ovmf/armvirt firmware volumes
 app-emulation/virt-manager 5.1.0-r1 9999: Desktop tool for managing libvirt virtual machines
 app-emulation/virt-v2v 2.6.0 2.10.0: Tool to convert guests from foreign hypervisors to run on KVM
 app-emulation/virt-viewer 11.0-r1: Graphical console client for connecting to virtual machines
@@ -2668,7 +2668,7 @@ app-laptop/tuxedo-control-center-bin 2.1.16 2.1.22 2.1.23: Tool to control perfo
 app-laptop/tuxedo-drivers 4.15.4 4.18.2 4.21.0 4.22.1: Kernel modules for TUXEDO laptops
 app-metrics/alertmanager 0.28.0 0.33.1 0.34.2 0.35.1: Alertmanager for alerts sent by client applications such as Prometheus
 app-metrics/alertmanager-irc-relay 0.4.2 0.5.1: Send Prometheus Alerts to IRC using Webhooks
-app-metrics/apache_exporter 1.1.1 1.1.1-r1: Prometheus exporter for apache metrics
+app-metrics/apache_exporter 1.1.1 1.1.1-r1 1.1.3: Prometheus exporter for apache metrics
 app-metrics/bind_exporter 0.8.0: Prometheus exporter for BIND
 app-metrics/blackbox_exporter 0.28.0 0.29.1: Prometheus exporter for blackbox probing via HTTP, HTTPS, DNS, TCP and ICMP
 app-metrics/carbonapi-booking 0.3.0-r1 0.3.0_p20250201: High-performance Graphite front-end, Booking.com fork
@@ -2704,7 +2704,7 @@ app-metrics/prometheus-lvm-exporter 0.3.3: Prometheus exporter for LVM metrics
 app-metrics/prometheus-podman-exporter 1.19.0 1.20.0 1.21.2 9999: Exporter for podman giving containers, pods, images, volumes & networks metrics
 app-metrics/pushgateway 1.11.1 1.11.2: Prometheus push acceptor for ephemeral and batch jobs
 app-metrics/rabbitmq_exporter 1.0.0: Rabbitmq exporter for Prometheus
-app-metrics/redis_exporter 1.61.0 1.67.0 1.83.0 1.97.0: Prometheus Exporter for Redis Metrics. Supports Redis 2.x, 3.x and 4.x
+app-metrics/redis_exporter 1.83.0 1.97.0 1.99.0: Prometheus Exporter for Redis Metrics. Supports Redis 2.x, 3.x and 4.x
 app-metrics/smartctl_exporter 0.12.0-r1 0.12.0-r2 0.15.0: Export smartctl statistics to prometheus
 app-metrics/snmp_exporter 0.24.1 0.27.0 0.30.1 0.31.0: Prometheus exporter for snmp metrics
 app-metrics/unbound-telemetry 0.1.0_pre20210920-r1: Prometheus exporter for Unbound DNS resolver
@@ -3171,7 +3171,7 @@ app-shells/kshdb 1.1.0: Korn Shell Debugger
 app-shells/linuxinfo 1.1.0: Get useful linux system information using PowerShell
 app-shells/liquidprompt 2.2.1 2.3.0: Full-featured & carefully designed adaptive prompt for Bash & Zsh
 app-shells/localshell 1.3.4-r1: Localshell allows per-user/group local control of shell execution
-app-shells/loksh 7.8: Linux port of OpenBSD's ksh
+app-shells/loksh 7.8 8.0: Linux port of OpenBSD's ksh
 app-shells/mcfly 0.5.13-r1 0.9.0-r1 0.9.3: Context-aware bash history search replacement (ctrl-r)
 app-shells/mksh 59c 9999: MirBSD Korn Shell
 app-shells/mpibash 1.5 9999: Parallel scripting right from the Bourne-Again Shell (Bash)
@@ -5356,7 +5356,7 @@ dev-lang/dafny-bin 4.11.0-r2: Verification-aware programming language
 dev-lang/deno-bin 2.9.8: Modern runtime for JavaScript and TypeScript
 dev-lang/duktape 2.7.0-r3: Embeddable Javascript engine
 dev-lang/dzaima-bqn 0.2.2 9999: A BQN language implementation written in Java, also know as dbqn
-dev-lang/eisl 5.69: Interpreter and compiler compatible with the ISLisp standard
+dev-lang/eisl 5.69 5.80: Interpreter and compiler compatible with the ISLisp standard
 dev-lang/elixir 1.16.3-r2 1.16.3-r3 1.17.3-r2 1.17.3-r3 1.18.5 1.18.6 1.19.6 1.19.7 1.20.4 1.20.5: Elixir programming language
 dev-lang/elpi 1.19.6-r2 2.0.7-r1: Embeddable Lambda Prolog Interpreter in OCaml
 dev-lang/erlang 26.2.1-r1 26.2.5.16 26.2.5.20 27.3.4.6 27.3.4.11 28.1 28.2 28.3 28.3.1 28.5.0.3 29.0: Erlang programming language, runtime environment and libraries (OTP)
@@ -5367,7 +5367,7 @@ dev-lang/fennel 1.4.2-r1 1.6.1: Lisp-like language that compiles to Lua
 dev-lang/fpc 3.2.2: Free Pascal Compiler
 dev-lang/fuzion 0.092: A language with a focus on simplicity, safety and correctness
 dev-lang/gdl 1.0.4-r4 1.0.6 1.1.3: GNU Data Language
-dev-lang/gforth 0.7.3-r2 1.0.2: GNU Forth is a fast and portable implementation of the ANSI Forth language
+dev-lang/gforth 0.7.3-r2 1.0.2-r1: GNU Forth is a fast and portable implementation of the ANSI Forth language
 dev-lang/ghc 9.0.2-r4 9.2.8 9.8.4-r1: The Glasgow Haskell Compiler
 dev-lang/gleam 1.13.0 1.14.0: A friendly language for building type-safe, scalable systems!
 dev-lang/gnucobol 3.2-r2: A free/libre COBOL compiler
@@ -5398,7 +5398,7 @@ dev-lang/lisaac 0.13.1-r2: An object prototype based language
 dev-lang/logtalk 3.47.0-r2: Open source object-oriented logic programming language
 dev-lang/lua 5.1.5-r200 5.3.6-r102 5.4.8: A powerful light-weight programming language designed for extending applications
 dev-lang/luajit 2.1.1780076327 2.1.1787165859 2.1.9999999999: Just-In-Time Compiler for the Lua programming language
-dev-lang/luau 0.707 0.743 0.745 0.746 0.747: Gradually typed embeddable scripting language derived from Lua
+dev-lang/luau 0.745 0.746 0.747 0.749: Gradually typed embeddable scripting language derived from Lua
 dev-lang/maude 3.1-r1 3.2.2 3.3.1 3.4 3.5.1: High-level specification language for equational and logic programming
 dev-lang/mercury 22.01.1-r1: Mercury is a modern general-purpose logic/functional programming language
 dev-lang/mercury-extras 22.01.1: Additional libraries and tools that are not part of the Mercury standard library
@@ -6258,7 +6258,7 @@ dev-ml/lablgtk-sourceview 3.1.5-r1: OCaml bindings to GTK-3
 dev-ml/labltk 8.06.12-r2 8.06.15-r1: OCaml interface to the Tcl/Tk GUI framework
 dev-ml/lambda-term 3.3.2-r1 3.3.3-r1 3.4.0-r1: Terminal manipulation library for OCaml
 dev-ml/libvirt-ocaml 0.6.1.7: OCaml language binding for libvirt native C API
-dev-ml/llvm 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: OCaml bindings for LLVM
+dev-ml/llvm 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OCaml bindings for LLVM
 dev-ml/logs 0.7.0-r1 0.8.0 0.9.0 0.10.0: Logging infrastructure for OCaml
 dev-ml/logs-syslog 0.5.0-r1: Logs reporter to syslog (UDP/TCP/TLS)
 dev-ml/luv 0.5.11-r3 0.5.14-r2: Binding to libuv: cross-platform asynchronous I/O
@@ -8430,7 +8430,7 @@ dev-python/cheetah3 3.4.0-r1: Python-powered template engine and code generator
 dev-python/cheroot 11.1.2: High-performance, pure-Python HTTP server used by CherryPy
 dev-python/cherrypy 18.10.0: CherryPy is a pythonic, object-oriented HTTP framework
 dev-python/cjkwrap 2.2-r2: A library for wrapping and filling UTF-8 CJK text
-dev-python/clang 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: Python bindings for llvm-core/clang
+dev-python/clang 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Python bindings for llvm-core/clang
 dev-python/cleo 2.1.0: Python tool for building testable command-line interfaces
 dev-python/cli-helpers 2.15.3 2.15.4 2.15.5 2.15.6 9999: Python helpers for common CLI tasks
 dev-python/cli-ui 0.19.0-r1: Python library for better command line interfaces
@@ -8902,7 +8902,7 @@ dev-python/line-profiler 5.1.0: Line-by-line profiler
 dev-python/linkify-it-py 2.2.0: Links recognition library with full unicode support
 dev-python/linode-metadata 0.4.0-r1: Python bindings for the Linode Metadata Service
 dev-python/linuxdoc 20240924 99999999: Sphinx-doc extensions for sophisticated C developer
-dev-python/lit 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: A stand-alone install of the LLVM suite testing tool
+dev-python/lit 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: A stand-alone install of the LLVM suite testing tool
 dev-python/littleutils 0.2.4: Small personal collection of Python utility functions
 dev-python/livereload 2.7.1: livereload server in Python
 dev-python/llfuse 1.5.2: Python bindings for the low-level FUSE API
@@ -12542,7 +12542,7 @@ kde-frameworks/kfilemetadata 6.31.0 6.32.0: Library for extracting file metadata
 kde-frameworks/kglobalaccel 6.31.0 6.32.0: Framework to handle global shortcuts
 kde-frameworks/kguiaddons 6.31.0 6.32.0: Framework providing assorted high-level user interface components
 kde-frameworks/kholidays 6.31.0 6.32.0: Library to determine holidays and other special events for a geographical region
-kde-frameworks/ki18n 6.31.0 6.32.0: Framework based on Gettext for internationalizing user interface text
+kde-frameworks/ki18n 6.31.0-r1 6.32.0-r1: Framework based on Gettext for internationalizing user interface text
 kde-frameworks/kiconthemes 6.31.0 6.32.0: Framework for icon theming and configuration
 kde-frameworks/kidletime 6.31.0 6.32.0: Framework for detection and notification of device idle time
 kde-frameworks/kimageformats 6.31.0 6.32.0: Framework providing additional format plugins for Qt's image I/O system
@@ -12687,38 +12687,38 @@ kde-plasma/systemsettings 6.7.6 6.8.4: Control Center to configure KDE Plasma de
 kde-plasma/union 6.8.4: Style engine providing a unified style description to separate output styles
 kde-plasma/wacomtablet 6.7.6: Wacom system settings module that supports different button/pen layout profiles
 kde-plasma/xdg-desktop-portal-kde 6.7.6 6.8.4: Backend implementation for xdg-desktop-portal that is using Qt/KDE Frameworks
-llvm-core/clang 20.1.8 21.1.8 22.1.8 23.1.6-r1 23.1.7-r1 24.0.0_pre20261128 24.0.0.9999: C language family frontend for LLVM
-llvm-core/clang-common 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: Common files shared between multiple slots of clang
+llvm-core/clang 20.1.8 21.1.8 22.1.8 23.1.6-r1 23.1.7-r1 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: C language family frontend for LLVM
+llvm-core/clang-common 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Common files shared between multiple slots of clang
 llvm-core/clang-linker-config 20 21 22 23 24: Default linker configuration for clang
 llvm-core/clang-toolchain-symlinks 20 21 22 23 24: Symlinks to use Clang on GCC-free system
-llvm-core/flang 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: LLVM's Fortran frontend
-llvm-core/lld 20.1.8 21.1.8-r1 22.1.8-r1 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: The LLVM linker (link editor)
+llvm-core/flang 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: LLVM's Fortran frontend
+llvm-core/lld 20.1.8 21.1.8-r1 22.1.8-r1 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: The LLVM linker (link editor)
 llvm-core/lld-toolchain-symlinks 20 21 22 23 24: Symlinks to use LLD on binutils-free system
-llvm-core/lldb 20.1.8 21.1.8 22.1.8 23.1.6-r1 23.1.7-r1 24.0.0_pre20261128 24.0.0.9999: The LLVM debugger
-llvm-core/llvm 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: Low Level Virtual Machine
-llvm-core/llvm-common 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: Common files shared between multiple slots of LLVM
+llvm-core/lldb 20.1.8 21.1.8 22.1.8 23.1.6-r1 23.1.7-r1 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: The LLVM debugger
+llvm-core/llvm 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Low Level Virtual Machine
+llvm-core/llvm-common 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Common files shared between multiple slots of LLVM
 llvm-core/llvm-toolchain-symlinks 20-r1 21 22 23 24: Symlinks to use LLVM on binutils-free system
 llvm-core/llvmgold 20 21 22 23 24: LLVMgold plugin symlink for autoloading
-llvm-core/mlir 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: Multi-Level Intermediate Representation (library only)
-llvm-core/polly 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: Polyhedral optimizations for LLVM
+llvm-core/mlir 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Multi-Level Intermediate Representation (library only)
+llvm-core/polly 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Polyhedral optimizations for LLVM
 llvm-runtimes/clang-rtlib-config 20 21 22 23 24: Default rtlib configuration for clang
 llvm-runtimes/clang-runtime 20.1.8-r2 21.1.8-r1 22-r1 23-r2 24: Meta-ebuild for clang runtime libraries
 llvm-runtimes/clang-stdlib-config 20 21 22 23 24: Default C++ library configuration for clang
 llvm-runtimes/clang-unwindlib-config 20 21 22 23 24: Default unwindlib configuration for clang
-llvm-runtimes/compiler-rt 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: Compiler runtime library for clang (built-in part)
-llvm-runtimes/compiler-rt-sanitizers 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: Compiler runtime libraries for clang (sanitizers & xray)
-llvm-runtimes/flang-rt 21.1.8-r1 22.1.8-r1 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: LLVM's Fortran runtime
+llvm-runtimes/compiler-rt 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Compiler runtime library for clang (built-in part)
+llvm-runtimes/compiler-rt-sanitizers 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Compiler runtime libraries for clang (sanitizers & xray)
+llvm-runtimes/flang-rt 21.1.8-r1 22.1.8-r1 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: LLVM's Fortran runtime
 llvm-runtimes/libatomic-stub 0: Stub library which allows compiler-rt to replace libatomic
-llvm-runtimes/libclc 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: OpenCL C library
-llvm-runtimes/libcxx 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: New implementation of the C++ standard library, targeting C++11
-llvm-runtimes/libcxxabi 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: Low level support for a standard C++ library
-llvm-runtimes/libgcc 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: Compiler runtime library for clang, compatible with libgcc_s
-llvm-runtimes/libunwind 20.1.8-r1 21.1.8 22.1.8-r1 23.1.6-r1 23.1.7-r1 24.0.0_pre20261128 24.0.0.9999: C++ runtime stack unwinder from LLVM
+llvm-runtimes/libclc 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenCL C library
+llvm-runtimes/libcxx 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: New implementation of the C++ standard library, targeting C++11
+llvm-runtimes/libcxxabi 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Low level support for a standard C++ library
+llvm-runtimes/libgcc 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Compiler runtime library for clang, compatible with libgcc_s
+llvm-runtimes/libunwind 20.1.8-r1 21.1.8 22.1.8-r1 23.1.6-r1 23.1.7-r1 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: C++ runtime stack unwinder from LLVM
 llvm-runtimes/offload 20.1.8-r1 21.1.8 22.1.8: OpenMP offloading support
-llvm-runtimes/openmp 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: OpenMP runtime libraries for LLVM/clang compiler
-llvm-runtimes/openmp-amdgcn-amd-amdhsa 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: OpenMP target library for amdgcn devices
-llvm-runtimes/openmp-nvptx64-nvidia-cuda 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: OpenMP target library for nvptx64 devices
-llvm-runtimes/openmp-spirv64-intel 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0.9999: OpenMP target library for spirv64 Intel devices
+llvm-runtimes/openmp 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP runtime libraries for LLVM/clang compiler
+llvm-runtimes/openmp-amdgcn-amd-amdhsa 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP target library for amdgcn devices
+llvm-runtimes/openmp-nvptx64-nvidia-cuda 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP target library for nvptx64 devices
+llvm-runtimes/openmp-spirv64-intel 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP target library for spirv64 Intel devices
 lxde-base/lxappearance 0.6.4-r2: LXDE GTK+ theme switcher
 lxde-base/lxappearance-obconf 0.2.3-r3: LXAppearance plugin for configuring OpenBox
 lxde-base/lxde-common 0.99.2-r1: LXDE Session default configuration files and nuoveXT2 iconset
@@ -15345,7 +15345,7 @@ net-misc/exabgp 4.2.23 4.2.25 5.0.8 5.0.12 5.0.14 5.0.15: The BGP swiss army kni
 net-misc/fakeidentd 2.6-r1: A static, secure identd. One source file only!
 net-misc/freerdp 3.32.1 3.32.2 9999: Free implementation of the Remote Desktop Protocol
 net-misc/frr 10.1.4-r2 10.1.5-r2 10.2.5-r2 10.2.6-r1 10.3.3-r2 10.3.4-r2 10.4.3-r2 10.4.4-r1 10.4.5-r1 10.5.3-r2 10.5.4-r1 10.5.5-r1 10.6.1-r1 10.6.2-r1 10.7.0 10.7.1-r1: The FRRouting Protocol Suite
-net-misc/gallery-dl 1.32.18 1.32.19 1.32.20 1.32.21 9999: Download image galleries and collections from several image hosting sites
+net-misc/gallery-dl 1.32.19 1.32.20 1.32.21 1.32.22 9999: Download image galleries and collections from several image hosting sites
 net-misc/geckodriver 0.37.1: Proxy for using WebDriver clients to interact with Gecko-based browsers
 net-misc/gensio 2.8.5 3.0.4: General Stream I/O
 net-misc/geoipupdate 6.1.0 7.1.0: Performs automatic updates of GeoIP2 and GeoIP Legacy binary databases
