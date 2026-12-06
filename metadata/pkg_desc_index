@@ -1452,7 +1452,7 @@ app-crypt/debian-archive-keyring 2023.4 2025.1: GnuPG archive keys of the Debian
 app-crypt/dehydrated 0.7.1-r1 0.7.1-r2 0.7.2: A client for signing certificates with an ACME-server
 app-crypt/dieharder 3.31.1-r4 3.31.1-r5: An advanced suite for testing the randomness of RNGs
 app-crypt/easy-rsa 3.2.1 3.2.6 3.2.7: Small RSA key management package, based on OpenSSL
-app-crypt/efitools 1.9.2-r1 1.9.2_p1: Tools for manipulating UEFI secure boot platforms
+app-crypt/efitools 1.9.2_p1: Tools for manipulating UEFI secure boot platforms
 app-crypt/eid-mw 5.2.2 9999: Electronic Identity Card middleware supplied by the Belgian Federal Government
 app-crypt/ekeyd 1.1.5-r101: Entropy Key userspace daemon
 app-crypt/elettra 1.0: Plausible deniable file cryptography
@@ -1513,7 +1513,7 @@ app-crypt/onak 0.6.3 0.6.4: onak is an OpenPGP keyserver
 app-crypt/ophcrack 3.8.0-r2: A time-memory-trade-off-cracker
 app-crypt/ophcrack-tables 1.0-r2: Tables available for ophcrack
 app-crypt/osslsigncode 2.13 2.14: Platform-independent tool for Authenticode signing of EXE/CAB files
-app-crypt/p11-kit 0.26.4 0.26.5 0.26.6: Provides a standard configuration setup for installing PKCS#11
+app-crypt/p11-kit 0.26.5 0.26.6: Provides a standard configuration setup for installing PKCS#11
 app-crypt/paperkey 1.6: OpenPGP key archiver
 app-crypt/pdfcrack 0.20-r1 0.21: Tool for recovering passwords and content from PDF-files
 app-crypt/pesign 116: Tools for manipulating signed PE-COFF binaries
@@ -1562,7 +1562,7 @@ app-crypt/tpm2-tss 4.1.3-r2 4.1.4 4.1.6 4.2.0 4.2.2: TCG Trusted Platform Module
 app-crypt/trousers 0.3.15-r1: An open-source TCG Software Stack (TSS) v1.1 implementation
 app-crypt/uacme 1.8.1: A client for the RFC8555 ACMEv2 protocol
 app-crypt/ubuntu-keyring 2023.11.28.1 2026.08.18: GnuPG archive keys of the Ubuntu archive
-app-crypt/veracrypt 1.26.29-r3 1.26.30: Disk encryption with strong security based on TrueCrypt
+app-crypt/veracrypt 1.26.30: Disk encryption with strong security based on TrueCrypt
 app-crypt/xca 2.9.0-r2: A GUI to OpenSSL, RSA public keys, certificates, signing requests etc
 app-crypt/xor-analyze 0.5-r1: Program for cryptanalyzing xor 'encryption' with variable key length
 app-crypt/yubihsm-connector 3.0.7: Server to expose YubiHSM 2 to network
@@ -2550,21 +2550,21 @@ app-i18n/cstools 3.44: A charset conversion tool cstocs and two Perl modules for
 app-i18n/dbskkd-cdb 3.00-r1: SKK dictionary server based on cdb
 app-i18n/enca 1.19-r3 1.19-r4: Detect and convert encoding of text files
 app-i18n/fbterm 1.7_p20190503: Fast terminal emulator for the Linux framebuffer
-app-i18n/fcitx 5.1.17 5.1.21 5.1.22 5.1.23: Fcitx 5 is a generic input method framework
+app-i18n/fcitx 5.1.17 5.1.21 5.1.22 5.1.23 5.1.25: Fcitx 5 is a generic input method framework
 app-i18n/fcitx-anthy 5.1.6 5.1.8 5.1.10: Japanese Anthy input methods for Fcitx5
 app-i18n/fcitx-chewing 5.1.12 5.1.13: Chewing Wrapper for Fcitx
-app-i18n/fcitx-chinese-addons 5.1.12 5.1.13 5.1.14 5.1.15: Addons related to Chinese, including IME previous bundled inside fcitx4
-app-i18n/fcitx-configtool 5.1.14 5.1.15 5.1.16: Configuration module for Fcitx
-app-i18n/fcitx-gtk 5.1.7: Gtk im module for fcitx5 and glib based dbus client library
+app-i18n/fcitx-chinese-addons 5.1.12 5.1.13 5.1.14 5.1.15 5.1.16: Addons related to Chinese, including IME previous bundled inside fcitx4
+app-i18n/fcitx-configtool 5.1.14 5.1.15 5.1.16 5.1.18: Configuration module for Fcitx
+app-i18n/fcitx-gtk 5.1.7 5.1.8: Gtk im module for fcitx5 and glib based dbus client library
 app-i18n/fcitx-hangul 5.1.9 5.1.10 5.1.11: Korean Hangul input method for Fcitx
 app-i18n/fcitx-lua 5.0.17 5.0.18: Lua support for fcitx
 app-i18n/fcitx-m17n 5.1.6: m17n-provided input methods for Fcitx5
-app-i18n/fcitx-qt 5.1.14 5.1.15 5.1.16: Qt library and IM module for fcitx5
-app-i18n/fcitx-rime 5.1.14 5.1.16: Chinese RIME input methods for Fcitx
+app-i18n/fcitx-qt 5.1.14 5.1.15 5.1.16 5.1.17: Qt library and IM module for fcitx5
+app-i18n/fcitx-rime 5.1.14 5.1.16 5.1.17: Chinese RIME input methods for Fcitx
 app-i18n/fcitx-sayura 5.1.5 5.1.6: Fcitx-Sayura is a Sinhala input method for Fcitx input method framework
 app-i18n/fcitx-table-extra 5.1.8 5.1.10 5.1.11 5.1.12 5.1.13: Provides extra table for Fcitx, including Boshiamy, Zhengma, Cangjie, and Quick
 app-i18n/fcitx-table-other 5.1.5 5.1.6 5.1.7 5.1.8: Provides some other tables for Fcitx, fork from ibus-table-others, scim-tables
-app-i18n/fcitx-unikey 5.1.8 5.1.10 5.1.11 5.1.12: Unikey (Vietnamese Input Method) engine support for Fcitx
+app-i18n/fcitx-unikey 5.1.8 5.1.10 5.1.11 5.1.12 5.1.13: Unikey (Vietnamese Input Method) engine support for Fcitx
 app-i18n/gnulib-l10n 20241231: Localization for gnulib
 app-i18n/ibus 1.5.34-r2 1.5.35: Intelligent Input Bus for Linux / Unix OS
 app-i18n/ibus-anthy 1.5.16 1.5.18: Japanese Anthy engine for IBus
@@ -2595,10 +2595,10 @@ app-i18n/kcc 1.0: Kanji code converter
 app-i18n/libcangjie 1.4.0: Library implementing the Cangjie input method
 app-i18n/libchewing 0.5.1-r1 0.10.3: The intelligent phonetic input method library
 app-i18n/libhangul 0.1.0-r1 0.2.0: Library for hangul input method logic, hanja dictionary
-app-i18n/libime 1.1.14 1.1.15 1.1.16 1.1.17: Fcitx5 Next generation of fcitx
+app-i18n/libime 1.1.14 1.1.15 1.1.16 1.1.17 1.1.18: Fcitx5 Next generation of fcitx
 app-i18n/libpinyin 2.8.1 9999: Libraries for handling of Hanyu Pinyin and Zhuyin Fuhao
-app-i18n/librime 1.16.1 1.17.0: RIME (Rime Input Method Engine) core library
-app-i18n/librime-lua 20240819212322-r1 20250707183812 99999999999999: Lua module for RIME
+app-i18n/librime 1.16.1-r1 1.17.0-r1 1.18.0: RIME (Rime Input Method Engine) core library
+app-i18n/librime-lua 20240819212322-r1 20250707183812 20261129110132 99999999999999: Lua module for RIME
 app-i18n/libskk 1.1.1: GObject-based library to deal with Japanese kana-to-kanji conversion method
 app-i18n/man-pages-ja 20261015 20261115: Collection of manual pages translated into Japanese
 app-i18n/man-pages-l10n 4.31.0 4.32.2: A somewhat comprehensive collection of man page translations
@@ -2613,7 +2613,7 @@ app-i18n/opencc 1.1.7 1.1.7-r2 1.1.9 1.4.2: Library for conversion between Tradi
 app-i18n/poedit 3.8.2: GUI gettext translations editor
 app-i18n/pyzy 0.1.0-r3: The Chinese PinYin and Bopomofo conversion library
 app-i18n/qkc 1.00: Quick KANJI code Converter
-app-i18n/rime-data 1.0.20250124 1.0.20251206 1.0.20260703 1.0.20260826 1.0.20260922: Data resources for Rime Input Method Engine
+app-i18n/rime-data 1.0.20250124 1.0.20251206 1.0.20260703 1.0.20260826 1.0.20260922 1.0.20261121: Data resources for Rime Input Method Engine
 app-i18n/scim 1.4.18-r1: Smart Common Input Method (SCIM) is an Input Method (IM) development platform
 app-i18n/scim-anthy 1.2.7-r2 1.4.0: Japanese input method Anthy IMEngine for SCIM
 app-i18n/scim-bridge 0.4.16-r3: Yet another IM-client of SCIM
@@ -3310,7 +3310,7 @@ app-text/htag 0.0.24-r1: random signature maker
 app-text/html-xml-utils 8.7-r1: A number of simple utilities for manipulating HTML and XML files
 app-text/html2text 2.2.3-r1 2.4.0: HTML to text converter, aimed at email for clients like Mutt
 app-text/html401 19991224-r4: DTDs for the HyperText Markup Language 4.01
-app-text/htmldoc 1.9.16-r1 1.9.24: Convert HTML pages into a PDF document
+app-text/htmldoc 1.9.24: Convert HTML pages into a PDF document
 app-text/htmlinc 1.0_beta1-r2: HTML Include System by Ulli Meybohm
 app-text/htmlmin 0.1.13: A configurable HTML Minifier with safety features (htmlmin2 fork)
 app-text/htmlrecode 1.3.1-r2: Recodes HTML file using a new character set
@@ -5006,8 +5006,8 @@ dev-java/bndlib 7.4.0: bndlib: A Swiss Army Knife for OSGi
 dev-java/brotli-dec 0.1.2-r1: Brotli decompressor
 dev-java/browserlauncher2 1.3-r3: A library that facilitates opening a browser from a Java application
 dev-java/bsf 2.4.0-r7: Bean Script Framework
-dev-java/bsh 3.0.0_rc1: A small embeddable Java source interpreter
-dev-java/bsh-bsf-engine 3.0.0_rc1: Beanshell BSF engine
+dev-java/bsh 3.0.0_rc1 3.0.0: A small embeddable Java source interpreter
+dev-java/bsh-bsf-engine 3.0.0_rc1 3.0.0: Beanshell BSF engine
 dev-java/byaccj 1.15-r3: A Java extension of BSD YACC-compatible parser generator
 dev-java/byte-buddy 1.18.16: Offers convenience for attaching an agent to the local or a remote VM
 dev-java/c3p0 0.9.5.5-r3: JDBC drivers with JNDI-bindable DataSources
@@ -5166,7 +5166,7 @@ dev-java/jdisasm 1.0.6: A disassembler for Java .class files
 dev-java/jdom 1.1.3-r2 2.0.6.1: Java-based solution for accessing, manipulating, and outputting XML data
 dev-java/jeromq 0.6.0-r1: Pure Java implementation of libzmq
 dev-java/jetbrains-annotations 26.1.0: Annotations for JVM-based languages
-dev-java/jettison 1.5.4: A StAX implementation for JSON
+dev-java/jettison 1.5.4 1.5.8: A StAX implementation for JSON
 dev-java/jffi 1.3.13 1.4.0: Java Foreign Function Interface
 dev-java/jflex 1.9.1-r1: JFlex is a lexical analyzer generator for Java
 dev-java/jimfs 1.3.1-r1: An in-memory file system for Java 7+
@@ -5241,8 +5241,8 @@ dev-java/objenesis 3.6: A library for instantiating Java objects
 dev-java/ognl 3.1.24: Object Graph Navigation Library
 dev-java/open-test-reporting-events 0.1.0_pre1 0.2.0_pre1: Language-agnostic test reporting format and tooling
 dev-java/open-test-reporting-schema 0.1.0_pre1: Language-agnostic test reporting format and tooling
-dev-java/openjdk 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27.0.1.1_p4 28_alpha26 29_alpha0: Open source implementation of the Java programming language
-dev-java/openjdk-bin 8.512_p09 8.514_p01 11.0.33_p10 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27.0.1.1_p4 28_alpha26: Prebuilt Java JDK binaries provided by Eclipse Temurin
+dev-java/openjdk 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27.0.1.1_p4 28_alpha27 29_alpha1: Open source implementation of the Java programming language
+dev-java/openjdk-bin 8.512_p09 8.514_p01 11.0.33_p10 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27.0.1.1_p4 28_beta27: Prebuilt Java JDK binaries provided by Eclipse Temurin
 dev-java/openjdk-jre-bin 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2: Prebuilt Java JRE binaries provided by Eclipse Temurin
 dev-java/openjfx 11.0.11_p1-r5: Java OpenJFX client application platform
 dev-java/opentelemetry-java 1.49.0: OpenTelemetry Context (Incubator)
@@ -5307,7 +5307,7 @@ dev-java/unbescape 1.1.6 1.1.8: Advanced yet easy-to-use escape/unescape library
 dev-java/univocity-parsers 2.9.1: A collection of extremely fast and reliable parsers for Java
 dev-java/velocity 2.4.1: Apache Velocity is a general purpose template engine
 dev-java/waffle-jna 3.5.1: Enable drop-in Windows Single Sign On for popular Java web servers
-dev-java/woodstox-core 7.1.0: An XML processor that implements Stax (JSR-173), SAX2 and Stax2 APIs
+dev-java/woodstox-core 7.1.0 7.3.0: An XML processor that implements Stax (JSR-173), SAX2 and Stax2 APIs
 dev-java/wsdl4j 1.6.3-r1: Web Services Description Language for Java Toolkit (WSDL4J)
 dev-java/xalan 2.7.3-r3: Transforming XML documents into HTML, text, or other XML document types
 dev-java/xalan-serializer 2.7.3-r1: Transforming XML documents into HTML, text, or other XML document types
@@ -5546,7 +5546,7 @@ dev-libs/cxx-rust-cssparser 1.1.0: C++ library for parsing CSS that uses the Rus
 dev-libs/cxxopts 3.0.0-r1 3.2.0-r1 3.2.1 3.2.1-r1 3.3.1: Lightweight C++ command line option parser
 dev-libs/cxxtools 3.0-r3 3.0-r5: Collection of general purpose C++-classes
 dev-libs/cyberjack 3.99.5_p17: REINER SCT cyberJack USB chipcard reader user space driver
-dev-libs/cyrus-sasl 2.1.28-r4 2.1.28-r5 2.1.28-r6: The Cyrus SASL (Simple Authentication and Security Layer)
+dev-libs/cyrus-sasl 2.1.28-r6: The Cyrus SASL (Simple Authentication and Security Layer)
 dev-libs/d0_blind_id 1.0_p20201124: Blind-ID library for user identification using RSA blind signatures
 dev-libs/darts 0.32h_pre20181117064816 9999: Darts-clone (Double-ARray Trie System) C++ library
 dev-libs/date 3.0.3 3.0.6: Date and time library based on the C++11/14/17 <chrono> header
@@ -5833,7 +5833,7 @@ dev-libs/libtomcrypt 1.18.2-r4: LibTomCrypt is a comprehensive, modular and port
 dev-libs/libtomfloat 0.02-r1: library for floating point number manipulation
 dev-libs/libtommath 1.2.1 1.3.0: Optimized and portable routines for integer theoretic applications
 dev-libs/libtompoly 0.04-r3: Portable ISO C library for polynomial basis arithmetic
-dev-libs/libtpms 0.10.2: Library providing software emulation of a TPM
+dev-libs/libtpms 0.10.2 0.10.3: Library providing software emulation of a TPM
 dev-libs/libtracecmd 1.5.2 1.5.3 1.5.5: Linux kernel tracecmd library
 dev-libs/libtraceevent 1.8.3 1.8.4 1.8.6 1.8.7 1.9.0: Linux kernel trace event library
 dev-libs/libtracefs 1.8.1 1.8.2 1.8.3: Linux kernel trace file system library
@@ -11022,7 +11022,7 @@ dev-util/google-perftools 2.15 2.16 2.17.2 2.19.2: Fast, multi-threaded malloc()
 dev-util/gource 0.55: A software version control visualization tool
 dev-util/gperf 3.1-r2 3.2.1 3.3: A perfect hash function generator
 dev-util/gpp 2.28: A generic preprocessor
-dev-util/gprof2dot 2025.4.14 2025.4.14-r1: Converts profiling output to dot graphs
+dev-util/gprof2dot 2025.4.14 2025.4.14-r1 2026.12.5: Converts profiling output to dot graphs
 dev-util/gtest-parallel 20250716-r1: Run Google Test suites in parallel
 dev-util/gtk-builder-convert 2.24.33: Converts Glade files to GtkBuilder XML format
 dev-util/gtk-doc 1.34.0-r2 1.36.1: GTK+ Documentation Generator
@@ -13324,7 +13324,7 @@ media-libs/alsa-ucm-conf 1.2.14 1.2.15.3 1.2.16 1.2.16.1: ALSA ucm configuration
 media-libs/alure 1.2-r4: The OpenAL Utility Toolkit
 media-libs/amdgpu-pro-vulkan 22.40.6.1580631-r1 23.40.0.1741713 24.30.2125445 25.10.2203192: AMD's closed source vulkan driver, from Radeon Software for Linux
 media-libs/amf-headers 1.5.2: The Advanced Media Framework (AMF) SDK
-media-libs/ampache_browser 1.0.7-r1 1.0.8: Ampache desktop client library
+media-libs/ampache_browser 1.0.8 1.0.9: Ampache desktop client library
 media-libs/aribb24 1.0.3-r2: Library for decoding ARIB STD-B24 subtitles
 media-libs/assimp 5.4.3-r1 6.0.2: Importer library to import assets from 3D files
 media-libs/aubio 0.4.9-r5: Library for audio labelling
@@ -14858,7 +14858,7 @@ net-dns/redis-knot 3.5.10 3.6.2: Redis module for Knot DNS
 net-dns/resolv_wrapper 1.1.8: Wrapper for DNS name resolving or DNS faking
 net-dns/resolvconf-symlink 0: Make /etc/resolv.conf a symlink to a runtime-writable location
 net-dns/s6-dns 2.4.1.0 2.4.1.1 2.4.1.2: Suite of DNS client programs and libraries for Unix systems
-net-dns/smartdns 48.2 48.4: A local DNS server returns the fastest access results
+net-dns/smartdns 48.4 48.5: A local DNS server returns the fastest access results
 net-dns/unbound 1.26.1 1.26.2: A validating, recursive and caching DNS resolver
 net-dns/updatedd 2.6-r8: Dynamic DNS client with plugins for several dynamic dns services
 net-dns/valtz 0.8: Validation tool for tinydns-data zone files
@@ -14885,7 +14885,7 @@ net-firewall/rtsp-conntrack 5.3-r2: RTSP conntrack module for Netfilter
 net-firewall/shorewall 5.2.8-r2: A high-level tool for configuring Netfilter
 net-firewall/ufw 0.36.2: A program used to manage a netfilter firewall
 net-firewall/xtables-addons 3.29 3.31: iptables extensions not yet accepted in the main kernel
-net-fs/autofs 5.1.9-r2: Kernel based automounter
+net-fs/autofs 5.1.9-r2 5.2.0: Kernel based automounter
 net-fs/btfs 2.24: Bittorrent filesystem based on FUSE
 net-fs/cifs-utils 7.5-r1 7.6-r1 7.7-r1 7.8-r1 7.9: Tools for Managing Linux CIFS Client Filesystems
 net-fs/curlftpfs 0.9.2-r5: File system for accessing ftp hosts based on FUSE
@@ -14902,7 +14902,7 @@ net-fs/s3backer 2.1.3 2.1.6: A filesystem that contains a single file backed by 
 net-fs/s3fs 1.95-r1 1.96: Amazon S3 mounting via fuse
 net-fs/samba 4.23.9 4.23.10 4.23.11 4.23.12 4.23.13 4.24.4 4.24.5 4.24.6 4.24.7 4.24.8 4.24.8-r1 4.24.9 4.24.9-r1 4.25.0 4.25.1 4.25.2: Samba Suite Version 4
 net-fs/smbnetfs 0.6.3: FUSE filesystem for SMB shares
-net-fs/sshfs 3.7.6: Fuse-filesystem utilizing the sftp service
+net-fs/sshfs 3.7.6 3.7.7: Fuse-filesystem utilizing the sftp service
 net-fs/wdfs 1.4.2-r4: WebDAV filesystem with special features for accessing subversion repositories
 net-ftp/atftp 0.8.0 0.8.2: Advanced TFTP implementation client/server
 net-ftp/cmdftp 0.9.8: Light weight, yet robust command line FTP client with shell-likefunctions
@@ -14954,7 +14954,7 @@ net-im/sendxmpp 1.24: A perl-script to send xmpp (jabber), similar to what mail(
 net-im/sendxmpp-scala 1.2.1 1.2.2-r1 9999: Send XMPP (Jabber) messages via command line
 net-im/signal-cli-bin 0.13.9 0.13.19 0.14.1 0.14.8: Send and receive messages of Signal Messenger over a command line interface
 net-im/signal-desktop-bin 8.36.0: Allows you to send and receive messages of Signal Messenger on your computer
-net-im/slack 4.51.191 4.53.287: Team collaboration tool
+net-im/slack 4.53.287 4.53.292: Team collaboration tool
 net-im/spectrum2 2.2.1_p20260727-r1: An open source instant messaging transport
 net-im/swift 4.0.3-r3: Cross-platform C++ library for implementing XMPP applications
 net-im/synapse 1.152.1 1.155.0 1.156.0: Reference implementation of Matrix homeserver
@@ -15738,7 +15738,7 @@ net-voip/sipvicious 0.3.7 0.3.8: SIPVicious is a SIP security package
 net-voip/umurmur 0.3.1: Minimalistic Murmur (Mumble server)
 net-voip/yate 6.2.0: The Yate AV Suite
 net-vpn/6tunnel 0.13-r1: TCP proxy for applications that don't speak IPv6
-net-vpn/candy 6.1.10 6.1.11: A reliable, low-latency, and anti-censorship virtual private network
+net-vpn/candy 6.1.11 6.1.13: A reliable, low-latency, and anti-censorship virtual private network
 net-vpn/cloudflare-warp 2026.8.2100.0 2026.8.2110.0 2026.8.2115.0 2026.9.3927.0: Cloudflare Warp Client
 net-vpn/cloudflared 2026.8.2 2026.10.4 2026.11.0: A command-line client and tunneling daemon for Cloudflare Tunnel
 net-vpn/corkscrew 2.0-r1 3.1: Tool for tunneling SSH through HTTP proxies
@@ -17324,7 +17324,7 @@ sys-apps/ethq 0.7.0 9999: Ethernet NIC Queue stats viewer
 sys-apps/ethtool 7.0 7.2: Utility for examining and tuning ethernet-based network interfaces
 sys-apps/eza 0.23.4 0.23.4-r1 0.23.5: A modern, maintained replacement for ls
 sys-apps/fakechroot 2.20.1_p2 2.20.1_p15: Provide a faked chroot environment without requiring root privileges
-sys-apps/fakeroot 1.32.2 1.33: A fake root environment by means of LD_PRELOAD and SysV IPC (or TCP) trickery
+sys-apps/fakeroot 1.32.2 1.33 2.1.4: A fake root environment by means of LD_PRELOAD and SysV IPC (or TCP) trickery
 sys-apps/fbset 2.1: A utility to set the framebuffer videomode
 sys-apps/fd 10.5.0 10.5.1 10.5.2: Alternative to find that provides sensible defaults for 80% of the use cases
 sys-apps/file 5.46-r3 5.47-r1 5.47-r2 5.47-r3 5.48 9999: Identify a file's format by scanning binary data for patterns
@@ -17983,7 +17983,7 @@ sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 9999: Gentoo automatic kernel bu
 sys-kernel/gentoo-kernel 6.1.193 6.6.163 6.12.119 6.12.120 6.18.65 6.18.66 7.3.6 7.3.7: Linux kernel built with Gentoo patches
 sys-kernel/gentoo-kernel-bin 6.1.193 6.6.163 6.12.119 6.12.120 6.18.65 6.18.66 7.3.6 7.3.7: Pre-built Linux kernel with Gentoo patches
 sys-kernel/gentoo-kernel-modprep 6.1.193 6.6.163 6.12.119 6.12.120 6.18.65 6.18.66 7.3.6 7.3.7: Minimal subset of gentoo-kernel-bin for building modules, for containers
-sys-kernel/gentoo-sources 6.1.193 6.6.163 6.12.119 6.12.120 6.18.65 6.18.66 7.3.6 7.3.7: Full sources including the Gentoo patchset for the 7.3 kernel tree
+sys-kernel/gentoo-sources 6.1.193 6.1.194 6.6.163 6.6.164 6.12.119 6.12.120 6.12.121 6.18.65 6.18.66 6.18.67 7.3.6 7.3.7 7.3.8: Full sources including the Gentoo patchset for the 7.3 kernel tree
 sys-kernel/git-sources 7.4_rc1 7.4_rc2 7.4_rc3 7.4_rc4 7.4_rc5: The very latest -git version of the Linux kernel
 sys-kernel/gnumach 1.8_p20260224 1.8_p20260330 1.8_p20260630 9999: GNU Mach microkernel, for the Hurd
 sys-kernel/hurd 0.9_p20251029 0.9_p20260331 0.9_p20260630 9999: GNU Hurd is the GNU project's replacement for UNIX
@@ -18006,7 +18006,7 @@ sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1 1.2.0: DBUS on-demand loader of
 sys-kernel/udev-hid-bpf 2.2.0_p20251121 2.3.0_p20260703: Automatic HID-BPF loader based on udev events for device workarounds
 sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based POSIX initramfs generator with TOML definitions
 sys-kernel/vanilla-kernel 6.1.193 6.1.9999 6.6.163 6.6.9999 6.12.119 6.12.120 6.12.9999 6.18.65 6.18.66 6.18.9999 7.3.6 7.3.7: Linux kernel built from vanilla upstream sources
-sys-kernel/vanilla-sources 6.1.193 6.6.163 6.12.120 6.18.66 7.3.7: Full sources for the Linux kernel
+sys-kernel/vanilla-sources 6.1.194 6.6.164 6.12.121 6.18.67 7.3.8: Full sources for the Linux kernel
 sys-kernel/virtme-ng 1.41 1.42: Quickly build and run kernels inside a virtualized snapshot of your live system
 sys-kernel/zen-sources 7.3.6: The Zen Kernel Live Sources
 sys-libs/argp-standalone 1.5.0: Standalone argp library for use with musl
@@ -18889,7 +18889,7 @@ x11-misc/rofi 1.7.9.1 2.0.0 9999: A window switcher, run dialog and dmenu replac
 x11-misc/rofi-calc 2.5.0 2.5.1: Do live calculations in rofi!
 x11-misc/rofi-file-browser-extended 1.3.1-r2: A file browser for rofi
 x11-misc/rss-glx 0.9.1-r4: Really Slick OpenGL Screensavers for XScreenSaver
-x11-misc/safeeyes 3.5.0 3.5.1 3.6.1 3.6.3: Linux alternative to EyeLeo
+x11-misc/safeeyes 3.5.0 3.5.1 3.6.1 3.6.3 3.7.0: Linux alternative to EyeLeo
 x11-misc/screen-message 0.28 0.29: Display a multi-line message large, fullscreen, black on white
 x11-misc/screengrab 3.2.0-r2 3.3.0: Qt GUI Screenshot Utility
 x11-misc/screenkey 1.5_p20230109-r3 9999: A screencast tool to display your keys inspired by Screenflick
