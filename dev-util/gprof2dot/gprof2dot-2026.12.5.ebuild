@@ -17,11 +17,14 @@ HOMEPAGE="
 
 LICENSE="LGPL-3+"
 SLOT="0"
-KEYWORDS="~amd64"  # ~x86 dropped for dev-python/jsonschema
+KEYWORDS="amd64 ~x86"
 IUSE="test"
 
 DEPEND="
 	test? ( dev-python/jsonschema[${PYTHON_USEDEP}] )
 "
+
+# Disable plugin autoloading
+EPYTEST_PLUGINS=()
 
 distutils_enable_tests pytest
