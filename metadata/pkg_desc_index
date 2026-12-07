@@ -1422,7 +1422,7 @@ app-crypt/acr38u 1.7.11-r5: Non CCID driver for ACR38 AC1038-based Smart Card Re
 app-crypt/adcli 0.9.3.1: Tool for performing actions on an Active Directory domain
 app-crypt/aescrypt 3.16: Advanced file encryption using AES
 app-crypt/aespipe 2.4f-r1 2.4j: Encrypts data from stdin to stdout
-app-crypt/age 1.3.1 1.3.1-r1: A simple, modern and secure encryption tool (and Go library)
+app-crypt/age 1.3.1-r1 1.4.0: A simple, modern and secure encryption tool (and Go library)
 app-crypt/argon2 20190702-r1: Password hashing software that won the Password Hashing Competition (PHC)
 app-crypt/asedriveiiie-serial 3.5: ASEDriveIIIe Serial Card Reader
 app-crypt/asedriveiiie-usb 3.5: ASEDriveIIIe USB Card Reader
@@ -1558,7 +1558,7 @@ app-crypt/tpm2-openssl 1.3.0-r1: OpenSSL Provider for TPM2 integration
 app-crypt/tpm2-pkcs11 1.10.1: A PKCS#11 interface for TPM2 hardware
 app-crypt/tpm2-tools 5.7 5.7.1 5.8: Tools for the TPM 2.0 TSS
 app-crypt/tpm2-totp 0.3.0-r1: Attest the trustworthiness of a device against a human using time-based OTP
-app-crypt/tpm2-tss 4.1.3-r2 4.1.4 4.1.6 4.2.0 4.2.2: TCG Trusted Platform Module 2.0 Software Stack
+app-crypt/tpm2-tss 4.1.3-r2 4.1.4 4.1.6 4.1.7 4.2.0 4.2.2 4.2.3: TCG Trusted Platform Module 2.0 Software Stack
 app-crypt/trousers 0.3.15-r1: An open-source TCG Software Stack (TSS) v1.1 implementation
 app-crypt/uacme 1.8.1: A client for the RFC8555 ACMEv2 protocol
 app-crypt/ubuntu-keyring 2023.11.28.1 2026.08.18: GnuPG archive keys of the Ubuntu archive
@@ -1776,7 +1776,7 @@ app-doc/devmanual 0_pre20260901 9999: The Gentoo Development Guide
 app-doc/dita-ot-bin 4.4.1 4.4.2: Darwin Information Typing Architecture - Open Toolkit publishing engine
 app-doc/diveintopython 3-r2: 'Dive Into Python' by Mark Pilgrim - Python 3
 app-doc/e16-docs 0.16.8.0.2-r2: The E16 online help
-app-doc/eclass-manpages 20260904 99999999: Collection of Gentoo eclass manpages
+app-doc/eclass-manpages 20260904 20261206 99999999: Collection of Gentoo eclass manpages
 app-doc/elisp-manual 18.1.03-r1 19.2.4.2-r1 20.2.5-r1 21.2.8-r3 22.2.9-r1 23.4-r1 24.5-r1 25.3-r1 26.3-r1 27.2-r1 28.2-r1 29.4-r1 30.2: The GNU Emacs Lisp Reference Manual
 app-doc/execline-man-pages 2.9.6.1.1 2.9.9.1.1: mdoc port of the HTML documentation for the execline suite
 app-doc/geant-docs 4.11.4: User documentation for Geant4 physics simulation toolkit
@@ -3083,14 +3083,15 @@ app-officeext/texmaths 0.48.2: LaTeX Equation Editor for LibreOffice
 app-pda/dynamite 0.1.1_p20120512: A tool for decompressing data compressed with PKWARE Data Compression Library
 app-pda/gtkpod 2.1.5-r6: A graphical user interface to the Apple productline
 app-pda/ideviceinstaller 1.1.1: A tool to interact with the installation_proxy of an Apple's iDevice
-app-pda/ifuse 1.1.4: Mount Apple iPhone/iPod Touch file systems for backup purposes
+app-pda/ifuse 1.1.4 1.2.1: Mount Apple iPhone/iPod Touch file systems for backup purposes
 app-pda/jpilot 2.0.1: Desktop Organizer Software for the Palm Pilot
-app-pda/libimobiledevice 1.3.0_p20240201-r1: Support library to communicate with Apple iPhone/iPod Touch devices
-app-pda/libimobiledevice-glue 1.3.1: Support library for libimobiledevice projects
-app-pda/libplist 2.6.0: Support library to deal with Apple Property Lists (Binary & XML)
+app-pda/libimobiledevice 1.3.0_p20240201-r1 1.4.0: Support library to communicate with Apple iPhone/iPod Touch devices
+app-pda/libimobiledevice-glue 1.3.1 1.3.3: Support library for libimobiledevice projects
+app-pda/libplist 2.6.0 2.7.0: Support library to deal with Apple Property Lists (Binary & XML)
+app-pda/libtatsu 1.1.1: Library handling the communication with Apple's Tatsu Signing Server (TSS)
 app-pda/libusbmuxd 2.1.0 2.1.1: USB multiplex daemon for use with Apple iPhone/iPod Touch devices
 app-pda/pilot-link 0.12.5-r4 0.12.5-r5: Suite of tools for moving data between a Palm device and a desktop
-app-pda/usbmuxd 1.1.1_p20231011 1.1.1_p20240915: USB multiplex daemon for use with Apple iPhone/iPod Touch devices
+app-pda/usbmuxd 1.1.1_p20231011 1.1.1_p20240915 1.1.1_p20261125: USB multiplex daemon for use with Apple iPhone/iPod Touch devices
 app-portage/cfg-update 1.8.9-r2 1.8.9-r3 1.8.11 1.11.0: Easy to use GUI & CLI alternative for etc-update
 app-portage/command-not-found 0.0.7-r1 0.0.8: Command-not-found handler for Gentoo
 app-portage/conf-update 1.0.3-r1: conf-update is a ncurses-based config management utility
@@ -8285,7 +8286,7 @@ dev-python/aiohttp-socks 0.12.0: SOCKS proxy connector for aiohttp
 dev-python/aiohttp-theme 0.1.7: Sphinx theme for aiohttp
 dev-python/aioitertools 0.13.0: itertools and builtins for AsyncIO and mixed iterables
 dev-python/aiopylgtv 0.4.1-r1: Python library to control webOS-based LG TV devices
-dev-python/aioquic 1.2.0 1.7.0 1.7.1 1.7.2 1.8.0 1.9.1 1.9.2: An implementation of QUIC and HTTP/3
+dev-python/aioquic 1.2.0 1.7.2 1.8.0 1.9.1 1.9.2 1.9.3: An implementation of QUIC and HTTP/3
 dev-python/aioresponses 0.7.9: Helper to mock/fake web requests in Python's aiohttp package
 dev-python/aiorpcx 0.25.0: Generic async RPC implementation, including JSON-RPC
 dev-python/aiosignal 1.4.0: A list of registered asynchronous callbacks
@@ -8317,7 +8318,7 @@ dev-python/apache-libcloud 3.9.1: Unified Interface to the Cloud - python suppor
 dev-python/apipkg 3.0.2: Namespace control and lazy-import mechanism
 dev-python/apispec 6.10.1: A pluggable API specification generator
 dev-python/appdirs 1.4.4-r3: Module for determining appropriate platform-specific dirs
-dev-python/apprise 2.1.0 2.2.0 2.3.0: Push Notifications that work with just about every platform
+dev-python/apprise 2.1.0 2.2.0 2.3.0 2.4.0: Push Notifications that work with just about every platform
 dev-python/apscheduler 3.11.3: In-process task scheduler with Cron-like capabilities
 dev-python/apsw 3.53.4.0 3.54.1.0: APSW - Another Python SQLite Wrapper
 dev-python/argcomplete 3.7.2 3.8.0: Bash tab completion for argparse
@@ -8380,8 +8381,8 @@ dev-python/binaryornot 0.6.0: Ultra-lightweight pure Python package to guess whe
 dev-python/bincopy 20.1.1: Mangling of various file formats that conveys binary information
 dev-python/bitarray 3.12.3 3.12.4 3.12.5: Efficient arrays of booleans -- C extension
 dev-python/bitstring 5.0.0: A pure Python module for creation and analysis of binary data
-dev-python/black 26.10.1: The uncompromising Python code formatter
-dev-python/blake3 1.0.11: Python bindings for the BLAKE3 cryptographic hash function
+dev-python/black 26.10.1 26.12.0: The uncompromising Python code formatter
+dev-python/blake3 1.0.11 1.0.12: Python bindings for the BLAKE3 cryptographic hash function
 dev-python/bleach 6.4.0: An easy whitelist-based HTML-sanitizing tool
 dev-python/blessed 1.52.0 1.53.0: Library for making terminal apps using colors, keyboard input and positioning
 dev-python/blinker 1.9.0: Fast, simple object-to-object and broadcast signaling
@@ -8475,7 +8476,7 @@ dev-python/cookies 2.2.1-r2: Friendlier RFC 6265-compliant cookie parser/rendere
 dev-python/coverage 7.17.0 7.17.2 7.17.3 7.17.4 7.17.5 7.18.0: Code coverage measurement for Python
 dev-python/cppheaderparser 2.7.4-r1: Parse C++ header files and generate a data structure
 dev-python/cppy 1.3.1: C++ header library which makes it easier to write Python extension modules
-dev-python/cramjam 2.14.0: Thin Python bindings to de/compression algorithms in Rust
+dev-python/cramjam 2.14.0 2.15.0: Thin Python bindings to de/compression algorithms in Rust
 dev-python/crashtest 0.4.1: Python library that makes exceptions handling and inspection easier
 dev-python/crc32c 2.9: CRC32c algorithm in hardware and software
 dev-python/crcmod 1.7-r5: Python CRC Generator module
@@ -8540,7 +8541,7 @@ dev-python/django-crispy-forms 2.7: DRY Django forms
 dev-python/django-debug-toolbar 8.0.0: A configurable set of panels that display various debug information
 dev-python/django-filter 26.2: Django app allowing declarative dynamic QuerySet filtering from URL parameters
 dev-python/django-js-asset 5.0.0: Script tag with additional attributes for django.forms.Media
-dev-python/django-otp 1.7.5 1.7.6: Django framework adding two-factor authentication using one-time passwords
+dev-python/django-otp 1.7.6 1.8.0: Django framework adding two-factor authentication using one-time passwords
 dev-python/django-polymorphic 4.11.7: Seamless Polymorphic Inheritance for Django Models
 dev-python/django-prometheus 2.5.0: Library to export Django metrics for Prometheus
 dev-python/django-redis 7.0.0: Full featured redis cache backend for Django
@@ -8742,7 +8743,7 @@ dev-python/hvac 2.4.0: HashiCorp Vault API client
 dev-python/hypercorn 0.18.0: A ASGI Server based on Hyper libraries and inspired by Gunicorn
 dev-python/hyperframe 6.1.0: HTTP/2 framing layer for Python
 dev-python/hyperlink 21.0.0-r1: A featureful, correct URL for Python
-dev-python/hypothesis 6.170.14 6.170.15 6.170.16 6.170.17 6.170.23 6.170.24 6.170.27 6.170.29: A library for property based testing
+dev-python/hypothesis 6.170.15 6.170.16 6.170.17 6.170.23 6.170.24 6.170.27 6.170.29 6.170.32: A library for property based testing
 dev-python/hypothesis-gentoo 4: Plugin to create 'gentoo' hypothesis profile, disabling health checks
 dev-python/icalendar 7.3.0 7.3.2: RFC 5545 compatible parser and generator of iCalendar files
 dev-python/id 1.6.1: A tool for generating OIDC identities
@@ -8766,7 +8767,7 @@ dev-python/inflection 0.5.1-r1 0.6.1: A port of Ruby on Rails' inflector to Pyth
 dev-python/ini2toml 0.15: Automatically conversion of .ini/.cfg files to TOML equivalents
 dev-python/iniconfig 2.3.1: Brain-dead simple config-ini parsing
 dev-python/iniparse 0.5.2 0.5.3: Better INI parser for Python
-dev-python/inline-snapshot 0.36.1 0.36.2 0.37.0: Create and update inline snapshots in your Python tests
+dev-python/inline-snapshot 0.36.1 0.36.2 0.37.0 0.37.1: Create and update inline snapshots in your Python tests
 dev-python/insipid-sphinx-theme 0.4.4: Insipid Sphinx theme
 dev-python/installer 1.1.0: A library for installing Python wheels
 dev-python/intelhex 2.3.0-r1: Python library for Intel HEX files manipulations
@@ -8884,7 +8885,7 @@ dev-python/leechcorepyc 2.22.3: Python binding for LeechCore Physical Memory Acq
 dev-python/legacy-cgi 2.6.4: Fork of the standard library cgi and cgitb modules (deprecated)
 dev-python/lesscpy 0.15.2: A compiler written in Python for the LESS language
 dev-python/levenshtein 0.27.5 0.27.6: Functions for fast computation of Levenshtein distance, and edit operations
-dev-python/lhafile 0.3.1: LHA archive support for Python
+dev-python/lhafile 0.3.1 0.4.1: LHA archive support for Python
 dev-python/libarchive-c 5.3: A Python interface to libarchive
 dev-python/libcst 1.9.0: A concrete syntax tree with AST-like properties for Python
 dev-python/libevdev 0.13.1: Python wrappers for the libevdev library
@@ -8970,7 +8971,7 @@ dev-python/mmtf-python 1.1.3: The python implementation of the MMTF API, decoder
 dev-python/mock 5.2.0: Rolling backport of unittest.mock for all Pythons
 dev-python/moddb 0.13.0: Python scrapper to access ModDB mods, games and more as objects
 dev-python/more-itertools 11.2.1: More routines for operating on iterables, beyond itertools
-dev-python/moto 4.2.14 5.2.4 5.2.5 5.2.6: Mock library for boto
+dev-python/moto 4.2.14 5.2.5 5.2.6 5.2.7: Mock library for boto
 dev-python/mpdlcd 0.5.2-r2: A small tool to display the MPD status on a LCDproc server
 dev-python/mpi4py 4.1.2: Message Passing Interface for Python
 dev-python/mpmath 1.4.1: Python library for arbitrary-precision floating-point arithmetic
@@ -9144,7 +9145,7 @@ dev-python/pooch 1.8.2 1.9.0: Manage your Python library's sample data files
 dev-python/portalocker 4.4.2: A library for Python file locking
 dev-python/portend 3.2.1: TCP port monitoring utilities
 dev-python/poyo 0.5.0-r1: A lightweight YAML Parser for Python
-dev-python/pplpy 0.9.0: Python bindings for the Parma Polyhedra Library (PPL)
+dev-python/pplpy 0.9.0 0.10.0: Python bindings for the Parma Polyhedra Library (PPL)
 dev-python/precis-i18n 1.1.2: Internationalized Usernames and Passwords
 dev-python/pretend 1.0.9-r2: A library for stubbing in Python
 dev-python/prettytable 3.18.0 3.19.0: Easily displaying tabular data in a visually appealing ASCII table format
@@ -9279,7 +9280,7 @@ dev-python/pyotp 2.10.0 2.11.2 2.12.0 2.12.1 2.12.2 2.12.3 2.12.4: PyOTP is a Py
 dev-python/pyparsing 3.3.3: Easy-to-use Python module for text parsing
 dev-python/pyparted 3.13.0: Python bindings for sys-block/parted
 dev-python/pypax 0.9.5-r2 9999: Python module to get or set either PT_PAX and/or XATTR_PAX flags
-dev-python/pypdf 6.21.2 6.21.4 7.0.0 7.0.1 7.1.0 7.1.1 7.2.0: Python library to work with PDF files
+dev-python/pypdf 7.0.0 7.0.1 7.1.0 7.1.1 7.2.0 7.3.0: Python library to work with PDF files
 dev-python/pyperclip 1.11.0: A cross-platform clipboard module for Python
 dev-python/pyphen 0.18.1 0.19.0: Python module for hyphenation using hunspell dictionaries
 dev-python/pypi-attestations 0.0.30 0.0.31 0.0.32: Convert between Sigstore Bundles and PEP-740 Attestation objects
@@ -9289,7 +9290,7 @@ dev-python/pypng 0.20220715.0: Pure Python PNG image encoder/decoder
 dev-python/pypresence 4.6.2: Complete Discord IPC and Rich Presence wrapper library in Python
 dev-python/pyprof2calltree 1.4.5-r1: Convert python profile data to kcachegrind calltree form
 dev-python/pyproj 3.8.0: Python interface to the PROJ library
-dev-python/pyproject-api 1.12.2 1.12.3 1.12.4 1.12.5 1.12.6: API to interact with the python pyproject.toml based projects
+dev-python/pyproject-api 1.12.4 1.12.5 1.12.6 1.12.7: API to interact with the python pyproject.toml based projects
 dev-python/pyproject-hooks 1.3.3: Wrappers to build Python packages using PEP 517 hooks
 dev-python/pyproject-metadata 0.12.1: PEP 621 metadata parsing
 dev-python/pypugjs 7.0.0: Pug (Jade) syntax adapter for Django, Jinja2 and Mako templates
@@ -9316,7 +9317,7 @@ dev-python/pysequoia 0.1.35 0.1.36: Provides OpenPGP facilities using Sequoia-PG
 dev-python/pyserial 3.5-r3: Python Serial Port extension
 dev-python/pyside 6.11.3 6.12.1 6.9999: Python bindings for the Qt framework
 dev-python/pysimdjson 8.0.0: Python bindings for simdjson
-dev-python/pysmi 2.0.0: Pure-Python implementation of SNMP/SMI MIB parsing and conversion library
+dev-python/pysmi 2.0.0 2.0.1: Pure-Python implementation of SNMP/SMI MIB parsing and conversion library
 dev-python/pysnmp 7.1.30 7.1.32 7.1.33 7.1.34 7.1.35: Python SNMP library
 dev-python/pysnmp-mibs 0.1.6-r1: SNMP framework in Python - MIBs
 dev-python/pysnmpcrypto 0.0.4: Strong cryptography support for PySNMP (SNMP library for Python)
@@ -9455,7 +9456,7 @@ dev-python/python-swiftclient 4.11.0: Python bindings to the OpenStack Object St
 dev-python/python-systemd 235: Python module for native access to the systemd facilities
 dev-python/python-tests 0.3.14.10 0.3.14.10_p1 0.3.14.9999 0.3.15.2 0.3.15.2_p1 0.3.15.9999 3.12.16 3.12.9999 3.13.18_p1 3.13.9999 3.14.10_p1 3.14.9999 3.15.2 3.15.2_p1 3.15.9999: Test modules from dev-lang/python
 dev-python/python-tlsh 4.12.1: Fuzzy matching library - C++ extension for Python
-dev-python/python-utils 4.1.4 4.2.0 4.2.1 4.2.2: Collection of small Python functions & classes
+dev-python/python-utils 4.2.0 4.2.1 4.2.2 5.0.0: Collection of small Python functions & classes
 dev-python/python-vlc 3.0.21203: Python ctypes-based bindings for libvlc
 dev-python/python-xlib 0.33: A fully functional X client library for Python, written in Python
 dev-python/python-xmp-toolkit 2.1.0: Library for working with XMP metadata
@@ -9515,7 +9516,7 @@ dev-python/redis 8.1.0 8.2.0: Python client for Redis key-value store
 dev-python/reedsolo 2.1.1_beta1-r2: Python Reed Solomon encoder/decoder
 dev-python/referencing 0.37.0: Cross-specification JSON referencing (JSON Schema, OpenAPI...)
 dev-python/reflink 0.2.2: Python wrapper around the reflink system calls
-dev-python/regex 2026.9.29 2026.11.7 2026.11.9 2026.11.15 2026.11.18 2026.11.19 2026.11.23 2026.11.25 2026.11.30 2026.12.2: Alternative regular expression module to replace re
+dev-python/regex 2026.11.7 2026.11.9 2026.11.15 2026.11.18 2026.11.19 2026.11.23 2026.11.25 2026.11.30 2026.12.2 2026.12.6: Alternative regular expression module to replace re
 dev-python/regress 2026.9.1: Python bindings to the Rust regress crate
 dev-python/rencode 1.0.9: Serialization similar to bencode from the BitTorrent project
 dev-python/reno 4.1.0: Release notes manager, storing release notes in a git repo and building docs
@@ -9591,7 +9592,7 @@ dev-python/seedir 0.5.1: Package for creating, editing, and reading folder tree 
 dev-python/segno 1.6.6: Python QR Code and Micro QR Code encoder
 dev-python/selenium 4.34.2 4.35.0 4.52.0 4.53.0 4.54.0: Python language binding for Selenium Remote Control
 dev-python/semantic-version 2.10.0: Python library providing a few tools handling SemVer in Python
-dev-python/semver 3.1.0 3.1.2 3.2.0: A Python module for semantic versioning
+dev-python/semver 3.1.0 3.1.2 3.2.0 3.2.1: A Python module for semantic versioning
 dev-python/send2trash 2.2.0: Sends files to the Trash (or Recycle Bin)
 dev-python/sense-hat 2.6.0: Raspberry Pi Sense HAT python library
 dev-python/serpent 1.43: A simple serialization library based on ast.literal_eval
@@ -9643,7 +9644,7 @@ dev-python/speg 0.3_p20180819-r2: A PEG-based parser interpreter with memoizatio
 dev-python/sphinx 9.2.0: Python documentation generator
 dev-python/sphinx-argparse 0.6.1: Sphinx extension that automatically documents argparse commands and options
 dev-python/sphinx-autoapi 3.8.1 3.9.0: A new approach to API documentation in Sphinx
-dev-python/sphinx-autodoc-typehints 3.13.10 3.17.4 3.17.6 3.17.7 3.17.8: Type hints support for the Sphinx autodoc extension
+dev-python/sphinx-autodoc-typehints 3.13.10 3.17.4 3.17.6 3.17.7 3.17.8 3.17.9: Type hints support for the Sphinx autodoc extension
 dev-python/sphinx-basic-ng 1.0.0_beta2: A modern skeleton for Sphinx themes
 dev-python/sphinx-bootstrap-theme 0.8.1: Sphinx theme integrates the Bootstrap CSS / JavaScript framework
 dev-python/sphinx-celery 2.1.3: Celery Sphinx Theme and Utilities
@@ -9720,7 +9721,7 @@ dev-python/swagger-spec-validator 3.0.4: Validate Swagger specs against Swagger 
 dev-python/sybil 10.1.0: Automated testing for the examples in your documentation
 dev-python/symengine 0.14.1-r3 0.15.0: Python wrappers to the symengine C++ library
 dev-python/sympy 1.14.0-r2: Computer Algebra System in pure Python
-dev-python/syrupy 6.1.1 7.0.0 7.0.1 7.0.2 7.0.3: The sweeter pytest snapshot plugin
+dev-python/syrupy 6.1.1 7.0.0 7.0.1 7.0.2 7.0.3 7.0.4: The sweeter pytest snapshot plugin
 dev-python/tables 3.11.1 3.11.1-r1: Hierarchical datasets for Python
 dev-python/tabulate 0.10.0: Pretty-print tabular data
 dev-python/tagpy 2025.1-r1: Python Bindings for TagLib
@@ -9733,7 +9734,7 @@ dev-python/tcolorpy 0.1.7: tcolorpy is a Python library to apply true color for 
 dev-python/tekore 6.2.0 7.0.0: Spotify Web API client
 dev-python/tempora 5.13.0: Objects and routines pertaining to date and time
 dev-python/tenacity 9.2.1: General-purpose retrying library
-dev-python/termcolor 3.3.0: ANSI Color formatting for output in terminal
+dev-python/termcolor 3.3.0 3.4.0: ANSI Color formatting for output in terminal
 dev-python/terminado 0.18.1: Terminals served to term.js using Tornado websockets
 dev-python/terminaltables3 4.0.0 4.1.0: Generate simple tables in terminals from a nested list of strings
 dev-python/test 0: Virtual to install 'test' package from stdlib
@@ -9791,11 +9792,11 @@ dev-python/txredisapi 1.6.0: Non-blocking redis client for python
 dev-python/txrequests 0.9.6-r1: Asynchronous Python HTTP for Humans
 dev-python/txtorcon 26.6.0: Twisted-based Tor controller client, with state-tracking abstractions
 dev-python/type-lens 0.2.6: A library that allows for utilizing Python types at runtime
-dev-python/typeguard 4.6.0 4.6.1: Run-time type checker for Python
+dev-python/typeguard 4.6.0 4.6.1 4.7.0: Run-time type checker for Python
 dev-python/typer 0.27.3 0.28.0 0.29.0 0.29.1 0.29.2 0.29.3: Build great CLIs. Easy to code. Based on Python type hints
 dev-python/types-docutils 0.23.0.20261030 0.23.0.20261107 0.23.0.20261122: Typing stubs for docutils
 dev-python/types-gdb 16.3.0.20260712 16.3.0.20261116 16.3.0.20261122: Typing stubs for gdb
-dev-python/types-psutil 7.2.2.20260906 7.2.2.20261111 7.2.2.20261122: Typing stubs for psutil
+dev-python/types-psutil 7.2.2.20260906 7.2.2.20261111 7.2.2.20261122 7.2.2.20261206: Typing stubs for psutil
 dev-python/types-python-dateutil 2.9.0.20261029 2.9.0.20261104 2.9.0.20261116 2.9.0.20261122: Typing stubs for python-dateutil
 dev-python/types-setuptools 84.0.0.20261006 84.2.0.20261104 84.2.0.20261122 84.2.0.20261204: Typing stubs for setuptools
 dev-python/typing-extensions 4.16.0: Backported and Experimental Type Hints for Python 3.7+
@@ -14107,7 +14108,7 @@ media-sound/dbmeasure 0.0.20100217: ALSA Volume Control Attenuation Measurement 
 media-sound/dcadec 0.2.0-r1: DTS Coherent Acoustics decoder with support for HD extensions
 media-sound/dcaenc 3-r1: DTS Coherent Acoustics audio encoder
 media-sound/dcd 0.95: A simple command-line based CD Player
-media-sound/deadbeef 1.10.2: DeaDBeeF is a modular audio player similar to foobar2000
+media-sound/deadbeef 1.10.2 1.10.4: DeaDBeeF is a modular audio player similar to foobar2000
 media-sound/declick 0.6.5-r1: Dynamic digital declicker for audio sample files
 media-sound/denemo 2.6.0-r102: A music notation editor
 media-sound/denonavr-cli 4: A simple CLI for Denon AV receivers
@@ -14129,7 +14130,7 @@ media-sound/flack 2.0.6: edit FLAC tags from command line
 media-sound/flacon 12.0.0-r2: Extracts audio tracks from an audio CD image to separate tracks
 media-sound/flake 0.11-r1: An alternative to the FLAC reference encoder
 media-sound/fluid-soundfont 3.1: The Fluid R3 soundfont
-media-sound/fluidsynth 2.4.3 2.4.6-r2 2.4.7 2.4.8 2.5.2-r1 2.5.4 2.5.7 2.5.7-r1: Software real-time synthesizer based on the Soundfont 2 specifications
+media-sound/fluidsynth 2.4.3 2.4.6-r2 2.4.7 2.4.8 2.5.2-r1 2.5.4 2.5.7 2.5.7-r1 2.6.3: Software real-time synthesizer based on the Soundfont 2 specifications
 media-sound/fmdrv 1.0.7: Console mode MIDI player with builtin userland OPL2 driver
 media-sound/fmtools 2.0.7: A collection of programs for controlling v4l radio card drivers
 media-sound/frescobaldi 4.0.4: A LilyPond sheet music text editor
@@ -14436,9 +14437,9 @@ media-video/dvdimagecmp 0.3-r1: Tool to compare a burned DVD with an image to ch
 media-video/dvdstyler 3.2.1-r2 3.2.1-r3: A cross-platform free DVD authoring application
 media-video/dvgrab 3.5-r2: Digital Video (DV) grabber for GNU/Linux
 media-video/ffcast 2.4.8: Record screencasts using ffmpeg
-media-video/ffmpeg 4.4.8 6.1.6-r1 7.1.5-r1 8.1.3-r1 9.1 9999: Complete solution to record/convert/stream audio and video
+media-video/ffmpeg 4.4.8 4.4.9 6.1.6-r1 6.1.7 7.1.5-r1 7.1.6 8.1.3-r1 8.1.4 9.1 9999: Complete solution to record/convert/stream audio and video
 media-video/ffmpeg-chromium 150.0.7871.124 151 152 153 154 155.0.8059.85 156.0.8078.35 157.0.8103.39 158.0.8105.1 160.0.8157.0 160.0.8169.0 160.0.8181.0 9999: FFmpeg built specifically for codec support in Chromium-based browsers
-media-video/ffmpeg-compat 4.4.8 6.1.6-r1 7.1.5-r1 8.1.3-r1: Complete solution to record/convert/stream audio and video
+media-video/ffmpeg-compat 4.4.8 4.4.9 6.1.6-r1 6.1.7 7.1.5-r1 7.1.6 8.1.3-r1 8.1.4: Complete solution to record/convert/stream audio and video
 media-video/ffmpeg-soc-udev-rules 0: Common udev rules for ffmpeg and ffmpeg-compat with USE=soc
 media-video/ffmpegthumbnailer 2.2.3: Lightweight video thumbnailer that can be used by file managers
 media-video/flvstreamer 2.1c: Open source command-line RTMP client to stream audio or video flash content
@@ -16561,14 +16562,14 @@ sci-ml/fastdownload 0.0.6-r1: Easily download, verify, and extract archives
 sci-ml/fastprogress 1.0.5 1.1.6: Simple and flexible progress bar for Jupyter Notebook and console
 sci-ml/foxi 2021.05.27: ONNXIFI with Facebook Extension
 sci-ml/gemmlowp 2021.12.20: Low-precision matrix multiplication
-sci-ml/ggml 1.0.0 1.1.1: Tensor library for machine learning
+sci-ml/ggml 1.0.0 1.1.1 1.2.0: Tensor library for machine learning
 sci-ml/gloo 2023.12.03 2025.06.04-r2 2025.12.02-r1 2026.06.10: library of floating-point neural network inference operators
 sci-ml/hf_xet 1.2.0 1.5.2: xet client tech, used in huggingface_hub
 sci-ml/huggingface_hub 1.3.7-r1 1.26.1 1.31.0 2.1.1: a client library to interact with the Hugging Face Hub
 sci-ml/ideep 3.10.2 3.12: Intel Optimization for Chainer
 sci-ml/jiwer 3.0.3-r1 3.0.5 3.1.0: Evaluate an automatic speech recognition system
 sci-ml/kineto 0.4.0_p20260323 0.4.0_p20260603 0.4.0_p20260805-r1: part of the PyTorch Profiler
-sci-ml/ollama 0.40.19-r1: Get up and running with Llama 3, Mistral, Gemma, and other language models
+sci-ml/ollama 0.40.19-r1 0.40.21: Get up and running with Llama 3, Mistral, Gemma, and other language models
 sci-ml/oneDNN 3.10.2 3.11.2 3.12: oneAPI Deep Neural Network Library
 sci-ml/onnx 1.18.0-r1 1.20.1: Open Neural Network Exchange (ONNX)
 sci-ml/pytorch 2.12.0 2.13.0-r3 2.14.1 2.15.0: Tensors and Dynamic neural networks in Python with strong GPU acceleration
@@ -18414,7 +18415,7 @@ www-apps/piwigo 16.4.0 16.5.0: a photo gallery software for the web
 www-apps/postfixadmin 3.3.16: Web Based Management tool for Postfix style virtual domains and users
 www-apps/prowlarr-bin 2.5.1.5464-r1: An indexer manager/proxy to integrate with your various PVR apps
 www-apps/radarr-bin 6.3.0.10514-r1: A fork of Sonarr to work with movies a la Couchpotato
-www-apps/radicale 3.8.3 3.9.0: A simple CalDAV calendar server
+www-apps/radicale 3.9.0 3.9.3: A simple CalDAV calendar server
 www-apps/readarr-bin 0.4.18.2805-r1: An ebook and audiobook collection manager for Usenet and BitTorrent users
 www-apps/redmine 6.0.7 6.0.9 6.0.11: Flexible project management web application using the Ruby on Rails framework
 www-apps/roundup 2.5.0: Issue-tracking system with command-line, web, and e-mail interfaces
@@ -19379,7 +19380,7 @@ xfce-base/xfce4-power-manager 4.20.1 4.21.1: Power manager for the Xfce desktop 
 xfce-base/xfce4-session 4.20.4 4.21.2: A session manager for the Xfce desktop environment
 xfce-base/xfce4-settings 4.20.5 4.20.5-r1 4.21.3: Configuration system for the Xfce desktop environment
 xfce-base/xfconf 4.20.0 4.21.2: A configuration management system for Xfce
-xfce-base/xfdesktop 4.20.2 4.21.0 4.21.1: Desktop manager for the Xfce desktop environment
+xfce-base/xfdesktop 4.20.2 4.20.3 4.21.0 4.21.1: Desktop manager for the Xfce desktop environment
 xfce-base/xfwl4 4.21.0 4.21.1: Xfce's [experimental] Wayland Compositor
 xfce-base/xfwm4 4.20.0: Window manager for the Xfce desktop environment
 xfce-extra/thunar-archive-plugin 0.6.0: Archive plug-in for the Thunar filemanager
