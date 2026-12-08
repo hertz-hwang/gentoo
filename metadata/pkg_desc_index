@@ -3449,7 +3449,7 @@ app-text/tessdata_legacy 4.0.0 4.1.0: Trained models for app-text/tesseract comp
 app-text/tesseract 5.5.3 5.5.4 5.5.5 9999: An OCR Engine, originally developed at HP, now open source
 app-text/texi2html 5.0-r1: Perl script that converts Texinfo to HTML
 app-text/texlive 2023 2023-r1 2024 2026: A complete TeX distribution
-app-text/texlive-core 2023-r10 2023-r11 2024-r2 2024-r3 2026-r2: A complete TeX distribution
+app-text/texlive-core 2023-r10 2023-r11 2024-r2 2024-r3 2026-r3: A complete TeX distribution
 app-text/tkinfo 2.11: Info Browser in TK
 app-text/tkman 2.2-r3: Graphical, hypertex man and info page browser
 app-text/tofrodos 1.7.13: Utility that converts ASCII files between the MSDOS and the Unix format
@@ -3963,7 +3963,7 @@ dev-cpp/highway 1.2.0 1.3.0 1.4.0 9999: Performance-portable, length-agnostic SI
 dev-cpp/htmlcxx 0.87-r1: A simple non-validating CSS 1 and HTML parser for C++
 dev-cpp/json11 1.0.0-r1: A tiny JSON library for C++11
 dev-cpp/jsoncons 1.6.0 1.10.0: C++ header-only library for JSON and JSON-like data formats
-dev-cpp/jwt-cpp 0.7.2-r1: header only library for creating and validating JSON Web Tokens in C++11
+dev-cpp/jwt-cpp 0.7.2-r1 0.7.3: header only library for creating and validating JSON Web Tokens in C++11
 dev-cpp/kokkos 4.3.1-r1 4.6.2-r2 4.7.4 5.0.2 5.1.1 9999: C++ Performance Portability Programming EcoSystem
 dev-cpp/libcmis 0.6.3 9999: C++ client library for the CMIS interface
 dev-cpp/libjson-rpc-cpp 1.4.0-r1: JSON-RPC (1.0 & 2.0) framework for C++
@@ -5298,7 +5298,7 @@ dev-java/system-rules 1.19.0: A collection of JUnit rules for testing code which
 dev-java/tapestry-json 5.8.7-r1: Tapestry JSON
 dev-java/testng 7.12.0: Testing framework inspired by JUnit and NUnit with new features
 dev-java/testparameterinjector 1.19: TestParameterInjector For JUnit4
-dev-java/tomcat-native 1.3.9-r2 1.3.10-r2 2.0.16-r2 2.0.17-r2: Allows Tomcat to use certain native resources for better performance
+dev-java/tomcat-native 1.3.9-r2 1.3.10-r2 2.0.17-r2: Allows Tomcat to use certain native resources for better performance
 dev-java/tomcat-servlet-api 4.1.40-r1: Tomcat's Servlet API 2.3/JSP API 1.2 implementation
 dev-java/treelayout 1.0.3-r1: Efficient and customizable TreeLayout Algorithm in Java
 dev-java/truth 1.4.5: Fluent assertions for Java and Android
@@ -5926,7 +5926,7 @@ dev-libs/opencl-icd-loader 2024.10.24 2025.07.22 2026.05.29 2026.05.29-r1: Offic
 dev-libs/opencryptoki 3.6.1-r1: PKCS#11 provider cryptographic hardware
 dev-libs/openct 0.6.20-r6: library for accessing smart card terminals
 dev-libs/openobex 1.7.2-r3: Implementation of the OBEX protocol used for transferring data to mobile devices
-dev-libs/openpace 1.1.3 1.1.4-r1: Cryptographic library for EAC version 2
+dev-libs/openpace 1.1.4-r1: Cryptographic library for EAC version 2
 dev-libs/opensc 0.27.1 0.27.1-r1 9999: Libraries and applications to access smartcards
 dev-libs/openspecfun 0.5.5: A collection of special mathematical functions
 dev-libs/openssl 3.5.9 3.5.10 3.5.9999 3.6.5 3.6.9999 4.1.0 4.1.1 4.1.9999: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
@@ -6004,7 +6004,7 @@ dev-libs/stb 20240201-r1 20260415-r1: Single-file C/C++ libraries for various pu
 dev-libs/stfl 0.24-r6: Library which implements a curses-based widget set for text terminals
 dev-libs/teakra 20250824: Emulator, assembler, etc for XpertTeak, the DSP used by DSi/3DS
 dev-libs/template-glib 3.36.3 3.40.0: A templating library for GLib
-dev-libs/thrift 0.24.0 0.25.0: C++ bindings for Apache Thrift
+dev-libs/thrift 0.25.0: C++ bindings for Apache Thrift
 dev-libs/tinyxml 2.6.2-r5: Simple and small C++ XML parser
 dev-libs/tinyxml2 11.0.0: A simple, small, efficient, C++ XML parser
 dev-libs/tllist 1.0.5-r1 1.1.0: Header-only implementation of a typed linked list in C
@@ -8357,7 +8357,7 @@ dev-python/awkward 2.15.1: Manipulate JSON-like data with NumPy-like idioms
 dev-python/awkward-cpp 59: CPU kernels and compiled extensions for Awkward Array
 dev-python/aws-sam-translator 1.116.0 1.117.0 1.118.0: A library that transform SAM templates into AWS CloudFormation templates
 dev-python/aws-xray-sdk 2.16.0: AWS X-Ray SDK for Python
-dev-python/awscrt 0.38.0 0.38.1 0.38.2: A common runtime for AWS Python projects
+dev-python/awscrt 0.38.0 0.38.1 0.38.2 0.38.3: A common runtime for AWS Python projects
 dev-python/b2sdk 2.13.5 2.13.6: Library to access Backblaze B2 cloud storage
 dev-python/babel 2.18.0 2.19.0: Collection of tools for internationalizing Python applications
 dev-python/babelfish 0.6.1: Python library to work with countries and languages
@@ -8538,7 +8538,7 @@ dev-python/django-cache-url 3.4.6: Use Cache URLs in your Django application
 dev-python/django-configurations 2.5.1-r1: A helper for organizing Django settings
 dev-python/django-cors-headers 4.9.0: Django App that adds CORS (Cross-Origin Resource Sharing) headers to responses
 dev-python/django-crispy-forms 2.7: DRY Django forms
-dev-python/django-debug-toolbar 8.0.0: A configurable set of panels that display various debug information
+dev-python/django-debug-toolbar 8.0.0 9.0.0: A configurable set of panels that display various debug information
 dev-python/django-filter 26.2: Django app allowing declarative dynamic QuerySet filtering from URL parameters
 dev-python/django-js-asset 5.0.0: Script tag with additional attributes for django.forms.Media
 dev-python/django-otp 1.7.6 1.8.0: Django framework adding two-factor authentication using one-time passwords
@@ -8575,8 +8575,8 @@ dev-python/easyprocess 1.1-r1: Easy to use Python subprocess interface
 dev-python/ecdsa 0.19.2: ECDSA cryptographic signature library in pure Python
 dev-python/editables 0.6: A Python library for creating 'editable wheels'
 dev-python/editorconfig 0.17.1: Clone of EditorConfig core written in Python
-dev-python/elastic-transport 9.4.2 9.4.3: Transport classes and utilities shared among Python Elastic client libraries
-dev-python/elasticsearch 9.5.1: Official Elasticsearch client library for Python
+dev-python/elastic-transport 9.4.2 9.4.3 9.6.0: Transport classes and utilities shared among Python Elastic client libraries
+dev-python/elasticsearch 9.5.1 9.6.0: Official Elasticsearch client library for Python
 dev-python/electrum-aionostr 0.1.0: asyncio nostr client
 dev-python/electrum-ecc 0.0.8: Pure python ctypes wrapper for libsecp256k1
 dev-python/elementpath 5.1.4: XPath 1.0/2.0 parsers and selectors for ElementTree and lxml
@@ -8588,7 +8588,7 @@ dev-python/ensurepip-pip 26.2.1-r1 26.2.2-r1 26.3: Shared pip wheel for ensurepi
 dev-python/ensurepip-setuptools 79.0.1 84.2.1: Shared setuptools wheel for ensurepip Python module
 dev-python/ensurepip-wheel 0.48.0: Shared wheel wheel for use in pip tests
 dev-python/entrypoint2 1.1: Easy to use command-line interface for python modules
-dev-python/environs 15.2.0: Python library for simplified environment variable parsing
+dev-python/environs 15.2.0 15.3.0: Python library for simplified environment variable parsing
 dev-python/enzyme 0.5.2: Python video metadata parser
 dev-python/ephemeral-port-reserve 1.1.4: Bind to an ephemeral port, force it into the TIME_WAIT state, and unbind it
 dev-python/eradicate 3.0.1: Removes commented-out code from Python files
@@ -8681,7 +8681,7 @@ dev-python/gitdb 4.0.12: GitDB is a pure-Python git object database
 dev-python/github3-py 4.0.1: A wrapper for the GitHub API written in python
 dev-python/gitpython 3.2.1: Library used to interact with Git repositories
 dev-python/gmpy2 2.3.2 2.4.0_alpha0: Python bindings for GMP, MPC, MPFR and MPIR libraries
-dev-python/google-api-core 2.43.2 2.44.0 2.45.0: Core Library for Google Client Libraries
+dev-python/google-api-core 2.44.0 2.45.0 2.46.0: Core Library for Google Client Libraries
 dev-python/google-api-python-client 2.201.0 2.202.0 2.203.0: Google API Client for Python
 dev-python/google-auth 2.62.0 2.62.1 2.62.2 2.63.0 2.63.1 2.63.2 2.63.3: Google Authentication Library
 dev-python/google-auth-httplib2 0.4.4: httplib2 Transport for Google Auth
@@ -8734,7 +8734,7 @@ dev-python/httptools 0.9.0: A collection of framework independent HTTP protocol 
 dev-python/httpx 0.28.1-r1 0.29.0: Fully-featured HTTP client which provides sync and async APIs
 dev-python/httpx-aiohttp 0.2.0 0.3.0: Aiohttp transport for HTTPX
 dev-python/httpx-socks 0.13.1: Proxy (HTTP, SOCKS) transports for httpx
-dev-python/httpx2 2.16.0 2.16.2 2.17.0 2.17.1 2.18.0: The next generation HTTP client (Pydantic fork)
+dev-python/httpx2 2.16.0 2.16.2 2.17.0 2.17.1 2.18.0 2.18.1: The next generation HTTP client (Pydantic fork)
 dev-python/httpx2-pytest 2.0.0: Send responses to HTTPX2 using pytest
 dev-python/huawei-lte-api 3.0.0: API For huawei LAN/WAN LTE Modems
 dev-python/humanfriendly 10.0-r2 10.1: Human friendly output for text interfaces using Python
@@ -8743,7 +8743,7 @@ dev-python/hvac 2.4.0: HashiCorp Vault API client
 dev-python/hypercorn 0.18.0: A ASGI Server based on Hyper libraries and inspired by Gunicorn
 dev-python/hyperframe 6.1.0: HTTP/2 framing layer for Python
 dev-python/hyperlink 21.0.0-r1: A featureful, correct URL for Python
-dev-python/hypothesis 6.170.15 6.170.16 6.170.17 6.170.23 6.170.24 6.170.27 6.170.29 6.170.32: A library for property based testing
+dev-python/hypothesis 6.170.15 6.170.16 6.170.17 6.170.23 6.170.24 6.170.27 6.170.29 6.170.32 6.170.33: A library for property based testing
 dev-python/hypothesis-gentoo 4: Plugin to create 'gentoo' hypothesis profile, disabling health checks
 dev-python/icalendar 7.3.0 7.3.2: RFC 5545 compatible parser and generator of iCalendar files
 dev-python/id 1.6.1: A tool for generating OIDC identities
@@ -9003,7 +9003,7 @@ dev-python/nbdime 4.0.4: Diff and merge of Jupyter Notebooks
 dev-python/nbformat 5.11.1: Reference implementation of the Jupyter Notebook format
 dev-python/nbsphinx 0.9.8: Jupyter Notebook Tools for Sphinx
 dev-python/nbval 0.11.0: A pytest plugin to validate Jupyter notebooks
-dev-python/nbxmpp 7.4.0 7.5.0: Python library to use Jabber/XMPP networks in a non-blocking way
+dev-python/nbxmpp 7.5.0 7.6.0: Python library to use Jabber/XMPP networks in a non-blocking way
 dev-python/neovim-remote 2.5.1 9999: A tool that helps control neovim processes
 dev-python/nest-asyncio 1.6.0-r1: Patch asyncio to allow nested event loops
 dev-python/nest-asyncio2 1.7.4: Patch asyncio to allow nested event loops
@@ -9447,7 +9447,7 @@ dev-python/python-pskc 1.4 9999: Python module for handling Portable Symmetric K
 dev-python/python-ptrace 0.9.9 9999: Python binding of ptrace library
 dev-python/python-redmine 2.5.0: Python interface to the Redmine REST API
 dev-python/python-rtmidi 1.5.8-r1: Python bindings for media-libs/rtmidi implemented using Cython
-dev-python/python-slugify 8.0.4 9.1.3: A Python Slugify application that handles Unicode
+dev-python/python-slugify 8.0.4 9.1.3 9.2.1: A Python Slugify application that handles Unicode
 dev-python/python-snappy 0.7.3: Python library for the snappy compression library from Google
 dev-python/python-socks 3.2.0 3.2.1 3.2.2: SOCKS4, SOCKS5, HTTP tunneling functionality for Python
 dev-python/python-stdnum 2.2: A module to handle standardized numbers and codes
@@ -9509,7 +9509,7 @@ dev-python/ratelimit 2.2.1-r1: An API rate limit decorator for Python
 dev-python/rdflib 7.6.0: RDF library containing a triple store and parser/serializer
 dev-python/re-assert 1.1.0-r4: Show where your regex match assertion failed
 dev-python/readme-renderer 46.0-r1: A library for rendering 'readme' descriptions for Warehouse
-dev-python/rebulk 6.0.1 6.0.2 6.0.3: Python library that performs advanced searches in strings
+dev-python/rebulk 6.0.1 6.0.2 6.0.3 6.0.4: Python library that performs advanced searches in strings
 dev-python/recommonmark 0.7.1-r1: Python docutils-compatibility bridge to CommonMark
 dev-python/recurring-ical-events 3.8.2: Repeat ICalendar events by RRULE, RDATE and EXDATE
 dev-python/redis 8.1.0 8.2.0: Python client for Redis key-value store
@@ -9747,7 +9747,7 @@ dev-python/testtools 2.9.1 2.9.2: Extensions to the Python standard library unit
 dev-python/text-unidecode 1.3-r1: The most basic port of the Text::Unidecode Perl library
 dev-python/textdistance 4.6.3: Compute distance between the two texts
 dev-python/textile 4.0.5: A Python port of Textile, A humane web text generator
-dev-python/texttable 1.7.2 1.7.4: Module to create simple ASCII tables
+dev-python/texttable 1.7.2 1.7.4 1.7.5: Module to create simple ASCII tables
 dev-python/textx 4.4.0: Meta-language for DSL implementation inspired by Xtext
 dev-python/threadpoolctl 3.7.0 3.8.0: Limit the number of threads used in native libs that have their own threadpool
 dev-python/three-merge 0.1.1-r1: Simple Python library to perform a 3-way merge between strings
@@ -9832,7 +9832,7 @@ dev-python/uuid6 2025.0.1: New time-based UUID formats which are suited for use 
 dev-python/uv 0.12.17-r1 0.13.5 0.13.8 0.13.9 0.13.10 0.13.13 9999: A Python package installer and resolver, written in Rust
 dev-python/uv-build 0.12.17 0.13.5 0.13.8 0.13.9 0.13.10 0.13.13: PEP517 uv build backend
 dev-python/uv-dynamic-versioning 0.14.1: Dynamic versioning based on VCS tags for uv/hatch project
-dev-python/uvicorn 0.54.0 0.55.0: Lightning-fast ASGI server implementation
+dev-python/uvicorn 0.54.0 0.55.0 0.56.0: Lightning-fast ASGI server implementation
 dev-python/uvloop 0.23.0: Ultra-fast implementation of asyncio event loop on top of libuv
 dev-python/validators 0.36.0: Python Data Validation for Humans
 dev-python/valkey 6.2.0: Python client for Valkey forked from redis-py
@@ -9842,7 +9842,7 @@ dev-python/vcs-versioning 2.6.0: Core VCS versioning functionality from setuptoo
 dev-python/vcsgraph 0.3.3: Graph algorithms for version control systems
 dev-python/vdf 4.0: A module for (de)serialization to and from VDF, Valve's key-value text format
 dev-python/vdirsyncer 0.21.0: Synchronize calendars and contacts
-dev-python/vector 1.9.0: Vector classes and utilities
+dev-python/vector 1.9.0 1.9.1: Vector classes and utilities
 dev-python/verboselogs 1.7-r1: Verbose logging for Python's logging module
 dev-python/versioneer 0.29-r1 0.30: Easy VCS-based management of project version strings
 dev-python/versioningit 3.3.0: A setuptools plugin for versioning based on git tags
@@ -9851,7 +9851,7 @@ dev-python/virtualenv 21.15.2 21.15.6 21.15.9 21.15.11 21.15.12 21.15.14 21.16.0
 dev-python/virtualenv-clone 0.5.7: A script for cloning a non-relocatable virtualenv
 dev-python/virtualenvwrapper 6.1.1: Set of extensions to Ian Bicking's virtualenv tool
 dev-python/visitor 0.1.3-r2: A tiny pythonic visitor implementation
-dev-python/vobject 0.9.8 0.9.10: Python package for parsing and generating vCard and vCalendar files
+dev-python/vobject 0.9.8 0.9.10 0.9.12: Python package for parsing and generating vCard and vCalendar files
 dev-python/voluptuous 0.16.0: A Python data validation library
 dev-python/waitress 3.0.2: A pure-Python WSGI server
 dev-python/wand 0.7.2 0.7.3: Ctypes-based simple ImageMagick binding for Python
@@ -9893,7 +9893,7 @@ dev-python/xlsxwriter 3.3.1 3.3.2 3.3.3 3.3.4 3.3.5: Python module for creating 
 dev-python/xlwt 1.3.0-r2: Python library to create spreadsheet files compatible with Excel
 dev-python/xmlschema 4.3.2: An XML Schema validator and decoder
 dev-python/xmlsec 1.3.17-r1 1.3.18: Python bindings for the XML Security Library
-dev-python/xmltodict 1.0.4 1.0.5 1.0.6: Makes working with XML feel like you are working with JSON
+dev-python/xmltodict 1.0.4 1.0.5 1.0.6 1.1.0: Makes working with XML feel like you are working with JSON
 dev-python/xvfbwrapper 0.2.37 0.2.38: Python wrapper for running a display inside X virtual framebuffer
 dev-python/xxhash 4.0.2 4.1.0: Python binding for the xxHash library
 dev-python/yapf 0.43.0-r1: A formatter for Python files
@@ -10806,45 +10806,45 @@ dev-tex/style-check 0.14: Parses LaTeX-formatted text in search of forbidden phr
 dev-tex/tex4ht 20230311_p69739 20240311_p72882-r2 20240311_p72882-r4 20240311_p72882-r5 20260301_p79750: Converts (La)TeX to (X)HTML, XML and OO.org
 dev-tex/tth 4.16: Translate TEX into HTML
 dev-tex/vc 0.6: The vc (version control) bundle
-dev-texlive/texlive-basic 2023_p59159-r4 2024_p72890 2026_p72890: TeXLive Essential programs and files
-dev-texlive/texlive-bibtexextra 2023_p67386-r1 2024_p71940 2026_p75480: TeXLive BibTeX additional styles
-dev-texlive/texlive-binextra 2023_p69527-r3 2023_p69527-r4 2023_p69527-r5 2024_p72338-r1 2024_p72338-r2 2026_p77772-r1: TeXLive TeX auxiliary programs
-dev-texlive/texlive-context 2023_p69108-r3 2023_p69108-r4 2024_p72727 2026_p75426: TeXLive ConTeXt and packages
-dev-texlive/texlive-fontsextra 2023_p69663-r2 2024_p72727 2026_p77044: TeXLive Additional fonts
-dev-texlive/texlive-fontsrecommended 2023_p54074-r1 2024_p54074 2026_p54074: TeXLive Recommended fonts
-dev-texlive/texlive-fontutils 2023_p61207-r3 2024_p61207 2026_p61207: TeXLive Graphics and font utilities
-dev-texlive/texlive-formatsextra 2023_p62226-r1 2024_p72250 2026_p72250: TeXLive Additional formats
-dev-texlive/texlive-games 2023_p69159 2024_p71129 2026_p76381: TeXLive Games typesetting
-dev-texlive/texlive-humanities 2023_p68465-r1 2024_p72692 2026_p75384: TeXLive Humanities packages
-dev-texlive/texlive-langarabic 2023_p69111-r1 2024_p69111 2026_p78033: TeXLive Arabic
-dev-texlive/texlive-langchinese 2023_p63995 2024_p72136 2026_p77432: TeXLive Chinese
-dev-texlive/texlive-langcjk 2023_p65824 2024_p65824 2026_p65824: TeXLive Chinese/Japanese/Korean (base)
-dev-texlive/texlive-langcyrillic 2023_p69727-r1 2024_p69727 2026_p78069: TeXLive Cyrillic
-dev-texlive/texlive-langczechslovak 2023_p54074 2024_p54074 2026_p54074: TeXLive Czech/Slovak
-dev-texlive/texlive-langenglish 2023_p68790 2024_p71835 2026_p74022: TeXLive US and UK English
-dev-texlive/texlive-langeuropean 2023_p66432 2024_p66432 2026_p73414: TeXLive Other European languages
-dev-texlive/texlive-langfrench 2023_p67951-r1 2024_p72499 2026_p72499: TeXLive French
-dev-texlive/texlive-langgerman 2023_p68711 2024_p68711 2026_p74675: TeXLive German
-dev-texlive/texlive-langgreek 2023_p65038 2024_p65038 2026_p65038: TeXLive Greek
-dev-texlive/texlive-langitalian 2023_p55129 2024_p55129 2026_p72943: TeXLive Italian
-dev-texlive/texlive-langjapanese 2023_p64603-r1 2024_p72817 2026_p76651: TeXLive Japanese
-dev-texlive/texlive-langkorean 2023_p54074-r1 2024_p54074 2026_p54074: TeXLive Korean
-dev-texlive/texlive-langother 2023_p68719-r1 2024_p68719 2026_p74620: TeXLive Other languages
-dev-texlive/texlive-langpolish 2023_p54074 2024_p54074 2026_p54074: TeXLive Polish
-dev-texlive/texlive-langportuguese 2023_p67125 2024_p67125 2026_p73303: TeXLive Portuguese
-dev-texlive/texlive-langspanish 2023_p67307-r1 2024_p72203 2026_p72203: TeXLive Spanish
-dev-texlive/texlive-latex 2023_p69131-r1 2024_p71912 2026_p77034: TeXLive LaTeX fundamental packages
-dev-texlive/texlive-latexextra 2023_p69752-r5 2024_p72895-r1 2026_p78205: TeXLive LaTeX additional packages
-dev-texlive/texlive-latexrecommended 2023_p69131 2024_p71527 2026_p77082: TeXLive LaTeX recommended packages
-dev-texlive/texlive-luatex 2023_p69404 2024_p72049 2026_p77766: TeXLive LuaTeX packages
-dev-texlive/texlive-mathscience 2023_p69485-r1 2024_p72655 2026_p77561: TeXLive Mathematics, natural sciences, computer science packages
-dev-texlive/texlive-metapost 2023_p67071 2024_p72550 2026_p73627: TeXLive MetaPost and Metafont packages
-dev-texlive/texlive-music 2023_p69613 2024_p69613 2026_p76267: TeXLive Music packages
-dev-texlive/texlive-pictures 2023_p69409-r1 2023_p69409-r3 2024_p72555 2026_p77389: TeXLive Graphics, pictures, diagrams
-dev-texlive/texlive-plaingeneric 2023_p68675-r1 2024_p72878 2026_p75599: TeXLive Plain (La)TeX packages
-dev-texlive/texlive-pstricks 2023_p65367 2024_p65367 2026_p77232: TeXLive PSTricks
-dev-texlive/texlive-publishers 2023_p69759-r1 2024_p72771 2026_p77878: TeXLive Publisher styles, theses, etc.
-dev-texlive/texlive-xetex 2023_p69452-r1 2024_p71515 2026_p77786: TeXLive XeTeX and packages
+dev-texlive/texlive-basic 2023_p59159-r4 2024_p72890 2026_p72890-r1: TeXLive Essential programs and files
+dev-texlive/texlive-bibtexextra 2023_p67386-r1 2024_p71940 2026_p79143: TeXLive BibTeX additional styles
+dev-texlive/texlive-binextra 2023_p69527-r3 2023_p69527-r4 2023_p69527-r5 2024_p72338-r1 2024_p72338-r2 2026_p77772-r2: TeXLive TeX auxiliary programs
+dev-texlive/texlive-context 2023_p69108-r3 2023_p69108-r4 2024_p72727 2026_p75426-r1: TeXLive ConTeXt and packages
+dev-texlive/texlive-fontsextra 2023_p69663-r2 2024_p72727 2026_p78246: TeXLive Additional fonts
+dev-texlive/texlive-fontsrecommended 2023_p54074-r1 2024_p54074 2026_p54074-r1: TeXLive Recommended fonts
+dev-texlive/texlive-fontutils 2023_p61207-r3 2024_p61207 2026_p61207-r1: TeXLive Graphics and font utilities
+dev-texlive/texlive-formatsextra 2023_p62226-r1 2024_p72250 2026_p72250-r1: TeXLive Additional formats
+dev-texlive/texlive-games 2023_p69159 2024_p71129 2026_p79624: TeXLive Games typesetting
+dev-texlive/texlive-humanities 2023_p68465-r1 2024_p72692 2026_p79758: TeXLive Humanities packages
+dev-texlive/texlive-langarabic 2023_p69111-r1 2024_p69111 2026_p78033-r1: TeXLive Arabic
+dev-texlive/texlive-langchinese 2023_p63995 2024_p72136 2026_p79450: TeXLive Chinese
+dev-texlive/texlive-langcjk 2023_p65824 2024_p65824 2026_p78607: TeXLive Chinese/Japanese/Korean (base)
+dev-texlive/texlive-langcyrillic 2023_p69727-r1 2024_p69727 2026_p78950: TeXLive Cyrillic
+dev-texlive/texlive-langczechslovak 2023_p54074 2024_p54074 2026_p54074-r1: TeXLive Czech/Slovak
+dev-texlive/texlive-langenglish 2023_p68790 2024_p71835 2026_p78607: TeXLive US and UK English
+dev-texlive/texlive-langeuropean 2023_p66432 2024_p66432 2026_p79350: TeXLive Other European languages
+dev-texlive/texlive-langfrench 2023_p67951-r1 2024_p72499 2026_p72499-r1: TeXLive French
+dev-texlive/texlive-langgerman 2023_p68711 2024_p68711 2026_p74675-r1: TeXLive German
+dev-texlive/texlive-langgreek 2023_p65038 2024_p65038 2026_p65038-r1: TeXLive Greek
+dev-texlive/texlive-langitalian 2023_p55129 2024_p55129 2026_p79075: TeXLive Italian
+dev-texlive/texlive-langjapanese 2023_p64603-r1 2024_p72817 2026_p76651-r1: TeXLive Japanese
+dev-texlive/texlive-langkorean 2023_p54074-r1 2024_p54074 2026_p54074-r1: TeXLive Korean
+dev-texlive/texlive-langother 2023_p68719-r1 2024_p68719 2026_p78607: TeXLive Other languages
+dev-texlive/texlive-langpolish 2023_p54074 2024_p54074 2026_p54074-r1: TeXLive Polish
+dev-texlive/texlive-langportuguese 2023_p67125 2024_p67125 2026_p73303-r1: TeXLive Portuguese
+dev-texlive/texlive-langspanish 2023_p67307-r1 2024_p72203 2026_p72203-r1: TeXLive Spanish
+dev-texlive/texlive-latex 2023_p69131-r1 2024_p71912 2026_p78733: TeXLive LaTeX fundamental packages
+dev-texlive/texlive-latexextra 2023_p69752-r5 2024_p72895-r1 2026_p79731: TeXLive LaTeX additional packages
+dev-texlive/texlive-latexrecommended 2023_p69131 2024_p71527 2026_p78568: TeXLive LaTeX recommended packages
+dev-texlive/texlive-luatex 2023_p69404 2024_p72049 2026_p79730: TeXLive LuaTeX packages
+dev-texlive/texlive-mathscience 2023_p69485-r1 2024_p72655 2026_p79744: TeXLive Mathematics, natural sciences, computer science packages
+dev-texlive/texlive-metapost 2023_p67071 2024_p72550 2026_p78867: TeXLive MetaPost and Metafont packages
+dev-texlive/texlive-music 2023_p69613 2024_p69613 2026_p76267-r1: TeXLive Music packages
+dev-texlive/texlive-pictures 2023_p69409-r1 2023_p69409-r3 2024_p72555 2026_p79339: TeXLive Graphics, pictures, diagrams
+dev-texlive/texlive-plaingeneric 2023_p68675-r1 2024_p72878 2026_p79318: TeXLive Plain (La)TeX packages
+dev-texlive/texlive-pstricks 2023_p65367 2024_p65367 2026_p79501: TeXLive PSTricks
+dev-texlive/texlive-publishers 2023_p69759-r1 2024_p72771 2026_p79740: TeXLive Publisher styles, theses, etc.
+dev-texlive/texlive-xetex 2023_p69452-r1 2024_p71515 2026_p78834: TeXLive XeTeX and packages
 dev-util/0xtools 2.0.3-r5 9999: Always-on profiling for production systems
 dev-util/App-SVN-Bisect 1.1-r2: Binary search through svn revisions
 dev-util/FlameGraph 1.0 1.0_p20210830 1.0_p20220918 9999: Visualization of hierarchical data, especially profiled stack traces
@@ -11195,7 +11195,7 @@ dev-util/squashmerge 0.1: dev-util/squashdelta delta merge tool
 dev-util/src-cli 4.4.0 4.5.0 5.0.2-r1 5.1.2 5.2.0: command line interface for the Sourcegraph code search tool
 dev-util/statifier 1.7.4-r3: Statifier is a tool for creating portable, self-containing Linux executables
 dev-util/stressapptest 1.0.11: Stressful Application Test
-dev-util/stripe-mock 0.206.0: Mock HTTP server that responds like the real Stripe API
+dev-util/stripe-mock 0.206.0 0.207.0: Mock HTTP server that responds like the real Stripe API
 dev-util/sysprof 48.1 49.0 50.0-r1: System-wide Linux Profiler
 dev-util/sysprof-capture 3.36.0-r2 48.1 49.0 50.0: Static library for sysprof capture data generation
 dev-util/sysprof-common 48.1 49.0 50.0: Static library for sysprof capture data generation
@@ -14487,7 +14487,7 @@ media-video/oxine 0.7.1-r6: OSD frontend for Xine
 media-video/parole 4.20.0: A simple Xfce4 media player using GStreamer
 media-video/peek 1.5.1-r2: Simple animated Gif screen recorder
 media-video/pgmfindclip 1.13: automatically find a clipping border for a sequence of pgm images
-media-video/pipewire 1.6.8 1.6.9 1.6.9-r1 1.6.11 1.6.12 1.6.9999 9999: Multimedia processing graphs
+media-video/pipewire 1.6.9 1.6.9-r1 1.6.11 1.6.12 1.6.9999 9999: Multimedia processing graphs
 media-video/pitivi 2023.03-r2 2023.03-r3: A non-linear video editor using the GStreamer multimedia framework
 media-video/popcorntime-bin 0.5.1-r4: BitTorrent client that includes an integrated media player
 media-video/projectx 0.91.0.10-r6: Converts, splits and demuxes DVB and other MPEG recordings
@@ -14533,7 +14533,7 @@ media-video/videotrans 1.6.1-r2: A package to convert movies to DVD format and t
 media-video/vlc 3.0.23-r1 3.0.24 3.0.9999 4.0.0_pre20260625 9999: Media player and framework with support for most multimedia files and streaming
 media-video/vobcopy 1.2.1: Copies DVD .vob files to harddisk, decrypting them on the way
 media-video/webcamoid 9.4.0 9999: Full featured webcam capture application
-media-video/wireplumber 0.5.15 0.5.17 0.5.18 0.5.18-r1 0.5.19 9999: Replacement for pipewire-media-session
+media-video/wireplumber 0.5.18 0.5.18-r1 0.5.19 0.5.20 9999: Replacement for pipewire-media-session
 media-video/x264-encoder 0.0.20240513-r1 9999: A free commandline encoder for X264/AVC streams
 media-video/xine-ui 0.99.13-r1 0.99.14: Xine movie player
 media-video/xvattr 1.3-r4: X11 XVideo Querying/Setting Tool from Ogle project
@@ -15008,7 +15008,7 @@ net-irc/soju 0.10.1-r1 0.11.1-r1: soju is a user-friendly IRC bouncer
 net-irc/telepathy-idle 0.2.2: Full-featured IRC connection manager for Telepathy
 net-irc/unrealircd 6.2.7.1: An advanced Internet Relay Chat daemon
 net-irc/weechat 4.7.2-r1 4.9.3 4.9.4 4.10.0 9999: Portable and multi-interface IRC client
-net-irc/znc 1.10.1 1.10.3 1.10.3-r1 9999: An advanced IRC Bouncer
+net-irc/znc 1.10.3-r1 9999: An advanced IRC Bouncer
 net-irc/znc-clientbuffer 1.0.48-r1 1.0.53: ZNC module which provides client specific buffers
 net-irc/znc-igloo-push 20200520: A ZNC module which provides push notifications for Igloo client
 net-irc/znc-palaver 1.2.2: A ZNC module which provides push notifications to Palaver
@@ -15205,7 +15205,7 @@ net-mail/courier-imap 5.2.11-r2 5.3.2 6.0.8: An IMAP daemon designed specificall
 net-mail/cyrus-imapd 3.4.9: The Cyrus IMAP Server
 net-mail/dbmail 3.2.3-r5 3.5.5 3.5.6: Fast and scalable sql based email services
 net-mail/dot-forward 0.71-r5 0.71-r6: Reads sendmail's .forward files under qmail
-net-mail/dovecot 2.4.5 2.4.5-r1: An IMAP and POP3 server written with security primarily in mind
+net-mail/dovecot 2.4.5 2.4.5-r1 2.4.5-r2: An IMAP and POP3 server written with security primarily in mind
 net-mail/email 3.1.3-r2: Advanced CLI tool for sending email
 net-mail/eps 1.7-r1: Inter7 Email Processing and mht System library
 net-mail/ezmlm-idx 7.2.2-r1: Simple yet powerful mailing list manager for qmail
@@ -17282,7 +17282,7 @@ sys-apps/busybox 1.36.1-r5 1.37.0 1.38.0 9999: Utilities for rescue and embedded
 sys-apps/byld 1.0.3-r1: Build a Linux distribution on a single floppy
 sys-apps/cciss_vol_status 1.12a-r1: Shows status of logical drives attached to HP SmartArray controllers
 sys-apps/ccs-tools 1.8.3_p20130214: TOMOYO Linux tools
-sys-apps/checkpolicy 3.11 9999: SELinux policy compiler
+sys-apps/checkpolicy 3.11 3.12 9999: SELinux policy compiler
 sys-apps/chname 1.1-r1: Run a command with a new system hostname
 sys-apps/cinit 0.2.1-r2: a fast, small and simple init with support for profiles
 sys-apps/ckbcomp 1.230: Compile an XKB keymap for loadkeys
@@ -17409,7 +17409,7 @@ sys-apps/man-pages 6.10 6.16-r2 6.17-r1 6.17-r2 6.19 9999: A somewhat comprehens
 sys-apps/man-pages-posix 2013a 2017a-r1: POSIX man-pages (0p, 1p, 3p)
 sys-apps/man2html 1.6g-r2: Standard commands to read man pages
 sys-apps/mawk 1.3.4_p20260302: An (often faster than gawk) awk-interpreter
-sys-apps/mcstrans 3.11 9999: SELinux context translation to human readable names
+sys-apps/mcstrans 3.11 3.12 9999: SELinux context translation to human readable names
 sys-apps/memtest86+ 6.20-r1 7.00 7.20 8.00 8.10 8.10-r1 9.00 9.10: Memory tester based on PCMemTest
 sys-apps/memtest86-bin 11.7: Stand alone memory testing software for x86 EFI hardware
 sys-apps/memtester 4.7.1: Userspace utility for testing the memory subsystem for faults
@@ -17454,9 +17454,9 @@ sys-apps/pkgcraft-tools 0.0.31-r2 9999: pkgcraft-based tools for Gentoo
 sys-apps/plocate 1.1.23 1.1.24 1.1.25: Posting locate is a much faster locate
 sys-apps/pmount 0.9.99_alpha-r7 0.9.99_alpha-r8: Policy based mounter that gives the ability to mount removable devices as a user
 sys-apps/pnputils 0.1-r1: Plug and Play BIOS utilities
-sys-apps/policycoreutils 3.11 9999: SELinux core utilities
+sys-apps/policycoreutils 3.11 3.12 9999: SELinux core utilities
 sys-apps/polychromatic 0.9.7 0.9.8 9999: RGB lighting management software for GNU/Linux powered by OpenRazer
-sys-apps/portage 3.0.82.2-r1 3.0.83-r1 9999: The package management and distribution system for Gentoo
+sys-apps/portage 3.0.82.2-r1 3.0.83-r2 9999: The package management and distribution system for Gentoo
 sys-apps/powerpc-utils 1.1.3.18-r4: PowerPC utilities and additional OldWorld apps
 sys-apps/ppc64-diag 2.7.9: Diagnostic tools for PowerLinux
 sys-apps/prctl 1.6-r1: Tool to query and modify process behavior
@@ -17475,7 +17475,7 @@ sys-apps/readahead-list 1.20060421.1016-r4: Preloads files into the page cache t
 sys-apps/rename 1.3-r3: Easily rename files
 sys-apps/renameutils 0.12.0: Use your favorite text editor to rename files
 sys-apps/restartd 0.2.2-r1: A daemon for checking your running and not running processes
-sys-apps/restorecond 3.11 9999: Daemon to watch for creation and set default SELinux fcontexts
+sys-apps/restorecond 3.11 3.12 9999: Daemon to watch for creation and set default SELinux fcontexts
 sys-apps/ripgrep 15.2.0 16.0.0: Search tool that combines the usability of ag with the raw speed of grep
 sys-apps/ripgrep-all 0.10.9-r1 0.10.10: Like ripgrep, but also search in PDFs, E-Books, Office documents, archives, etc.
 sys-apps/rkflashtool 6.1: Tool for flashing Rockchip devices
@@ -17491,11 +17491,11 @@ sys-apps/s6-portable-utils 2.3.1.0 2.3.1.1 2.3.1.2: Set of tiny portable unix ut
 sys-apps/s6-rc 0.5.6.0 0.5.6.0-r1 0.6.0.0 0.6.0.0-r1 0.6.1.1: Service manager for the s6 supervision suite
 sys-apps/sandbox 2.46 2.47 2.48 2.49 2.51 9999: sandbox'd LD_PRELOAD hack
 sys-apps/sdparm 1.12 1.12-r1: Utility to output and modify parameters on a SCSI device, like hdparm
-sys-apps/secilc 3.11 9999: SELinux Common Intermediate Language (CIL) Compiler
+sys-apps/secilc 3.11 3.12 9999: SELinux Common Intermediate Language (CIL) Compiler
 sys-apps/sed 4.10-r1: Super-useful stream editor
 sys-apps/seedfiles 1.5 1.5.1 1.6 1.7 9999: Portable drop-in reimplementation of systemd-tmpfiles
-sys-apps/selinux-python 3.11-r1 9999: SELinux core utilities
-sys-apps/semodule-utils 3.11 9999: SELinux policy module utilities
+sys-apps/selinux-python 3.11-r1 3.12 9999: SELinux core utilities
+sys-apps/semodule-utils 3.11 3.12 9999: SELinux policy module utilities
 sys-apps/sensei-raw-ctl 0.0_pre20180729-r1 0.0_pre20230801: SteelSeries Sensei Raw configuration tool
 sys-apps/servicelog 1.1.15 1.1.16: Provides utilities for logging service-related events
 sys-apps/setserial 2.17-r6: Configure your serial ports with it
@@ -17981,9 +17981,9 @@ sys-kernel/dkms 3.3.0 3.4.3 3.4.4 3.4.5 9999: Dynamic Kernel Module Support
 sys-kernel/dracut 110-r5 111-r2 112 113 9999: Generic initramfs generation tool
 sys-kernel/dracut-crypt-ssh 1.0.8-r2: Early unlocking of encrypted systems via ssh for dracut
 sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 9999: Gentoo automatic kernel building scripts
-sys-kernel/gentoo-kernel 6.1.193 6.1.194 6.6.163 6.6.164 6.12.119 6.12.120 6.12.121 6.18.65 6.18.66 6.18.67 7.3.6 7.3.7 7.3.8: Linux kernel built with Gentoo patches
-sys-kernel/gentoo-kernel-bin 6.1.193 6.1.194 6.6.163 6.6.164 6.12.119 6.12.120 6.12.121 6.18.65 6.18.66 6.18.67 7.3.6 7.3.7 7.3.8: Pre-built Linux kernel with Gentoo patches
-sys-kernel/gentoo-kernel-modprep 6.1.193 6.1.194 6.6.163 6.6.164 6.12.119 6.12.120 6.12.121 6.18.65 6.18.66 6.18.67 7.3.6 7.3.7 7.3.8: Minimal subset of gentoo-kernel-bin for building modules, for containers
+sys-kernel/gentoo-kernel 6.1.194 6.6.164 6.12.121 6.18.67 7.3.8: Linux kernel built with Gentoo patches
+sys-kernel/gentoo-kernel-bin 6.1.194 6.6.164 6.12.121 6.18.67 7.3.8: Pre-built Linux kernel with Gentoo patches
+sys-kernel/gentoo-kernel-modprep 6.1.194 6.6.164 6.12.121 6.18.67 7.3.8: Minimal subset of gentoo-kernel-bin for building modules, for containers
 sys-kernel/gentoo-sources 6.1.194 6.6.164 6.12.121 6.18.67 7.3.8: Full sources including the Gentoo patchset for the 7.3 kernel tree
 sys-kernel/git-sources 7.4_rc1 7.4_rc2 7.4_rc3 7.4_rc4 7.4_rc5 7.4_rc6: The very latest -git version of the Linux kernel
 sys-kernel/gnumach 1.8_p20260224 1.8_p20260330 1.8_p20260630 9999: GNU Mach microkernel, for the Hurd
@@ -18006,7 +18006,7 @@ sys-kernel/scx 1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 1.1.5: sched_ext schedulers and too
 sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1 1.2.0: DBUS on-demand loader of sched-ext schedulers
 sys-kernel/udev-hid-bpf 2.2.0_p20251121 2.3.0_p20260703: Automatic HID-BPF loader based on udev events for device workarounds
 sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based POSIX initramfs generator with TOML definitions
-sys-kernel/vanilla-kernel 6.1.193 6.1.194 6.1.9999 6.6.163 6.6.164 6.6.9999 6.12.119 6.12.120 6.12.121 6.12.9999 6.18.65 6.18.66 6.18.67 6.18.9999 7.3.6 7.3.7 7.3.8: Linux kernel built from vanilla upstream sources
+sys-kernel/vanilla-kernel 6.1.194 6.1.9999 6.6.164 6.6.9999 6.12.121 6.12.9999 6.18.67 6.18.9999 7.3.8: Linux kernel built from vanilla upstream sources
 sys-kernel/vanilla-sources 6.1.194 6.6.164 6.12.121 6.18.67 7.3.8: Full sources for the Linux kernel
 sys-kernel/virtme-ng 1.41 1.42: Quickly build and run kernels inside a virtualized snapshot of your live system
 sys-kernel/zen-sources 7.3.6: The Zen Kernel Live Sources
@@ -18045,9 +18045,9 @@ sys-libs/libosinfo 1.11.0-r1 1.12.0-r1: GObject library for managing information
 sys-libs/libraw1394 2.1.2-r1: Library that provides direct access to the IEEE 1394 bus
 sys-libs/librtas 2.0.3 2.0.6: A set of libraries for userspace access to RTAS on the PowerPC platform(s)
 sys-libs/libseccomp 2.6.0-r3 2.6.1 9999: High level interface to Linux seccomp filter
-sys-libs/libselinux 3.11-r1 9999: SELinux userland library
-sys-libs/libsemanage 3.11 9999: SELinux kernel and policy management library
-sys-libs/libsepol 3.11 9999: SELinux binary policy representation library
+sys-libs/libselinux 3.11-r1 3.12 9999: SELinux userland library
+sys-libs/libsemanage 3.11 3.12 9999: SELinux kernel and policy management library
+sys-libs/libsepol 3.11 3.12 9999: SELinux binary policy representation library
 sys-libs/libservicelog 1.1.19: Provides a library for logging service-related events
 sys-libs/libsmbios 2.4.3-r3: Provide access to (SM)BIOS information
 sys-libs/libstatgrab 0.92.1: A tool to provide access to statistics about the system on which it's run
@@ -18197,7 +18197,7 @@ virtual/commonlisp 0-r1: Virtual for Common Lisp
 virtual/cron 0-r3: Virtual for cron
 virtual/daemontools 0: Virtual for daemontools
 virtual/dev-manager 0-r2: Virtual for the device filesystem manager
-virtual/dist-kernel 6.1.193 6.1.194 6.6.163 6.6.164 6.12.119 6.12.120 6.12.121 6.18.65 6.18.66 6.18.67 7.3.6 7.3.7 7.3.8: Virtual to depend on any Distribution Kernel
+virtual/dist-kernel 6.1.194 6.6.164 6.12.121 6.18.67 7.3.8: Virtual to depend on any Distribution Kernel
 virtual/dotnet-sdk 6.0-r2 7.0-r1 8.0 9.0 10.0 10.0-r1 11.0: Virtual for .NET SDK
 virtual/editor 0-r8: Virtual for editor
 virtual/fam 0-r1: A virtual package to choose between gamin and fam
@@ -18439,7 +18439,7 @@ www-client/epiphany 49.8.1 50.6: GNOME webbrowser based on Webkit
 www-client/falkon 26.08.3: Cross-platform web browser using QtWebEngine
 www-client/fetch 1.0-r4: HTTP download tool built atop the HTTP fetcher library
 www-client/firefox 153.8.0 161.0 161.0.1: Firefox Web Browser
-www-client/firefox-bin 153.8.0 161.0 161.0.1: Firefox Web Browser
+www-client/firefox-bin 153.8.0 161.0 161.0.1 162.0: Firefox Web Browser
 www-client/firefox-l10n 153.8.0-r1 161.0-r1 161.0.1: Firefox Web Browser's translation files
 www-client/google-chrome 158.0.8127.36 158.0.8127.88 158.0.8127.107: The web browser from Google
 www-client/google-chrome-beta 159.0.8154.6 159.0.8154.13 160.0.8195.7: The web browser from Google
@@ -18482,7 +18482,7 @@ www-misc/quixotic 0.12-r1: Feed fake content to bots and robots.txt-ignoring LLM
 www-misc/urlwatch 2.29: A tool for monitoring webpages for updates
 www-misc/vdradmin-am 3.6.10-r2 3.6.14 3.6.15: WWW Admin for the Video Disk Recorder
 www-misc/visitors 0.7-r2: Fast web log analyzer
-www-nginx/ngx-acme 0.3.1 0.3.1-r1 0.4.2: An NGINX module with the implementation of the ACMEv2 protocol
+www-nginx/ngx-acme 0.4.2: An NGINX module with the implementation of the ACMEv2 protocol
 www-nginx/ngx-auth-ldap 0.1_p20240424: LDAP authentication module for NGINX
 www-nginx/ngx-authpam 1.5.5: NGINX module using PAM for simple HTTP authentication
 www-nginx/ngx-brotli 1.0.0_rc_p20231109: NGINX module for Brotli compression
