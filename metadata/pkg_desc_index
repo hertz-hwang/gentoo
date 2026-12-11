@@ -1819,7 +1819,7 @@ app-editors/diakonos 0.9.12: A Linux editor for the masses
 app-editors/e3 2.82: Very tiny editor in ASM with emacs, pico, wordstar, and vi keybindings
 app-editors/ecrire 0.2.0-r1: A simple Notepad-like text editor using EFL
 app-editors/ee 1.5.2-r1: An easy to use text editor. A subset of aee
-app-editors/emacs 18.59-r17 27.2-r26 28.2-r24 29.4-r12 30.2-r8 31.1-r4 31.1.90 31.1.9999 31.2_rc1 32.0.50_pre20261031 32.0.50_pre20261130 32.0.9999: The advanced, extensible, customizable, self-documenting editor
+app-editors/emacs 18.59-r17 27.2-r26 28.2-r24 29.4-r12 30.2-r8 31.1-r4 31.1.9999 31.2_rc1 32.0.50_pre20261031 32.0.50_pre20261130 32.0.9999: The advanced, extensible, customizable, self-documenting editor
 app-editors/emact 2.58.0-r1: EmACT, a fork of Conroy's MicroEmacs
 app-editors/enter-tex 3.49.0: TeX/LaTeX text editor
 app-editors/ersatz-emacs 20060515-r1: A very minimal imitation of the famous GNU Emacs editor
@@ -1849,7 +1849,7 @@ app-editors/kakoune 2022.10.31 2023.08.05 2024.05.18 2025.06.03 2026.05.21 9999:
 app-editors/kile 2.9.94: Latex Editor and TeX shell based on KDE Frameworks
 app-editors/leafpad 0.8.18.1-r1: Simple GTK2 text editor
 app-editors/levee 4.0: Really tiny vi clone, for things like rescue disks
-app-editors/logseq-desktop-bin 0.10.15-r2 1.0.0-r1 2.0.2-r2 2.0.4: A privacy-first, open-source platform for knowledge sharing and management
+app-editors/logseq-desktop-bin 1.0.0-r1 2.0.4-r1: A privacy-first, open-source platform for knowledge sharing and management
 app-editors/lpe 1.2.8_p20210401: A lightweight programmers editor
 app-editors/mg 20240709 20260719: MicroGnuEmacs, a port from the BSDs
 app-editors/micro 2.0.13-r1 2.0.15: Modern and intuitive terminal-based text editor
@@ -2287,7 +2287,7 @@ app-emacs/rust-mode 1.0.5 1.0.6: A major emacs mode for editing Rust source code
 app-emacs/s 1.13.0 1.13.1: The long lost Emacs string manipulation library
 app-emacs/scad-mode 97.0 98.0 99.0: GNU Emacs mode to edit OpenSCAD files
 app-emacs/scala-mode 2.10.7: Scala mode for Emacs
-app-emacs/scala-ts-mode 1.0.0_p20240820 1.0.0_p20250418: Emacs Scala Mode via Tree-Sitter
+app-emacs/scala-ts-mode 1.0.0_p20261013: Emacs Scala Mode via Tree-Sitter
 app-emacs/scheme-complete 0.9.9: Scheme tab-completion and word-completion for Emacs
 app-emacs/scim-bridge-el 0.8.2-r1: a SCIM-Bridge client for Emacs
 app-emacs/scss-mode 0.5.0_p20180123-r2: Major mode for editing SCSS files in Emacs
@@ -4114,7 +4114,7 @@ dev-db/sqlitebrowser 3.13.1_p20250502-r2 9999: Light GUI editor for SQLite datab
 dev-db/sqlitestudio 4.0.0_pre20251207: Powerful cross-platform SQLite database manager
 dev-db/sqlmap 1.10.6 1.10.8 1.10.9 9999: An automatic SQL injection and database takeover tool
 dev-db/textsearch_ja 9.0.0: Integrated Full-Text-Search for Japanese language using morphological analyze
-dev-db/timescaledb 2.30.2 2.31.0 2.32.2: Open-source time-series SQL database
+dev-db/timescaledb 2.30.2 2.31.0 2.32.3: Open-source time-series SQL database
 dev-db/tinycdb 0.81: A very fast and simple package for creating and reading constant data bases
 dev-db/tokyocabinet 1.4.48-r3: A library of routines for managing a database
 dev-db/unixODBC 2.3.12-r1 2.3.12-r2 2.3.14: Complete ODBC driver manager
@@ -4330,7 +4330,7 @@ dev-gap/mapclass 1.4.6: A GAP package to compute mapping-class group orbits
 dev-gap/nq 2.6.1: Nilpotent Quotients of finitely-presented groups
 dev-gap/orb 5.1.1: GAP methods to enumerate orbits
 dev-gap/polenta 1.3.11: Polycyclic presentations for matrix groups
-dev-gap/polycyclic 2.18: Computation with polycyclic groups
+dev-gap/polycyclic 2.18 2.19: Computation with polycyclic groups
 dev-gap/polymaking 0.8.9: GAP interface to sci-mathematics/polymake
 dev-gap/primgrp 4.0.3: GAP Primitive Permutation Groups Library
 dev-gap/qpa 1.38: Quivers and Path Algebras in GAP
@@ -4342,7 +4342,7 @@ dev-gap/singular 2026.05.05: GAP interface to sci-mathematics/singular
 dev-gap/sla 1.6.3: GAP package for simple Lie algebra computations
 dev-gap/smallgrp 1.7.0: The GAP Small Groups Library
 dev-gap/sonata 2.9.8: System of finite nearrings and their applications
-dev-gap/sophus 1.27: Computing in nilpotent Lie algebras
+dev-gap/sophus 1.27 1.28: Computing in nilpotent Lie algebras
 dev-gap/spinsym 1.5.2 1.6.0: Brauer tables of spin-symmetric groups
 dev-gap/tomlib 1.2.11: The GAP library of Tables of Marks
 dev-gap/toric 1.9.6: GAP package for computing with toric varieties
@@ -5045,7 +5045,7 @@ dev-java/compile-testing 0.23.0-r1: Testing tools for javac and annotation proce
 dev-java/concurrentlinkedhashmap-lru 1.4.2: A high performance version of java.util.LinkedHashMap for use as software cache
 dev-java/conversant-disruptor 1.2.20: Conversant Disruptor - very high throughput Java BlockingQueue
 dev-java/cortado 0.6.0-r4: Multimedia framework for Java written by Fluendo
-dev-java/coursier-bin 2.1.14 2.1.24: Java/Scala artifact fetching, bundling and deploying
+dev-java/coursier-bin 2.1.14 2.1.24 2.1.27: Java/Scala artifact fetching, bundling and deploying
 dev-java/cpptasks 1.0_beta5-r3: Ant-tasks to compile various source languages and produce executables
 dev-java/diffutils 1.3.0: library for computing diffs, applying patches, generating side-by-side views
 dev-java/dom4j 2.2.0: flexible XML framework for Java
@@ -5274,7 +5274,7 @@ dev-java/sax 2.2.1-r5: SAX: Simple API for XML in Java
 dev-java/saxon 9.2.0.6-r6: A XSLT and XQuery Processor
 dev-java/sbt 0.13.18-r1: sbt is a build tool for Scala and Java projects that aims to do the basics well
 dev-java/sbt-bin 1.8.0: sbt, a build tool for Scala
-dev-java/scala-cli-bin 1.12.2 1.13.0 1.18.0: CLI to interact with Scala and Java
+dev-java/scala-cli-bin 1.12.2 1.13.0 1.18.0 1.19.0: CLI to interact with Scala and Java
 dev-java/scram 3.4: SCRAM (RFC 5802) Java implementation
 dev-java/shrinkwrap-api 1.2.6: Client View of the ShrinkWrap Project
 dev-java/shrinkwrap-impl-base 1.2.6: Common Base for Implementations of the ShrinkWrap Project
@@ -5487,7 +5487,7 @@ dev-libs/asmjit 2024.10.25 2025.06.28-r1 2026.02.15 9999: Machine code generatio
 dev-libs/atf 0.21-r3 0.22-r1 0.23: Libraries to write tests in C, C++ and shell
 dev-libs/atk 2.38.0 2.46.0: GTK+ & GNOME Accessibility Toolkit
 dev-libs/avro-c 1.12.0 1.12.0-r1: c library for the apache avro data serialization system
-dev-libs/aws-c-auth 1.0.1 1.0.2 1.0.3 1.0.4 1.1.0: AWS C Auth: C99 library implementation of AWS client-side authentication
+dev-libs/aws-c-auth 1.0.3 1.0.4 1.1.0 1.2.0: AWS C Auth: C99 library implementation of AWS client-side authentication
 dev-libs/aws-c-cal 1.0.0: Crypto Abstraction Layer: Cross-Platform C99 wrapper for cryptography primitives
 dev-libs/aws-c-common 1.0.3 1.0.5 1.0.6 1.0.7: Core c99 package for AWS SDK for C
 dev-libs/aws-c-compression 1.0.0: AWS C Compression cross-platform algorithms
@@ -5512,7 +5512,7 @@ dev-libs/boron 2.1.0: A scripting language similar to REBOL
 dev-libs/botan 3.14.1: C++ crypto library
 dev-libs/boxfort 0.1.4-r1 0.1.4-r2 0.1.5: Convenient & cross-platform sandboxing C library
 dev-libs/c-blosc 1.21.6-r1 1.21.7: Blocking, shuffling and lossless compression library
-dev-libs/c-blosc2 2.23.1 3.5.0 3.6.0 3.6.1 3.6.2 3.7.0 3.8.0 3.9.0 3.9.1: Blocking, shuffling and lossless compression library
+dev-libs/c-blosc2 2.23.1 3.5.0 3.6.0 3.6.1 3.6.2 3.7.0 3.8.0 3.9.0 3.9.1 3.9.2: Blocking, shuffling and lossless compression library
 dev-libs/c-capnproto 0.3-r1: C library/compiler for the Cap'n Proto serialization/RPC protocol
 dev-libs/c-siphash 1.1.0-r1: Streaming-capable SipHash Implementation
 dev-libs/c-stdaux 1.6.0: Auxiliary macros and functions for the C standard library
@@ -6394,7 +6394,7 @@ dev-ml/sexplib0 0.15.0-r3 0.15.1-r2 0.16.0-r1 0.17.0-r3: Library for automated c
 dev-ml/spawn 0.13.0-r1 0.15.0-r2 0.15.1-r1 0.17.0-r1: Spawning sub-processes
 dev-ml/spdx_licenses 1.4.0-r1 1.6.0-r1: A library providing a strict SPDX License Expression parser
 dev-ml/splittable_random 0.16.0-r1 0.17.0-r3: PRNG that can be split into independent streams
-dev-ml/stdcompat 19-r2 21.1-r1: Compatibility module for OCaml standard library
+dev-ml/stdcompat 19-r2 21.1-r1 22.0: Compatibility module for OCaml standard library
 dev-ml/stdio 0.16.0-r1 0.17.0-r3: Standard IO Library for OCaml
 dev-ml/stdlib-shims 0.2.0-r1 0.3.0-r1: Pure OCaml library that allows replacing Pervasives with Stdlib before 4.08
 dev-ml/stringext 1.6.0-r1: Extra string functions for OCaml
@@ -8321,7 +8321,7 @@ dev-python/appdirs 1.4.4-r3: Module for determining appropriate platform-specifi
 dev-python/apprise 2.1.0 2.2.0 2.3.0 2.4.0: Push Notifications that work with just about every platform
 dev-python/apscheduler 3.11.3: In-process task scheduler with Cron-like capabilities
 dev-python/apsw 3.53.4.0 3.54.1.0: APSW - Another Python SQLite Wrapper
-dev-python/argcomplete 3.7.2 3.8.0: Bash tab completion for argparse
+dev-python/argcomplete 3.7.2 3.8.0 3.9.1: Bash tab completion for argparse
 dev-python/argh 0.31.3: A simple argparse wrapper
 dev-python/argon2-cffi 25.1.0: CFFI bindings to the Argon2 password hashing library
 dev-python/argon2-cffi-bindings 26.1.0 26.2.0: Low-level CFFI bindings for the Argon2 password hashing library
@@ -8527,7 +8527,7 @@ dev-python/dill 0.4.1: Serialize all of Python (almost)
 dev-python/dirty-equals 0.11.0: Doing dirty (but extremely useful) things with equals
 dev-python/discid 1.4.2: Python bindings for libdiscid
 dev-python/diskcache 5.6.3: Disk and file backed cache
-dev-python/distlib 0.4.4: Low-level components of distutils2/packaging
+dev-python/distlib 0.4.4 0.4.5: Low-level components of distutils2/packaging
 dev-python/distro 1.9.0: Reliable machine-readable Linux distribution information for Python
 dev-python/dj-database-url 3.0.1 3.1.2: Use Database URLs in your Django Application
 dev-python/dj-email-url 1.0.6: Use an URL to configure email backend settings in your Django Application
@@ -8541,7 +8541,7 @@ dev-python/django-crispy-forms 2.7: DRY Django forms
 dev-python/django-debug-toolbar 8.0.0 9.0.0: A configurable set of panels that display various debug information
 dev-python/django-filter 26.2: Django app allowing declarative dynamic QuerySet filtering from URL parameters
 dev-python/django-js-asset 5.0.0: Script tag with additional attributes for django.forms.Media
-dev-python/django-otp 1.7.6 1.8.0: Django framework adding two-factor authentication using one-time passwords
+dev-python/django-otp 1.7.6 1.8.0 1.8.1: Django framework adding two-factor authentication using one-time passwords
 dev-python/django-polymorphic 4.11.7: Seamless Polymorphic Inheritance for Django Models
 dev-python/django-prometheus 2.5.0: Library to export Django metrics for Prometheus
 dev-python/django-redis 7.0.0: Full featured redis cache backend for Django
@@ -8576,7 +8576,7 @@ dev-python/ecdsa 0.19.2: ECDSA cryptographic signature library in pure Python
 dev-python/editables 0.6: A Python library for creating 'editable wheels'
 dev-python/editorconfig 0.17.1: Clone of EditorConfig core written in Python
 dev-python/elastic-transport 9.4.2 9.4.3 9.6.0: Transport classes and utilities shared among Python Elastic client libraries
-dev-python/elasticsearch 9.5.1-r1 9.6.0-r1: Official Elasticsearch client library for Python
+dev-python/elasticsearch 9.5.1-r1 9.6.0-r1 9.6.1: Official Elasticsearch client library for Python
 dev-python/electrum-aionostr 0.1.0: asyncio nostr client
 dev-python/electrum-ecc 0.0.8: Pure python ctypes wrapper for libsecp256k1
 dev-python/elementpath 5.1.4: XPath 1.0/2.0 parsers and selectors for ElementTree and lxml
@@ -8608,7 +8608,7 @@ dev-python/eyed3 0.9.9 0.9.10: Module for manipulating ID3 (v1 + v2) tags in Pyt
 dev-python/ezgb 0.2.2: A standalone Python library for working with git-bug repositories
 dev-python/faker 40.38.0 40.43.0 40.44.0 40.54.0 40.63.0 40.69.0: A Python package that generates fake data for you
 dev-python/fakeredis 2.40.0 2.41.0: Fake implementation of redis API for testing purposes
-dev-python/fastapi 0.163.1 0.165.1 0.165.2 0.166.0: High performance framework, easy to learn, fast to code, ready for production
+dev-python/fastapi 0.166.0 0.167.0: High performance framework, easy to learn, fast to code, ready for production
 dev-python/fastbencode 0.3.12: Implementation of bencode with Rust implementation
 dev-python/fasteners 0.20: Python package that provides useful locks
 dev-python/fastexcel 0.21.0 0.22.0: A fast excel file reader for Python, written in Rust
@@ -8622,7 +8622,7 @@ dev-python/feedparser-sgmllib 2.1.0: sgmllib from Python 2.7 for feedparser use
 dev-python/ffmpeg-python 0.2.0_p20220711-r1: Python bindings for FFmpeg with complex filtering support
 dev-python/fido2 2.2.1 2.3.0: Python based FIDO 2.0 library
 dev-python/filebytes 0.10.2 9999: Classes/Types to read and edit executable files
-dev-python/filelock 4.2.0 4.2.1 4.2.4 4.2.5 4.2.7 4.2.9 4.2.10 4.2.12 4.3.2 4.3.3 4.4.1: A platform independent file lock for Python
+dev-python/filelock 4.2.9 4.2.10 4.3.2 4.3.3 4.4.1 4.5.0: A platform independent file lock for Python
 dev-python/filetype 1.2.0: Small, dependency-free, fast Python package to infer binary file types checking
 dev-python/findimports 3.0.0: Python module import analysis tool
 dev-python/findpython 0.9.0: A utility to find python versions on your system
@@ -8681,9 +8681,9 @@ dev-python/gitdb 4.0.12: GitDB is a pure-Python git object database
 dev-python/github3-py 4.0.1: A wrapper for the GitHub API written in python
 dev-python/gitpython 3.2.1: Library used to interact with Git repositories
 dev-python/gmpy2 2.3.2 2.4.0_alpha0: Python bindings for GMP, MPC, MPFR and MPIR libraries
-dev-python/google-api-core 2.44.0 2.45.0 2.46.0: Core Library for Google Client Libraries
-dev-python/google-api-python-client 2.201.0 2.202.0 2.203.0 2.204.0: Google API Client for Python
-dev-python/google-auth 2.62.1 2.62.2 2.63.0 2.63.1 2.63.2 2.63.3 2.63.4: Google Authentication Library
+dev-python/google-api-core 2.44.0 2.45.0 2.46.0 2.46.1: Core Library for Google Client Libraries
+dev-python/google-api-python-client 2.201.0 2.202.0 2.203.0 2.204.0 2.204.1: Google API Client for Python
+dev-python/google-auth 2.62.1 2.62.2 2.63.0 2.63.1 2.63.2 2.63.3 2.63.4 2.63.5: Google Authentication Library
 dev-python/google-auth-httplib2 0.4.4: httplib2 Transport for Google Auth
 dev-python/google-auth-oauthlib 1.5.0: Google Authentication Library
 dev-python/google-i18n-address 3.1.1: Google's i18n address metadata repository
@@ -8743,12 +8743,12 @@ dev-python/hvac 2.4.0: HashiCorp Vault API client
 dev-python/hypercorn 0.18.0: A ASGI Server based on Hyper libraries and inspired by Gunicorn
 dev-python/hyperframe 6.1.0: HTTP/2 framing layer for Python
 dev-python/hyperlink 21.0.0-r1: A featureful, correct URL for Python
-dev-python/hypothesis 6.170.15 6.170.16 6.170.17 6.170.23 6.170.24 6.170.27 6.170.29 6.170.32 6.170.33: A library for property based testing
+dev-python/hypothesis 6.170.15 6.170.16 6.170.17 6.170.23 6.170.24 6.170.27 6.170.29 6.170.32 6.170.33 6.170.43: A library for property based testing
 dev-python/hypothesis-gentoo 4: Plugin to create 'gentoo' hypothesis profile, disabling health checks
 dev-python/icalendar 7.3.0 7.3.2 7.3.3: RFC 5545 compatible parser and generator of iCalendar files
 dev-python/id 1.6.1: A tool for generating OIDC identities
 dev-python/identify 2.6.20: File identification library for Python
-dev-python/idna 3.20 3.21: Internationalized Domain Names in Applications (IDNA)
+dev-python/idna 3.20 3.21 3.22: Internationalized Domain Names in Applications (IDNA)
 dev-python/ifaddr 0.2.0: Enumerate IP addresses on the local network adapters
 dev-python/ijson 3.6.0: Iterative JSON parser with a Pythonic interface
 dev-python/imageio 2.38.2: Python library for reading and writing image data
@@ -8890,7 +8890,7 @@ dev-python/libarchive-c 5.3: A Python interface to libarchive
 dev-python/libcst 1.9.0: A concrete syntax tree with AST-like properties for Python
 dev-python/libevdev 0.13.1: Python wrappers for the libevdev library
 dev-python/liblarch 3.2.0: Library to handle directed acyclic graphs
-dev-python/liblore 0.10.1 0.10.2: Shared library for public-inbox / lore.kernel.org access
+dev-python/liblore 0.10.2: Shared library for public-inbox / lore.kernel.org access
 dev-python/libnacl 2.1.0: Python ctypes wrapper for libsodium
 dev-python/libpass 1.9.4 1.9.5 1.9.6: Comprehensive password hashing framework supporting over 30 schemes
 dev-python/librt 0.16.0 0.17.0: Mypyc runtime library
@@ -8928,7 +8928,7 @@ dev-python/mako 1.4.3: A Python templating language
 dev-python/mando 0.8.2: Create Python CLI apps with little to no effort at all!
 dev-python/manuel 1.13.0: Lets you mix and match traditional doctests with custom test syntax
 dev-python/mapbox-earcut 2.1.0: Python bindings to the mapbox earcut C++ library
-dev-python/mapbox-vector-tile 2.2.0: Mapbox Vector Tile encoding and decoding
+dev-python/mapbox-vector-tile 2.2.0 2.3.0: Mapbox Vector Tile encoding and decoding
 dev-python/markdown 3.11.2 3.11.3 3.11.4: Python implementation of the markdown markup language
 dev-python/markdown-include 0.8.1: Python-Markdown extension providing LaTeX-style 'include' function
 dev-python/markdown-it-py 4.2.0 4.3.0: Python port of markdown-it, Markdown parser
@@ -9095,7 +9095,7 @@ dev-python/patiencediff 1.0.2: Python implementation of the patiencediff algorit
 dev-python/patsy 1.0.3: Python module to describe statistical models and design matrices
 dev-python/pbkdf2 1.3-r2: Implementation of PBKDF2, specified in RSA PKCS#5 v2.0
 dev-python/pbr 7.1.3: Inject some useful and sensible default behaviors into setuptools
-dev-python/pbs-installer 2026.10.25 2026.11.10 2026.11.23 2026.11.24 2026.12.1 2026.12.8: Installer for Python Build Standalone
+dev-python/pbs-installer 2026.10.25 2026.11.10 2026.11.23 2026.11.24 2026.12.1 2026.12.8 2026.12.10: Installer for Python Build Standalone
 dev-python/pdfrw 0.4_p1-r1: PDF file reader/writer library
 dev-python/pdm 2.29.7 2.29.8: Python package and dependency manager supporting the latest PEP standards
 dev-python/pdm-backend 2.5.0: A PEP 517 backend for PDM that supports PEP 621 metadata
@@ -9112,7 +9112,7 @@ dev-python/phonenumbers 9.0.43 9.0.44 9.0.45: Python port of Google's libphonenu
 dev-python/phply 1.2.6: Lexer and parser for PHP source implemented using PLY
 dev-python/pickleshare 0.7.5-r1: A small 'shelve' like datastore with concurrency support
 dev-python/picobox 4.0.0: Dependency injection framework designed with Python in mind
-dev-python/pid 3.0.4-r1: Pidfile featuring stale detection and file-locking
+dev-python/pid 3.0.4-r1 3.0.5: Pidfile featuring stale detection and file-locking
 dev-python/piexif 1.1.3-r4: Exif manipulation with pure Python
 dev-python/pika 1.5.0 1.5.1: Pure-Python implementation of the AMQP
 dev-python/pikepdf 10.5.1 10.7.3 10.12.0 10.17.0 10.18.0 10.18.1 10.18.2 10.18.3 10.18.4: Python library to work with pdf files based on qpdf
@@ -9266,7 +9266,7 @@ dev-python/pymdstat 0.5.1: Python library to parse Linux /proc/mdstat
 dev-python/pymediainfo 7.0.1: A Python wrapper for the MediaInfo library
 dev-python/pymetar 1.4-r2: Downloads and decodes to the weather report for a given station ID
 dev-python/pymilter 1.0.7_pre20251111 9999: module to enable python scripts to attach to Sendmail's libmilter API
-dev-python/pymongo 4.18.3 4.19.0 4.20.0 4.20.1 4.20.2: Python driver for MongoDB
+dev-python/pymongo 4.18.3 4.19.0 4.20.0 4.20.1 4.20.2 4.20.3: Python driver for MongoDB
 dev-python/pymountboot 0.2.3-r2: Python extension module to (re)mount /boot
 dev-python/pymysql 1.2.4: Pure-Python MySQL Driver
 dev-python/pynacl 1.6.2: Python binding to the Networking and Cryptography (NaCl) library
@@ -9276,7 +9276,7 @@ dev-python/pyopencl 2026.1.2: Python wrapper for OpenCL
 dev-python/pyopengl 3.1.10: Python OpenGL bindings
 dev-python/pyopengl-accelerate 3.1.10: Accelerate module for PyOpenGL
 dev-python/pyopenssl 26.4.0 26.5.1: Python interface to the OpenSSL library
-dev-python/pyotp 2.10.0 2.11.2 2.12.0 2.12.1 2.12.2 2.12.3 2.12.4: PyOTP is a Python library for generating and verifying one-time passwords
+dev-python/pyotp 2.10.0 2.11.2 2.12.0 2.12.1 2.12.2 2.12.3 2.12.4 2.12.5: PyOTP is a Python library for generating and verifying one-time passwords
 dev-python/pyparsing 3.3.3: Easy-to-use Python module for text parsing
 dev-python/pyparted 3.13.0: Python bindings for sys-block/parted
 dev-python/pypax 0.9.5-r2 9999: Python module to get or set either PT_PAX and/or XATTR_PAX flags
@@ -9348,7 +9348,7 @@ dev-python/pytest-datadir 1.8.0 1.9.0: Pytest plugin for manipulating test data 
 dev-python/pytest-datafiles 3.0.1: Create a 'tmp_path' containing predefined files/directories
 dev-python/pytest-describe 3.2.0: Describe-style plugin for pytest
 dev-python/pytest-django 4.14.0: A Django plugin for pytest
-dev-python/pytest-env 1.8.5 1.8.6 1.8.7 1.8.8 1.9.0 1.9.1: pytest plugin that allows you to add environment variables
+dev-python/pytest-env 1.8.5 1.8.6 1.8.7 1.8.8 1.9.0 1.9.1 1.10.0: pytest plugin that allows you to add environment variables
 dev-python/pytest-expect 1.1.0-r3: pytest plugin that stores test expectations by saving the set of failing tests
 dev-python/pytest-fixture-classes 1.0.4: Fixtures as classes
 dev-python/pytest-flask 1.3.0: A set of pytest fixtures to test Flask applications
@@ -9432,7 +9432,7 @@ dev-python/python-ly 0.9.10: Tool and library for manipulating LilyPond files
 dev-python/python-lzo 1.15: Python interface to lzo
 dev-python/python-magic 0.4.27: Access the libmagic file type identification library
 dev-python/python-manilaclient 6.3.0 6.4.0: Python bindings to the OpenStack Manila API
-dev-python/python-markdown-math 0.9: Math extension for Python-Markdown
+dev-python/python-markdown-math 0.9 0.10: Math extension for Python-Markdown
 dev-python/python-memcached 1.62: Pure python memcached client
 dev-python/python-mimeparse 2.0.0: Basic functions for handling mime-types in python
 dev-python/python-mpd2 3.1.1: Python MPD client library
@@ -9516,7 +9516,7 @@ dev-python/redis 8.1.0 8.2.0: Python client for Redis key-value store
 dev-python/reedsolo 2.1.1_beta1-r2: Python Reed Solomon encoder/decoder
 dev-python/referencing 0.37.0: Cross-specification JSON referencing (JSON Schema, OpenAPI...)
 dev-python/reflink 0.2.2: Python wrapper around the reflink system calls
-dev-python/regex 2026.11.7 2026.11.9 2026.11.15 2026.11.18 2026.11.19 2026.11.23 2026.11.25 2026.11.30 2026.12.2 2026.12.6 2026.12.8: Alternative regular expression module to replace re
+dev-python/regex 2026.11.7 2026.11.9 2026.11.15 2026.11.18 2026.11.19 2026.11.23 2026.11.25 2026.11.30 2026.12.2 2026.12.6 2026.12.8 2026.12.10: Alternative regular expression module to replace re
 dev-python/regress 2026.9.1: Python bindings to the Rust regress crate
 dev-python/rencode 1.0.9: Serialization similar to bencode from the BitTorrent project
 dev-python/reno 4.1.0: Release notes manager, storing release notes in a git repo and building docs
@@ -9553,7 +9553,7 @@ dev-python/rfc8785 0.1.4: Pure-Python impl. of RFC 8785 (JSON Canonicalization S
 dev-python/rich 15.0.0: Python library for rendering rich text, tables, etc. to the terminal
 dev-python/rich-argparse 1.8.0: Rich help formatters for argparse and optparse
 dev-python/rich-click 1.9.9: Format click help output nicely with rich
-dev-python/roman 5.2: An Integer to Roman numerals converter
+dev-python/roman 5.2 5.3_p0: An Integer to Roman numerals converter
 dev-python/roman-numerals 4.1.0: Manipulate roman numerals
 dev-python/rope 1.15.0 1.15.2 1.16.0: Python refactoring library
 dev-python/ropemode 0.6.1: A helper for using rope refactoring library in IDEs
@@ -9579,7 +9579,7 @@ dev-python/sarge 0.1.8: Wrapper for subprocess which provides command pipeline f
 dev-python/sarif-om 1.0.4-r1: Classes implementing the SARIF 2.1.0 object model
 dev-python/schema 0.7.8: Simple data validation library
 dev-python/scikit-build 0.19.1 1.0.0: Improved build system generator for Python C/C++/Fortran/Cython extensions
-dev-python/scikit-build-core 1.0.3 1.1.1 1.1.2: Build backend for CMake based projects
+dev-python/scikit-build-core 1.0.3 1.1.1 1.1.2 1.2.0: Build backend for CMake based projects
 dev-python/scikit-image 0.26.0-r1: Image processing routines for SciPy
 dev-python/scikit-learn 1.8.0 1.9.1 1.10.0: Machine learning library for Python
 dev-python/scipy 1.16.3 1.17.1 1.18.0 1.18.1: Scientific algorithms library for Python
@@ -9590,7 +9590,7 @@ dev-python/secretstorage 3.5.0: Python bindings to FreeDesktop.org Secret Servic
 dev-python/securesystemslib 1.6.0: Cryptographic routines for Secure Systems Lab projects at NYU
 dev-python/seedir 0.5.1: Package for creating, editing, and reading folder tree diagrams
 dev-python/segno 1.6.6: Python QR Code and Micro QR Code encoder
-dev-python/selenium 4.34.2 4.35.0 4.52.0 4.53.0 4.54.0: Python language binding for Selenium Remote Control
+dev-python/selenium 4.34.2 4.35.0 4.52.0 4.53.0 4.54.0 4.55.0: Python language binding for Selenium Remote Control
 dev-python/semantic-version 2.10.0: Python library providing a few tools handling SemVer in Python
 dev-python/semver 3.1.0 3.1.2 3.2.0 3.2.1: A Python module for semantic versioning
 dev-python/send2trash 2.2.0: Sends files to the Trash (or Recycle Bin)
@@ -9609,7 +9609,7 @@ dev-python/sgmllib3k 1.0.0-r1: Py3k port of sgmllib
 dev-python/sh 2.4.0: Python subprocess interface
 dev-python/shapely 2.2.0: Geometric objects, predicates, and operations
 dev-python/shellingham 1.5.4: Tool to Detect Surrounding Shell
-dev-python/shtab 1.12.1 1.13.0 1.14.1: Automagic shell tab completion for Python CLI applications
+dev-python/shtab 1.12.1 1.13.0 1.14.1 1.14.2: Automagic shell tab completion for Python CLI applications
 dev-python/signedjson 1.1.4: Signs JSON objects with ED25519 signatures
 dev-python/signxml 5.2.0 5.3.0 5.3.1 5.4.0 9999: Python XML Signature and XAdES library
 dev-python/sigstore 4.5.1 4.6.0: A tool for signing Python package distributions
@@ -9694,7 +9694,7 @@ dev-python/spyder-terminal 1.3.1: Run system terminals inside Spyder
 dev-python/spyder-unittest 0.7.1: Plugin for Spyder to run tests and view the results
 dev-python/sqlalchemy 2.0.55 2.0.57 2.0.58 2.0.59 2.1.6 2.1.8 2.1.9 2.1.10: Python SQL toolkit and Object Relational Mapper
 dev-python/sqlalchemy-rqlite 2.0: A SQLAlchemy dialect for rqlite
-dev-python/sqlglot 30.37.0 30.38.0 30.39.0: An easily customizable SQL parser and transpiler
+dev-python/sqlglot 30.37.0 30.38.0 30.39.0 30.40.0: An easily customizable SQL parser and transpiler
 dev-python/sqlitedict 2.1.0: Persistent dict in Python, backed by SQLite and pickle
 dev-python/sqlparse 0.6.0 0.6.1: A non-validating SQL parser module for Python
 dev-python/srt 3.5.3: Tiny library for parsing, modifying, and composing SRT files
@@ -9768,7 +9768,7 @@ dev-python/toolz 1.2.0: List processing tools and functional utilities
 dev-python/toposort 1.10: Implements a topological sort algorithm
 dev-python/tornado 6.6.1 6.6.2: Python web framework and asynchronous networking library
 dev-python/towncrier 26.9.0: Building newsfiles for your project
-dev-python/tox 4.67.13 4.67.15 4.67.17 4.67.19 4.67.20 4.67.21 4.68.0: virtualenv-based automation of test activities
+dev-python/tox 4.67.13 4.67.15 4.67.17 4.67.19 4.67.20 4.67.21 4.68.0 4.68.3: virtualenv-based automation of test activities
 dev-python/tpm2-pytss 3.0.0: Python bindings for TSS
 dev-python/tqdm 4.70.1: Add a progress meter to your loops in a second
 dev-python/traitlets 5.16.1: A configuration system for Python applications
@@ -9829,8 +9829,8 @@ dev-python/urwidtrees 1.0.3-r2 1.1.1: Tree widgets for urwid
 dev-python/userpath 1.9.2: Cross-platform tool for adding locations to the user PATH
 dev-python/utidylib 1.1.0: TidyLib Python wrapper
 dev-python/uuid6 2025.0.1: New time-based UUID formats which are suited for use as a database key
-dev-python/uv 0.12.17-r1 0.13.5 0.13.8 0.13.9 0.13.10 0.13.13 9999: A Python package installer and resolver, written in Rust
-dev-python/uv-build 0.12.17 0.13.5 0.13.8 0.13.9 0.13.10 0.13.13: PEP517 uv build backend
+dev-python/uv 0.12.17-r1 0.13.5 0.13.8 0.13.9 0.13.10 0.13.13 0.13.14 9999: A Python package installer and resolver, written in Rust
+dev-python/uv-build 0.12.17 0.13.5 0.13.8 0.13.9 0.13.10 0.13.13 0.13.14: PEP517 uv build backend
 dev-python/uv-dynamic-versioning 0.14.1: Dynamic versioning based on VCS tags for uv/hatch project
 dev-python/uvicorn 0.54.0 0.55.0 0.56.0: Lightning-fast ASGI server implementation
 dev-python/uvloop 0.23.0 0.24.0: Ultra-fast implementation of asyncio event loop on top of libuv
@@ -9847,7 +9847,7 @@ dev-python/verboselogs 1.7-r1: Verbose logging for Python's logging module
 dev-python/versioneer 0.29-r1 0.30: Easy VCS-based management of project version strings
 dev-python/versioningit 3.3.0: A setuptools plugin for versioning based on git tags
 dev-python/vine 5.1.0: Python Promises
-dev-python/virtualenv 21.15.6 21.15.9 21.15.11 21.15.12 21.15.14 21.16.0 21.17.0: Virtual Python Environment builder
+dev-python/virtualenv 21.15.6 21.15.9 21.15.11 21.15.12 21.15.14 21.16.0 21.17.0 21.17.3: Virtual Python Environment builder
 dev-python/virtualenv-clone 0.5.7: A script for cloning a non-relocatable virtualenv
 dev-python/virtualenvwrapper 6.1.1: Set of extensions to Ian Bicking's virtualenv tool
 dev-python/visitor 0.1.3-r2: A tiny pythonic visitor implementation
@@ -11169,7 +11169,7 @@ dev-util/schroot 1.6.13_p7-r2: Utility to execute commands in a chroot environme
 dev-util/sdl-jstest 0.2.2 9999: Simple SDL joystick test application for the console
 dev-util/seer 2.6 2.7 9999: GUI frontend to gdb
 dev-util/sel 0.08.4-r2: A filemanager for shell scripts
-dev-util/selenium-manager 4.43.0 4.52.0 4.53.0 4.54.0: CLI tool that manages the browser/driver infrastructure required by Selenium
+dev-util/selenium-manager 4.43.0 4.52.0 4.53.0 4.54.0 4.55.0: CLI tool that manages the browser/driver infrastructure required by Selenium
 dev-util/serialtalk 1.3 9999: simple command-line tool to talk to serial devices
 dev-util/sh 3.11.0: A shell parser, formatter, and interpreter with bash support
 dev-util/shader-slang 2026.14.1-r2 2026.18.3 2026.22.1: Making it easier to work with shaders
@@ -11632,7 +11632,7 @@ games-emulation/nestopia-jg 1.53.2-r1 1.54.0 2.0.0 9999: Jolly Good Fork of Nest
 games-emulation/openmsx 20.0-r2: MSX emulator that aims for perfection
 games-emulation/pcsx2 2.6.3-r2 2.8.1 9999: PlayStation 2 emulator
 games-emulation/pcsx2_patches 0_p20251228 0_p20260810 9999: Collection of game patches for use with PCSX2 (e.g. widescreen hacks)
-games-emulation/ppsspp 1.20.4-r1 2.0: A PSP emulator written in C++
+games-emulation/ppsspp 1.20.4-r1 2.0-r1: A PSP emulator written in C++
 games-emulation/prosystem-jg 1.5.3-r1 1.5.4 9999: Jolly Good Fork of ProSystem
 games-emulation/rmg 0.8.9 0.9.0 9999: Rosalie's Mupen GUI
 games-emulation/sameboy-jg 1.0.3-r1 1.0.3.1 9999: Jolly Good Port of SameBoy
@@ -12383,7 +12383,7 @@ kde-apps/kdegraphics-mobipocket 26.08.3 26.12.0: Library to support mobipocket e
 kde-apps/kdemultimedia-meta 26.08.3 26.12.0: kdemultimedia - merge this to pull in all kdemultimedia-derived packages
 kde-apps/kdenetwork-filesharing 26.08.3 26.12.0: Samba filesharing plugin for file properties
 kde-apps/kdenetwork-meta 26.08.3-r1 26.12.0: kdenetwork - merge this to pull in all kdenetwork-derived packages
-kde-apps/kdenlive 26.08.3 26.12.0: Non-linear video editing suite by KDE
+kde-apps/kdenlive 26.08.3 26.12.0-r1: Non-linear video editing suite by KDE
 kde-apps/kdepim-addons 26.04.3-r1 26.08.3: Plugins for KDE Personal Information Management Suite
 kde-apps/kdepim-meta 26.04.3 26.08.3: KDE PIM - merge this to pull in all kdepim-derived packages
 kde-apps/kdepim-runtime 26.04.3-r1 26.08.3: Runtime plugin collection to extend the functionality of KDE PIM
@@ -12511,84 +12511,84 @@ kde-apps/sweeper 26.08.3 26.12.0: Privacy settings widget to clean unwanted trac
 kde-apps/thumbnailers 26.08.3 26.12.0: Metapackage for KIO thumbnail generators
 kde-apps/umbrello 26.08.3 26.12.0: KDE UML Modeller
 kde-apps/yakuake 26.08.3 26.12.0: Quake-style terminal emulator based on konsole
-kde-frameworks/attica 6.31.0 6.32.0: Framework providing access to Open Collaboration Services
-kde-frameworks/baloo 6.31.0-r2 6.32.0: Framework for searching and managing metadata
-kde-frameworks/bluez-qt 6.31.0 6.32.0: Qt wrapper for Bluez 5 DBus API
-kde-frameworks/breeze-icons 6.31.0-r1 6.32.0-r1: Breeze SVG icon theme
-kde-frameworks/extra-cmake-modules 6.31.0 6.32.0: Extra modules and scripts for CMake
-kde-frameworks/frameworkintegration 6.31.0 6.32.0: Framework for integrating Qt applications with KDE Plasma workspaces
-kde-frameworks/kapidox 6.31.0 6.32.0: Framework for building KDE API documentation in a standard format and style
-kde-frameworks/karchive 6.31.0 6.32.0: Framework for reading, creation, and manipulation of various archive formats
-kde-frameworks/kauth 6.31.0 6.32.0: Framework to let applications perform actions as a privileged user
-kde-frameworks/kbookmarks 6.31.0 6.32.0: Framework for managing bookmarks stored in XBEL format
-kde-frameworks/kcalendarcore 6.31.0 6.32.0: Library for interfacing with calendars
-kde-frameworks/kcmutils 6.31.0 6.32.0: Framework to work with KDE System Settings modules
-kde-frameworks/kcodecs 6.31.0 6.32.0: Framework for manipulating strings using various encodings
-kde-frameworks/kcolorscheme 6.31.0 6.32.0: Framework for downloading and sharing additional application data
-kde-frameworks/kcompletion 6.31.0 6.32.0: Framework for common completion tasks such as filename or URL completion
-kde-frameworks/kconfig 6.31.0 6.32.0: Framework for reading and writing configuration
-kde-frameworks/kconfigwidgets 6.31.0 6.32.0: Framework providing an assortment of configuration-related widgets
-kde-frameworks/kcontacts 6.31.0 6.32.0: Address book API based on KDE Frameworks
-kde-frameworks/kcoreaddons 6.31.0-r1 6.32.0-r1: Framework for solving common problems such as caching, randomisation, and more
-kde-frameworks/kcrash 6.31.0 6.32.0: Framework for intercepting and handling application crashes
-kde-frameworks/kdav 6.31.0 6.32.0: DAV protocol implemention with KJobs
-kde-frameworks/kdbusaddons 6.31.0 6.32.0: Framework for registering services and applications per freedesktop standards
-kde-frameworks/kdeclarative 6.31.0 6.32.0: Framework providing integration of QML and KDE work spaces
-kde-frameworks/kded 6.31.0 6.32.0: Central daemon of KDE workspaces
-kde-frameworks/kdesu 6.31.0 6.32.0: Framework to handle super user actions
-kde-frameworks/kdnssd 6.31.0 6.32.0: Framework for network service discovery using Zeroconf
-kde-frameworks/kdoctools 6.31.0 6.32.0: Tools to generate documentation in various formats from DocBook files
+kde-frameworks/attica 6.31.0 6.32.0 6.33.0: Framework providing access to Open Collaboration Services
+kde-frameworks/baloo 6.31.0-r2 6.32.0 6.33.0: Framework for searching and managing metadata
+kde-frameworks/bluez-qt 6.31.0 6.32.0 6.33.0: Qt wrapper for Bluez 5 DBus API
+kde-frameworks/breeze-icons 6.31.0-r1 6.32.0-r1 6.33.0: Breeze SVG icon theme
+kde-frameworks/extra-cmake-modules 6.31.0 6.32.0 6.33.0: Extra modules and scripts for CMake
+kde-frameworks/frameworkintegration 6.31.0 6.32.0 6.33.0: Framework for integrating Qt applications with KDE Plasma workspaces
+kde-frameworks/kapidox 6.31.0 6.32.0 6.33.0: Framework for building KDE API documentation in a standard format and style
+kde-frameworks/karchive 6.31.0 6.32.0 6.33.0: Framework for reading, creation, and manipulation of various archive formats
+kde-frameworks/kauth 6.31.0 6.32.0 6.33.0: Framework to let applications perform actions as a privileged user
+kde-frameworks/kbookmarks 6.31.0 6.32.0 6.33.0: Framework for managing bookmarks stored in XBEL format
+kde-frameworks/kcalendarcore 6.31.0 6.32.0 6.33.0: Library for interfacing with calendars
+kde-frameworks/kcmutils 6.31.0 6.32.0 6.33.0: Framework to work with KDE System Settings modules
+kde-frameworks/kcodecs 6.31.0 6.32.0 6.33.0: Framework for manipulating strings using various encodings
+kde-frameworks/kcolorscheme 6.31.0 6.32.0 6.33.0: Framework for downloading and sharing additional application data
+kde-frameworks/kcompletion 6.31.0 6.32.0 6.33.0: Framework for common completion tasks such as filename or URL completion
+kde-frameworks/kconfig 6.31.0 6.32.0 6.33.0: Framework for reading and writing configuration
+kde-frameworks/kconfigwidgets 6.31.0 6.32.0 6.33.0: Framework providing an assortment of configuration-related widgets
+kde-frameworks/kcontacts 6.31.0 6.32.0 6.33.0: Address book API based on KDE Frameworks
+kde-frameworks/kcoreaddons 6.31.0-r1 6.32.0-r1 6.33.0: Framework for solving common problems such as caching, randomisation, and more
+kde-frameworks/kcrash 6.31.0 6.32.0 6.33.0: Framework for intercepting and handling application crashes
+kde-frameworks/kdav 6.31.0 6.32.0 6.33.0: DAV protocol implemention with KJobs
+kde-frameworks/kdbusaddons 6.31.0 6.32.0 6.33.0: Framework for registering services and applications per freedesktop standards
+kde-frameworks/kdeclarative 6.31.0 6.32.0 6.33.0: Framework providing integration of QML and KDE work spaces
+kde-frameworks/kded 6.31.0 6.32.0 6.33.0: Central daemon of KDE workspaces
+kde-frameworks/kdesu 6.31.0 6.32.0 6.33.0: Framework to handle super user actions
+kde-frameworks/kdnssd 6.31.0 6.32.0 6.33.0: Framework for network service discovery using Zeroconf
+kde-frameworks/kdoctools 6.31.0 6.32.0 6.33.0: Tools to generate documentation in various formats from DocBook files
 kde-frameworks/kf-env 6: Environment setting required for all KDE Frameworks apps to run
-kde-frameworks/kfilemetadata 6.31.0 6.32.0: Library for extracting file metadata
-kde-frameworks/kglobalaccel 6.31.0 6.32.0: Framework to handle global shortcuts
-kde-frameworks/kguiaddons 6.31.0 6.32.0: Framework providing assorted high-level user interface components
-kde-frameworks/kholidays 6.31.0 6.32.0: Library to determine holidays and other special events for a geographical region
-kde-frameworks/ki18n 6.31.0-r1 6.32.0-r1: Framework based on Gettext for internationalizing user interface text
-kde-frameworks/kiconthemes 6.31.0 6.32.0: Framework for icon theming and configuration
-kde-frameworks/kidletime 6.31.0 6.32.0: Framework for detection and notification of device idle time
-kde-frameworks/kimageformats 6.31.0 6.32.0: Framework providing additional format plugins for Qt's image I/O system
-kde-frameworks/kio 6.31.0 6.32.0 6.32.0-r1: Framework providing transparent file and data management
+kde-frameworks/kfilemetadata 6.31.0 6.32.0 6.33.0: Library for extracting file metadata
+kde-frameworks/kglobalaccel 6.31.0 6.32.0 6.33.0: Framework to handle global shortcuts
+kde-frameworks/kguiaddons 6.31.0 6.32.0 6.33.0: Framework providing assorted high-level user interface components
+kde-frameworks/kholidays 6.31.0 6.32.0 6.33.0: Library to determine holidays and other special events for a geographical region
+kde-frameworks/ki18n 6.31.0-r1 6.32.0-r1 6.33.0: Framework based on Gettext for internationalizing user interface text
+kde-frameworks/kiconthemes 6.31.0 6.32.0 6.33.0: Framework for icon theming and configuration
+kde-frameworks/kidletime 6.31.0 6.32.0 6.33.0: Framework for detection and notification of device idle time
+kde-frameworks/kimageformats 6.31.0 6.32.0 6.33.0: Framework providing additional format plugins for Qt's image I/O system
+kde-frameworks/kio 6.31.0 6.32.0 6.32.0-r1 6.33.0: Framework providing transparent file and data management
 kde-frameworks/kio-trash-desktop-file 5.116.0: KIO Trash KCM service desktop file
-kde-frameworks/kirigami 6.31.0 6.32.0 6.32.0-r1: Lightweight user interface framework for mobile and convergent applications
-kde-frameworks/kitemmodels 6.31.0 6.32.0: Framework providing data models to help with tasks such as sorting and filtering
-kde-frameworks/kitemviews 6.31.0 6.32.0: Framework providing additional widgets for item models
-kde-frameworks/kjobwidgets 6.31.0 6.32.0: Framework providing assorted widgets for showing the progress of jobs
-kde-frameworks/kmime 6.31.0 6.32.0: Library for handling mail messages and newsgroup articles
-kde-frameworks/knewstuff 6.31.0 6.32.0: Framework for downloading and sharing additional application data
-kde-frameworks/knotifications 6.31.0 6.32.0: Framework for notifying the user of an event
-kde-frameworks/knotifyconfig 6.31.0 6.32.0: Framework for configuring desktop notifications
-kde-frameworks/kpackage 6.31.0 6.32.0: Framework to install and load packages of non binary content
-kde-frameworks/kparts 6.31.0 6.32.0: Framework providing elaborate user-interface components
-kde-frameworks/kpeople 6.31.0 6.32.0: KDE contact person abstraction library
-kde-frameworks/kplotting 6.31.0 6.32.0: Framework providing easy data-plotting functions
-kde-frameworks/kpty 6.31.0 6.32.0: Framework for pseudo terminal devices and running child processes
-kde-frameworks/kquickcharts 6.31.0 6.32.0: QtQuick plugin providing high-performance charts
-kde-frameworks/krunner 6.31.0 6.32.0: Framework for providing different actions given a string query
-kde-frameworks/ksecretd-services 6.31.0 6.32.0: D-Bus service files for ksecretd kwallet runtime component
-kde-frameworks/kservice 6.31.0 6.32.0: Advanced plugin and service introspection
-kde-frameworks/kstatusnotifieritem 6.31.0 6.32.0: Implementation of Status Notifier Items
-kde-frameworks/ksvg 6.31.0 6.32.0: Components for handling SVGs
-kde-frameworks/ktexteditor 6.31.0-r1 6.32.0 6.32.0-r1: Framework providing a full text editor component
-kde-frameworks/ktexttemplate 6.31.0 6.32.0: Library to allow separating the structure of documents from data they contain
-kde-frameworks/ktextwidgets 6.31.0 6.32.0: Framework providing an assortment of widgets for displaying and editing text
-kde-frameworks/kunitconversion 6.31.0 6.32.0: Framework for converting units
-kde-frameworks/kuserfeedback 6.31.0 6.32.0: Framework to collect user feedback for applications via telemetry and surveys
-kde-frameworks/kwallet 6.31.0 6.32.0: Interface to KWallet Framework providing desktop-wide storage for passwords
-kde-frameworks/kwallet-runtime 6.31.0 6.32.0: Framework providing desktop-wide storage for passwords
-kde-frameworks/kwidgetsaddons 6.31.0 6.32.0: Assortment of high-level widgets for common tasks
-kde-frameworks/kwindowsystem 6.31.0 6.32.0: Framework providing access to properties and features of the window manager
-kde-frameworks/kxmlgui 6.31.0 6.32.0: Framework for managing menu and toolbar actions in an abstract way
-kde-frameworks/modemmanager-qt 6.31.0 6.32.0: ModemManager bindings for Qt
-kde-frameworks/networkmanager-qt 6.31.0 6.32.0: NetworkManager bindings for Qt
-kde-frameworks/oxygen-icons 6.31.0 6.32.0-r1: Oxygen SVG icon theme
-kde-frameworks/prison 6.31.0 6.32.0: QRCode and data matrix barcode library
-kde-frameworks/purpose 6.31.0 6.32.0: Library for providing abstractions to get the developer's purposes fulfilled
-kde-frameworks/qqc2-desktop-style 6.31.0 6.32.0: Style for QtQuickControls 2 that uses QWidget's QStyle for painting
-kde-frameworks/solid 6.31.0 6.32.0: Provider for platform independent hardware discovery, abstraction and management
-kde-frameworks/sonnet 6.31.0 6.32.0: Framework for providing spell-checking through abstraction of popular backends
-kde-frameworks/syndication 6.31.0 6.32.0: Library for parsing RSS and Atom feeds
-kde-frameworks/syntax-highlighting 6.31.0 6.32.0 6.32.0-r1: Framework for syntax highlighting
-kde-frameworks/threadweaver 6.31.0-r1 6.32.0-r1: Framework for managing threads using job and queue-based interfaces
+kde-frameworks/kirigami 6.31.0 6.32.0 6.32.0-r1 6.33.0: Lightweight user interface framework for mobile and convergent applications
+kde-frameworks/kitemmodels 6.31.0 6.32.0 6.33.0: Framework providing data models to help with tasks such as sorting and filtering
+kde-frameworks/kitemviews 6.31.0 6.32.0 6.33.0: Framework providing additional widgets for item models
+kde-frameworks/kjobwidgets 6.31.0 6.32.0 6.33.0: Framework providing assorted widgets for showing the progress of jobs
+kde-frameworks/kmime 6.31.0 6.32.0 6.33.0: Library for handling mail messages and newsgroup articles
+kde-frameworks/knewstuff 6.31.0 6.32.0 6.33.0: Framework for downloading and sharing additional application data
+kde-frameworks/knotifications 6.31.0 6.32.0 6.33.0: Framework for notifying the user of an event
+kde-frameworks/knotifyconfig 6.31.0 6.32.0 6.33.0: Framework for configuring desktop notifications
+kde-frameworks/kpackage 6.31.0 6.32.0 6.33.0: Framework to install and load packages of non binary content
+kde-frameworks/kparts 6.31.0 6.32.0 6.33.0: Framework providing elaborate user-interface components
+kde-frameworks/kpeople 6.31.0 6.32.0 6.33.0: KDE contact person abstraction library
+kde-frameworks/kplotting 6.31.0 6.32.0 6.33.0: Framework providing easy data-plotting functions
+kde-frameworks/kpty 6.31.0 6.32.0 6.33.0: Framework for pseudo terminal devices and running child processes
+kde-frameworks/kquickcharts 6.31.0 6.32.0 6.33.0: QtQuick plugin providing high-performance charts
+kde-frameworks/krunner 6.31.0 6.32.0 6.33.0: Framework for providing different actions given a string query
+kde-frameworks/ksecretd-services 6.31.0 6.32.0 6.33.0: D-Bus service files for ksecretd kwallet runtime component
+kde-frameworks/kservice 6.31.0 6.32.0 6.33.0: Advanced plugin and service introspection
+kde-frameworks/kstatusnotifieritem 6.31.0 6.32.0 6.33.0: Implementation of Status Notifier Items
+kde-frameworks/ksvg 6.31.0 6.32.0 6.33.0: Components for handling SVGs
+kde-frameworks/ktexteditor 6.31.0-r1 6.32.0 6.32.0-r1 6.33.0: Framework providing a full text editor component
+kde-frameworks/ktexttemplate 6.31.0 6.32.0 6.33.0: Library to allow separating the structure of documents from data they contain
+kde-frameworks/ktextwidgets 6.31.0 6.32.0 6.33.0: Framework providing an assortment of widgets for displaying and editing text
+kde-frameworks/kunitconversion 6.31.0 6.32.0 6.33.0: Framework for converting units
+kde-frameworks/kuserfeedback 6.31.0 6.32.0 6.33.0: Framework to collect user feedback for applications via telemetry and surveys
+kde-frameworks/kwallet 6.31.0 6.32.0 6.33.0: Interface to KWallet Framework providing desktop-wide storage for passwords
+kde-frameworks/kwallet-runtime 6.31.0 6.32.0 6.33.0: Framework providing desktop-wide storage for passwords
+kde-frameworks/kwidgetsaddons 6.31.0 6.32.0 6.33.0: Assortment of high-level widgets for common tasks
+kde-frameworks/kwindowsystem 6.31.0 6.32.0 6.33.0: Framework providing access to properties and features of the window manager
+kde-frameworks/kxmlgui 6.31.0 6.32.0 6.33.0: Framework for managing menu and toolbar actions in an abstract way
+kde-frameworks/modemmanager-qt 6.31.0 6.32.0 6.33.0: ModemManager bindings for Qt
+kde-frameworks/networkmanager-qt 6.31.0 6.32.0 6.33.0: NetworkManager bindings for Qt
+kde-frameworks/oxygen-icons 6.31.0 6.32.0-r1 6.33.0: Oxygen SVG icon theme
+kde-frameworks/prison 6.31.0 6.32.0 6.33.0: QRCode and data matrix barcode library
+kde-frameworks/purpose 6.31.0 6.32.0 6.33.0: Library for providing abstractions to get the developer's purposes fulfilled
+kde-frameworks/qqc2-desktop-style 6.31.0 6.32.0 6.33.0: Style for QtQuickControls 2 that uses QWidget's QStyle for painting
+kde-frameworks/solid 6.31.0 6.32.0 6.33.0: Provider for platform independent hardware discovery, abstraction and management
+kde-frameworks/sonnet 6.31.0 6.32.0 6.33.0: Framework for providing spell-checking through abstraction of popular backends
+kde-frameworks/syndication 6.31.0 6.32.0 6.33.0: Library for parsing RSS and Atom feeds
+kde-frameworks/syntax-highlighting 6.31.0 6.32.0 6.32.0-r1 6.33.0: Framework for syntax highlighting
+kde-frameworks/threadweaver 6.31.0-r1 6.32.0-r1 6.33.0: Framework for managing threads using job and queue-based interfaces
 kde-misc/basket 2.49b_p20251207: Multiple information organizer - a DropDrawers clone
 kde-misc/colord-kde 26.08.3 26.12.0: Provides interfaces and session daemon to colord
 kde-misc/kclock 26.08.3 26.12.0: Convergent clock application for Plasma
@@ -13487,7 +13487,7 @@ media-libs/libggimisc 2.2.2-r2: Adds support for some special graphical target f
 media-libs/libggiwmh 0.3.2-r1 0.3.2-r2: Window manager hints extensions for libggi
 media-libs/libgig 4.3.0 4.4.1 9999: C++ library for loading Gigasampler and DLS level 1/2 files
 media-libs/libgii 1.0.2-r4: Easy to use, but yet powerful, API for all possible input sources
-media-libs/libglvnd 1.7.0 9999: The GL Vendor-Neutral Dispatch library
+media-libs/libglvnd 1.7.0 1.7.1 9999: The GL Vendor-Neutral Dispatch library
 media-libs/libgphoto2 2.5.34-r1: Library that implements support for numerous digital cameras
 media-libs/libgpod 0.8.3-r9: Shared library to access the contents of an iPod
 media-libs/libharu 2.4.2-r1 2.4.5 2.4.5-r1 2.4.6: C/C++ library for PDF generation
@@ -14042,7 +14042,7 @@ media-radio/tqsl 2.7.3 2.8.6: ARRL Logbook of the World
 media-radio/tucnak 4.73 4.74 4.75: Amateur Radio VHF Contest Logbook
 media-radio/unixcw 3.6.1-r2: Collection of programs that fit together to form a morse code tutor program
 media-radio/wsjtx_improved 3.2.0_p260818-r1 3.2.0_p20260908: Weak signal ham radio communication with improvements
-media-radio/xastir 2.2.4: X Amateur Station Tracking and Information Reporting
+media-radio/xastir 2.2.4 2.2.6: X Amateur Station Tracking and Information Reporting
 media-radio/xdx 2.91: a GTK+ TCP/IP DX-cluster and ON4KST chat client
 media-radio/xlog 2.0.25: An amateur radio logging program
 media-radio/xwxapt 3.4.3-r2: GTK+ linux weather satellite APT image decoder software
@@ -14438,7 +14438,7 @@ media-video/dvdstyler 3.2.1-r2 3.2.1-r3: A cross-platform free DVD authoring app
 media-video/dvgrab 3.5-r2: Digital Video (DV) grabber for GNU/Linux
 media-video/ffcast 2.4.8: Record screencasts using ffmpeg
 media-video/ffmpeg 4.4.8 4.4.9 6.1.6-r1 6.1.7 7.1.5-r1 7.1.6 8.1.3-r1 8.1.4 9.1 9999: Complete solution to record/convert/stream audio and video
-media-video/ffmpeg-chromium 150.0.7871.124 151 152 153 154 155.0.8059.85 156.0.8078.35 157.0.8103.39 158.0.8105.1 160.0.8157.0 160.0.8169.0 160.0.8181.0 9999: FFmpeg built specifically for codec support in Chromium-based browsers
+media-video/ffmpeg-chromium 150.0.7871.124 151 152 153 154 155.0.8059.85 156.0.8078.35 157.0.8103.39 158.0.8105.1 159.0.8154.59 160.0.8157.0 160.0.8169.0 160.0.8181.0 160.0.8195.15 9999: FFmpeg built specifically for codec support in Chromium-based browsers
 media-video/ffmpeg-compat 4.4.8 4.4.9 6.1.6-r1 6.1.7 7.1.5-r1 7.1.6 8.1.3-r1 8.1.4: Complete solution to record/convert/stream audio and video
 media-video/ffmpeg-soc-udev-rules 0: Common udev rules for ffmpeg and ffmpeg-compat with USE=soc
 media-video/ffmpegthumbnailer 2.2.3: Lightweight video thumbnailer that can be used by file managers
@@ -14632,7 +14632,7 @@ net-analyzer/macchanger 1.7.0_p5_p4-r3: Utility for viewing/manipulating the MAC
 net-analyzer/masscan 1.3.2: Mass IP port scanner
 net-analyzer/mbrowse 0.4.3-r1: MBrowse is a graphical MIB browser
 net-analyzer/mdns-scan 0.5_p20200715: a tool for scanning for mDNS/DNS-SD published services
-net-analyzer/monitoring-plugins 2.4.0-r1 3.0.3: 50+ standard plugins for Icinga, Naemon, Nagios, Shinken, Sensu
+net-analyzer/monitoring-plugins 2.4.0-r1 3.0.3-r1: 50+ standard plugins for Icinga, Naemon, Nagios, Shinken, Sensu
 net-analyzer/mrtg 2.17.10-r1: A tool to monitor the traffic load on network-links
 net-analyzer/mrtg-ping-probe 2.2.0-r1: Addon mrtg contrib for stats ping/loss packets
 net-analyzer/mtr 0.95-r1 0.96-r1 9999: My TraceRoute, an Excellent network diagnostic tool
@@ -14640,7 +14640,7 @@ net-analyzer/multimon-ng 1.3.0 9999: a fork of multimon, decodes multiple digita
 net-analyzer/multipath-tcp-tools 2018_p12_p21-r1 999999: Analysis tools for Multipath Transmission Control Protocol (MPTCP)
 net-analyzer/munin 2.0.75 2.0.76-r2 2.0.76-r3: Munin Server Monitoring Tool
 net-analyzer/munin-plugins-zfs 0.20170127-r1: A Munin plugin for monitoring ZFS on Linux
-net-analyzer/nagios 4.5.13 4.5.14: The Nagios metapackage
+net-analyzer/nagios 4.5.13 4.5.15: The Nagios metapackage
 net-analyzer/nagios-check_dnssec 0.1_p28: check_dnssec is a set of Nagios plugins to monitor DNSSEC services
 net-analyzer/nagios-check_glsa2 20120930-r1: Nagios check script for GLSAs (Gentoo Linux Security Advisories)
 net-analyzer/nagios-check_ipmi_sensor 3.13: IPMI Sensor Monitoring Plugin for Nagios/Icinga
@@ -14649,7 +14649,7 @@ net-analyzer/nagios-check_logfiles 4.0.1.3: A nagios plugin for checking logfile
 net-analyzer/nagios-check_multiple 0.0.1-r5: A Nagios plugin to execute multiple checks in parallel
 net-analyzer/nagios-check_mysql_health 2.2.2-r2: Nagios plugin for checking MySQL server health
 net-analyzer/nagios-check_rbl 1.7.0 1.8.1: Monitor whether or not a host is blacklisted
-net-analyzer/nagios-core 4.5.13 4.5.14: Nagios core - monitoring daemon, web GUI, and documentation
+net-analyzer/nagios-core 4.5.13 4.5.15: Nagios core - monitoring daemon, web GUI, and documentation
 net-analyzer/nagios-icinga-openvpn 0.0.1-r6: A Nagios plugin to check whether an OpenVPN server is alive
 net-analyzer/nagios-plugin-check_lm_sensors 4.1.1_p20191028: Nagios plugin to monitor the values of onboard sensors and disk temperatures
 net-analyzer/nagios-plugin-check_raid 4.0.10-r3: Nagios/Icinga plugin to check current server's RAID status
@@ -14901,7 +14901,7 @@ net-fs/nfs4-acl-tools 0.3.7-r1 0.4.2 0.4.3_rc1: Commandline and GUI tools that d
 net-fs/openafs 1.8.13-r1 1.8.13-r2 1.8.13.1 1.8.13.1-r1 1.8.13.2 1.8.13.2-r1 1.8.14 1.8.15 1.8.16 1.8.17: The OpenAFS distributed file system
 net-fs/s3backer 2.1.3 2.1.6: A filesystem that contains a single file backed by Amazon S3
 net-fs/s3fs 1.95-r1 1.96: Amazon S3 mounting via fuse
-net-fs/samba 4.23.9 4.23.10 4.23.11 4.23.12 4.23.13 4.24.4 4.24.5 4.24.6 4.24.7 4.24.8 4.24.8-r1 4.24.9 4.24.9-r1 4.25.0 4.25.1 4.25.2: Samba Suite Version 4
+net-fs/samba 4.23.9 4.23.13 4.23.14 4.24.4 4.24.8-r1 4.24.9-r1 4.24.10 4.25.2 4.25.3: Samba Suite Version 4
 net-fs/smbnetfs 0.6.3: FUSE filesystem for SMB shares
 net-fs/sshfs 3.7.6 3.7.7: Fuse-filesystem utilizing the sftp service
 net-fs/wdfs 1.4.2-r4: WebDAV filesystem with special features for accessing subversion repositories
@@ -15139,7 +15139,7 @@ net-libs/libtrace 4.0.21 4.0.22 4.0.26 4.0.28: A library and tools for trace pro
 net-libs/libupnp 1.18.5 22.1.8 22.1.10 22.2.4: An Portable Open Source UPnP Development Kit
 net-libs/libupnpp 1.0.3 1.0.4: The libupnpp C++ library wraps libupnp for easier use by upmpdcli and upplay
 net-libs/libvncserver 0.9.15-r1: library for creating vnc servers
-net-libs/libwebsockets 5.0.0-r1 5.1.0 5.1.0-r1: A flexible pure-C library for implementing network protocols
+net-libs/libwebsockets 5.1.0 5.1.0-r1: A flexible pure-C library for implementing network protocols
 net-libs/libyang 3.12.2: YANG data modeling language library
 net-libs/liquid-dsp 1.7.0 9999: digital signal processing library for software-defined radios
 net-libs/llhttp 9.4.3 9.4.4 9.5.0: Port of http_parser to llparse
@@ -15197,7 +15197,7 @@ net-mail/altermime 0.3.12: alterMIME is a small program which is used to alter y
 net-mail/amavis-logwatch 1.51.04: A log analyzer for amavisd-new
 net-mail/asmail 2.1-r4: A small mail monitor similar to xbiff
 net-mail/autorespond 2.0.4 2.0.5: Autoresponder add on package for qmailadmin
-net-mail/b4 0.15.2-r1 0.16.0-r1: Utility for fetching patchsets from public-inbox
+net-mail/b4 0.16.0-r1: Utility for fetching patchsets from public-inbox
 net-mail/checkpassword 0.90-r5 0.90-r6: A uniform password checking interface for root applications
 net-mail/checkpassword-pam 0.99-r3: checkpassword-compatible authentication program w/pam support
 net-mail/courier-common 3.1.5-r2 3.3.0-r1: Mail delivery agent/filter
@@ -15451,7 +15451,7 @@ net-misc/netpipes 4.2-r2: Tools to manipulate BSD TCP/IP stream sockets
 net-misc/netsed 1.4: Small tool for altering forwarded network data in real time
 net-misc/netstat-nat 1.4.10-r1: Display NAT connections
 net-misc/networkmanager 1.56.1 1.58.1 1.58.1-r1 1.58.1-r2 1.58.1-r3: A set of co-operative tools that make networking simple and straightforward
-net-misc/nextcloud-client 4.0.4 33.0.1 33.0.2 33.0.5 35.0.2: Desktop Syncing Client for Nextcloud
+net-misc/nextcloud-client 4.0.4 33.0.1 33.0.2 33.0.5 35.0.2 35.0.5: Desktop Syncing Client for Nextcloud
 net-misc/nicstat 1.95: Network traffic statics utility for Solaris and Linux
 net-misc/ntp 4.2.8_p18-r2 4.2.8_p18-r3: Network Time Protocol suite/programs
 net-misc/ntpsec 1.2.4 1.2.5 1.2.6 9999: The NTP reference implementation, refactored
@@ -16373,7 +16373,7 @@ sci-libs/profnet 1.0.22: Neural network architecture for profacc
 sci-libs/profphd-utils 1.0.10-r1: Additional utils for profphd
 sci-libs/proj 9.4.1 9.6.2 9.7.0 9999: PROJ coordinate transformation software
 sci-libs/punc 1.5-r1: Portable Understructure for Numerical Computing
-sci-libs/pyshp 3.1.10 3.1.13: Pure Python read/write support for ESRI Shapefile format
+sci-libs/pyshp 3.1.10 3.1.13 3.1.14: Pure Python read/write support for ESRI Shapefile format
 sci-libs/qd 2.3.24: Quad-double and double-double float arithmetics
 sci-libs/qfits 6.2.0-r1: ESO stand-alone C library offering easy access to FITS files
 sci-libs/qrupdate 1.1.2-r2 1.1.5 1.2.0: Library for updating of QR and Cholesky decompositions
@@ -16570,7 +16570,7 @@ sci-ml/ideep 3.10.2 3.12: Intel Optimization for Chainer
 sci-ml/jiwer 3.0.3-r1 3.0.5 3.1.0: Evaluate an automatic speech recognition system
 sci-ml/kernels 0.19.1: Build compute kernels and load them from the Hub
 sci-ml/kineto 0.4.0_p20260323 0.4.0_p20260603 0.4.0_p20260805-r1: part of the PyTorch Profiler
-sci-ml/ollama 0.40.19-r1 0.40.21: Get up and running with Llama 3, Mistral, Gemma, and other language models
+sci-ml/ollama 0.40.22: Get up and running with Llama 3, Mistral, Gemma, and other language models
 sci-ml/oneDNN 3.10.2 3.11.2 3.12: oneAPI Deep Neural Network Library
 sci-ml/onnx 1.18.0-r1 1.20.1: Open Neural Network Exchange (ONNX)
 sci-ml/pytorch 2.12.0 2.13.0-r3 2.14.1 2.15.0: Tensors and Dynamic neural networks in Python with strong GPU acceleration
@@ -16581,7 +16581,7 @@ sci-ml/tensorpipe 2025.11.05: provides a tensor-aware channel
 sci-ml/tokenizers 0.22.1 0.22.2 0.23.1 0.23.2 0.23.3-r1: Implementation of today's most used tokenizers
 sci-ml/torchdata 0.11.0-r1: A repo for data loading and utilities on PyTorch domain libraries
 sci-ml/torchvision 0.27.0 0.28.0 0.29.1-r2 0.29.2: Datasets, transforms and models to specific to computer vision
-sci-ml/transformers 5.3.0-r1 5.15.1 5.17.0 5.18.0-r1 5.23.0: State-of-the-art Machine Learning for JAX, PyTorch and TensorFlow
+sci-ml/transformers 5.3.0-r1 5.15.1 5.17.0 5.18.0-r1 5.23.0 5.25.1: State-of-the-art Machine Learning for JAX, PyTorch and TensorFlow
 sci-physics/bullet 3.21 3.22b: Continuous Collision Detection and Physics Library
 sci-physics/clhep 2.4.7.2: High Energy Physics C++ library
 sci-physics/fastjet 3.4.3 3.5.1 3.5.1-r2 9999: A software package for jet finding in pp and e+e- collisions
@@ -18035,7 +18035,7 @@ sys-libs/libcap 2.78 9999: POSIX 1003.1e capabilities
 sys-libs/libcap-ng 0.9.3 0.9.6: POSIX 1003.1e capabilities
 sys-libs/libchipcard 5.1.6-r1: Library for accessing chip cards via chip card readers (terminals)
 sys-libs/libfaketime 0.9.12 0.9.14: Report faked system time to programs
-sys-libs/libhx 5.3 5.4 5.5 5.6 5.7: Platform independent library providing basic system functions
+sys-libs/libhx 5.3 5.7 5.8: Platform independent library providing basic system functions
 sys-libs/libieee1284 0.2.11-r9: Library to query devices using IEEE1284
 sys-libs/libixp 0.5_p20110208-r3: A stand-alone client/server 9P library including ixpc client
 sys-libs/libmodulemd 2.15.2 2.15.3 9999: C Library for manipulating Fedora Modularity metadata files
@@ -18442,22 +18442,22 @@ www-client/fetch 1.0-r4: HTTP download tool built atop the HTTP fetcher library
 www-client/firefox 153.8.0 153.9.0 161.0 161.0.1 162.0: Firefox Web Browser
 www-client/firefox-bin 153.8.0 153.9.0 161.0 161.0.1 162.0: Firefox Web Browser
 www-client/firefox-l10n 153.8.0-r1 153.9.0 161.0-r1 161.0.1 162.0: Firefox Web Browser's translation files
-www-client/google-chrome 158.0.8127.36 158.0.8127.88 158.0.8127.107: The web browser from Google
-www-client/google-chrome-beta 159.0.8154.6 159.0.8154.13 160.0.8195.7: The web browser from Google
+www-client/google-chrome 158.0.8127.88 158.0.8127.107 159.0.8154.58: The web browser from Google
+www-client/google-chrome-beta 159.0.8154.13 160.0.8195.7 160.0.8195.19: The web browser from Google
 www-client/google-chrome-unstable 160.0.8157.0 160.0.8171.0 161.0.8198.0: The web browser from Google
 www-client/httrack 3.49.5: HTTrack Website Copier, Open Source Offline Browser
 www-client/jd 2.8.9_p150226-r2: gtk2 based 2ch browser written in C++
 www-client/links 2.30-r2 2.30-r3 2.30-r4: A fast and lightweight web browser running in both graphics and text mode
 www-client/luakit 2.3.6 2.4.0: A fast, extensible, and customizable web browser
 www-client/lynx 2.9.0 2.9.2: An excellent console-based web browser with ssl support
-www-client/microsoft-edge 158.0.4370.61: The web browser from Microsoft
-www-client/microsoft-edge-beta 159.0.4402.13 159.0.4402.36 159.0.4402.43: The web browser from Microsoft
-www-client/microsoft-edge-dev 160.0.4408.0 160.0.4416.0 160.0.4435.0: The web browser from Microsoft
+www-client/microsoft-edge 159.0.4402.55: The web browser from Microsoft
+www-client/microsoft-edge-beta 159.0.4402.43 159.0.4402.48 160.0.4443.8: The web browser from Microsoft
+www-client/microsoft-edge-dev 160.0.4416.0 160.0.4435.0 161.0.4451.0: The web browser from Microsoft
 www-client/netrik 1.16.1-r3: A text based web browser with no ssl support
 www-client/netsurf 3.11-r1 9999: A free, open source web browser
-www-client/opera 141.0.6089.55: A fast and secure web browser
+www-client/opera 142.0.6098.32: A fast and secure web browser
 www-client/opera-developer 141.0.6079.0 141.0.6087.0 143.0.6102.0: A fast and secure web browser
-www-client/opera-gx 140.0.6074.48 140.0.6074.73 141.0.6089.56: Opera, but for 'gamers'
+www-client/opera-gx 140.0.6074.73 141.0.6089.56 142.0.6098.35: Opera, but for 'gamers'
 www-client/pybugz 0.14 0.15 9999: Command line interface to (Gentoo) Bugzilla
 www-client/qutebrowser 3.7.0 9999: Keyboard-driven, vim-like browser based on Python and Qt
 www-client/seamonkey 2.53.23 2.53.24: Seamonkey Web Browser
@@ -18465,8 +18465,8 @@ www-client/surf 2.1-r3 9999: A simple web browser based on WebKit/GTK+
 www-client/surfraw 2.3.0-r3 99999: A fast unix command line interface to WWW
 www-client/tangram 3.5-r1: Web browser designed to organize and run Web applications
 www-client/uget 2.2.3 2.2.3-r1 9999: Download manager using gtk+ and libcurl
-www-client/vivaldi 8.3.4191.47 8.3.4191.52: A browser for our friends
-www-client/vivaldi-snapshot 8.4.4244.3 8.4.4250.3: A browser for our friends
+www-client/vivaldi 8.3.4191.55 8.3.4191.57: A browser for our friends
+www-client/vivaldi-snapshot 8.4.4250.3 8.4.4254.33: A browser for our friends
 www-client/w3m 0.5.6: Text based WWW browser, supports tables and frames
 www-client/w3mmee 0.3.2_p24-r13: A variant of w3m with support for multiple character encodings
 www-misc/awstats 7.8-r1: AWStats is short for Advanced Web Statistics
@@ -18512,7 +18512,7 @@ www-nginx/ngx-xss 0.06: Native support for cross-site scripting (XSS) in NGINX
 www-nginx/ngx_devel_kit 0.3.4: An NGINX module that adds generic tools for third-party modules
 www-nginx/njs 0.9.9 1.0.1 1.0.2: A subset of JavaScript language to use in NGINX
 www-plugins/browserpass 3.1.2-r1: WebExtension host binary for app-admin/pass, a UNIX password manager
-www-plugins/chrome-binary-plugins 158.0.8127.36 158.0.8127.88 158.0.8127.107 159.0.8154.6_beta 159.0.8154.13_beta 160.0.8157.0_alpha 160.0.8171.0_alpha 160.0.8195.7_beta 161.0.8198.0_alpha: Binary plugins from Google Chrome for use in Chromium
+www-plugins/chrome-binary-plugins 158.0.8127.88 158.0.8127.107 159.0.8154.13_beta 159.0.8154.58 160.0.8157.0_alpha 160.0.8171.0_alpha 160.0.8195.7_beta 160.0.8195.19_beta 161.0.8198.0_alpha: Binary plugins from Google Chrome for use in Chromium
 www-plugins/lightspark 0.9.0 0.10.0: High performance flash player
 www-plugins/passff-host 1.2.4 1.2.5: Host app for the PassFF WebExtension
 www-plugins/pdfjs 4.5.136 4.9.155 4.10.38 5.0.375: A PDF reader in JavaScript
@@ -19371,7 +19371,7 @@ xfce-base/garcon 4.20.0 4.21.0: Xfce's freedesktop.org specification compatible 
 xfce-base/libxfce4ui 4.20.2 4.21.9 4.21.10: Unified widget and session management libs for Xfce
 xfce-base/libxfce4util 4.20.1 4.21.1: A basic utility library for the Xfce desktop environment
 xfce-base/libxfce4windowing 4.20.7: Unified widget and session management libs for Xfce
-xfce-base/thunar 4.20.10 4.21.7-r1: File manager for the Xfce desktop environment
+xfce-base/thunar 4.20.10 4.20.11 4.21.7-r1 4.21.8: File manager for the Xfce desktop environment
 xfce-base/thunar-volman 4.20.0: Daemon that enforces volume-related policies
 xfce-base/tumbler 4.20.2 4.21.1: A thumbnail service for Thunar
 xfce-base/xfce4-appfinder 4.20.0 4.21.1 4.21.2: A tool to find and launch installed applications for the Xfce desktop
