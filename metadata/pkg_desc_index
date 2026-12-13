@@ -941,7 +941,7 @@ app-admin/checksec 2.7.1-r1 2.7.1-r2: Tool to check properties of executables (e
 app-admin/chipass 2026.11.2: A slop-free, Qt6 secure password manager
 app-admin/chroot_safe 1.4-r1: Chroot any dynamically linked application in a safe and sane manner
 app-admin/chrootuid 1.3-r2: Run a network service at low privilege level and restricted file system access
-app-admin/chrpath 0.16-r1 0.18: Chrpath can modify the rpath and runpath of ELF executables
+app-admin/chrpath 0.16-r1 0.18-r2: Chrpath can modify the rpath and runpath of ELF executables
 app-admin/cli53 0.8.18: A command-line tool for Amazon Route 53
 app-admin/clog 1.3.0-r2: Colorized log tail utility
 app-admin/clsync 0.4.5 9999: Live sync tool based on inotify, written in GNU C
@@ -951,7 +951,7 @@ app-admin/conserver 8.2.6-r3 8.2.7_p20250129 8.3.0: Serial Console Manager
 app-admin/consul 1.20.4 1.22.1: A tool for service discovery, monitoring and configuration
 app-admin/consul-replicate 0.4.0_p20211027: Consul cross-DC KV replication daemon
 app-admin/consul-template 0.37.4: Generic template rendering and notifications with Consul
-app-admin/coreboot-utils 4.18-r2 25.06: A selection from coreboot/utils useful in general
+app-admin/coreboot-utils 25.06-r1: A selection from coreboot/utils useful in general
 app-admin/cpulimit 3.1: Limits the CPU usage of a process
 app-admin/cronlocker 0.5.0: synchronize a cron job across multiple hosts using the consul lock feature
 app-admin/cronolog 1.6.2-r7: Log rotation software
@@ -1159,7 +1159,7 @@ app-arch/dtrx 8.7.1 9999: Do The Right eXtraction - extracts archives of differe
 app-arch/duff 0.5.2: Command-line utility for quickly finding duplicates in a given set of files
 app-arch/dump 0.4.47-r2 0.4.47-r3 0.4.54: Dump/restore ext2fs backup utilities
 app-arch/engrampa 1.28.1 1.28.2: Engrampa archive manager for MATE
-app-arch/file-roller 44.6 44.7: Archive manager for GNOME
+app-arch/file-roller 44.7 44.8: Archive manager for GNOME
 app-arch/funzix 1.0-r1: Unpacker for the bogus ZIX format
 app-arch/gcab 1.6: Library and tool for working with Microsoft Cabinet (CAB) files
 app-arch/gnome-autoar 0.4.5 0.5.2: Automatic archives creating and extracting library
@@ -1311,7 +1311,7 @@ app-benchmarks/pmbw 0.6.3: Parallel Memory Bandwidth Measurement / Benchmark Too
 app-benchmarks/ramspeed 3.5.0-r2: Benchmarking for memory and cache
 app-benchmarks/siege 4.1.7: HTTP regression testing and benchmarking utility
 app-benchmarks/stress 1.0.7: A deliberately simple workload generator for POSIX systems
-app-benchmarks/stress-ng 0.22.01 0.22.02: Stress test for a computer system with various selectable ways
+app-benchmarks/stress-ng 0.22.02 0.22.03: Stress test for a computer system with various selectable ways
 app-benchmarks/sysbench 1.0.20-r101: A scriptable multi-threaded benchmark tool based on LuaJIT
 app-benchmarks/tiobench 0.5.0: Portable, robust, fully-threaded I/O benchmark program
 app-benchmarks/wrk 4.2.0: A HTTP benchmarking tool
@@ -1416,7 +1416,7 @@ app-containers/snapd 2.63-r1: Service and tools for management of snap packages
 app-containers/syft 0.75.0 0.76.0 0.94.0 0.95.0 1.9.0 1.18.1: Generate a Software Bill of Materials from container images and filesystems
 app-containers/umoci 0.4.7 0.6.0: Manipulation tool for OCI images
 app-crypt/acme 3.2.0-r100: An implementation of the ACME protocol
-app-crypt/acme-sh 3.1.7 9999: A pure Unix shell script implementing ACME client protocol
+app-crypt/acme-sh 3.1.8 9999: A pure Unix shell script implementing ACME client protocol
 app-crypt/acme-tiny 5.0.2 5.0.3: Tiny, auditable script for Let's Encrypt's ACME Protocol
 app-crypt/acr38u 1.7.11-r5: Non CCID driver for ACR38 AC1038-based Smart Card Reader
 app-crypt/adcli 0.9.3.1: Tool for performing actions on an Active Directory domain
@@ -1431,9 +1431,9 @@ app-crypt/autofirma-bin 1.9.0: Spanish government certificate and digital signat
 app-crypt/badkeys 0.0.21 0.0.22 0.0.23: Check cryptographic keys for known weaknesses
 app-crypt/bcwipe 1.9.13: Secure file removal utility
 app-crypt/bsign 0.4.5-r1: embed secure hashes (SHA1) and digital signatures (GNU Privacy Guard) into files
-app-crypt/ccid 1.6.1 1.8.4: CCID free software driver
+app-crypt/ccid 1.8.4: CCID free software driver
 app-crypt/ccrypt 1.11-r4: Encryption and decryption
-app-crypt/certbot 5.5.0-r2 5.6.0-r2 5.7.0-r1 5.8.0 5.8.0-r1 5.9.0 9999: Let's Encrypt client to automate deployment of X.509 certificates
+app-crypt/certbot 5.5.0-r2 5.9.0 5.11.0 9999: Let's Encrypt client to automate deployment of X.509 certificates
 app-crypt/certbot-apache 3.2.0-r100: Apache plugin for Certbot (Let's Encrypt client)
 app-crypt/certbot-dns-dnsimple 3.2.0-r100: DNSimple Authenticator plugin for Certbot (Let's Encrypt Client)
 app-crypt/certbot-dns-nsone 3.2.0-r100: NS1 DNS Authenticator plugin for Certbot (Let's Encrypt Client)
@@ -1636,7 +1636,7 @@ app-dicts/aspell-no 0.50.2-r2: Aspell (Norwegian) language dictionary
 app-dicts/aspell-ny 0.01.0-r1: Aspell (Chichewa) language dictionary
 app-dicts/aspell-or 0.03.1-r1: Aspell (Oriya) language dictionary
 app-dicts/aspell-pa 0.01.1-r1: Aspell (Punjabi) language dictionary
-app-dicts/aspell-pl 6.0.20260901.0 6.0.20261101.0: Aspell (Polish) language dictionary
+app-dicts/aspell-pl 6.0.20261101.0: Aspell (Polish) language dictionary
 app-dicts/aspell-pt 20251001: Aspell (Portuguese) language dictionary
 app-dicts/aspell-pt-br 20131030.12.0-r1: Aspell (Brazilian Portuguese) language dictionary
 app-dicts/aspell-qu 0.02.0-r1: Aspell (Quechua Runasimi) language dictionary
@@ -1832,7 +1832,7 @@ app-editors/ghex 48.3 50.3 50.4 9999: GNOME hexadecimal editor
 app-editors/ghostwriter 26.08.3 26.12.0: Cross-platform, aesthetic, distraction-free markdown editor
 app-editors/gnome-text-editor 49.2 50.1: A simple text editor for the GNOME desktop
 app-editors/gummi 0.8.3: Simple LaTeX editor for GTK+ users
-app-editors/gvim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9999: GUI version of the Vim text editor
+app-editors/gvim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9999: GUI version of the Vim text editor
 app-editors/gvim-classic 8.3.0 8.3.1 9999: GUI version of the Vim text editor
 app-editors/helix 25.07.1: A post-modern text editor
 app-editors/hexcurse 1.60.0: ncurses based hex editor
@@ -1879,10 +1879,10 @@ app-editors/ted 2.23-r3: X-based rich text editor
 app-editors/texworks 0.6.10 0.6.11: Simple interface for working with TeX documents
 app-editors/uemacs-pk 4.0.15_p20210330 4.0.15_p20260806: uEmacs/PK is an enhanced version of MicroEMACS
 app-editors/vile 9.8z 9.8z-r1: VI Like Emacs -- yet another full-featured vi clone
-app-editors/vim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9999: Vim, an improved vi-style text editor
+app-editors/vim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9999: Vim, an improved vi-style text editor
 app-editors/vim-classic 8.3.0 8.3.1-r1 9999: Long term support Vim text editor
 app-editors/vim-classic-core 8.3.0 8.3.1-r1 9999: vim-classic and gvim-classic shared files
-app-editors/vim-core 9.1.1652-r3 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9999: vim and gvim shared files
+app-editors/vim-core 9.1.1652-r3 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9999: vim and gvim shared files
 app-editors/vis 0.9-r2 9999: Modern, legacy free, simple yet efficient vim-like editor
 app-editors/vscode 1.148.0-r1 1.149.0 1.150.0: Multiplatform Visual Studio Code from Microsoft
 app-editors/vscodium 1.140.06880-r1: A community-driven, freely-licensed binary distribution of Microsoft's VSCode
@@ -2208,7 +2208,7 @@ app-emacs/no-littering 1.9.2 1.9.3: ELisp library that helps keeping Emacs confi
 app-emacs/noflet 0.0.15_p20141102-r1: Dynamic, local advice for Emacs-Lisp code
 app-emacs/nxml-docbook5-schemas 5.1: Add support for DocBook 5 schemas to NXML
 app-emacs/nxml-gentoo-schemas 20260922 20261117: Extension for nxml-mode with Gentoo-specific schemas
-app-emacs/nxml-libvirt-schemas 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0: Extension for nxml-mode with libvirt schemas
+app-emacs/nxml-libvirt-schemas 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0 12.10.0: Extension for nxml-mode with libvirt schemas
 app-emacs/nxml-svg-schemas 1.1.20081123-r2: Extension for nxml-mode with SVG 1.1 schemas
 app-emacs/oauth2 0.18.3: OAuth 2.0 authorization protocol
 app-emacs/ocaml-mode 4.05.0-r1: Emacs mode for OCaml
@@ -2396,7 +2396,7 @@ app-emulation/diskimage-builder 3.32.0 3.33.0 3.41.0 9999: Golden Disk Image bui
 app-emulation/dosemu 1.4.1_pre20130107-r7: DOS Emulator
 app-emulation/dxvk 2.7.1 3.0.2 3.1.1 3.2 3.2.1 9999: Vulkan-based implementation of D3D9, D3D10 and D3D11 for Linux / Wine
 app-emulation/dynamips 0.2.24 0.2.25: Cisco 7200/3600 Simulator
-app-emulation/faudio 26.10 26.11: Accuracy-focused XAudio reimplementation for open platforms
+app-emulation/faudio 26.11 26.12: Accuracy-focused XAudio reimplementation for open platforms
 app-emulation/fex-xtajit 2608: A wine emulation dll for running x86 application on an arm64 host
 app-emulation/firecracker-bin 1.16.1 1.17.0: Secure and fast microVMs for serverless computing (static build)
 app-emulation/free42 3.1.9 3.3.11 3.3.12 3.5.1: An HP-42S Calculator Simulator
@@ -2422,7 +2422,7 @@ app-emulation/libdsk 1.5.21: Library for accessing discs and disc image files
 app-emulation/libguestfs 1.54.1-r1 1.56.2 1.58.1: Tools for accessing, inspecting, and modifying virtual machine (VM) disk images
 app-emulation/libguestfs-appliance 1.54.0 1.56.0 1.58.1: VM appliance disk image used in libguestfs package
 app-emulation/libspectrum 1.6.0 1.6.1: Spectrum emulation library
-app-emulation/libvirt 11.10.0 12.0.0 12.1.0-r1 12.2.0 12.6.0 12.7.0 9999: C toolkit to manipulate virtual machines
+app-emulation/libvirt 11.10.0 12.0.0 12.1.0-r1 12.2.0 12.6.0 12.7.0 12.10.0 9999: C toolkit to manipulate virtual machines
 app-emulation/libvirt-glib 4.0.0-r1 5.0.0-r1: GLib and GObject mappings for libvirt
 app-emulation/nemu 3.3.0-r1 3.4.0: Ncurses interface for QEMU
 app-emulation/open-vm-tools 13.0.10-r1 13.1.0: Tools for VMware guests
@@ -3299,7 +3299,7 @@ app-text/grip 4.6.2: Preview GitHub Markdown files like Readme locally before co
 app-text/groonga 16.0.1 16.1.0: Embeddable Fulltext Search Engine
 app-text/groonga-normalizer-mysql 1.1.1-r1: Groonga plugin that provides MySQL compatible normalizers
 app-text/grutatxt 2.200.0: A converter from plain text to HTML and other markup languages
-app-text/gspell 1.14.4 1.14.5: Spell check library for GTK+ applications
+app-text/gspell 1.14.5 1.14.6: Spell check library for GTK+ applications
 app-text/gtkspell 2.0.16-r2 3.0.10-r1: Spell checking widget for GTK
 app-text/gtranslator 48.0 51.0: GNOME Translation Editor
 app-text/gv 3.7.4: Viewer for PostScript and PDF documents using Ghostscript
@@ -4028,7 +4028,7 @@ dev-db/freetds 1.5 1.5.6: Tabular Datastream Library
 dev-db/futuresql 0.1.1: Non-blocking Qt database framework
 dev-db/gqlplus 1.16-r2: a front-end for Oracle program sqlplus with command-line editing
 dev-db/hsqldb 2.7.4-r1: HSQLDB - Lightweight 100% Java SQL Database Engine
-dev-db/hypopg 1.4.5: Hypothetical Indexes for PostgreSQL
+dev-db/hypopg 1.4.6: Hypothetical Indexes for PostgreSQL
 dev-db/influx-cli 2.7.3 2.7.5-r1: The command line for influxdb
 dev-db/influxdb 1.8.10 2.7.10-r1 2.7.11: Scalable datastore for metrics, events, and real-time analytics
 dev-db/innotop 1.13.0: A text-mode MySQL and InnoDB monitor like mytop, but with many more features
@@ -4146,7 +4146,7 @@ dev-debug/scap-driver 0.20.0 0.21.0: Kernel module for dev-debug/sysdig
 dev-debug/strace 7.2 7.3 9999: Useful diagnostic, instructional, and debugging tool
 dev-debug/sysdig 0.40.1-r1 0.41.4: A system exploration and troubleshooting tool
 dev-debug/systemtap 5.4 5.5 9999: Linux trace/probe tool
-dev-debug/valgrind 3.26.0 3.26.0_p1 3.27.0 3.27.0_p1 3.27.1 9999: An open-source memory debugger for GNU/Linux
+dev-debug/valgrind 3.27.0_p1 3.27.1 3.28.1 9999: An open-source memory debugger for GNU/Linux
 dev-dotnet/avalonia-ilspy 7.2_rc-r2: Avalonia-based .NET Decompiler, port of ILSpy
 dev-dotnet/cake 6.1.0 6.2.0 6.3.0: Cake (C# Make) is a cross platform build automation system with a C# DSL
 dev-dotnet/coco 2014.12.25-r1: The compiler generator Coco/R for C#
@@ -4263,7 +4263,7 @@ dev-games/clanlib 0.8.1-r3 2.3.7-r4 4.1.0-r1 4.2.0: Multi-platform game developm
 dev-games/flatzebra 0.2.0: Generic game engine for 2D double-buffering animation
 dev-games/freecell-solver 6.16.0: C library for automatically solving Freecell and some other solitaire variants
 dev-games/freesolid 2.1.2-r1: Library for collision detection of three-dimensional objects
-dev-games/godot 4.5.2 4.6.3 4.7.2: Multi-platform 2D and 3D game engine with a feature-rich editor
+dev-games/godot 4.5.2 4.6.3 4.7.2 4.8: Multi-platform 2D and 3D game engine with a feature-rich editor
 dev-games/guichan 0.8.2-r1: Portable C++ GUI library designed for games using Allegro, SDL and/or OpenGL
 dev-games/hdl_dump 0.9.2.20180722: Game installer for PlayStation 2 HD Loader and Open PS2 Loader
 dev-games/irrlicht 1.8.5: Open source high performance realtime 3D engine written in C++
@@ -5228,7 +5228,7 @@ dev-java/lucene 2.4.1-r6: High-performance, full-featured text search engine wri
 dev-java/lz4-java 1.8.0-r6: LZ4 compression for Java
 dev-java/lzma 26.06: Java code for LZMA compression and decompression
 dev-java/lzmajio 0.95-r4: LzmaInputStream/LzmaOutputStream interacting with underlying LZMA en-/decoders
-dev-java/maven-bin 3.9.16 3.10.0-r1 3.10.2: Project Management and Comprehension Tool for Java
+dev-java/maven-bin 3.9.16 3.10.0-r1 3.10.2 3.10.3: Project Management and Comprehension Tool for Java
 dev-java/mchange-commons 0.2.20-r1: a library of arguably useful Java utilities
 dev-java/memoryfilesystem 2.3.0-r1: An in memory implementation of a JSR-203 file system
 dev-java/metainf-services 1.11: Generates META-INF/services files automatically
@@ -5243,7 +5243,7 @@ dev-java/ognl 3.1.24: Object Graph Navigation Library
 dev-java/open-test-reporting-events 0.1.0_pre1 0.2.0_pre1: Language-agnostic test reporting format and tooling
 dev-java/open-test-reporting-schema 0.1.0_pre1: Language-agnostic test reporting format and tooling
 dev-java/openjdk 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27.0.1.1_p4 28_beta28 29_alpha2: Open source implementation of the Java programming language
-dev-java/openjdk-bin 8.512_p09 8.514_p01 11.0.33_p10 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27.0.1.1_p4 28_beta27: Prebuilt Java JDK binaries provided by Eclipse Temurin
+dev-java/openjdk-bin 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27.0.1.1_p4 28_beta27: Prebuilt Java JDK binaries provided by Eclipse Temurin
 dev-java/openjdk-jre-bin 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2: Prebuilt Java JRE binaries provided by Eclipse Temurin
 dev-java/openjfx 11.0.11_p1-r5: Java OpenJFX client application platform
 dev-java/opentelemetry-java 1.49.0: OpenTelemetry Context (Incubator)
@@ -5420,7 +5420,7 @@ dev-lang/nprolog 5.18 5.20: Interpreter and compiler to be compatible with Arity
 dev-lang/nqp 2026.02 2026.08 2026.09 9999: Not Quite Perl, a Raku bootstrapping compiler
 dev-lang/ocaml 4.14.2 5.3.0-r1 5.4.0 5.5.1: Programming language supporting functional, imperative & object-oriented styles
 dev-lang/oorexx 5.1.0_beta12932 5.3.0_beta13196: Open source implementation of Object Rexx
-dev-lang/orc 0.4.41 0.4.42: The Oil Runtime Compiler, a just-in-time compiler for array operations
+dev-lang/orc 0.4.42 0.4.44: The Oil Runtime Compiler, a just-in-time compiler for array operations
 dev-lang/parrot 8.1.0-r4: Virtual machine designed to compile and execute bytecode for dynamic languages
 dev-lang/pcc 1.1.0-r2: pcc portable c compiler
 dev-lang/perl 5.40.2 5.42.0-r1 5.42.2 5.44.0: Larry Wall's Practical Extraction and Report Language
@@ -5616,10 +5616,10 @@ dev-libs/immer 0.8.1-r1: Library of persistent and immutable data structures wri
 dev-libs/inih 57-r1 58 59 60 62: inih (INI not invented here) simple .INI file parser
 dev-libs/iniparser 4.2.6 4.3.0 4.3.2: Free stand-alone ini file parsing library
 dev-libs/input-pad 1.0.99_pre20140916-r1: On-screen input pad to send characters with mouse
-dev-libs/intel-compute-runtime 24.35.30872.32-r3 24.35.30872.36-r1 26.31.39395.14 26.35.39758.15 26.40.40196.15: Intel Graphics Compute Runtime for oneAPI Level Zero and OpenCL Driver
-dev-libs/intel-metrics-discovery 1.16.197 1.16.199: A user mode library that provides access to GPU performance data
+dev-libs/intel-compute-runtime 24.35.30872.32-r3 24.35.30872.36-r1 26.40.40196.15 26.44.40734.11: Intel Graphics Compute Runtime for oneAPI Level Zero and OpenCL Driver
+dev-libs/intel-metrics-discovery 1.16.199: A user mode library that provides access to GPU performance data
 dev-libs/intel-metrics-library 1.0.248 1.0.249: User mode driver helper library that provides access to GPU performance counters
-dev-libs/intel-vc-intrinsics 0.26.0: A set of new intrinsics on top of core LLVM IR instructions
+dev-libs/intel-vc-intrinsics 0.26.0 0.27.0: A set of new intrinsics on top of core LLVM IR instructions
 dev-libs/isa-l 2.32.0 2.32.1: Intelligent Storage Acceleration Library
 dev-libs/isa-l_crypto 2.25.0: Intelligent Storage Acceleration Library - cryptographic components
 dev-libs/isl 0.26 0.27 0.28: A library for manipulating integer points bounded by linear constraints
@@ -5649,7 +5649,7 @@ dev-libs/ktextaddons 2.0.2 2.1.2: Various text handling addons
 dev-libs/kweathercore 26.08.3 26.12.0: Library for retrieval of weather information including forecasts and alerts
 dev-libs/lager 0.1.1-r1 0.1.2: Library to assist value-oriented design
 dev-libs/leancrypto 1.7.2-r3 1.8.0 1.9.1-r1 9999: Lean cryptographic library usable for bare-metal environments
-dev-libs/level-zero 1.30.0-r1 1.32.0-r1 1.33.1-r1 1.34.0 1.35.0: oneAPI Level Zero headers, loader and validation layer
+dev-libs/level-zero 1.30.0-r1 1.32.0-r1 1.34.0 1.35.0 1.36.0 1.37.0: oneAPI Level Zero headers, loader and validation layer
 dev-libs/leveldb 1.23-r6: A fast key-value storage library written at Google
 dev-libs/lexbor 3.0.1: Modular web engine (HTML/CSS parser, renderer, ...)
 dev-libs/libIDL 0.8.14-r4: CORBA tree builder
@@ -5687,7 +5687,7 @@ dev-libs/libdazzle 3.44.0: Experimental new features for GTK+ and GLib
 dev-libs/libdbh 5.0.22: A small library to create and manage 64-bit disk based hash tables
 dev-libs/libdbusmenu 16.04.0-r4: Library to pass menu structure across DBus
 dev-libs/libdbusmenu-lxqt 0.4.0 0.5.0-r1: LXQt DBusMenu Implementation
-dev-libs/libdex 1.0.0 1.2.0: Dex provides Future-based programming for GLib-based applications
+dev-libs/libdex 1.2.0 1.2.1: Dex provides Future-based programming for GLib-based applications
 dev-libs/libdispatch 5.8 6.1.1 6.4.2 6.4.3: Library for concurrent code execution on multicore hardware
 dev-libs/libdivecomputer 0.6.0-r1 9999: Library for communication with dive computers from various manufacturers
 dev-libs/libdivsufsort 2.0.1-r3: Suffix-sorting library (for BWT)
@@ -5795,7 +5795,7 @@ dev-libs/libpfm 4.13.0 4.13.0_p20260328 9999: Hardware-based performance monitor
 dev-libs/libphonenumber 8.13.47-r1: Library for parsing, formatting, and validating international phone numbers
 dev-libs/libpipeline 1.5.8: Pipeline manipulation library
 dev-libs/libplatform 2.1.0.1-r2 2.1.0.1-r3 2.2.0 9999: Platform support library used by libCEC and binary add-ons for Kodi
-dev-libs/libportal 0.9.1: Flatpak portal library
+dev-libs/libportal 0.9.1 0.11.0: Flatpak portal library
 dev-libs/libpqxx 7.7.5 7.10.6 7.10.7 8.0.1: Standard front-end for writing C++ programs that use PostgreSQL
 dev-libs/libpsl-native 7.4.0: Functionality missing from .NET Core via system calls
 dev-libs/libpthread-stubs 0.5: Pthread functions stubs for platforms missing them
@@ -5890,7 +5890,7 @@ dev-libs/marisa 0.2.7 0.3.1-r2 9999: Matching Algorithm with Recursively Impleme
 dev-libs/mathjax 2.7.7-r1 3.2.2-r2: JavaScript display engine for LaTeX, MathML and AsciiMath
 dev-libs/md4c 0.5.3 0.6.0: C Markdown parser. Fast, SAX-like interface, CommonMark Compliant
 dev-libs/mdns 1.4.3: Public domain mDNS/DNS-SD library in C
-dev-libs/metee 6.2.5 6.2.6: Cross-platform access library for Intel CSME HECI interface
+dev-libs/metee 6.2.6: Cross-platform access library for Intel CSME HECI interface
 dev-libs/mimalloc 3.2.8-r1 3.4.5: A compact general purpose allocator with excellent performance
 dev-libs/mimetic 0.9.8: C++ MIME library designed to be easy to use and integrate, fast and efficient
 dev-libs/miniaudio 0.11.15 0.11.21: Single file library for audio playback and capture
@@ -5903,7 +5903,7 @@ dev-libs/mpc 1.4.1: A library for multiprecision complex arithmetic with exact r
 dev-libs/mpdecimal 4.0.1: Correctly-rounded arbitrary precision decimal floating point arithmetic
 dev-libs/mpfr 4.2.2: Library for multiple-precision floating-point computations with exact rounding
 dev-libs/msgpack 6.0.0-r1 7.0.1: MessagePack is a binary-based efficient data interchange format
-dev-libs/mxml 3.3.1-r1 4.0.6: A small XML parsing library that you can use to read XML data files or strings
+dev-libs/mxml 3.3.1-r1 4.0.6 4.0.7: A small XML parsing library that you can use to read XML data files or strings
 dev-libs/nanomsg 1.2.1-r1 1.2.2: High-performance messaging interface for distributed applications
 dev-libs/ncnn 20250503: High-performance neural network inference framework
 dev-libs/nettle 3.10.2: Low-level cryptographic library
@@ -5921,7 +5921,7 @@ dev-libs/nwjs 0.116.0: Framework that lets you call all Node.js modules directly
 dev-libs/olm 3.2.16-r1: Implementation of the Double Ratchet cryptographic ratchet in C++
 dev-libs/onigmo 6.2.0-r1: Onigmo is a regular expressions library forked from Oniguruma
 dev-libs/oniguruma 6.9.9 6.9.9-r1 6.9.10 9999: Regular expression library for different character encodings
-dev-libs/opencl-clang 20.1.7 21.1.7 22.1.4 23.1.0: OpenCL-oriented thin wrapper library around clang
+dev-libs/opencl-clang 20.1.7 20.1.8 21.1.7 21.1.8 22.1.4 22.1.5 23.1.0: OpenCL-oriented thin wrapper library around clang
 dev-libs/opencl-icd-loader 2024.10.24 2025.07.22 2026.05.29 2026.05.29-r1: Official Khronos OpenCL ICD Loader
 dev-libs/opencryptoki 3.6.1-r1: PKCS#11 provider cryptographic hardware
 dev-libs/openct 0.6.20-r6: library for accessing smart card terminals
@@ -5929,7 +5929,7 @@ dev-libs/openobex 1.7.2-r3: Implementation of the OBEX protocol used for transfe
 dev-libs/openpace 1.1.4-r1: Cryptographic library for EAC version 2
 dev-libs/opensc 0.27.1 0.27.1-r1 9999: Libraries and applications to access smartcards
 dev-libs/openspecfun 0.5.5: A collection of special mathematical functions
-dev-libs/openssl 3.5.9 3.5.10 3.5.9999 3.6.5 3.6.9999 4.1.0 4.1.1 4.1.9999: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
+dev-libs/openssl 3.5.9 3.5.10 3.5.9999 3.6.5 3.6.9999 4.1.0 4.1.1 4.1.1-r2 4.1.9999: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
 dev-libs/openssl-compat 1.0.2u-r2 1.1.1u 1.1.1w 3.6.2 3.6.4 3.6.5: Library-only copy of old dev-libs/openssl for prebuilt binaries
 dev-libs/optix 7.4.0 7.5.0 8.1.0-r1 9.0.0-r1: NVIDIA Ray Tracing Engine
 dev-libs/ossp-uuid 1.6.2-r7 1.6.2-r8 1.6.6: An ISO-C:1999 API with CLI for generating DCE, ISO/IEC and RFC compliant UUID
@@ -5997,7 +5997,7 @@ dev-libs/snowball-stemmer 3.1.1 3.2.0: Snowball compiler and stemming algorithms
 dev-libs/softhsm 2.6.1-r3 2.7.0 2.7.0-r1: Software PKCS#11 implementation
 dev-libs/sord 0.16.16-r1 0.16.18 9999: Library for storing RDF data in memory
 dev-libs/spdlog 1.15.3 1.15.3-r1 1.16.0 1.17.0 9999: Fast C++ logging library
-dev-libs/spsdeclib 5.2 5.21: Kryoflux SPS Decoder Library
+dev-libs/spsdeclib 5.21: Kryoflux SPS Decoder Library
 dev-libs/squareball 0.2.0 9999: A general-purpose library for C99
 dev-libs/starpu 1.3.9: Unified runtime system for heterogeneous multicore architectures
 dev-libs/stb 20240201-r1 20260415-r1: Single-file C/C++ libraries for various purposes
@@ -7214,7 +7214,7 @@ dev-perl/IO-Util 1.500.0-r3: A selection of general-utility IO function
 dev-perl/IO-stringy 2.113.0: I/O on in-core objects like strings and arrays
 dev-perl/IP-Anonymous 0.40.0-r3: Perl port of Crypto-PAn to provide anonymous IP addresses
 dev-perl/IP-Country 2.280.0: Lookup country from IP address or hostname
-dev-perl/IP-Country-DB_File 4.0.0: Build an IP address to country code database
+dev-perl/IP-Country-DB_File 4.0.0-r1: Build an IP address to country code database
 dev-perl/IPC-Run 20231003.0.0 20250809.0.0: system() and background procs w/ piping, redirs, ptys
 dev-perl/IPC-Run3 0.49.0: Run a subprocess in batch mode (a la system)
 dev-perl/IPC-ShareLite 0.170.0-r3: IPC::ShareLite module for perl
@@ -7824,7 +7824,7 @@ dev-perl/Sys-Mmap 0.200.0: Uses mmap to map in a file as a Perl variable
 dev-perl/Sys-SigAction 0.230.0-r1 0.240.0: Perl extension for Consistent Signal Handling
 dev-perl/Sys-Statistics-Linux 0.660.0-r2: Collect linux system statistics
 dev-perl/Sys-Syscall 0.250.0-r3: Access system calls that Perl doesn't normally provide access to
-dev-perl/Sys-Virt 11.0.0 11.2.0 11.6.0 11.8.0 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0: API for using the libvirt library from Perl
+dev-perl/Sys-Virt 11.0.0 11.2.0 11.6.0 11.8.0 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0 12.10.0: API for using the libvirt library from Perl
 dev-perl/Sysadm-Install 0.480.0-r1: Typical installation tasks for system administrators
 dev-perl/TAP-Parser-SourceHandler-pgTAP 3.360.0 3.370.0: Stream TAP from pgTAP test scripts
 dev-perl/Taint-Runtime 0.30.0-r2: Runtime enable taint checking
@@ -8421,7 +8421,7 @@ dev-python/cerberus 1.3.8: A lightweight and extensible data-validation library 
 dev-python/certifi 3024.7.22: A certifi hack to use system trust store on Linux/FreeBSD
 dev-python/cffi 2.1.1: Foreign Function Interface for Python calling C code
 dev-python/cfgv 3.5.0: Validate configuration and produce human-readable error messages
-dev-python/cfn-lint 1.60.0 1.60.1 1.61.0: CloudFormation Linter
+dev-python/cfn-lint 1.60.0 1.60.1 1.61.0 1.63.0: CloudFormation Linter
 dev-python/cftime 1.6.6.1: Time-handling functionality from netcdf4-python
 dev-python/chainstream 1.0.2: Chain I/O-Streams together into a single stream
 dev-python/chameleon 4.6.0 4.6.1: Fast HTML/XML template compiler for Python
@@ -8702,7 +8702,7 @@ dev-python/grpcio 1.83.1 1.85.1 1.85.1-r1 1.85.3 1.85.4 1.86.0: HTTP/2-based RPC
 dev-python/grpcio-status 1.83.1 1.85.1 1.85.3 1.85.4 1.86.0: Reference package for GRPC Python status proto mapping
 dev-python/gsd 5.0.1: GSD - file format specification and a library to read and write it
 dev-python/gssapi 1.12.0: Low and high level wrappers around the GSSAPI C libraries
-dev-python/gst-python 1.26.11: A Python Interface to GStreamer
+dev-python/gst-python 1.26.11 1.28.10: A Python Interface to GStreamer
 dev-python/guessit 4.4.0 4.5.1 4.5.2 4.5.3 4.5.4 4.5.5: Python library for guessing information from video filenames
 dev-python/h11 0.16.0: A pure-Python implementation of HTTP/1.1 inspired by hyper-h2
 dev-python/h2 4.4.1: HTTP/2 State-Machine based protocol implementation
@@ -8897,7 +8897,7 @@ dev-python/librt 0.16.0 0.17.0: Mypyc runtime library
 dev-python/libsass 0.23.0-r1: A straightforward binding of libsass for Python
 dev-python/libtmux 0.46.2 0.52.1 0.53.0 0.53.1 0.55.0 0.55.1 0.56.0 0.57.1 0.58.0 0.58.1 0.59.0 0.60.0 0.61.0 0.62.0 0.64.0 0.67.1 0.68.0 0.69.0 0.70.0: Typed library that provides an ORM wrapper for tmux, a terminal multiplexer
 dev-python/libusb1 3.4.0: Python ctype-based wrapper around libusb1
-dev-python/libvirt-python 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0 9999: libvirt Python bindings
+dev-python/libvirt-python 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0 12.10.0 9999: libvirt Python bindings
 dev-python/license-expression 30.4.4: Parse, compare, simplify and normalize license expressions
 dev-python/line-profiler 5.1.0: Line-by-line profiler
 dev-python/linkify-it-py 2.2.0: Links recognition library with full unicode support
@@ -9933,7 +9933,7 @@ dev-qt/qt-creator 20.0.2 21.0.0 9999: Lightweight IDE for C++/QML development ce
 dev-qt/qt-docs 6.11.3_p202610220312 6.12.1_p202611180426: Qt6 documentation and examples for Qt Creator and other tools
 dev-qt/qt3d 6.11.3 6.12.1 6.12.9999 6.9999: 3D rendering module for the Qt6 framework
 dev-qt/qt5compat 6.11.3 6.12.1 6.12.9999 6.9999: Qt module containing the unsupported Qt 5 APIs
-dev-qt/qtbase 6.11.3-r2 6.12.1-r1 6.12.9999 6.9999: Cross-platform application development framework
+dev-qt/qtbase 6.11.3-r2 6.12.1-r2 6.12.9999 6.9999: Cross-platform application development framework
 dev-qt/qtcanvaspainter 6.12.1 6.12.9999 6.9999: Accelerated 2D painting solution for Qt Quick and QRhi-based render targets
 dev-qt/qtcharts 6.11.3 6.12.1 6.12.9999 6.9999: Chart component library for the Qt6 framework
 dev-qt/qtconnectivity 6.11.3 6.12.1 6.12.9999 6.9999: Bluetooth and NFC support library for the Qt6 framework
@@ -11043,9 +11043,9 @@ dev-util/icemon 3.3_p20250520: Monitor program for use with Icecream compile clu
 dev-util/imediff 1.1.2.1 3.4.0 3.4.1: 2-way/3-way merge tool (CLI, Ncurses)
 dev-util/include-what-you-use 0.26 0.27: Find unused include directives in C/C++ programs
 dev-util/indent 2.2.13-r1: Indent program source files
-dev-util/intel-graphics-compiler 2.41.9-r1 2.42.3 2.43.2: LLVM-based OpenCL compiler for OpenCL targetting Intel Gen graphics hardware
+dev-util/intel-graphics-compiler 2.43.2-r1 2.43.11: LLVM-based OpenCL compiler for OpenCL targetting Intel Gen graphics hardware
 dev-util/intel-graphics-compiler-bin 1.0.17791.9: LLVM-based OpenCL compiler for OpenCL targetting Intel Gen graphics hardware
-dev-util/intel-graphics-system-controller 1.3.2: Intel graphics system controller firmware update library
+dev-util/intel-graphics-system-controller 1.3.2 1.4.2: Intel graphics system controller firmware update library
 dev-util/intel-ocl-sdk 18.1.0.015-r1: Intel's implementation of the OpenCL standard
 dev-util/intellij-idea 2026.3.1: A complete toolset for web, mobile and enterprise development
 dev-util/intltool 0.51.0-r3: Internationalization Tool Collection
@@ -11187,7 +11187,7 @@ dev-util/smem 1.5-r3: A tool that can give numerous reports on memory usage on L
 dev-util/snakeviz 2.2.2: A web-based viewer for Python profiler output
 dev-util/source-highlight 3.1.9-r2 9999: Generate highlighted source code as an (x)html document
 dev-util/spirv-headers 1.4.350.0 1.4.357.0 1.4.363.0 9999: Machine-readable files for the SPIR-V Registry
-dev-util/spirv-llvm-translator 20.1.19 21.1.13 22.1.8 23.1.3 24.0.0_pre20260820 24.0.0_pre20260827 24.0.0_pre20261127: Bi-directional translator between SPIR-V and LLVM IR
+dev-util/spirv-llvm-translator 20.1.19 20.1.20 21.1.13 21.1.14 22.1.8 22.1.9 23.1.3 23.1.4 24.0.0_pre20260820 24.0.0_pre20260827 24.0.0_pre20261127: Bi-directional translator between SPIR-V and LLVM IR
 dev-util/spirv-tools 1.4.350.0 1.4.357.0 1.4.363.0 9999: Provides an API and commands for processing SPIR-V modules
 dev-util/splint 3.1.2-r3: Check C programs for vulnerabilities and programming mistakes
 dev-util/squashdelta 0.1.2: Efficient (partially uncompressed) SquashFS binary delta tool
@@ -11287,7 +11287,7 @@ dev-vcs/gitstats 0_pre20201124 0_pre20201124-r1: Statistics generator for git
 dev-vcs/gitui 0.28.0 0.28.1: blazing fast terminal-ui for git
 dev-vcs/guilt 0.36-r1: A series of bash scripts which add a quilt-like interface to git
 dev-vcs/hg-evolve 11.1.9 11.1.10 12.0.0: enables the changeset evolution feature of Mercurial
-dev-vcs/hg-git 1.2.0-r1 1.2.0_p20260328: push to and pull from a Git repository using Mercurial
+dev-vcs/hg-git 1.2.0-r1 1.2.0_p20260328 1.3.0: push to and pull from a Git repository using Mercurial
 dev-vcs/hub 2.14.2-r1: Command-line wrapper for git that makes you better at GitHub
 dev-vcs/jj 0.44.0 0.45.1 0.45.1-r1 0.46.0: Jujutsu - an experimental version control system
 dev-vcs/kdesvn 2.1.0_p20260608: Frontend to the subversion vcs
@@ -11532,7 +11532,7 @@ games-board/fruit 2.1-r1: UCI-only chess engine
 games-board/gambit 1.0.6: Qt-based chess application + engine "gupta"
 games-board/gmchess 0.29.6-r3: Chinese chess with gtkmm and c++
 games-board/gnome-chess 49.2 50.1: Play the classic two-player boardgame of chess
-games-board/gnome-mahjongg 49.1.1 51.1: Disassemble a pile of tiles by removing matching pairs
+games-board/gnome-mahjongg 51.1 51.2: Disassemble a pile of tiles by removing matching pairs
 games-board/gnome-mines 48.1 49.0.1: Clear hidden mines from a minefield
 games-board/gnubg 1.08.003-r1: GNU BackGammon
 games-board/gnuchess 6.2.9-r1: Console based chess interface
@@ -11677,7 +11677,7 @@ games-fps/doom-data-gog 1.9: Data files for The Ultimate DOOM from gog.com
 games-fps/doom2-data-gog 1.9: Data files for DOOM II and the Master Levels from gog.com
 games-fps/dsda-doom 0.29.4: Successor to the PrBoom+ Doom source port
 games-fps/duke3d-data 1.0-r6: Duke Nukem 3D (Atomic Edition) data files
-games-fps/eduke32 20260807.10669: An open source engine port of the classic PC first person shooter Duke Nukem 3D
+games-fps/eduke32 20261211.10676: An open source engine port of the classic PC first person shooter Duke Nukem 3D
 games-fps/etqw-bin 1.5-r4: Enemy Territory: Quake Wars
 games-fps/etqw-data 1.0-r1: Enemy Territory: Quake Wars data files
 games-fps/etqw-demo 2.0_p1-r4: Enemy Territory: Quake Wars demo
@@ -11949,11 +11949,11 @@ games-rpg/wasteland2 1.9.0.13-r2: Sequel to 1988 Wasteland, post-apocalyptic com
 games-rpg/xu4 1.4.3: A remake of the computer game Ultima IV
 games-rpg/zsdx 1.13.0_p20240219: Free 2D Zelda fangame
 games-rpg/zsxd 1.13.0_p20251108: Free 2D Zelda fangame parody
-games-server/bedrock-server 1.26.66.1: The official bedrock (non-java) based server for the sandbox video game
+games-server/bedrock-server 1.26.70.3: The official bedrock (non-java) based server for the sandbox video game
 games-server/crossfire-server 1.71.0-r2 1.75.0-r2: Server for the crossfire clients
 games-server/etqw-ded 1.5-r1: Enemy Territory: Quake Wars dedicated server
 games-server/mednafen-server 0.5.2-r3: Server for Mednafen emulator
-games-server/minecraft-server 26.3: The official server for the sandbox video game
+games-server/minecraft-server 26.4: The official server for the sandbox video game
 games-server/monopd 0.10.4: Server for the GtkAtlantic board game
 games-server/mtavc 0.5-r2: dedicated server for GTA3 multiplayer
 games-server/steamcmd 1.0-r4: This is the command-line version of the Steam client for dedicated servers
@@ -11967,7 +11967,7 @@ games-simulation/gl117 1.3.2-r1: Action flight simulator
 games-simulation/lincity 1.13.1-r4: City simulation game for X
 games-simulation/lincity-ng 2.9_beta-r1 2.13.1 9999: City simulation game
 games-simulation/micropolis 1.0_p20250628 1.0_p20250710: Free version of the well-known city building simulation
-games-simulation/openrct2 0.5.4 0.5.6 0.5.7: An open source re-implementation of Chris Sawyer's RollerCoaster Tycoon 2
+games-simulation/openrct2 0.5.4 0.5.8-r1: An open source re-implementation of Chris Sawyer's RollerCoaster Tycoon 2
 games-simulation/openttd 15.3 15.3-r2 9999: A clone of Transport Tycoon Deluxe
 games-simulation/pmars-sdl 0.9.2e-r2: Portable redcode simulator's sdl port for core war
 games-simulation/searchandrescue 1.7.0-r1: Helicopter based air rescue flight simulator
@@ -12081,7 +12081,7 @@ gnome-base/gdm 48.0-r2 49.2-r4 49.4 50.3 50.3-r1 50.3-r2: GNOME Display Manager 
 gnome-base/gnome 45.2 48.0 49.10 50.5: Meta package for GNOME, merge this package to install
 gnome-base/gnome-applets 3.54.0-r1 3.56.0 3.58.0: Applets for the GNOME Flashback Panel
 gnome-base/gnome-common 3.18.0-r2: Common files for development of Gnome packages
-gnome-base/gnome-control-center 49.9 50.4: GNOME's main interface to configure various aspects of the desktop
+gnome-base/gnome-control-center 50.4 50.5: GNOME's main interface to configure various aspects of the desktop
 gnome-base/gnome-core-apps 45.2 48.0 49.10 50.5: Sub-meta package for the core applications integrated with GNOME
 gnome-base/gnome-core-libs 45.2 48.0 49.10 50.5: Sub-meta package for the core libraries of GNOME
 gnome-base/gnome-desktop 44.1-r300 44.1-r400 44.4-r300 44.4-r400 44.5-r300 44.5-r400: Library with common API for various GNOME modules
@@ -12094,15 +12094,15 @@ gnome-base/gnome-panel 3.58.1: The GNOME Flashback Panel
 gnome-base/gnome-session 49.3 50.1: Gnome session manager
 gnome-base/gnome-session-openrc 49.2-r1 49.3 50.0: Gnome session leader for OpenRC
 gnome-base/gnome-settings-daemon 49.1-r1 50.1: Gnome Settings Daemon
-gnome-base/gnome-shell 48.8 49.7 49.9 50.5 50.6: Provides core UI functions for the GNOME desktop
+gnome-base/gnome-shell 48.8 50.6 50.7: Provides core UI functions for the GNOME desktop
 gnome-base/gsettings-desktop-schemas 49.1 50.1: Collection of GSettings schemas for GNOME desktop
 gnome-base/gvfs 1.58.5 1.60.3: Virtual filesystem implementation for GIO
 gnome-base/libglade 2.6.4-r5: Library to construct graphical interfaces at runtime
 gnome-base/libgnomecanvas 2.30.3-r1: The Gnome 2 Canvas library
 gnome-base/libgnomekbd 3.28.1: Gnome keyboard configuration library
-gnome-base/libgtop 2.40.0-r2 2.41.3: A library that provides top functionality to applications
+gnome-base/libgtop 2.41.3 2.41.5: A library that provides top functionality to applications
 gnome-base/librsvg 2.40.21-r1 2.58.5-r1 2.62.3 2.62.4: Scalable Vector Graphics (SVG) rendering library
-gnome-base/nautilus 49.6-r2 50.3.1-r1 50.4-r1: Default file manager for the GNOME desktop
+gnome-base/nautilus 49.6-r2 50.4-r1 50.5: Default file manager for the GNOME desktop
 gnome-extra/cinnamon 6.6.9: A fork of GNOME Shell with layout similar to GNOME 2
 gnome-extra/cinnamon-control-center 6.6.0: Cinnamons's main interface to configure various aspects of the desktop
 gnome-extra/cinnamon-desktop 6.6.2: A collection of libraries and utilites used by Cinnamon
@@ -12113,9 +12113,9 @@ gnome-extra/cinnamon-settings-daemon 6.6.4: Cinnamon's settings daemon
 gnome-extra/cinnamon-translations 6.6.2: Translation data for Cinnamon
 gnome-extra/cjs 140.1: Linux Mint's fork of gjs for Cinnamon
 gnome-extra/eiciel 0.10.1-r1: ACL editor for GNOME, with Nautilus extension
-gnome-extra/evolution-data-server 3.60.2 3.62.1: Evolution groupware backend
-gnome-extra/evolution-ews 3.60.2-r1 3.62.1: Evolution module for connecting to Microsoft Exchange Web Services
-gnome-extra/gnome-boxes 49.1 50.0: Simple GNOME application to access remote or virtual systems
+gnome-extra/evolution-data-server 3.60.2 3.62.1 3.62.2: Evolution groupware backend
+gnome-extra/evolution-ews 3.60.2-r1 3.62.1 3.62.2: Evolution module for connecting to Microsoft Exchange Web Services
+gnome-extra/gnome-boxes 50.0 50.2: Simple GNOME application to access remote or virtual systems
 gnome-extra/gnome-browser-connector 42.1-r1: OS-native connector counterpart for GNOME Shell browser extension
 gnome-extra/gnome-calculator 49.2-r1 50.0: A calculator application for GNOME
 gnome-extra/gnome-calendar 49.1 50.0: Manage your calendars with simple and modern interface
@@ -12142,18 +12142,18 @@ gnome-extra/gnome-shell-extension-lockscreen-studio 1.1.2 1.2.1 1.2.1-r1: Custom
 gnome-extra/gnome-shell-extension-no-screenshot-box 20260716: Customize the GNOME Shell screenshot area selector
 gnome-extra/gnome-shell-extension-pop-shell 1.2.0_p20260331: Keyboard-driven layer for GNOME Shell with tiling support
 gnome-extra/gnome-shell-extension-weather-oclock 50.4 50.5 51.0: Display the current weather inside the pill next to the clock
-gnome-extra/gnome-shell-extensions 48.3 49.0 50.4: JavaScript extensions for GNOME Shell
+gnome-extra/gnome-shell-extensions 48.3 50.4: JavaScript extensions for GNOME Shell
 gnome-extra/gnome-shell-frippery 49.1 50.0: Unofficial extension pack providing GNOME 2-like features
 gnome-extra/gnome-software 49.4 50.4: Gnome install & update software
 gnome-extra/gnome-system-monitor 49.1 50.0: The Gnome System Monitor
 gnome-extra/gnome-tweaks 46.1-r1 49.0: Customize advanced GNOME options
-gnome-extra/gnome-user-docs 49.9 50.4 50.5: GNOME end user documentation
+gnome-extra/gnome-user-docs 50.5 50.7: GNOME end user documentation
 gnome-extra/gnome-user-share 47.2 48.2 48.3 48.3-r1: Personal file sharing for the GNOME desktop
 gnome-extra/gnome-weather 48.0 49.0 50.0: A weather application for GNOME
 gnome-extra/gucharmap 17.0.2 18.0.0: Unicode character map viewer and library
 gnome-extra/krb5-auth-dialog 43.0-r1: An application to acquire and list Kerberos tickets
 gnome-extra/libgda 5.2.9-r3: GNOME database access library
-gnome-extra/libgsf 1.14.58 1.14.59 1.14.60: The GNOME Structured File Library
+gnome-extra/libgsf 1.14.60 1.14.61: The GNOME Structured File Library
 gnome-extra/mousetweaks 3.32.0-r1: Mouse accessibility enhancements for the GNOME desktop
 gnome-extra/nautilus-dropbox 2024.04.17: Dropbox Nautilus Extension
 gnome-extra/nautilus-sendto 3.8.6-r1: A nautilus extension for sending files to locations
@@ -12219,7 +12219,7 @@ gnustep-libs/performance 0.6.0: Help improve the performance of GNUstep applicat
 gnustep-libs/renaissance 0.9.0-r2: GNUstep Renaissance allows to describe user interfaces XML files
 gnustep-libs/sope 5.12.7 5.12.8: A set of frameworks forming a complete Web application server environment
 gnustep-libs/sqlclient 1.9.0: GNUstep lightweight database abstraction layer
-gui-apps/deskflow 1.26.0 1.27.0 9999: Share a mouse and keyboard between computers (FOSS version of Synergy)
+gui-apps/deskflow 1.26.0 1.27.0-r1 9999: Share a mouse and keyboard between computers (FOSS version of Synergy)
 gui-apps/gnome-console 49.2 50.0: A simple user-friendly terminal emulator for the GNOME desktop
 gui-apps/grim 1.5.0 9999: Grab images from a Wayland compositor
 gui-apps/gtkgreet 0.8 9999: gtk based greeter for greetd
@@ -12281,8 +12281,8 @@ gui-libs/libwpe 1.16.2 1.16.3: Platform-agnostic interfaces for WPE WebKit
 gui-libs/neatvnc 0.8.1 0.9.4 1.0.0 9999: Liberally licensed VNC server library with a clean interface
 gui-libs/qt-color-widgets 3.0.0 3.0.0_p20260318: Qt (C++) widgets to manage color inputs
 gui-libs/tlottie 1.0.6: Rust library for drawing Lottie animations
-gui-libs/vte 0.82.4 0.84.1: Library providing a virtual terminal emulator widget
-gui-libs/vte-common 0.82.4 0.84.1: Library providing a virtual terminal emulator widget
+gui-libs/vte 0.84.1 0.84.3: Library providing a virtual terminal emulator widget
+gui-libs/vte-common 0.84.1 0.84.3: Library providing a virtual terminal emulator widget
 gui-libs/wayfire-plugins-extra 0.11.2 9999: extra plugins for wayfire
 gui-libs/wf-config 0.11.0 9999: library for managing wayfire configuration files
 gui-libs/wlroots 0.17.4-r1 0.18.2 0.19.0 0.19.1 0.19.2 0.20.0 0.20.1 0.20.2 9999: Pluggable, composable, unopinionated modules for building a Wayland compositor
@@ -12409,7 +12409,7 @@ kde-apps/kigo 26.08.3 26.12.0: Go game by KDE
 kde-apps/killbots 26.08.3 26.12.0: Kill the bots or they kill you!
 kde-apps/kimagemapeditor 26.08.3 26.12.0: Generator of HTML image maps
 kde-apps/kimap 26.04.3 26.08.3: Library for interacting with IMAP servers
-kde-apps/kio-extras 26.08.3 26.12.0: KIO plugins present a filesystem-like view of arbitrary data
+kde-apps/kio-extras 26.08.3 26.12.0-r1: KIO plugins present a filesystem-like view of arbitrary data
 kde-apps/kiriki 26.08.3 26.12.0: An addictive and fun dice game
 kde-apps/kiten 26.08.3 26.12.0: KDE Japanese dictionary and reference
 kde-apps/kitinerary 26.08.3 26.12.0: Data Model and Extraction System for Travel Reservation information
@@ -12759,8 +12759,8 @@ mail-client/balsa 2.6.4-r2 2.6.4-r3 2.6.5: Email client for GNOME
 mail-client/bower 1.0: Curses terminal client for the Notmuch email system
 mail-client/claws-mail 3.21.0-r2 4.4.0 9999: An email client (and news reader) based on GTK+
 mail-client/clawsker 1.4.0 1.4.1: Applet to edit Claws Mail's hidden preferences
-mail-client/evolution 3.60.2 3.62.1: Integrated mail, addressbook and calendaring functionality
-mail-client/geary 46.0-r1 46.0-r2: A lightweight, easy-to-use, feature-rich email client
+mail-client/evolution 3.60.2 3.62.1 3.62.2: Integrated mail, addressbook and calendaring functionality
+mail-client/geary 46.0-r1 46.0-r2 51.0: A lightweight, easy-to-use, feature-rich email client
 mail-client/hap 3.7-r1: A terminal mail notification program (replacement for biff)
 mail-client/mailx 8.1.2.20220412: The $ mail program, which is used to send mail via shell scripts
 mail-client/mailx-support 20060102-r3: Provides lockspool utility
@@ -13168,7 +13168,7 @@ media-gfx/graphicsmagick 1.3.48 1.3.49 1.3.50 9999: Collection of tools and libr
 media-gfx/graphite2 1.3.14_p20210810-r5: Library providing rendering capabilities for complex non-Roman writing systems
 media-gfx/graphviz 15.1.0 16.1.0: Open Source Graph Visualization Software
 media-gfx/gscan2pdf 2.13.5: Scan documents, perform OCR, produce PDFs and DjVus
-media-gfx/gthumb 3.12.10 3.12.12: Image viewer and browser for Gnome
+media-gfx/gthumb 3.12.12: Image viewer and browser for Gnome
 media-gfx/gtkimageview 1.6.4: A simple image viewer widget for GTK
 media-gfx/hp2xx 3.4.4-r4: Convert Hewlett-Packard's HP-GL plotter language to other graphics formats
 media-gfx/hugin 2025.0.1 2026.0.0 9999: GUI for the creation & processing of panoramic images
@@ -13192,7 +13192,7 @@ media-gfx/jhead 3.08-r1: EXIF JPEG camera setting parser and thumbnail remover
 media-gfx/jigl 2.0.1-r1: Jason's Image Gallery
 media-gfx/jp2a 1.2.0-r1 1.3.2: JPEG/PNG image to ASCII art converter
 media-gfx/jpeginfo 1.7.1: Prints information and tests integrity of JPEG/JFIF files
-media-gfx/jpegoptim 1.5.6: Utility to optimize JPEG files
+media-gfx/jpegoptim 1.5.6 1.5.7: Utility to optimize JPEG files
 media-gfx/jpegpixi 1.1.1-r1: Almost lossless JPEG pixel interpolator, for correcting digital camera defects
 media-gfx/jpegtoavi 1.5: JPEG to AVI/MJPEG animation command-line conversion tool
 media-gfx/kgeotag 2.0.0: Photo geotagging program
@@ -13395,13 +13395,13 @@ media-libs/gmmlib 22.10.0 22.10.1 22.10.2 9999: Intel Graphics Memory Management
 media-libs/graphene 1.10.8-r1: A thin layer of types for graphic libraries
 media-libs/grilo 0.3.19: A framework for easy media discovery and browsing
 media-libs/gsound 1.0.3: Thin GObject wrapper around the libcanberra sound event library
-media-libs/gst-plugins-bad 1.26.11: Less plugins for GStreamer
-media-libs/gst-plugins-base 1.26.11: Basepack of plugins for gstreamer
-media-libs/gst-plugins-good 1.26.11: Basepack of plugins for GStreamer
-media-libs/gst-plugins-ugly 1.26.11: Basepack of plugins for gstreamer
-media-libs/gst-rtsp-server 1.26.11: A GStreamer based RTSP server
-media-libs/gstreamer 1.26.11: Open source multimedia framework
-media-libs/gstreamer-editing-services 1.26.11: SDK for making video editors and more
+media-libs/gst-plugins-bad 1.26.11 1.28.10: Less plugins for GStreamer
+media-libs/gst-plugins-base 1.26.11 1.28.10: Basepack of plugins for gstreamer
+media-libs/gst-plugins-good 1.26.11 1.28.10: Basepack of plugins for GStreamer
+media-libs/gst-plugins-ugly 1.26.11 1.28.10: Basepack of plugins for gstreamer
+media-libs/gst-rtsp-server 1.26.11 1.28.10: A GStreamer based RTSP server
+media-libs/gstreamer 1.26.11 1.28.10: Open source multimedia framework
+media-libs/gstreamer-editing-services 1.26.11 1.28.10: SDK for making video editors and more
 media-libs/gupnp-dlna 0.12.0-r1: Library providing DLNA-related functionality for MediaServers
 media-libs/hamlib 4.7.2-r1: Ham radio backend rig control libraries
 media-libs/harfbuzz 12.3.2 9999: An OpenType text shaping engine
@@ -13570,7 +13570,7 @@ media-libs/libsdl2 2.30.7-r1 2.30.11 2.32.0 2.32.2 2.32.4 2.32.6 2.32.8 2.32.10 
 media-libs/libsdl3 3.4.18 3.4.20 3.4.22: Simple Direct Media Layer
 media-libs/libsfml 2.6.2 3.0.1 3.1.0-r1: Simple and Fast Multimedia Library (SFML)
 media-libs/libshout 2.4.6-r1: library for connecting and sending data to icecast servers
-media-libs/libshumate 1.6.1 1.6.3: Shumate is a GTK toolkit providing widgets for embedded maps
+media-libs/libshumate 1.6.3 1.6.4: Shumate is a GTK toolkit providing widgets for embedded maps
 media-libs/libsidplay 1.36.59-r3 2.1.1-r7: C64 SID player library
 media-libs/libsidplayfp 2.11.0 2.14.0 3.0.0 3.0.2: Library for the sidplay2 fork with resid-fp
 media-libs/libsixel 1.10.5: A lightweight, fast implementation of DEC SIXEL graphics codec
@@ -13669,7 +13669,7 @@ media-libs/rlottie 0.2_p20210405: A platform independent standalone library that
 media-libs/rnnoise 0.4.1_p20210122-r1 0.4.1_p20250222: Recurrent neural network for audio noise reduction
 media-libs/roc-toolkit 0.4.0-r1: Real-time audio streaming over the network
 media-libs/rtaudio 6.0.1: A set of cross-platform C++ classes for realtime audio I/O
-media-libs/rtmidi 6.0.0-r1 6.1.0: A set of C++ classes that provide a common API for realtime MIDI input/output
+media-libs/rtmidi 6.1.0: A set of C++ classes that provide a common API for realtime MIDI input/output
 media-libs/rubberband 4.0.0-r1: An audio time-stretching and pitch-shifting library and utility program
 media-libs/sbc 2.0 2.1: Audio codec to connect bluetooth HQ audio devices as headphones or loudspeakers
 media-libs/sdl-gfx 2.0.26-r1 2.0.26-r2: Graphics drawing primitives library for SDL
@@ -13765,84 +13765,84 @@ media-plugins/gkrellmpc 0.1_beta10-r1: A gkrellm plugin to control the MPD (Musi
 media-plugins/gmsynth-lv2 0.6.3 0.6.4: General MIDI Sample Player Plugin
 media-plugins/grilo-plugins 0.3.18-r2: A collection of plugins for the Grilo framework
 media-plugins/gst-plugin-gtk4 0.13.4-r1: GStreamer GTK 4 sink element
-media-plugins/gst-plugins-a52dec 1.26.11: ATSC A/52 audio decoder plugin for GStreamer
-media-plugins/gst-plugins-adaptivedemux2 1.26.11: Adaptive demuxer plugins for Gstreamer
-media-plugins/gst-plugins-amr 1.26.11: AMRNB encoder/decoder and AMRWB decoder plugin for GStreamer
-media-plugins/gst-plugins-aom 1.26.11: Alliance for Open Media AV1 plugin for GStreamer
-media-plugins/gst-plugins-assrender 1.26.11: ASS/SSA rendering with effects support plugin for GStreamer
-media-plugins/gst-plugins-bluez 1.26.11: AVDTP source/sink and A2DP sink plugin for GStreamer
-media-plugins/gst-plugins-bs2b 1.26.11: bs2b elements for Gstreamer
-media-plugins/gst-plugins-cairo 1.26.11: Video overlay plugin based on cairo for GStreamer
-media-plugins/gst-plugins-cdio 1.26.11: CD Audio Source (cdda) plugin for GStreamer
-media-plugins/gst-plugins-cdparanoia 1.26.11: CD Audio Source (cdda) plugin for GStreamer
-media-plugins/gst-plugins-chromaprint 1.26.11: Calculate Chromaprint fingerprint from audio files for GStreamer
-media-plugins/gst-plugins-colormanagement 1.24.13 1.26.11: Color management correction GStreamer plugins
-media-plugins/gst-plugins-dash 1.26.11: MPEG-DASH plugin for GStreamer
-media-plugins/gst-plugins-dtls 1.26.11: DTLS encoder/decoder with SRTP support plugin for GStreamer
-media-plugins/gst-plugins-dts 1.26.11: DTS audio decoder plugin for Gstreamer
-media-plugins/gst-plugins-dv 1.26.11: DV demuxer and decoder plugin for GStreamer
-media-plugins/gst-plugins-dvb 1.26.11: plugin for gstreamer
-media-plugins/gst-plugins-dvdread 1.26.11: DVD read plugin for GStreamer
-media-plugins/gst-plugins-faac 1.26.11: AAC audio encoder plugin for GStreamer
-media-plugins/gst-plugins-faad 1.26.11: AAC audio decoder plugin
-media-plugins/gst-plugins-flac 1.26.11: FLAC encoder/decoder/tagger plugin for GStreamer
-media-plugins/gst-plugins-gdkpixbuf 1.26.11: plugin for gstreamer
-media-plugins/gst-plugins-gtk 1.26.11: Video sink plugin for GStreamer that renders to a GtkWidget
-media-plugins/gst-plugins-hls 1.26.11: HTTP live streaming plugin for GStreamer
-media-plugins/gst-plugins-jack 1.26.11: plugin for gstreamer
-media-plugins/gst-plugins-jpeg 1.26.11: JPEG image encoder/decoder plugin for GStreamer
-media-plugins/gst-plugins-ladspa 1.26.11: Ladspa elements for Gstreamer
-media-plugins/gst-plugins-lame 1.26.11: MP3 encoder plugin for GStreamer
-media-plugins/gst-plugins-ldac 1.26.11: LDAC plugin for GStreamer
-media-plugins/gst-plugins-libav 1.26.11: FFmpeg based gstreamer plugin
-media-plugins/gst-plugins-libde265 1.26.11: H.265 decoder plugin for GStreamer
+media-plugins/gst-plugins-a52dec 1.26.11 1.28.10: ATSC A/52 audio decoder plugin for GStreamer
+media-plugins/gst-plugins-adaptivedemux2 1.26.11 1.28.10: Adaptive demuxer plugins for Gstreamer
+media-plugins/gst-plugins-amr 1.26.11 1.28.10: AMRNB encoder/decoder and AMRWB decoder plugin for GStreamer
+media-plugins/gst-plugins-aom 1.26.11 1.28.10: Alliance for Open Media AV1 plugin for GStreamer
+media-plugins/gst-plugins-assrender 1.26.11 1.28.10: ASS/SSA rendering with effects support plugin for GStreamer
+media-plugins/gst-plugins-bluez 1.26.11 1.28.10: AVDTP source/sink and A2DP sink plugin for GStreamer
+media-plugins/gst-plugins-bs2b 1.26.11 1.28.10: bs2b elements for Gstreamer
+media-plugins/gst-plugins-cairo 1.26.11 1.28.10: Video overlay plugin based on cairo for GStreamer
+media-plugins/gst-plugins-cdio 1.26.11 1.28.10: CD Audio Source (cdda) plugin for GStreamer
+media-plugins/gst-plugins-cdparanoia 1.26.11 1.28.10: CD Audio Source (cdda) plugin for GStreamer
+media-plugins/gst-plugins-chromaprint 1.26.11 1.28.10: Calculate Chromaprint fingerprint from audio files for GStreamer
+media-plugins/gst-plugins-colormanagement 1.24.13 1.26.11 1.28.10: Color management correction GStreamer plugins
+media-plugins/gst-plugins-dash 1.26.11 1.28.10: MPEG-DASH plugin for GStreamer
+media-plugins/gst-plugins-dtls 1.26.11 1.28.10: DTLS encoder/decoder with SRTP support plugin for GStreamer
+media-plugins/gst-plugins-dts 1.26.11 1.28.10: DTS audio decoder plugin for Gstreamer
+media-plugins/gst-plugins-dv 1.26.11 1.28.10: DV demuxer and decoder plugin for GStreamer
+media-plugins/gst-plugins-dvb 1.26.11 1.28.10: plugin for gstreamer
+media-plugins/gst-plugins-dvdread 1.26.11 1.28.10: DVD read plugin for GStreamer
+media-plugins/gst-plugins-faac 1.26.11 1.28.10: AAC audio encoder plugin for GStreamer
+media-plugins/gst-plugins-faad 1.26.11 1.28.10: AAC audio decoder plugin
+media-plugins/gst-plugins-flac 1.26.11 1.28.10: FLAC encoder/decoder/tagger plugin for GStreamer
+media-plugins/gst-plugins-gdkpixbuf 1.26.11 1.28.10: plugin for gstreamer
+media-plugins/gst-plugins-gtk 1.26.11 1.28.10: Video sink plugin for GStreamer that renders to a GtkWidget
+media-plugins/gst-plugins-hls 1.26.11 1.28.10: HTTP live streaming plugin for GStreamer
+media-plugins/gst-plugins-jack 1.26.11 1.28.10: plugin for gstreamer
+media-plugins/gst-plugins-jpeg 1.26.11 1.28.10: JPEG image encoder/decoder plugin for GStreamer
+media-plugins/gst-plugins-ladspa 1.26.11 1.28.10: Ladspa elements for Gstreamer
+media-plugins/gst-plugins-lame 1.26.11 1.28.10: MP3 encoder plugin for GStreamer
+media-plugins/gst-plugins-ldac 1.26.11 1.28.10: LDAC plugin for GStreamer
+media-plugins/gst-plugins-libav 1.26.11 1.28.10: FFmpeg based gstreamer plugin
+media-plugins/gst-plugins-libde265 1.26.11 1.28.10: H.265 decoder plugin for GStreamer
 media-plugins/gst-plugins-libnice 0.1.23 0.1.24: GStreamer plugin for ICE (RFC 5245) support
-media-plugins/gst-plugins-libpng 1.26.11: PNG image encoder/decoder plugin for GStreamer
-media-plugins/gst-plugins-libvisual 1.26.11: Visualization elements for GStreamer
-media-plugins/gst-plugins-lv2 1.26.11: Lv2 elements for Gstreamer
-media-plugins/gst-plugins-meta 1.26.11: Meta ebuild to pull in gst plugins for apps
-media-plugins/gst-plugins-modplug 1.26.11: MOD audio decoder plugin for GStreamer
-media-plugins/gst-plugins-mpeg2dec 1.26.11: MPEG2 decoder plugin for GStreamer
-media-plugins/gst-plugins-mpeg2enc 1.26.11: MPEG-1/2 video encoding plugin for GStreamer
-media-plugins/gst-plugins-mpg123 1.26.11: MP3 decoder plugin for GStreamer
-media-plugins/gst-plugins-mplex 1.26.11: MPEG/DVD/SVCD/VCD video/audio multiplexing plugin for GStreamer
-media-plugins/gst-plugins-neon 1.26.11: HTTP client source plugin for GStreamer
-media-plugins/gst-plugins-openaptx 1.26.11: openaptx plugin for GStreamer
-media-plugins/gst-plugins-opencv 1.24.13 1.26.11: OpenCV elements for GStreamer
-media-plugins/gst-plugins-openh264 1.26.11: H.264 encoder/decoder plugin for GStreamer
-media-plugins/gst-plugins-opus 1.26.11: Opus audio parser plugin for GStreamer
-media-plugins/gst-plugins-oss 1.26.11: OSS (Open Sound System) support plugin for GStreamer
-media-plugins/gst-plugins-pulse 1.26.11: PulseAudio sound server plugin for GStreamer
-media-plugins/gst-plugins-qt6 1.26.11: Qt6 QML video sink plugin for GStreamer
-media-plugins/gst-plugins-raw1394 1.26.11: Fiwewire DV/HDV capture plugin for GStreamer
-media-plugins/gst-plugins-resindvd 1.26.11: DVD playback support plugin for GStreamer
-media-plugins/gst-plugins-rtmp 1.26.11: RTMP source/sink plugin for GStreamer
-media-plugins/gst-plugins-sbc 1.24.13 1.26.11: SBC encoder and decoder plugin for GStreamer
-media-plugins/gst-plugins-sctp 1.26.11: SCTP plugins for GStreamer
-media-plugins/gst-plugins-shout2 1.26.11: Icecast server sink plugin for GStreamer
-media-plugins/gst-plugins-sidplay 1.26.11: Sid decoder plugin for GStreamer
-media-plugins/gst-plugins-smoothstreaming 1.26.11: Smooth Streaming plugin for GStreamer
+media-plugins/gst-plugins-libpng 1.26.11 1.28.10: PNG image encoder/decoder plugin for GStreamer
+media-plugins/gst-plugins-libvisual 1.26.11 1.28.10: Visualization elements for GStreamer
+media-plugins/gst-plugins-lv2 1.26.11 1.28.10: Lv2 elements for Gstreamer
+media-plugins/gst-plugins-meta 1.26.11 1.28.10: Meta ebuild to pull in gst plugins for apps
+media-plugins/gst-plugins-modplug 1.26.11 1.28.10: MOD audio decoder plugin for GStreamer
+media-plugins/gst-plugins-mpeg2dec 1.26.11 1.28.10: MPEG2 decoder plugin for GStreamer
+media-plugins/gst-plugins-mpeg2enc 1.26.11 1.28.10: MPEG-1/2 video encoding plugin for GStreamer
+media-plugins/gst-plugins-mpg123 1.26.11 1.28.10: MP3 decoder plugin for GStreamer
+media-plugins/gst-plugins-mplex 1.26.11 1.28.10: MPEG/DVD/SVCD/VCD video/audio multiplexing plugin for GStreamer
+media-plugins/gst-plugins-neon 1.26.11 1.28.10: HTTP client source plugin for GStreamer
+media-plugins/gst-plugins-openaptx 1.26.11 1.28.10: openaptx plugin for GStreamer
+media-plugins/gst-plugins-opencv 1.24.13 1.26.11 1.28.10: OpenCV elements for GStreamer
+media-plugins/gst-plugins-openh264 1.26.11 1.28.10: H.264 encoder/decoder plugin for GStreamer
+media-plugins/gst-plugins-opus 1.26.11 1.28.10: Opus audio parser plugin for GStreamer
+media-plugins/gst-plugins-oss 1.26.11 1.28.10: OSS (Open Sound System) support plugin for GStreamer
+media-plugins/gst-plugins-pulse 1.26.11 1.28.10: PulseAudio sound server plugin for GStreamer
+media-plugins/gst-plugins-qt6 1.26.11 1.28.10: Qt6 QML video sink plugin for GStreamer
+media-plugins/gst-plugins-raw1394 1.26.11 1.28.10: Fiwewire DV/HDV capture plugin for GStreamer
+media-plugins/gst-plugins-resindvd 1.26.11 1.28.10: DVD playback support plugin for GStreamer
+media-plugins/gst-plugins-rtmp 1.26.11 1.28.10: RTMP source/sink plugin for GStreamer
+media-plugins/gst-plugins-sbc 1.24.13 1.26.11 1.28.10: SBC encoder and decoder plugin for GStreamer
+media-plugins/gst-plugins-sctp 1.26.11 1.28.10: SCTP plugins for GStreamer
+media-plugins/gst-plugins-shout2 1.26.11 1.28.10: Icecast server sink plugin for GStreamer
+media-plugins/gst-plugins-sidplay 1.26.11 1.28.10: Sid decoder plugin for GStreamer
+media-plugins/gst-plugins-smoothstreaming 1.26.11 1.28.10: Smooth Streaming plugin for GStreamer
 media-plugins/gst-plugins-sndio 1.8.0.1 1.24.0: Sndio audio sink and source for GStreamer
-media-plugins/gst-plugins-soundtouch 1.26.11: Beats-per-minute detection and pitch controlling plugin for GStreamer
-media-plugins/gst-plugins-soup 1.26.11: HTTP client source/sink plugin for GStreamer
-media-plugins/gst-plugins-speex 1.26.11: Speex encoder/decoder plugin for GStreamer
-media-plugins/gst-plugins-srt 1.24.13 1.26.11: Secure reliable transport (SRT) transfer plugin for GStreamer
-media-plugins/gst-plugins-srtp 1.26.11: SRTP encoder/decoder plugin for GStreamer
-media-plugins/gst-plugins-taglib 1.26.11: ID3v2/APEv2 tagger plugin for GStreamer
-media-plugins/gst-plugins-twolame 1.26.11: MPEG2 encoder plugin for GStreamer
-media-plugins/gst-plugins-uvch264 1.26.11: UVC compliant H264 encoding cameras plugin for GStreamer
-media-plugins/gst-plugins-v4l2 1.26.11: plugin for gstreamer
+media-plugins/gst-plugins-soundtouch 1.26.11 1.28.10: Beats-per-minute detection and pitch controlling plugin for GStreamer
+media-plugins/gst-plugins-soup 1.26.11 1.28.10: HTTP client source/sink plugin for GStreamer
+media-plugins/gst-plugins-speex 1.26.11 1.28.10: Speex encoder/decoder plugin for GStreamer
+media-plugins/gst-plugins-srt 1.24.13 1.26.11 1.28.10: Secure reliable transport (SRT) transfer plugin for GStreamer
+media-plugins/gst-plugins-srtp 1.26.11 1.28.10: SRTP encoder/decoder plugin for GStreamer
+media-plugins/gst-plugins-taglib 1.26.11 1.28.10: ID3v2/APEv2 tagger plugin for GStreamer
+media-plugins/gst-plugins-twolame 1.26.11 1.28.10: MPEG2 encoder plugin for GStreamer
+media-plugins/gst-plugins-uvch264 1.26.11 1.28.10: UVC compliant H264 encoding cameras plugin for GStreamer
+media-plugins/gst-plugins-v4l2 1.26.11 1.28.10: plugin for gstreamer
 media-plugins/gst-plugins-vaapi 1.26.11: Hardware accelerated video decoding through VA-API plugin for GStreamer
-media-plugins/gst-plugins-voaacenc 1.26.11: AAC encoder plugin for GStreamer
-media-plugins/gst-plugins-voamrwbenc 1.26.11: AMR-WB audio encoder plugin for GStreamer
-media-plugins/gst-plugins-vpx 1.26.11: VP8/VP9 video encoder/decoder plugin for GStreamer
-media-plugins/gst-plugins-wavpack 1.26.11: Wavpack audio encoder/decoder plugin for GStreamer
-media-plugins/gst-plugins-webp 1.26.11: WebP image format support for GStreamer
-media-plugins/gst-plugins-webrtc 1.26.11: WebRTC plugins for GStreamer
-media-plugins/gst-plugins-x264 1.26.11: H.264 encoder plugin for GStreamer
-media-plugins/gst-plugins-x265 1.26.11: H.265 encoder plugin for GStreamer
-media-plugins/gst-plugins-ximagesrc 1.26.11: X11 video capture stream plugin for GStreamer
-media-plugins/gst-plugins-zbar 1.24.13 1.26.11: Bar codes detection in video streams for GStreamer
+media-plugins/gst-plugins-voaacenc 1.26.11 1.28.10: AAC encoder plugin for GStreamer
+media-plugins/gst-plugins-voamrwbenc 1.26.11 1.28.10: AMR-WB audio encoder plugin for GStreamer
+media-plugins/gst-plugins-vpx 1.26.11 1.28.10: VP8/VP9 video encoder/decoder plugin for GStreamer
+media-plugins/gst-plugins-wavpack 1.26.11 1.28.10: Wavpack audio encoder/decoder plugin for GStreamer
+media-plugins/gst-plugins-webp 1.26.11 1.28.10: WebP image format support for GStreamer
+media-plugins/gst-plugins-webrtc 1.26.11 1.28.10: WebRTC plugins for GStreamer
+media-plugins/gst-plugins-x264 1.26.11 1.28.10: H.264 encoder plugin for GStreamer
+media-plugins/gst-plugins-x265 1.26.11 1.28.10: H.265 encoder plugin for GStreamer
+media-plugins/gst-plugins-ximagesrc 1.26.11 1.28.10: X11 video capture stream plugin for GStreamer
+media-plugins/gst-plugins-zbar 1.24.13 1.26.11 1.28.10: Bar codes detection in video streams for GStreamer
 media-plugins/hdx-realtime-media-engine 2.9.700.3000: HDX RealTime Media Engine plugin for Citrix Workspace App
 media-plugins/hexter 1.1.1 1.1.1-r1: Yamaha DX7 modeling DSSI plugin
 media-plugins/imlib2_loaders 1.11.0 1.12.6 1.12.7 1.13.0: Additional image loaders for Imlib2
@@ -14141,7 +14141,7 @@ media-sound/glurp 0.12.3: Glurp is a GTK2 based graphical client for the Music P
 media-sound/gmorgan 0.79-r4: Opensource software rhythm station
 media-sound/gmtp 1.3.11-r4: Simple MTP client for MP3 players
 media-sound/gnomad 2.9.6-r3: GTK+ music manager for the Portable Digital Entertainment (PDE) protocol
-media-sound/gnome-music 49.1 50.0: Music management for Gnome
+media-sound/gnome-music 49.1 50.0 51.0: Music management for Gnome
 media-sound/gnome-sound-recorder 42.0: A simple, modern sound recorder for GNOME
 media-sound/gnump3d 3.0-r6: Streaming server for MP3, OGG vorbis and other streamable files
 media-sound/gogglesmm 1.2.5 1.2.5-r1: Fast and light music player
@@ -14339,7 +14339,7 @@ media-sound/synaesthesia 2.4-r2: Nice graphical accompaniment to music
 media-sound/taginfo 1.2-r3: A simple ID3 tag reader for use in shell scripts
 media-sound/tagtool 0.12.3-r2 0.12.3-r3: Audio Tag Tool Ogg/Mp3 Tagger
 media-sound/tap-reverbed 0-r2: Standalone JACK counterpart of LADSPA plugin TAP Reverberator
-media-sound/teamspeak-client 6.0.0_beta4-r1: A client software for quality voice communication via the internet
+media-sound/teamspeak-client 6.0.0_beta5_p3: A client software for quality voice communication via the internet
 media-sound/teamspeak-server 3.13.9: A server software for hosting quality voice communication via the internet
 media-sound/tempest_for_eliza 1.0.5-r2: Listen to music on the radio generated by images on your screen
 media-sound/terminatorx 4.2.0-r3: Realtime audio synthesizer allowing you to 'scratch' on sampled audio data
@@ -14500,6 +14500,7 @@ media-video/rovclock 0.6e-r2: Overclocking utility for ATI Radeon cards
 media-video/rtmpdump 2.4_p20210219 2.6 9999: RTMP client, librtmp library intended to stream audio or video flash content
 media-video/setpwc 1.3: Control various aspects of Philips (and compatible) webcams
 media-video/shotcut 24.09.13 25.08.16 9999: A free, open source, cross-platform video editor
+media-video/showtime 50.1.1: Video player for GNOME
 media-video/simplescreenrecorder 0.4.4_p20250125 0.4.4_p20251228 9999: Simple Screen Recorder
 media-video/smplayer 25.6.0_p20250903-r1: Great Qt GUI front-end for mplayer/mpv
 media-video/snappy 1.0_p20200428: A simple media player written using GStreamer and Clutter
@@ -14520,7 +14521,7 @@ media-video/tivodecode 0.2_pre4: TiVo File Decoder
 media-video/totem 43.1 43.2 43.2-r1: Media player for GNOME
 media-video/tsmuxer 2.7.0: Utility to create and demux TS and M2TS files
 media-video/ttcut 0.19.6_p2-r1: Tool for cutting MPEG files especially for removing commercials
-media-video/untrunc 0_pre20260820 0_pre20261101: Restore truncated mp4/mov files
+media-video/untrunc 0_pre20261101 0_pre20261202: Restore truncated mp4/mov files
 media-video/ushare 2.1_p20250817: uShare is a UPnP (TM) A/V & DLNA Media Server
 media-video/v4l2loopback 0.13.1 0.15.0 0.15.1 0.15.3 0.15.4 9999: v4l2 loopback device whose output is its own input
 media-video/vamps 0.99.2-r2: Very fast requantisizing tool for backup DVDs
@@ -14936,10 +14937,10 @@ net-im/ejabberd 26.04 26.07 26.09: Robust, scalable and extensible XMPP server
 net-im/element-desktop-bin 1.12.28 1.12.36: A glossy Matrix collaboration client for desktop (binary package)
 net-im/err 6.1.9: Multiprotocol chatbot designed to be easily deployable and maintainable
 net-im/fractal 14.2 14.3: Matrix messaging app for GNOME written in Rust
-net-im/gajim 2.4.6 2.6.0 2.7.0: GTK XMPP Client
+net-im/gajim 2.4.6 2.6.0 2.7.0 2.8.0: GTK XMPP Client
 net-im/gitter-bin 5.0.1-r1 5.0.1-r2: Chat and network platform
 net-im/kaidan 0.16.0: Modern XMPP chat app for every device
-net-im/libcommuni 3.7.0-r2: A cross-platform IRC framework written with Qt
+net-im/libcommuni 3.7.0-r3: A cross-platform IRC framework written with Qt
 net-im/mattermost-desktop-bin 6.2.6 6.3.2 6.4.1: Mattermost Desktop application
 net-im/neochat 26.08.3 26.12.0: Client for Matrix, the decentralized communication protocol
 net-im/openmittsu 0.10.3.0: Open source chat client for Threema-style end-to-end encrypted chat networks
@@ -15041,7 +15042,7 @@ net-libs/google-cloud-cpp 2.30.0-r1: Google Cloud Client Library for C++
 net-libs/grpc 1.71.0 1.72.0 1.75.1 1.80.0 1.85.1: Modern open source high performance RPC framework
 net-libs/gsoap 2.8.130-r1 2.8.130-r2 2.8.146: A cross-platform open source C and C++ SDK for SOAP/XML Web services
 net-libs/gssdp 1.6.6: GObject-based API for handling resource discovery and announcement over SSDP
-net-libs/gtk-vnc 1.3.1-r1 1.5.0: VNC viewer widget for GTK
+net-libs/gtk-vnc 1.5.0 1.6.1: VNC viewer widget for GTK
 net-libs/gupnp 1.6.9 1.6.10: An object-oriented framework for creating UPnP devs and control points
 net-libs/gupnp-av 0.14.4 0.14.5: Utility library aiming to ease the handling UPnP A/V profiles
 net-libs/gupnp-igd 1.6.0-r1: Library to handle UPnP IGD port mapping for GUPnP
@@ -15136,7 +15137,7 @@ net-libs/libtlsrpt 0.5.0 0.5.1 9999: library to implement TLSRPT
 net-libs/libtorrent 0.15.7 0.16.28-r1 0.16.29 9999: BitTorrent library written in C++ for *nix
 net-libs/libtorrent-rasterbar 2.0.10 2.0.15 2.0.16 2.1.2 2.1.3: C++ BitTorrent implementation focusing on efficiency and scalability
 net-libs/libtrace 4.0.21 4.0.22 4.0.26 4.0.28: A library and tools for trace processing
-net-libs/libupnp 1.18.5 22.1.8 22.1.10 22.2.4: An Portable Open Source UPnP Development Kit
+net-libs/libupnp 1.18.5 22.1.8 22.1.10 22.4.1: An Portable Open Source UPnP Development Kit
 net-libs/libupnpp 1.0.3 1.0.4: The libupnpp C++ library wraps libupnp for easier use by upmpdcli and upplay
 net-libs/libvncserver 0.9.15-r1: library for creating vnc servers
 net-libs/libwebsockets 5.1.0 5.1.0-r1: A flexible pure-C library for implementing network protocols
@@ -15156,7 +15157,7 @@ net-libs/netwib 5.39.0-r1: Library of Ethernet, IP, UDP, TCP, ICMP, ARP and RARP
 net-libs/nghttp2 1.70.0 1.71.0 9999: HTTP/2 C Library
 net-libs/nghttp3 1.18.0 1.19.0 9999: HTTP/3 library written in C
 net-libs/ngtcp2 1.25.0 1.26.0 9999: Implementation of the IETF QUIC Protocol
-net-libs/nodejs 22.23.5-r1 22.23.5-r2 22.24.0 24.22.3-r1 24.22.3-r2 24.23.0 24.24.0 26.13.1-r1 26.14.0 26.14.0-r1 26.15.0 99999999: A JavaScript runtime built on Chrome's V8 JavaScript engine
+net-libs/nodejs 22.23.5-r1 22.24.0 24.22.3-r1 24.24.0 26.13.1-r1 26.15.0 99999999: A JavaScript runtime built on Chrome's V8 JavaScript engine
 net-libs/ntirpc 6.0.1: Transport Independent RPC library for nfs-ganesha
 net-libs/pacparser 1.4.6 1.5.4: Library to parse proxy auto-config files
 net-libs/paho-mqtt-c 1.3.15 1.3.16: An Eclipse Paho C client library for MQTT for Windows, Linux and MacOS
@@ -15355,7 +15356,7 @@ net-misc/geomyidae 0.96: A daemon to serve the gopher protocol
 net-misc/gerbera 2.6.1 3.2.1 9999: UPnP Media Server
 net-misc/getdate 1.2-r3: Network Date/Time Query and Set Local Date/Time Utility
 net-misc/gnome-connections 49.0 50.0: A remote desktop client for the GNOME desktop environment
-net-misc/gnome-remote-desktop 49.3-r1 50.2: Remote desktop server which allows you to connect to your machine remotely
+net-misc/gnome-remote-desktop 50.2 51.1: Remote desktop server which allows you to connect to your machine remotely
 net-misc/gns3-gui 2.2.59 2.2.61: Graphical Network Simulator
 net-misc/gns3-server 2.2.59 2.2.61: GNS3 server to asynchronously manage emulators
 net-misc/gofish 1.2-r2: Gofish gopher server
@@ -15397,7 +15398,7 @@ net-misc/jlj 2.12-r1: Simple console LiveJournal entry system
 net-misc/jwhois 4.0-r2: Advanced Internet Whois client capable of recursive queries
 net-misc/kafka-bin 4.2.2 4.3.2 4.4.0: A high-throughput distributed messaging system
 net-misc/kafkacat 1.7.1: Generic command line non-JVM Apache Kafka producer and consumer
-net-misc/kea 3.0.3-r1 3.0.5 3.2.0 3.2.0-r1 3.2.1 9999: High-performance production grade DHCPv4 & DHCPv6 server
+net-misc/kea 3.0.3-r1 3.0.5 3.2.0-r1 3.2.1 9999: High-performance production grade DHCPv4 & DHCPv6 server
 net-misc/keychain 2.8.5-r2 2.9.8: Agent manager for OpenSSH, ssh.com, Sun SSH, and GnuPG
 net-misc/kio-zeroconf 26.08.3 26.12.0: KIO worker to discover file systems by DNS-SD (DNS Service Discovery)
 net-misc/knock 0.8 0.8.2: Simple port-knocking daemon
@@ -15594,7 +15595,7 @@ net-misc/x2goserver 4.1.0.6: The X2Go server
 net-misc/xmrig 6.22.2 6.27.0 9999: RandomX, CryptoNight, KawPow, AstroBWT, and Argon2 CPU/GPU miner
 net-misc/yandex-disk 0.1.6.1080_p1: CLI to access Yandex Disk file storage service
 net-misc/youtube-viewer 3.11.6 9999: A command line utility for viewing youtube-videos in Mplayer
-net-misc/yt-dlp 2026.11.23 2026.12.06 9999: youtube-dl fork with additional features and fixes
+net-misc/yt-dlp 2026.11.23 2026.12.06 2026.12.12 9999: youtube-dl fork with additional features and fixes
 net-misc/ytmdl 2024.08.15.1-r3: Simple app to get songs from youtube in mp3 format
 net-misc/zerotier 1.14.2-r2 1.16.0-r2: A software-based managed Ethernet switch for planet Earth
 net-misc/zssh 1.5c-r3: SSH wrapper enabling zmodem up/download in ssh
@@ -15635,7 +15636,7 @@ net-p2p/amule 2.3.3-r8 3.0.1 3.2.0 9999: aMule, the all-platform eMule p2p clien
 net-p2p/arti 1.8.0 2.5.1 9999: Implementation of Tor in Rust
 net-p2p/automatic 0.9.0-r1: RSS downloader for Tranmission
 net-p2p/biglybt 4.0.0.0: Feature-filled Bittorrent client based on Azureus
-net-p2p/bitcoin-core 30.4 30.5 31.2 31.3 32.1: Reference implementation of the Bitcoin cryptocurrency
+net-p2p/bitcoin-core 30.4 30.5 30.6_rc1 31.2 31.3 31.4_rc1 32.1 32.2_rc1: Reference implementation of the Bitcoin cryptocurrency
 net-p2p/bitflu 1.52-r1: BitTorrent client, written in Perl and is designed to run as a daemon
 net-p2p/cpuminer-opt 26.1 9999: Optimized multi algo CPU miner
 net-p2p/ctorrent 3.3.2-r4: Enhanced CTorrent is a BitTorrent console client written in C and C++
@@ -16017,7 +16018,7 @@ sci-biology/seaview 4.6-r2: A graphical multiple sequence alignment editor
 sci-biology/seqan 3.1.0: C++ Sequence Analysis Library
 sci-biology/sibsim4 0.20: A rewrite and improvement upon sim4, a DNA-mRNA aligner
 sci-biology/sim4 20030921-r2: A program to align cDNA and genomic DNA
-sci-biology/stride 20011129-r1 20060723: Protein secondary structure assignment from atomic coordinates
+sci-biology/stride 20060723 20261212: Protein secondary structure assignment from atomic coordinates
 sci-biology/t-coffee 11.00-r3: A multiple sequence alignment package
 sci-biology/tree-puzzle 5.2-r1: Maximum likelihood analysis for nucleotide, amino acid, and two-state data
 sci-biology/treeviewx 0.5.1.20100823_p4-r1: A phylogenetic tree viewer
@@ -16148,7 +16149,7 @@ sci-geosciences/geocode-glib 3.26.4-r201: GLib helper library for geocoding serv
 sci-geosciences/geopy 2.5.0: Python client for several popular geocoding web services
 sci-geosciences/gmaptool 08220-r1: Program for splitting and merging maps in Garmin format
 sci-geosciences/gmt 6.4.0-r1: Powerful map generator
-sci-geosciences/gnome-maps 49.5 50.5: A map application for GNOME
+sci-geosciences/gnome-maps 50.5 51.3: A map application for GNOME
 sci-geosciences/gpsbabel 1.9.0-r1 9999: GPS waypoints, tracks and routes converter
 sci-geosciences/gpscorrelate 2.3 2.4: Tool for adjusting EXIF tags of your photos with a recorded GPS trace
 sci-geosciences/gpsd 3.26.1-r1 3.27.5 9999: GPS daemon and library for USB/serial GPS devices and GPS/mapping clients
@@ -16778,7 +16779,7 @@ sec-keys/openpgp-keys-kamilaszewczyk 20260920 20261103: OpenPGP keys used by Kam
 sec-keys/openpgp-keys-kamildudka 20220525: OpenPGP keys used by Kamil Dudka
 sec-keys/openpgp-keys-karelzak 20220331 20230110 20230517: OpenPGP keys used by Karel Zak
 sec-keys/openpgp-keys-karlberry 20250528: OpenPGP keys used by Karl Berry
-sec-keys/openpgp-keys-kde 20261008 20261119 20261120 20261130 99999999: OpenPGP keys used for KDE releases
+sec-keys/openpgp-keys-kde 20261008 20261119 20261120 20261130 20261205 99999999: OpenPGP keys used for KDE releases
 sec-keys/openpgp-keys-keepass 20260415: OpenPGP key used by KeePass
 sec-keys/openpgp-keys-keepassxc 20261023: OpenPGP key used for KeePassXC releases
 sec-keys/openpgp-keys-kentoverstreet 20241012: OpenPGP keys used by Kent Overstreet
@@ -16880,6 +16881,7 @@ sec-keys/openpgp-keys-qutebrowser 20251024: OpenPGP keys used by Qutebrowser
 sec-keys/openpgp-keys-roddhjav 20260129: OpenPGP key used by Alexandre Pujol (roddhjav)
 sec-keys/openpgp-keys-roymarples 20260418-r1: OpenPGP key used by Roy Marples
 sec-keys/openpgp-keys-rust 20210504: Rust Language Tag and Release Signing Key
+sec-keys/openpgp-keys-samba 20261202: OpenPGP keys used by the Samba project
 sec-keys/openpgp-keys-sed 20220407: OpenPGP keys used by GNU sed
 sec-keys/openpgp-keys-sendmail 20250220 20251229 20261103: OpenPGP keys used by Sendmail
 sec-keys/openpgp-keys-sergehallyn 20220812: OpenPGP keys used by Serge Hallyn
@@ -17457,7 +17459,7 @@ sys-apps/pmount 0.9.99_alpha-r7 0.9.99_alpha-r8: Policy based mounter that gives
 sys-apps/pnputils 0.1-r1: Plug and Play BIOS utilities
 sys-apps/policycoreutils 3.11 3.12 9999: SELinux core utilities
 sys-apps/polychromatic 0.9.7 0.9.8 9999: RGB lighting management software for GNU/Linux powered by OpenRazer
-sys-apps/portage 3.0.82.2-r1 3.0.83-r2 3.0.84 9999: The package management and distribution system for Gentoo
+sys-apps/portage 3.0.82.2-r1 3.0.83-r2 3.0.84-r1 9999: The package management and distribution system for Gentoo
 sys-apps/powerpc-utils 1.1.3.18-r4: PowerPC utilities and additional OldWorld apps
 sys-apps/ppc64-diag 2.7.9: Diagnostic tools for PowerLinux
 sys-apps/prctl 1.6-r1: Tool to query and modify process behavior
@@ -17515,10 +17517,10 @@ sys-apps/syscriptor 1.5.15: Display misc information about your hardware
 sys-apps/syslog-notify 0.2: Notifications for syslog entries via libnotify
 sys-apps/system-monitoring-center 3.4.1-r1 3.5.0 9999: Multi-featured system monitor GUI written in Python
 sys-apps/systemctl-tui 0.4.0: A simple TUI for interacting with systemd services and their logs
-sys-apps/systemd 259.4-r2 260.1-r2 260.2-r1 260.4 261-r1 261.1 261.2 261.3 262_rc1 262_rc2 262 262.1 9999: System and service manager for Linux
+sys-apps/systemd 261.2 261.3 261.5 262 262.1 262.2 9999: System and service manager for Linux
 sys-apps/systemd-initctl 2 4: initctl Compatibility Daemon
 sys-apps/systemd-readahead 216: Split of readahead systemd implementation
-sys-apps/systemd-utils 255.18 260.1-r1 262: Utilities split out from systemd for OpenRC users
+sys-apps/systemd-utils 255.18 260.1-r1 262 262.2: Utilities split out from systemd for OpenRC users
 sys-apps/sysvinit 3.15 3.18: /sbin/init - parent of all processes
 sys-apps/tas 1.11.0.260514: Supermicro Thin-Agent Service for monitoring through the BMC/IPMI
 sys-apps/tcp-wrappers 7.6.31-r2: TCP Wrappers
@@ -17631,7 +17633,7 @@ sys-block/gpart 0.3-r1: Partition table rescue/guessing tool
 sys-block/gparted 1.6.0-r2 1.7.0: Partition editor for graphically managing your disk partitions
 sys-block/hdrecover 0.5: Attempts to recover a hard disk that has bad blocks on it
 sys-block/hpssacli 2.40.13.0-r2 3.40.3.0-r1 4.21.7.0 5.30.6.0 6.10.14.0 6.25.9.0: HPE Smart Storage Administrator (HPE SSA) CLI (HPSSACLI, formerly HPACUCLI)
-sys-block/io-scheduler-udev-rules 2: Udev rules to allow easier customization of kernel I/O schedulers
+sys-block/io-scheduler-udev-rules 2 3: Udev rules to allow easier customization of kernel I/O schedulers
 sys-block/libfabric 1.11.2-r3 2.3.1-r1: The Open Fabrics Interfaces (OFI) framework
 sys-block/libzbc 5.9.0 5.13.0 5.13.0-r1: A library and tools for working with ZBC and ZAC disks
 sys-block/libzbd 1.2.0-r1 2.0.4: Zoned block device manipulation library and tools
@@ -17777,7 +17779,7 @@ sys-cluster/spark-bin 3.1.2-r1: Lightning-fast unified analytics engine
 sys-cluster/torque 6.0.4-r7: Resource manager and queuing system based on OpenPBS
 sys-cluster/ucx 1.18.1 1.19.0: Unified Communication X
 sys-cluster/virtctl 1.9.0 1.9.1: Control virtual machine related operations on your kubernetes cluster
-sys-cluster/zookeeper-bin 3.8.7 3.8.8 3.9.7: A high-performance coordination service for distributed applications
+sys-cluster/zookeeper-bin 3.8.7 3.8.8 3.9.7 3.10.0: A high-performance coordination service for distributed applications
 sys-cluster/zookeepercli 1.0.11: Simple, lightweight, dependable CLI for ZooKeeper
 sys-devel/autogen 5.18.16-r102: Program and text file generation
 sys-devel/bc 1.07.1-r6 1.08.0 1.08.1 1.08.2: Handy console-based calculator utility
@@ -17963,7 +17965,7 @@ sys-fs/ubi_reader 0.8.5-r2 0.8.13: Collection of Python scripts for extracting d
 sys-fs/udev-init-scripts 35 9999: udev startup scripts for openrc
 sys-fs/udftools 2.3: Ben Fennema's tools for packet writing and the UDF filesystem
 sys-fs/udiskie 2.6.2 2.7.0 2.8.1: An automatic disk mounting service using udisks
-sys-fs/udisks 2.11.2: Daemon providing interfaces to work with storage devices
+sys-fs/udisks 2.11.2 2.12.0: Daemon providing interfaces to work with storage devices
 sys-fs/unionfs-fuse 3.8 9999: Self-syncing tree-merging file system based on FUSE
 sys-fs/vhba 20260313: Virtual (SCSI) Host Bus Adapter kernel module for the CDEmu suite
 sys-fs/vzquota 3.1: OpenVZ VPS disk quota utility
@@ -18027,7 +18029,7 @@ sys-libs/glibc 2.19-r3 2.31-r7 2.32-r8 2.33-r14 2.34-r14 2.35-r11 2.36-r8 2.37-r
 sys-libs/gpm 1.20.7-r6: Console-based mouse driver
 sys-libs/gwenhywfar 5.14.1: Multi-platform helper library for other libraries
 sys-libs/kpmcore 26.08.3 26.12.0: Library for managing partitions
-sys-libs/ldb 2.9.2: LDAP-like embedded database
+sys-libs/ldb 2.9.2 2.9.2-r1: LDAP-like embedded database
 sys-libs/libapparmor 3.1.4-r2 4.0.3 4.0.3-r2 4.1.7 4.1.8 5.0.2: Library to support AppArmor userspace utilities
 sys-libs/libavc1394 0.5.4-r2: Library for the 1394 AV/C (Audio/Video Control) Digital Interface Command Set
 sys-libs/libblockdev 3.4.0 3.5.0 3.6.0: Library for manipulating block devices
@@ -18085,9 +18087,9 @@ sys-libs/rpmatch-standalone 1.0-r1: Standalone rpmatch library for use with musl
 sys-libs/scallop 5.3.9.20251212-r1 9999: Fork of bash enabling integration into pkgcraft
 sys-libs/slang 2.3.3-r1 2.3.3-r2: Multi-platform library designed to allow a developer to create robust software
 sys-libs/snapd-glib 1.67-r1 1.70 1.72: glib library for communicating with snapd
-sys-libs/talloc 2.4.2 2.4.3 2.4.4 2.5.0: Samba talloc library
-sys-libs/tdb 1.4.12 1.4.13 1.4.14 1.4.15: Simple database API
-sys-libs/tevent 0.16.1 0.16.2 0.17.1 0.17.2 0.17.4: Samba tevent library
+sys-libs/talloc 2.4.2 2.4.3 2.4.3-r1 2.4.4 2.4.4-r1 2.5.0 2.5.0-r1: Samba talloc library
+sys-libs/tdb 1.4.12 1.4.13 1.4.14 1.4.14-r1 1.4.15 1.4.15-r1: Simple database API
+sys-libs/tevent 0.16.1 0.16.2 0.17.1 0.17.1-r1 0.17.2 0.17.2-r1 0.17.4 0.17.4-r1: Samba tevent library
 sys-libs/timezone-data 2026e 2026f: Timezone data (/usr/share/zoneinfo) and utilities (tzselect/zic/zdump)
 sys-libs/uid_wrapper 1.3.2: Wrapper to fake privilege separation
 sys-libs/zlib 1.3.1-r1 1.3.2-r1 1.4: Standard (de)compression library
@@ -18398,7 +18400,7 @@ www-apps/liquid_feedback_frontend 4.0.0: Internet platforms for proposition deve
 www-apps/mediawiki 1.43.11 1.43.12 1.43.13 1.45.6 1.45.7 1.45.8 1.46.2 1.46.3 1.46.4 1.47.0: The MediaWiki wiki web application (as used on wikipedia.org)
 www-apps/miniflux 2.2.17-r2 2.3.4-r1 2.3.5: Minimalist and opinionated feed reader
 www-apps/mirmon 2.11-r2: Simple webapp to monitor the status of mirrors
-www-apps/moodle 4.5.16 5.2.5 5.3.1: The Moodle Course Management System
+www-apps/moodle 4.5.17 5.2.6 5.3.2: The Moodle Course Management System
 www-apps/mythweb 0.28.1-r2 34.0: PHP scripts intended to manage MythTV from a web browser
 www-apps/nanoc 4.13.5 4.14.1 4.14.3 4.14.5: nanoc is a simple but very flexible static site generator written in Ruby
 www-apps/nanoc-checking 1.0.6: Provides checking functionality for Nanoc
@@ -18487,9 +18489,9 @@ www-nginx/ngx-acme 0.4.2: An NGINX module with the implementation of the ACMEv2 
 www-nginx/ngx-auth-ldap 0.1_p20240424: LDAP authentication module for NGINX
 www-nginx/ngx-authpam 1.5.5: NGINX module using PAM for simple HTTP authentication
 www-nginx/ngx-brotli 1.0.0_rc_p20231109: NGINX module for Brotli compression
-www-nginx/ngx-cache-purge 2.3: NGINX module allowing to purge the FastCGI, proxy, SCGI and uWSGI caches
+www-nginx/ngx-cache-purge 2.3 4.0.2: NGINX module allowing to purge the FastCGI, proxy, SCGI and uWSGI caches
 www-nginx/ngx-dav-ext 3.0.0: NGINX module providing support for WebDAV PROPFIND,OPTIONS,LOCK,UNLOCK
-www-nginx/ngx-echo 0.63: An NGINX module bringing the power of "echo", "sleep", "time" and more to NGINX
+www-nginx/ngx-echo 0.63 0.66: An NGINX module bringing the power of "echo", "sleep", "time" and more to NGINX
 www-nginx/ngx-encrypted-session 0.09: An NGINX module that encrypts and decrypts NGINX variable values
 www-nginx/ngx-eval 0_p20240817: An NGINX module that stores subrequest response bodies into variables
 www-nginx/ngx-fancyindex 0.5.2 0.6.0: Fancy indexes module for the NGINX web server
@@ -18500,17 +18502,17 @@ www-nginx/ngx-lua-module 0.10.27: A module embedding the power of Lua into NGINX
 www-nginx/ngx-lua-upstream 0.07: An NGINX C module exposing ngx-lua-module's Lua APIs for NGINX upstreams
 www-nginx/ngx-memc 0.20 0.21: An extended version of the standard NGINX memcached module
 www-nginx/ngx-modsecurity 1.0.4: ModSecurity v3 NGINX Connector
-www-nginx/ngx-naxsi 1.7-r1: NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX
+www-nginx/ngx-naxsi 1.7-r1 1.8: NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX
 www-nginx/ngx-push-stream 0.6.0: A pure stream HTTP push technology for your NGINX setup
 www-nginx/ngx-rtmp 1.2.2: NGINX-based Media Streaming Server
 www-nginx/ngx-set-misc 0.33: An NGINX module that adds various set_xxx directives to NGINX's rewrite module
-www-nginx/ngx-srcache 0.33: An NGINX module enabling transparent subrequest-based caching
+www-nginx/ngx-srcache 0.33 0.34: An NGINX module enabling transparent subrequest-based caching
 www-nginx/ngx-upload-progress 0.9.3 0.9.4: An upload progress system for NGINX monitoring RFC1867 POST uploads
 www-nginx/ngx-vod 1.33 1.33-r1 1.33.11.2: NGINX-based MP4 Repackager
 www-nginx/ngx-vts 0.2.4 0.2.7: NGINX virtual host traffic status module
 www-nginx/ngx-xss 0.06: Native support for cross-site scripting (XSS) in NGINX
 www-nginx/ngx_devel_kit 0.3.4: An NGINX module that adds generic tools for third-party modules
-www-nginx/njs 0.9.9 1.0.1 1.0.2: A subset of JavaScript language to use in NGINX
+www-nginx/njs 0.9.9 1.0.1 1.0.2 1.0.3: A subset of JavaScript language to use in NGINX
 www-plugins/browserpass 3.1.2-r1: WebExtension host binary for app-admin/pass, a UNIX password manager
 www-plugins/chrome-binary-plugins 158.0.8127.88 158.0.8127.107 159.0.8154.13_beta 159.0.8154.58 160.0.8157.0_alpha 160.0.8171.0_alpha 160.0.8195.7_beta 160.0.8195.19_beta 161.0.8198.0_alpha: Binary plugins from Google Chrome for use in Chromium
 www-plugins/lightspark 0.9.0 0.10.0: High performance flash player
@@ -18729,7 +18731,7 @@ x11-libs/libxklavier 5.4-r1: A library for the X Keyboard Extension (high-level 
 x11-libs/libxshmfence 1.3.3: Shared memory fences using futexes
 x11-libs/motif 2.3.8-r6 2.5.2-r3: The Motif user interface component toolkit
 x11-libs/neXtaw 0.15.1-r5: Athena Widgets with N*XTSTEP appearance
-x11-libs/pango 1.57.1 1.58.2: Internationalized text layout and rendering library
+x11-libs/pango 1.58.2 1.58.3: Internationalized text layout and rendering library
 x11-libs/pixman 0.46.4 9999: Low-level pixel manipulation routines
 x11-libs/qscintilla 2.14.1-r2: Qt port of Neil Hodgson's Scintilla C++ editor control
 x11-libs/qtermwidget 2.4.0 2.5.0 9999: Qt terminal emulator widget
@@ -18737,7 +18739,7 @@ x11-libs/qwt 6.3.0-r2: 2D plotting library for Qt
 x11-libs/spread-sheet-widget 0.8 0.10: GNU Spread Sheet Widget
 x11-libs/startup-notification 0.12-r2: Application startup notification and feedback library
 x11-libs/tslib 1.23-r1: Touchscreen Access Library
-x11-libs/vte 0.82.4 0.84.1: Library providing a virtual terminal emulator widget
+x11-libs/vte 0.84.1 0.84.3: Library providing a virtual terminal emulator widget
 x11-libs/wxGTK 3.2.8.1-r2: GTK version of wxWidgets, a cross-platform C++ GUI toolkit
 x11-libs/xapp 3.2.3: Cross-desktop libraries and common resources
 x11-libs/xbae 4.60.4-r3: Motif-based widget to display a grid of cells as a spreadsheet
@@ -19342,7 +19344,7 @@ x11-wm/matwm2 0.1.2_pre3-r2 0.1.2_pre3-r3: Simple EWMH compatible window manager
 x11-wm/metacity 3.54.0-r1 3.56.0 3.58.1: GNOME Flashback window manager
 x11-wm/muffin 6.6.3: Compositing window manager forked from Mutter for use with Cinnamon
 x11-wm/musca 0.9.24_p20100226-r4: A simple dynamic window manager, with features nicked from ratpoison and dwm
-x11-wm/mutter 48.8 49.6 49.7 50.5 50.6 9999: GNOME compositing window manager based on Clutter
+x11-wm/mutter 48.8 50.6 50.7 9999: GNOME compositing window manager based on Clutter
 x11-wm/notion 4.0.4 4.0.5 9999: Notion is a tiling, tabbed window manager for the X window system
 x11-wm/openbox 3.6.1-r11 9999: Standards compliant, fast, light-weight, extensible window manager
 x11-wm/oroborus 2.0.20-r2: Small and fast window manager
