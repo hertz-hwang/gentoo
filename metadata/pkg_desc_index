@@ -1505,7 +1505,7 @@ app-crypt/md5deep 4.4: Expanded md5sum program with recursive and comparison opt
 app-crypt/md6sum 1.0-r3: A C implementation of MD6
 app-crypt/mhash 0.9.9.9-r4: Library providing a uniform interface to a large number of hash algorithms
 app-crypt/minisign 0.12 2.0.0 2.0.1: Dead simple tool to sign files and verify signatures
-app-crypt/mit-krb5 1.22.3-r1: MIT Kerberos V
+app-crypt/mit-krb5 1.22.3-r1 1.22.4: MIT Kerberos V
 app-crypt/mit-krb5-appl 1.0.3-r4 1.0.3-r5: Kerberized applications split from the main MIT Kerberos V distribution
 app-crypt/mkp224o 1.7.0: Vanity address generator for v3 Tor hidden service addresses
 app-crypt/monkeysphere 0.44-r2: Leverage the OpenPGP web of trust for OpenSSH and Web authentication
@@ -5262,7 +5262,7 @@ dev-java/parboiled 1.4.1 1.4.1-r1: Elegant parsing in Java and Scala - lightweig
 dev-java/pdfbox 3.0.6: Java library and utilities for working with PDF documents
 dev-java/pebble 3.1.6-r1 4.1.3: Templating engine for Java
 dev-java/picocli 4.6.3-r1: Java command line parser with both an annotations API and a programmatic API
-dev-java/plexus-classworlds 2.9.0: The class loader framework of the Plexus project
+dev-java/plexus-classworlds 2.9.0 2.12.3: The class loader framework of the Plexus project
 dev-java/poi 5.5.1: Java API to access Mocrosoft format files
 dev-java/powermock-reflect 2.0.9: Various utilities for accessing internals of a class
 dev-java/protobuf-java 4.33.5: Core Protocol Buffers library
@@ -6263,7 +6263,7 @@ dev-ml/lablgtk-sourceview 3.1.5-r1: OCaml bindings to GTK-3
 dev-ml/labltk 8.06.12-r2 8.06.15-r1: OCaml interface to the Tcl/Tk GUI framework
 dev-ml/lambda-term 3.3.2-r1 3.3.3-r1 3.4.0-r1: Terminal manipulation library for OCaml
 dev-ml/libvirt-ocaml 0.6.1.7: OCaml language binding for libvirt native C API
-dev-ml/llvm 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OCaml bindings for LLVM
+dev-ml/llvm 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OCaml bindings for LLVM
 dev-ml/logs 0.7.0-r1 0.8.0 0.9.0 0.10.0: Logging infrastructure for OCaml
 dev-ml/logs-syslog 0.5.0-r1: Logs reporter to syslog (UDP/TCP/TLS)
 dev-ml/luv 0.5.11-r3 0.5.14-r2: Binding to libuv: cross-platform asynchronous I/O
@@ -8401,7 +8401,7 @@ dev-python/botocore 1.43.123 1.43.126 1.44.3 1.44.9 1.44.13 1.44.19 1.44.23: Low
 dev-python/bottle 0.13.4 0.13.5: A fast and simple micro-framework for small web-applications
 dev-python/bottleneck 1.6.0 1.6.1: Fast NumPy array functions written in C
 dev-python/bpython 0.26: Syntax highlighting and autocompletion for the Python interpreter
-dev-python/bracex 3.2 3.2.1 3.2.2 3.2.3 3.2.4: Bash style brace expansion for Python
+dev-python/bracex 3.2.2 3.2.3 3.2.4 3.3: Bash style brace expansion for Python
 dev-python/braintree 4.48.0: Braintree Python Library
 dev-python/breathe 4.36.0 5.0.0: Sphinx Doxygen renderer
 dev-python/brotlicffi 1.2.1.0: Python binding to the Brotli library
@@ -8435,7 +8435,7 @@ dev-python/cheetah3 3.4.0-r1: Python-powered template engine and code generator
 dev-python/cheroot 11.1.2: High-performance, pure-Python HTTP server used by CherryPy
 dev-python/cherrypy 18.10.0: CherryPy is a pythonic, object-oriented HTTP framework
 dev-python/cjkwrap 2.2-r2: A library for wrapping and filling UTF-8 CJK text
-dev-python/clang 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Python bindings for llvm-core/clang
+dev-python/clang 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Python bindings for llvm-core/clang
 dev-python/cleo 2.1.0: Python tool for building testable command-line interfaces
 dev-python/cli-helpers 2.15.3 2.15.4 2.15.5 2.15.6 2.15.7 9999: Python helpers for common CLI tasks
 dev-python/cli-ui 0.19.0-r1: Python library for better command line interfaces
@@ -8581,7 +8581,7 @@ dev-python/editables 0.6: A Python library for creating 'editable wheels'
 dev-python/editorconfig 0.17.1: Clone of EditorConfig core written in Python
 dev-python/elastic-transport 9.4.2 9.4.3 9.6.0: Transport classes and utilities shared among Python Elastic client libraries
 dev-python/elasticsearch 9.5.1-r1 9.6.0-r1 9.6.1: Official Elasticsearch client library for Python
-dev-python/electrum-aionostr 0.1.0: asyncio nostr client
+dev-python/electrum-aionostr 0.1.0 0.2.0: asyncio nostr client
 dev-python/electrum-ecc 0.0.8: Pure python ctypes wrapper for libsecp256k1
 dev-python/elementpath 5.1.4: XPath 1.0/2.0 parsers and selectors for ElementTree and lxml
 dev-python/email-validator 2.3.0 2.4.0: A robust email syntax and deliverability validation library
@@ -8612,7 +8612,7 @@ dev-python/eyed3 0.9.9 0.9.10 0.9.11: Module for manipulating ID3 (v1 + v2) tags
 dev-python/ezgb 0.2.2: A standalone Python library for working with git-bug repositories
 dev-python/faker 40.38.0 40.43.0 40.44.0 40.54.0 40.63.0 40.69.0: A Python package that generates fake data for you
 dev-python/fakeredis 2.40.0 2.41.0: Fake implementation of redis API for testing purposes
-dev-python/fastapi 0.166.0 0.167.0 0.168.0: High performance framework, easy to learn, fast to code, ready for production
+dev-python/fastapi 0.168.0 0.168.1: High performance framework, easy to learn, fast to code, ready for production
 dev-python/fastbencode 0.3.12: Implementation of bencode with Rust implementation
 dev-python/fasteners 0.20: Python package that provides useful locks
 dev-python/fastexcel 0.21.0 0.22.0: A fast excel file reader for Python, written in Rust
@@ -8687,7 +8687,7 @@ dev-python/gitpython 3.2.1: Library used to interact with Git repositories
 dev-python/gmpy2 2.3.2 2.4.0_alpha0: Python bindings for GMP, MPC, MPFR and MPIR libraries
 dev-python/google-api-core 2.44.0 2.45.0 2.46.0 2.46.1: Core Library for Google Client Libraries
 dev-python/google-api-python-client 2.201.0 2.202.0 2.203.0 2.204.0 2.204.1: Google API Client for Python
-dev-python/google-auth 2.62.1 2.62.2 2.63.0 2.63.1 2.63.2 2.63.3 2.63.4 2.63.5: Google Authentication Library
+dev-python/google-auth 2.62.2 2.63.0 2.63.1 2.63.2 2.63.3 2.63.4 2.63.5 2.63.6: Google Authentication Library
 dev-python/google-auth-httplib2 0.4.4: httplib2 Transport for Google Auth
 dev-python/google-auth-oauthlib 1.5.0: Google Authentication Library
 dev-python/google-i18n-address 3.1.1: Google's i18n address metadata repository
@@ -8702,8 +8702,8 @@ dev-python/greenlet 3.5.6: Lightweight in-process concurrent programming
 dev-python/greenstalk 2.1.1: Python 3 client for the beanstalkd work queue
 dev-python/grep-ast 20250508: Grep source code and see useful code context about matching lines
 dev-python/griddataformats 1.2.0: Reading and writing of data on regular grids in Python
-dev-python/grpcio 1.83.1 1.85.1 1.85.1-r1 1.85.3 1.85.4 1.86.0: HTTP/2-based RPC framework
-dev-python/grpcio-status 1.83.1 1.85.1 1.85.3 1.85.4 1.86.0: Reference package for GRPC Python status proto mapping
+dev-python/grpcio 1.85.1-r1 1.85.3 1.85.4 1.86.0 1.86.1: HTTP/2-based RPC framework
+dev-python/grpcio-status 1.85.1 1.85.3 1.85.4 1.86.0 1.86.1: Reference package for GRPC Python status proto mapping
 dev-python/gsd 5.0.1: GSD - file format specification and a library to read and write it
 dev-python/gssapi 1.12.0: Low and high level wrappers around the GSSAPI C libraries
 dev-python/gst-python 1.26.11 1.28.10: A Python Interface to GStreamer
@@ -8740,7 +8740,7 @@ dev-python/httpx-aiohttp 0.2.0 0.3.0: Aiohttp transport for HTTPX
 dev-python/httpx-socks 0.13.1: Proxy (HTTP, SOCKS) transports for httpx
 dev-python/httpx2 2.16.0 2.16.2 2.17.0 2.17.1 2.18.0 2.18.1: The next generation HTTP client (Pydantic fork)
 dev-python/httpx2-pytest 2.0.0: Send responses to HTTPX2 using pytest
-dev-python/huawei-lte-api 3.0.0: API For huawei LAN/WAN LTE Modems
+dev-python/huawei-lte-api 3.0.0 3.2.0: API For huawei LAN/WAN LTE Modems
 dev-python/humanfriendly 10.0-r2 10.1: Human friendly output for text interfaces using Python
 dev-python/humanize 4.16.0 4.17.0: Common humanization utilities
 dev-python/hvac 2.4.0: HashiCorp Vault API client
@@ -8830,8 +8830,8 @@ dev-python/json5 0.17.3: A Python implementation of the JSON5 data format
 dev-python/jsondiff 2.2.1: Diff JSON and JSON-like structures in Python
 dev-python/jsonext 0.4.2-r1: Well-structured helpers for serializing commonly encountered structures to JSON
 dev-python/jsonmerge 1.9.2: Merge a series of JSON documents
-dev-python/jsonpatch 1.38 1.39 1.41 1.44 1.47 1.48: Apply JSON-Patches like http://tools.ietf.org/html/draft-pbryan-json-patch-04
-dev-python/jsonpath-ng 1.15.0 1.16.0 1.17.0: Python JSONPath Next-Generation
+dev-python/jsonpatch 1.44 1.47 1.48 1.49: Apply JSON-Patches like http://tools.ietf.org/html/draft-pbryan-json-patch-04
+dev-python/jsonpath-ng 1.16.0 1.17.0 1.18.0: Python JSONPath Next-Generation
 dev-python/jsonpickle 4.1.4: Python library for serializing any arbitrary object graph into JSON
 dev-python/jsonpointer 3.6 3.7 3.8 3.10 3.12: Identify specific nodes in a JSON document (according to draft 08)
 dev-python/jsonref 1.1.0: An implementation of JSON Reference for Python
@@ -8854,7 +8854,7 @@ dev-python/jupyter-server 2.21.1 2.21.2: Core services, APIs, and REST endpoints
 dev-python/jupyter-server-mathjax 0.2.6-r1: MathJax resources as a Jupyter Server Extension
 dev-python/jupyter-server-proxy 4.5.0: Jupyter notebook server extension to proxy web services
 dev-python/jupyter-server-terminals 0.5.4: A Jupyter Server Extension Providing Terminals
-dev-python/jupyterlab 4.5.11 4.6.5 4.6.6 4.6.7: JupyterLab computational environment
+dev-python/jupyterlab 4.5.11 4.6.5 4.6.6 4.6.7 4.7.0: JupyterLab computational environment
 dev-python/jupyterlab-lsp 5.3.0: Coding assistance for JupyterLab with Language Server Protocol
 dev-python/jupyterlab-pygments 0.3.0: Pygments theme making use of JupyterLab CSS variables
 dev-python/jupyterlab-server 2.28.1 2.29.0: Server components for JupyterLab and JupyterLab like applications
@@ -8907,7 +8907,7 @@ dev-python/line-profiler 5.1.0: Line-by-line profiler
 dev-python/linkify-it-py 2.2.0 2.2.1: Links recognition library with full unicode support
 dev-python/linode-metadata 0.4.0-r1 0.5.0: Python bindings for the Linode Metadata Service
 dev-python/linuxdoc 20240924 99999999: Sphinx-doc extensions for sophisticated C developer
-dev-python/lit 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: A stand-alone install of the LLVM suite testing tool
+dev-python/lit 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: A stand-alone install of the LLVM suite testing tool
 dev-python/littleutils 0.2.4: Small personal collection of Python utility functions
 dev-python/livereload 2.7.1: livereload server in Python
 dev-python/llfuse 1.5.2: Python bindings for the low-level FUSE API
@@ -9024,7 +9024,7 @@ dev-python/node-semver 0.9.1 0.9.2: Python version of node-semver, the semantic 
 dev-python/nodeenv 1.11.0 1.11.1 1.12.0: Node.js virtual environment builder
 dev-python/noiseprotocol 0.3.1: Implementation of Noise Protocol Framework. Compatible with revisions 32 and 33
 dev-python/nose2 0.16.0: Unittest with plugins
-dev-python/notebook 7.5.8 7.6.3 7.6.4 7.6.5 7.6.6: Jupyter Interactive Notebook
+dev-python/notebook 7.5.8 7.6.3 7.6.4 7.6.5 7.6.6 7.7.0: Jupyter Interactive Notebook
 dev-python/notebook-shim 0.2.4: A shim layer for notebook traits and config
 dev-python/notify2 0.3.1-r3: Python interface to DBus notifications
 dev-python/nox 2026.10.20: Flexible test automation for Python
@@ -9284,7 +9284,7 @@ dev-python/pyotp 2.10.0 2.11.2 2.12.0 2.12.1 2.12.2 2.12.3 2.12.4 2.12.5: PyOTP 
 dev-python/pyparsing 3.3.3: Easy-to-use Python module for text parsing
 dev-python/pyparted 3.13.0: Python bindings for sys-block/parted
 dev-python/pypax 0.9.5-r2 9999: Python module to get or set either PT_PAX and/or XATTR_PAX flags
-dev-python/pypdf 7.0.0 7.0.1 7.1.0 7.1.1 7.2.0 7.3.0 7.3.1: Python library to work with PDF files
+dev-python/pypdf 7.0.0 7.0.1 7.1.0 7.1.1 7.2.0 7.3.0 7.3.1 7.4.0: Python library to work with PDF files
 dev-python/pyperclip 1.11.0: A cross-platform clipboard module for Python
 dev-python/pyphen 0.18.1 0.19.0: Python module for hyphenation using hunspell dictionaries
 dev-python/pypi-attestations 0.0.30 0.0.31 0.0.32: Convert between Sigstore Bundles and PEP-740 Attestation objects
@@ -9411,7 +9411,7 @@ dev-python/python-cinderclient 9.10.0: A client for the OpenStack Cinder API
 dev-python/python-ctags3 1.6.0-r1: Exuberant Ctags indexing python bindings
 dev-python/python-daemon 3.1.2: Library to implement a well-behaved Unix daemon process
 dev-python/python-dateutil 2.9.0_p0 3.0.0 4.0.0-r1: Extensions to the standard Python datetime module
-dev-python/python-dbusmock 0.38.1 0.38.2: Easily create mock objects on D-Bus for software testing
+dev-python/python-dbusmock 0.38.1 0.38.2 0.39.0: Easily create mock objects on D-Bus for software testing
 dev-python/python-debian 1.1.1: Python modules to work with Debian-related data formats
 dev-python/python-discovery 1.9.5 1.9.6 1.9.8 1.9.9 1.9.10 1.9.11 1.9.12: Python interpreter discovery
 dev-python/python-distutils-extra 2.47 3.3: Gettext support, themed icons and scrollkeeper-based documentation in distutils
@@ -9487,7 +9487,7 @@ dev-python/pywinrm 0.5.0: Python client for the Windows Remote Management (WinRM
 dev-python/pyxattr 0.8.1 0.8.2 0.9.0: Python interface to xattr
 dev-python/pyxdameraulevenshtein 1.10.0 1.11.0: Implements the Damerau-Levenshtein edit distance algorithm for Python in Cython
 dev-python/pyxdg 0.28-r2: A Python module to deal with freedesktop.org specifications
-dev-python/pyyaml 6.0.3 6.0.4: YAML parser and emitter for Python
+dev-python/pyyaml 6.0.3 6.0.4 6.0.5: YAML parser and emitter for Python
 dev-python/pyzbar 0.1.9: Read one-dimensional barcodes and QR codes from Python
 dev-python/pyzmq 27.2.0 27.3.0: Lightweight and super-fast messaging library built on top of the ZeroMQ library
 dev-python/pyzotero 1.17.2 1.18.0: A Python client for the Zotero API
@@ -9516,7 +9516,7 @@ dev-python/readme-renderer 46.0-r1: A library for rendering 'readme' description
 dev-python/rebulk 6.0.1 6.0.2 6.0.3 6.0.4: Python library that performs advanced searches in strings
 dev-python/recommonmark 0.7.1-r1: Python docutils-compatibility bridge to CommonMark
 dev-python/recurring-ical-events 3.8.2 3.10.0 3.10.3: Repeat ICalendar events by RRULE, RDATE and EXDATE
-dev-python/redis 8.1.0 8.2.0: Python client for Redis key-value store
+dev-python/redis 8.1.0 8.2.0 8.2.1: Python client for Redis key-value store
 dev-python/reedsolo 2.1.1_beta1-r2: Python Reed Solomon encoder/decoder
 dev-python/referencing 0.37.0: Cross-specification JSON referencing (JSON Schema, OpenAPI...)
 dev-python/reflink 0.2.2: Python wrapper around the reflink system calls
@@ -9577,7 +9577,7 @@ dev-python/rtslib-fb 2.1.76 2.2.4-r1: A Python object API for managing the Linux
 dev-python/ruamel-yaml 0.19.1: YAML parser/emitter that supports roundtrip comment preservation
 dev-python/ruamel-yaml-clib 0.2.15: C-based reader/scanner and emitter for dev-python/ruamel-yaml
 dev-python/ruamel-yaml-clibz 0.3.7: C-based reader/scanner and emitter for dev-python/ruamel-yaml
-dev-python/s3transfer 0.19.2 0.19.3: An Amazon S3 Transfer Manager
+dev-python/s3transfer 0.19.2 0.19.3 0.19.4: An Amazon S3 Transfer Manager
 dev-python/sabctools 9.6.3 9.7.2 9.7.3: Module providing raw yEnc encoding/decoding for SABnzbd
 dev-python/sarge 0.1.8: Wrapper for subprocess which provides command pipeline functionality
 dev-python/sarif-om 1.0.4-r1: Classes implementing the SARIF 2.1.0 object model
@@ -9723,7 +9723,7 @@ dev-python/svglib 2.5.0: Pure-Python library for reading and converting SVG
 dev-python/svgwrite 1.4.3: Python Package to write SVG files
 dev-python/swagger-spec-validator 3.0.4: Validate Swagger specs against Swagger 1.1 or 2.0 specification
 dev-python/sybil 10.1.0: Automated testing for the examples in your documentation
-dev-python/symengine 0.14.1-r3 0.15.0: Python wrappers to the symengine C++ library
+dev-python/symengine 0.14.1-r3 0.15.0 0.16.0: Python wrappers to the symengine C++ library
 dev-python/sympy 1.14.0-r2: Computer Algebra System in pure Python
 dev-python/syrupy 6.1.1 7.0.0 7.0.1 7.0.2 7.0.3 7.0.4: The sweeter pytest snapshot plugin
 dev-python/tables 3.11.1 3.11.1-r1: Hierarchical datasets for Python
@@ -9828,7 +9828,7 @@ dev-python/uri-template 1.3.0: URI Template expansion in strict adherence to RFC
 dev-python/uritemplate 4.2.0: Python implementation of RFC6570, URI Template
 dev-python/url-normalize 3.1.0 4.0.0: URL normalization for Python
 dev-python/urllib3 2.8.0: HTTP library with thread-safe connection pooling, file post, and more
-dev-python/urwid 5.0.1 5.1.0 5.1.1 5.1.2 5.1.3 5.2.0 5.2.1: Curses-based user interface library for Python
+dev-python/urwid 5.1.3 5.2.0 5.2.1 5.3.0: Curses-based user interface library for Python
 dev-python/urwid-readline 0.15.1: Text input widget for urwid that supports readline shortcuts
 dev-python/urwidtrees 1.0.3-r2 1.1.1: Tree widgets for urwid
 dev-python/userpath 1.9.2: Cross-platform tool for adding locations to the user PATH
@@ -9837,7 +9837,7 @@ dev-python/uuid6 2025.0.1: New time-based UUID formats which are suited for use 
 dev-python/uv 0.12.17-r1 0.13.5 0.13.8 0.13.9 0.13.10 0.13.13 0.13.14 0.13.15 9999: A Python package installer and resolver, written in Rust
 dev-python/uv-build 0.12.17 0.13.5 0.13.8 0.13.9 0.13.10 0.13.13 0.13.14 0.13.15: PEP517 uv build backend
 dev-python/uv-dynamic-versioning 0.14.1: Dynamic versioning based on VCS tags for uv/hatch project
-dev-python/uvicorn 0.54.0 0.55.0 0.56.0: Lightning-fast ASGI server implementation
+dev-python/uvicorn 0.54.0 0.55.0 0.56.0 0.57.0: Lightning-fast ASGI server implementation
 dev-python/uvloop 0.23.0 0.24.0: Ultra-fast implementation of asyncio event loop on top of libuv
 dev-python/validators 0.36.0: Python Data Validation for Humans
 dev-python/valkey 6.2.0: Python client for Valkey forked from redis-py
@@ -9859,7 +9859,7 @@ dev-python/visitor 0.1.3-r2: A tiny pythonic visitor implementation
 dev-python/vobject 0.9.8 0.9.10 0.9.12: Python package for parsing and generating vCard and vCalendar files
 dev-python/voluptuous 0.16.0: A Python data validation library
 dev-python/waitress 3.0.2: A pure-Python WSGI server
-dev-python/wand 0.7.2 0.7.3: Ctypes-based simple ImageMagick binding for Python
+dev-python/wand 0.7.2 0.7.3 0.7.4: Ctypes-based simple ImageMagick binding for Python
 dev-python/warlock 2.1.0: Python object model built on JSON schema and JSON patch
 dev-python/watchdog 6.0.0 7.0.0 7.1.0 7.1.1: Python API and shell utilities to monitor file system events
 dev-python/watchfiles 1.3.0: Simple, modern file watching and code reload in Python
@@ -10966,7 +10966,7 @@ dev-util/debhelper 13.2.1: Collection of programs that can be used to automate c
 dev-util/debootstrap 1.0.128_p2 1.0.134 1.0.142: Debian/Ubuntu bootstrap scripts
 dev-util/debugedit 5.3 5.4: Create debuginfo and source file distributions
 dev-util/dejagnu 1.6.3: Framework for testing other programs
-dev-util/desktop-file-utils 0.28-r1 0.29: Command line utilities to work with desktop menu entries
+dev-util/desktop-file-utils 0.28-r1 0.29 0.29-r1: Command line utilities to work with desktop menu entries
 dev-util/devhelp 43.0: An API documentation browser for GNOME
 dev-util/dialog 1.3.20250116-r1 1.3.20250817: Tool to display dialog boxes from a shell
 dev-util/diff-cover 9.6.0: Find diff lines that do not have test coverage
@@ -11123,7 +11123,7 @@ dev-util/patchutils 0.4.2 0.4.4-r1 0.4.4-r2 0.4.5-r1: Collection of tools that o
 dev-util/patdiff 0.16.0-r1 0.17.0-r1: Colored patience diffs with word-level refinement
 dev-util/peg 0.1.19 0.1.20: Recursive-descent parser generators for C
 dev-util/perf 6.19.12 7.2-r1 7.3-r1 9999: Userland tools for Linux Performance Counters
-dev-util/pixi 0.85.0 0.86.0: A package management and workflow tool
+dev-util/pixi 0.85.0 0.86.0 0.87.0: A package management and workflow tool
 dev-util/pkgcheck 0.10.49 0.10.50 9999: pkgcore-based QA utility for ebuild repos
 dev-util/pkgconf 2.5.1 3.0.7 3.0.11 9999: pkg-config compatible replacement with no dependencies other than C99
 dev-util/pkgcruft 0.0.18-r1 9999: QA library and tools based on pkgcraft
@@ -12693,38 +12693,38 @@ kde-plasma/systemsettings 6.7.6 6.8.4: Control Center to configure KDE Plasma de
 kde-plasma/union 6.8.4: Style engine providing a unified style description to separate output styles
 kde-plasma/wacomtablet 6.7.6: Wacom system settings module that supports different button/pen layout profiles
 kde-plasma/xdg-desktop-portal-kde 6.7.6 6.8.4: Backend implementation for xdg-desktop-portal that is using Qt/KDE Frameworks
-llvm-core/clang 20.1.8 21.1.8 22.1.8 23.1.6-r1 23.1.7-r1 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: C language family frontend for LLVM
-llvm-core/clang-common 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Common files shared between multiple slots of clang
+llvm-core/clang 20.1.8 21.1.8 22.1.8 23.1.6-r1 23.1.7-r1 23.1.8-r1 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: C language family frontend for LLVM
+llvm-core/clang-common 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Common files shared between multiple slots of clang
 llvm-core/clang-linker-config 20 21 22 23 24: Default linker configuration for clang
 llvm-core/clang-toolchain-symlinks 20 21 22 23 24: Symlinks to use Clang on GCC-free system
-llvm-core/flang 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: LLVM's Fortran frontend
-llvm-core/lld 20.1.8 21.1.8-r1 22.1.8-r1 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: The LLVM linker (link editor)
+llvm-core/flang 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: LLVM's Fortran frontend
+llvm-core/lld 20.1.8 21.1.8-r1 22.1.8-r1 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: The LLVM linker (link editor)
 llvm-core/lld-toolchain-symlinks 20 21 22 23 24: Symlinks to use LLD on binutils-free system
-llvm-core/lldb 20.1.8 21.1.8 22.1.8 23.1.6-r1 23.1.7-r1 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: The LLVM debugger
-llvm-core/llvm 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Low Level Virtual Machine
-llvm-core/llvm-common 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Common files shared between multiple slots of LLVM
+llvm-core/lldb 20.1.8 21.1.8 22.1.8 23.1.6-r1 23.1.7-r1 23.1.8-r1 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: The LLVM debugger
+llvm-core/llvm 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Low Level Virtual Machine
+llvm-core/llvm-common 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Common files shared between multiple slots of LLVM
 llvm-core/llvm-toolchain-symlinks 20-r1 21 22 23 24: Symlinks to use LLVM on binutils-free system
 llvm-core/llvmgold 20 21 22 23 24: LLVMgold plugin symlink for autoloading
-llvm-core/mlir 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Multi-Level Intermediate Representation (library only)
-llvm-core/polly 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Polyhedral optimizations for LLVM
+llvm-core/mlir 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Multi-Level Intermediate Representation (library only)
+llvm-core/polly 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Polyhedral optimizations for LLVM
 llvm-runtimes/clang-rtlib-config 20 21 22 23 24: Default rtlib configuration for clang
 llvm-runtimes/clang-runtime 20.1.8-r2 21.1.8-r1 22-r1 23-r2 24: Meta-ebuild for clang runtime libraries
 llvm-runtimes/clang-stdlib-config 20 21 22 23 24: Default C++ library configuration for clang
 llvm-runtimes/clang-unwindlib-config 20 21 22 23 24: Default unwindlib configuration for clang
-llvm-runtimes/compiler-rt 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Compiler runtime library for clang (built-in part)
-llvm-runtimes/compiler-rt-sanitizers 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Compiler runtime libraries for clang (sanitizers & xray)
-llvm-runtimes/flang-rt 21.1.8-r1 22.1.8-r1 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: LLVM's Fortran runtime
+llvm-runtimes/compiler-rt 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Compiler runtime library for clang (built-in part)
+llvm-runtimes/compiler-rt-sanitizers 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Compiler runtime libraries for clang (sanitizers & xray)
+llvm-runtimes/flang-rt 21.1.8-r1 22.1.8-r1 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: LLVM's Fortran runtime
 llvm-runtimes/libatomic-stub 0: Stub library which allows compiler-rt to replace libatomic
-llvm-runtimes/libclc 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenCL C library
-llvm-runtimes/libcxx 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: New implementation of the C++ standard library, targeting C++11
-llvm-runtimes/libcxxabi 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Low level support for a standard C++ library
-llvm-runtimes/libgcc 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Compiler runtime library for clang, compatible with libgcc_s
-llvm-runtimes/libunwind 20.1.8-r1 21.1.8 22.1.8-r1 23.1.6-r1 23.1.7-r1 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: C++ runtime stack unwinder from LLVM
+llvm-runtimes/libclc 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenCL C library
+llvm-runtimes/libcxx 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: New implementation of the C++ standard library, targeting C++11
+llvm-runtimes/libcxxabi 20.1.8-r1 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Low level support for a standard C++ library
+llvm-runtimes/libgcc 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Compiler runtime library for clang, compatible with libgcc_s
+llvm-runtimes/libunwind 20.1.8-r1 21.1.8 22.1.8-r1 23.1.6-r1 23.1.7-r1 23.1.8-r1 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: C++ runtime stack unwinder from LLVM
 llvm-runtimes/offload 20.1.8-r1 21.1.8 22.1.8: OpenMP offloading support
-llvm-runtimes/openmp 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP runtime libraries for LLVM/clang compiler
-llvm-runtimes/openmp-amdgcn-amd-amdhsa 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP target library for amdgcn devices
-llvm-runtimes/openmp-nvptx64-nvidia-cuda 22.1.8 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP target library for nvptx64 devices
-llvm-runtimes/openmp-spirv64-intel 23.1.6 23.1.7 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP target library for spirv64 Intel devices
+llvm-runtimes/openmp 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP runtime libraries for LLVM/clang compiler
+llvm-runtimes/openmp-amdgcn-amd-amdhsa 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP target library for amdgcn devices
+llvm-runtimes/openmp-nvptx64-nvidia-cuda 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP target library for nvptx64 devices
+llvm-runtimes/openmp-spirv64-intel 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: OpenMP target library for spirv64 Intel devices
 lxde-base/lxappearance 0.6.4-r2: LXDE GTK+ theme switcher
 lxde-base/lxappearance-obconf 0.2.3-r3: LXAppearance plugin for configuring OpenBox
 lxde-base/lxde-common 0.99.2-r1: LXDE Session default configuration files and nuoveXT2 iconset
@@ -13361,7 +13361,7 @@ media-libs/elles_icc_profiles 20160501.0932-r1: Elle Stone's well-behaved RGB an
 media-libs/embree 3.13.4 3.13.5-r1 4.3.1-r1 4.3.3 4.4.0: Collection of high-performance ray tracing kernels
 media-libs/esdl 1.3.1-r1: Erlang bindings for the SDL library
 media-libs/exempi 2.6.6: Port of the Adobe XMP SDK to work on UNIX
-media-libs/exiftool 12.76 13.10 13.30: Read and write meta information in image, audio and video files
+media-libs/exiftool 12.76 13.10 13.30 13.68: Read and write meta information in image, audio and video files
 media-libs/faac 1.30 1.31.1-r1: Free MPEG-4 audio codecs by AudioCoding.com
 media-libs/faad2 2.11.1 2.11.2: AAC audio decoding library
 media-libs/faun 0.2.3: A high-level C audio library
@@ -14135,7 +14135,7 @@ media-sound/flack 2.0.6: edit FLAC tags from command line
 media-sound/flacon 12.0.0-r2: Extracts audio tracks from an audio CD image to separate tracks
 media-sound/flake 0.11-r1: An alternative to the FLAC reference encoder
 media-sound/fluid-soundfont 3.1: The Fluid R3 soundfont
-media-sound/fluidsynth 2.4.3 2.4.6-r2 2.4.7 2.4.8 2.5.2-r1 2.5.4 2.5.7 2.5.7-r1 2.6.3: Software real-time synthesizer based on the Soundfont 2 specifications
+media-sound/fluidsynth 2.4.3 2.5.7 2.6.4: Software real-time synthesizer based on the Soundfont 2 specifications
 media-sound/fmdrv 1.0.7: Console mode MIDI player with builtin userland OPL2 driver
 media-sound/fmtools 2.0.7: A collection of programs for controlling v4l radio card drivers
 media-sound/frescobaldi 4.0.4: A LilyPond sheet music text editor
@@ -14861,7 +14861,7 @@ net-dns/pdns 5.1.7: The PowerDNS Daemon
 net-dns/pdns-recursor 5.4.9: The PowerDNS Recursor
 net-dns/pdnsd 1.2.9a-r2: Proxy DNS server with permanent caching
 net-dns/pihole 6.6: A black hole for Internet advertisements
-net-dns/pihole-ftl 6.9: The Pi-hole FTL engine
+net-dns/pihole-ftl 6.9-r1: The Pi-hole FTL engine
 net-dns/pihole-web 6.6.1: Pi-hole Dashboard for stats and more
 net-dns/rbldnsd 0.998b-r4: DNS server designed to serve blacklist zones
 net-dns/redis-knot 3.5.10 3.6.2 3.6.3: Redis module for Knot DNS
@@ -16409,7 +16409,7 @@ sci-libs/suitesparseconfig 5.4.0 7.12.2-r2: Common configurations for all packag
 sci-libs/sundials 7.3.0 7.9.0: Suite of nonlinear solvers
 sci-libs/superlu 4.3-r4 5.3.0 7.0.1: Sparse LU factorization library
 sci-libs/superlu_mt 3.1-r1 4.0.2: Multithreaded sparse LU factorization library
-sci-libs/symengine 0.14.0-r3 0.15.0: Fast symbolic manipulation library, written in C++
+sci-libs/symengine 0.14.0-r3 0.15.0 0.16.1: Fast symbolic manipulation library, written in C++
 sci-libs/symmetrica 3.1.0: C library for representation theory, combinatorics, and more
 sci-libs/szip 2.1.1: Extended-Rice lossless compression algorithm implementation
 sci-libs/ta-lib 0.4.0-r1: Technical Analysis Library for analyzing financial markets trends
@@ -16607,7 +16607,7 @@ sci-physics/looptools 2.15-r1 2.16: Tools for evaluation of scalar and tensor on
 sci-physics/pythia 8.3.16-r1 8.3.17 9999: Lund Monte Carlo high-energy physics event generator
 sci-physics/reduze 2.4-r1: Program for reducing Feynman integrals
 sci-physics/rivet 3.1.11-r1 4.1.3 4.1.4 9999: Robust Independent Validation of Experiment and Theory toolkit
-sci-physics/root 6.38.04 6.40.04 6.40.9999 9999: C++ data analysis framework and interpreter from CERN
+sci-physics/root 6.40.06 9999: C++ data analysis framework and interpreter from CERN
 sci-physics/siscone 3.0.6 3.1.0 3.1.2 3.1.2-r1 9999: Hadron Seedless Infrared-Safe Cone jet algorithm
 sci-physics/thepeg 2.2.3-r3 2.3.0-r4: Toolkit for High Energy Physics Event Generation
 sci-physics/vgm 5.2-r1 5.4 9999: Virtual Geometry Model for High Energy Physics Experiments
@@ -16674,7 +16674,6 @@ sec-keys/openpgp-keys-apache-perl 20261122: OpenPGP key used to sign Apache Perl
 sec-keys/openpgp-keys-apache-poi 20230921 20240421: OpenPGP keys used by poi.apache.org
 sec-keys/openpgp-keys-apache-tomcat 9 10 11: OpenPGP keys used by tomcat.apache.org
 sec-keys/openpgp-keys-apache-tomcat-connectors 20141023: OpenPGP keys used by tomcat-connectors
-sec-keys/openpgp-keys-apache-tomcat-jakartaee-migration 20210205: OpenPGP keys used by jakartaee-migration
 sec-keys/openpgp-keys-apache-xalan-c 20221123: OpenPGP keys used to sign Apache Xalan-C
 sec-keys/openpgp-keys-apache-xalan-j 20221029: OpenPGP keys used by xalan.apache.org
 sec-keys/openpgp-keys-apache-xerces-j 20200102: OpenPGP keys used by xerces.apache.org/xerces2-j
@@ -16895,7 +16894,6 @@ sec-keys/openpgp-keys-sendmail 20250220 20251229 20261103: OpenPGP keys used by 
 sec-keys/openpgp-keys-sergehallyn 20220812: OpenPGP keys used by Serge Hallyn
 sec-keys/openpgp-keys-signify 20211219: OpenPGP keys used to sign signify's signify key
 sec-keys/openpgp-keys-simonkelley 20260512: OpenPGP key used by Simon Kelley
-sec-keys/openpgp-keys-sjaranowski 20250712: OpenPGP keys used by maven.apache.org
 sec-keys/openpgp-keys-smartmontools 20260116: OpenPGP key used to sign smartmontools releases
 sec-keys/openpgp-keys-spamassassin 20221226: OpenPGP keys used by spamassassin.apache.org
 sec-keys/openpgp-keys-squid 20240206: OpenPGP key used to sign squid releases
@@ -17511,7 +17509,7 @@ sys-apps/sensei-raw-ctl 0.0_pre20180729-r1 0.0_pre20230801: SteelSeries Sensei R
 sys-apps/servicelog 1.1.15 1.1.16: Provides utilities for logging service-related events
 sys-apps/setserial 2.17-r6: Configure your serial ports with it
 sys-apps/sg3_utils 1.47 1.47-r1 1.47-r2 1.48: Apps for querying the sg SCSI interface
-sys-apps/shadow 4.19.4 4.20.0 4.20.2 4.20.4: Utilities to deal with user accounts
+sys-apps/shadow 4.19.4 4.20.0 4.20.2 4.20.4 4.20.5: Utilities to deal with user accounts
 sys-apps/smartmontools 7.5-r1 9999: Tools to monitor storage systems to provide advanced warning of disk degradation
 sys-apps/smc-sum 2.15.0.20251104: Updates the BIOS and IPMI firmware and system settings on Supermicro mainboards
 sys-apps/smcipmitool 2.31.0.260727: An out-of-band utility for interfacing with SuperBlade and IPMI devices via CLI
@@ -17991,7 +17989,7 @@ sys-kernel/cryptodev 1.14 9999: device that allows access to Linux kernel crypto
 sys-kernel/dkms 3.4.3 3.4.4 3.4.5 3.5.1 9999: Dynamic Kernel Module Support
 sys-kernel/dracut 110-r5 111-r2 112 113-r1 9999: Generic initramfs generation tool
 sys-kernel/dracut-crypt-ssh 1.0.8-r2: Early unlocking of encrypted systems via ssh for dracut
-sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 9999: Gentoo automatic kernel building scripts
+sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 4.3.18-r2 9999: Gentoo automatic kernel building scripts
 sys-kernel/gentoo-kernel 6.1.194 6.1.195 6.6.164 6.6.165 6.12.121 6.12.122 6.18.67 6.18.68 7.3.8 7.3.9: Linux kernel built with Gentoo patches
 sys-kernel/gentoo-kernel-bin 6.1.194 6.1.195 6.6.164 6.6.165 6.12.121 6.12.122 6.18.67 6.18.68 7.3.8 7.3.9: Pre-built Linux kernel with Gentoo patches
 sys-kernel/gentoo-kernel-modprep 6.1.194 6.1.195 6.6.164 6.6.165 6.12.121 6.12.122 6.18.67 6.18.68 7.3.8 7.3.9: Minimal subset of gentoo-kernel-bin for building modules, for containers
@@ -18449,9 +18447,9 @@ www-client/elinks 0.18.0 0.19.0 0.19.1 9999: Advanced and well-established text-
 www-client/epiphany 49.8.1 50.6: GNOME webbrowser based on Webkit
 www-client/falkon 26.08.3 26.12.0: Cross-platform web browser using QtWebEngine
 www-client/fetch 1.0-r4: HTTP download tool built atop the HTTP fetcher library
-www-client/firefox 153.8.0 153.9.0 161.0 161.0.1 162.0: Firefox Web Browser
-www-client/firefox-bin 153.8.0 153.9.0 161.0 161.0.1 162.0: Firefox Web Browser
-www-client/firefox-l10n 153.8.0-r1 153.9.0 161.0-r1 161.0.1 162.0: Firefox Web Browser's translation files
+www-client/firefox 153.8.0 153.9.0 161.0 161.0.1 162.0 162.0.1: Firefox Web Browser
+www-client/firefox-bin 153.8.0 153.9.0 161.0 161.0.1 162.0 162.0.1: Firefox Web Browser
+www-client/firefox-l10n 153.8.0-r1 153.9.0 161.0-r1 161.0.1 162.0 162.0.1: Firefox Web Browser's translation files
 www-client/google-chrome 158.0.8127.88 158.0.8127.107 159.0.8154.58: The web browser from Google
 www-client/google-chrome-beta 159.0.8154.13 160.0.8195.7 160.0.8195.19: The web browser from Google
 www-client/google-chrome-unstable 160.0.8157.0 160.0.8171.0 161.0.8198.0: The web browser from Google
