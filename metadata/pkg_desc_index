@@ -1253,7 +1253,7 @@ app-backup/backintime 1.5.4 1.5.5 1.5.6 9999: Backup system inspired by TimeVaul
 app-backup/backup-manager 0.7.14-r1: Backup Manager is a command line backup tool for GNU/Linux
 app-backup/backupninja 1.2.2: lightweight, extensible meta-backup system
 app-backup/backuppc 3.3.1-r6 4.4.0-r1 4.4.0-r2 4.4.0-r3: High-performance backups to a server's disk
-app-backup/bacula 15.0.3-r4: Featureful client/server network backup suite
+app-backup/bacula 15.0.3-r5: Featureful client/server network backup suite
 app-backup/bareos 21.1.11 22.1.8 23.1.5 23.1.7 24.0.7 24.0.10 25.0.1 25.0.3 9999: Featureful client/server network backup suite
 app-backup/borgbackup 1.4.5 1.4.6_rc1: Deduplicating backup program with compression and authenticated encryption
 app-backup/borgmatic 2.1.5 2.1.10 2.2.0 2.2.2: Automatically create, prune and verify backups with borgbackup
@@ -1399,7 +1399,7 @@ app-containers/earthly 0.8.16-r1: Build automation tool that executes in contain
 app-containers/flannel 0.26.3: An etcd backed network fabric for containers
 app-containers/grype 0.59.1 0.61.0 0.72.0 0.73.0 0.79.3 0.86.1: A vulnerability scanner for container images and filesystems
 app-containers/img 0.5.11: Standalone daemon-less unprivileged Dockerfile and OCI container image builder
-app-containers/incus 7.0.2-r2 7.6 9999: Modern, secure and powerful system container and virtual machine manager
+app-containers/incus 7.0.2-r2 7.6 7.7 9999: Modern, secure and powerful system container and virtual machine manager
 app-containers/k3d 5.8.3 5.9.0: k3d creates k3s clusters in docker
 app-containers/kompose 1.35.0 1.38.0: Tool to move from docker-compose to Kubernetes
 app-containers/lxc 7.0.0-r1: A userspace interface for the Linux kernel containment features
@@ -1506,7 +1506,7 @@ app-crypt/md5deep 4.4: Expanded md5sum program with recursive and comparison opt
 app-crypt/md6sum 1.0-r3: A C implementation of MD6
 app-crypt/mhash 0.9.9.9-r4: Library providing a uniform interface to a large number of hash algorithms
 app-crypt/minisign 0.12 2.0.0 2.0.1: Dead simple tool to sign files and verify signatures
-app-crypt/mit-krb5 1.22.3-r1 1.22.4: MIT Kerberos V
+app-crypt/mit-krb5 1.22.4: MIT Kerberos V
 app-crypt/mit-krb5-appl 1.0.3-r4 1.0.3-r5: Kerberized applications split from the main MIT Kerberos V distribution
 app-crypt/mkp224o 1.7.0: Vanity address generator for v3 Tor hidden service addresses
 app-crypt/monkeysphere 0.44-r2: Leverage the OpenPGP web of trust for OpenSSH and Web authentication
@@ -3220,7 +3220,7 @@ app-text/aha 0.5.1: Converts ANSI escape sequences of a unix terminal to HTML co
 app-text/aiksaurus 1.2.1-r3 1.2.1-r4: A thesaurus lib, tool, and database
 app-text/an 1.2_p6: Very fast anagram generator with dictionary lookup
 app-text/ansifilter 2.23 2.24: Handles text files containing ANSI terminal escape codes
-app-text/antiword 0.37-r2 0.38.1: free MS Word reader
+app-text/antiword 0.37-r2 0.38.2: free MS Word reader
 app-text/antixls 0.3b: Print out an XLS file with minimal formatting, or extract the data into CSV
 app-text/apvlv 0.4.0-r3: Alf's PDF/DJVU/EPUB Viewer like Vim
 app-text/asa 1.1-r1: ASA Carriage control conversion for ouput by Fortran programs
@@ -3289,7 +3289,7 @@ app-text/enchant 1.6.1-r2 2.8.16 2.8.21 2.8.22: Spellchecker wrapping library
 app-text/enscript 1.6.6-r1 1.6.6-r2: Powerful text-to-postscript converter
 app-text/epspdf 0.6.5.1 0.6.5.2: GUI and command-line converter for [e]ps and pdf
 app-text/epstool 3.09: Creates or extracts preview images in EPS files, fixes bounding boxes
-app-text/evince 48.4 48.5: Simple document viewer for GNOME
+app-text/evince 48.5 48.6: Simple document viewer for GNOME
 app-text/expander 2.05-r3: Expander is a utility that acts as a filter for text editors
 app-text/extract_url 1.6.2: extracts URLs from correctly-encoded MIME email messages or plain text
 app-text/fblog 4.10.0-r1: Small command-line JSON Log viewer
@@ -3909,7 +3909,7 @@ dev-build/scons 4.10.1 4.11.0 4.11.1: Extensible Python-based build utility
 dev-build/slibtool 0.6.1 0.7.0 0.7.1 0.7.2 0.7.3 0.7.4 9999: A strong libtool implementation, written in C
 dev-build/steve 1.5.0 1.5.1 1.5.2 9999: A load-balancing jobserver for Gentoo
 dev-build/tinycmmc 0.1.0 9999: Tiny CMake Module Collections
-dev-build/xfce4-dev-tools 4.20.0 4.21.2 4.21.3: A set of scripts and m4/autoconf macros that ease build system maintenance
+dev-build/xfce4-dev-tools 4.20.0 4.21.3 4.21.4: A set of scripts and m4/autoconf macros that ease build system maintenance
 dev-cpp/ETL 1.4.1: Multi-platform class and template library
 dev-cpp/abseil-cpp 20250127.1 20250512.1 20250814.1 20260107.1: Abseil Common Libraries (C++), LTS Branch
 dev-cpp/ada 3.4.2 3.4.4 4.0.0 4.1.1: WHATWG-compliant and fast URL parser written in modern C++
@@ -3919,7 +3919,7 @@ dev-cpp/antlr-cpp 2.7.7-r2 4.11.1 4.13.2-r1: The ANTLR 4 C++ Runtime
 dev-cpp/argparse 2.9 3.0 3.2: Argument Parser for Modern C++
 dev-cpp/asio 1.30.2 1.36.0 1.38.0 1.38.2: Asynchronous Network Library
 dev-cpp/atkmm 2.28.4 2.36.3: C++ interface for the ATK library
-dev-cpp/aws-crt-cpp 0.44.2 0.44.3 0.44.4 0.44.6 0.44.7: C++ wrapper around the aws-c-* libraries
+dev-cpp/aws-crt-cpp 0.44.3 0.44.4 0.44.6 0.44.7 0.44.8: C++ wrapper around the aws-c-* libraries
 dev-cpp/aws-sdk-cpp 1.11.712 1.11.887 1.11.921 1.11.935-r1 1.11.949: AWS SDK for C++
 dev-cpp/azure-core 1.16.1 1.16.2 1.16.3: Azure SDK for C++
 dev-cpp/azure-identity 1.13.2 1.13.3: Azure SDK for C++
@@ -4136,7 +4136,7 @@ dev-debug/ddd 3.3.12-r5 3.4.1: Graphical front-end for command-line debuggers
 dev-debug/drgn 0.1.0 0.3.0: Programmable debugger
 dev-debug/dtrace 2.0.7 9999: Dynamic BPF-based system-wide tracing tool
 dev-debug/duma 2.5.15-r3: DUMA (Detect Unintended Memory Access) is a memory debugging library
-dev-debug/gdb 18.1-r1 18.1-r3 18.1-r4 9999: GNU debugger
+dev-debug/gdb 18.1-r1 18.1-r3 18.1-r5 9999: GNU debugger
 dev-debug/gef 2023.08 2025.01 2026.01 9999: GDB Enhanced Features for exploit devs & reversers
 dev-debug/gfxreconstruct 1.4.350.0 1.4.357.0 9999: Graphics API Capture and Replay Tools
 dev-debug/gprofng-gui 2.2 2.3 9999: Full-fledged graphical interface to operate gprofng
@@ -5726,7 +5726,7 @@ dev-libs/libgcrypt-compat 1.5.6: Old version of libgcrypt needed by some binarie
 dev-libs/libgdata 0.18.1-r2: GLib-based library for accessing online service APIs using the GData protocol
 dev-libs/libgee 0.20.6-r1 0.20.8: GObject-based interfaces and classes for commonly used data structures
 dev-libs/libghostty-vt 1.0.1 1.0.2: Zero-dependency C library for parsing terminal sequences and managing state
-dev-libs/libgit2 1.9.2 1.9.6 1.9.7: A linkable library for Git
+dev-libs/libgit2 1.9.7 1.9.8: A linkable library for Git
 dev-libs/libgit2-glib 1.2.1-r1: Git library for GLib
 dev-libs/libglib-testing 0.1.1: Libglib-testing is a test library providing test harnesses and mock classes
 dev-libs/libgnome-games-support 1.8.2 2.0.1 2.0.2: Library for code common to GNOME games
@@ -9937,41 +9937,41 @@ dev-python/zxcvbn 4.5.0: Realistic password strength estimator
 dev-qt/qlementine 1.4.2: Modern QStyle for desktop Qt6 applications
 dev-qt/qt-creator 20.0.2 21.0.0 9999: Lightweight IDE for C++/QML development centering around Qt
 dev-qt/qt-docs 6.11.3_p202610220312 6.12.1_p202611180426: Qt6 documentation and examples for Qt Creator and other tools
-dev-qt/qt3d 6.11.3 6.12.1 6.12.9999 6.9999: 3D rendering module for the Qt6 framework
-dev-qt/qt5compat 6.11.3 6.12.1 6.12.9999 6.9999: Qt module containing the unsupported Qt 5 APIs
-dev-qt/qtbase 6.11.3-r2 6.12.1-r2 6.12.9999 6.9999: Cross-platform application development framework
-dev-qt/qtcanvaspainter 6.12.1 6.12.9999 6.9999: Accelerated 2D painting solution for Qt Quick and QRhi-based render targets
-dev-qt/qtcharts 6.11.3 6.12.1 6.12.9999 6.9999: Chart component library for the Qt6 framework
-dev-qt/qtconnectivity 6.11.3 6.12.1 6.12.9999 6.9999: Bluetooth and NFC support library for the Qt6 framework
-dev-qt/qtdeclarative 6.11.3 6.12.1 6.12.9999 6.9999: Qt Declarative (Quick 2)
-dev-qt/qtgraphs 6.11.3 6.12.1 6.12.9999 6.9999: Graphs component library for the Qt6 framework
-dev-qt/qthttpserver 6.11.3 6.12.1 6.12.9999 6.9999: HTTP server functionality for the Qt6 framework
-dev-qt/qtimageformats 6.11.3 6.12.1 6.12.9999 6.9999: Additional format plugins for the Qt image I/O system
-dev-qt/qtlanguageserver 6.11.3 6.12.1 6.12.9999 6.9999: Implementation of the Language Server Protocol for Qt
-dev-qt/qtlocation 6.11.3 6.12.1 6.12.9999 6.9999: Location (places, maps, navigation) library for the Qt6 framework
-dev-qt/qtmultimedia 6.11.3 6.12.1 6.12.9999 6.9999: Multimedia (audio, video, radio, camera) library for the Qt6 framework
-dev-qt/qtnetworkauth 6.11.3 6.12.1 6.12.9999 6.9999: Network authorization library for the Qt6 framework
+dev-qt/qt3d 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: 3D rendering module for the Qt6 framework
+dev-qt/qt5compat 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module containing the unsupported Qt 5 APIs
+dev-qt/qtbase 6.11.3-r2 6.12.1-r2 6.12.9999 6.13.9999 6.9999: Cross-platform application development framework
+dev-qt/qtcanvaspainter 6.12.1 6.12.9999 6.13.9999 6.9999: Accelerated 2D painting solution for Qt Quick and QRhi-based render targets
+dev-qt/qtcharts 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Chart component library for the Qt6 framework
+dev-qt/qtconnectivity 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Bluetooth and NFC support library for the Qt6 framework
+dev-qt/qtdeclarative 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt Declarative (Quick 2)
+dev-qt/qtgraphs 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Graphs component library for the Qt6 framework
+dev-qt/qthttpserver 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: HTTP server functionality for the Qt6 framework
+dev-qt/qtimageformats 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Additional format plugins for the Qt image I/O system
+dev-qt/qtlanguageserver 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Implementation of the Language Server Protocol for Qt
+dev-qt/qtlocation 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Location (places, maps, navigation) library for the Qt6 framework
+dev-qt/qtmultimedia 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Multimedia (audio, video, radio, camera) library for the Qt6 framework
+dev-qt/qtnetworkauth 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Network authorization library for the Qt6 framework
 dev-qt/qtpbfimageplugin 5.2-r1: Qt image plugin for displaying Mapbox vector tiles
-dev-qt/qtpositioning 6.11.3 6.12.1 6.12.9999 6.9999: Physical position determination library for the Qt6 framework
-dev-qt/qtquick3d 6.11.3 6.12.1 6.12.9999 6.9999: Qt module and API for defining 3D content in Qt QuickTools
-dev-qt/qtquicktimeline 6.11.3 6.12.1 6.12.9999 6.9999: Qt module for keyframe-based timeline construction
-dev-qt/qtremoteobjects 6.11.3 6.12.1 6.12.9999 6.9999: Inter-Process Communication (IPC) library for the Qt6 framework
-dev-qt/qtscxml 6.11.3 6.12.1 6.12.9999 6.9999: State Chart XML (SCXML) support library for the Qt6 framework
-dev-qt/qtsensors 6.11.3 6.12.1 6.12.9999 6.9999: Hardware sensor access library for the Qt6 framework
-dev-qt/qtserialbus 6.11.3 6.12.1 6.12.9999 6.9999: Qt module to access CAN, ModBus, and other industrial serial buses and protocols
-dev-qt/qtserialport 6.11.3 6.12.1 6.12.9999 6.9999: Serial port abstraction library for the Qt6 framework
-dev-qt/qtshadertools 6.11.3 6.12.1 6.12.9999 6.9999: Qt APIs and Tools for Graphics Pipelines
-dev-qt/qtspeech 6.11.3 6.12.1 6.12.9999 6.9999: Text-to-speech library for the Qt6 framework
-dev-qt/qtsvg 6.11.3 6.12.1 6.12.9999 6.9999: SVG rendering library for the Qt6 framework
-dev-qt/qttasktree 6.11.3 6.12.1 6.12.9999 6.9999: Module to compose and execute asynchronous task workflows for the Qt6 framework
-dev-qt/qttools 6.11.3 6.12.1 6.12.9999 6.9999: Qt Tools Collection
-dev-qt/qttranslations 6.11.3 6.12.1 6.12.9999 6.9999: Translation files for the Qt6 framework
-dev-qt/qtvirtualkeyboard 6.11.3 6.12.1 6.12.9999 6.9999: Customizable input framework and virtual keyboard for Qt
-dev-qt/qtwayland 6.11.3 6.12.1 6.12.9999 6.9999: Toolbox for making Qt based Wayland compositors
-dev-qt/qtwebchannel 6.11.3 6.12.1 6.12.9999 6.9999: Qt WebChannel
+dev-qt/qtpositioning 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Physical position determination library for the Qt6 framework
+dev-qt/qtquick3d 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module and API for defining 3D content in Qt QuickTools
+dev-qt/qtquicktimeline 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module for keyframe-based timeline construction
+dev-qt/qtremoteobjects 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Inter-Process Communication (IPC) library for the Qt6 framework
+dev-qt/qtscxml 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: State Chart XML (SCXML) support library for the Qt6 framework
+dev-qt/qtsensors 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Hardware sensor access library for the Qt6 framework
+dev-qt/qtserialbus 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module to access CAN, ModBus, and other industrial serial buses and protocols
+dev-qt/qtserialport 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Serial port abstraction library for the Qt6 framework
+dev-qt/qtshadertools 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt APIs and Tools for Graphics Pipelines
+dev-qt/qtspeech 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Text-to-speech library for the Qt6 framework
+dev-qt/qtsvg 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: SVG rendering library for the Qt6 framework
+dev-qt/qttasktree 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Module to compose and execute asynchronous task workflows for the Qt6 framework
+dev-qt/qttools 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt Tools Collection
+dev-qt/qttranslations 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Translation files for the Qt6 framework
+dev-qt/qtvirtualkeyboard 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Customizable input framework and virtual keyboard for Qt
+dev-qt/qtwayland 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Toolbox for making Qt based Wayland compositors
+dev-qt/qtwebchannel 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt WebChannel
 dev-qt/qtwebengine 6.11.3 6.140.0 6.140.1 6.140.9999 6.9999: Library for rendering dynamic web content in Qt6 C++ and QML applications
-dev-qt/qtwebsockets 6.11.3 6.12.1 6.12.9999 6.9999: Implementation of the WebSocket protocol for the Qt6 framework
-dev-qt/qtwebview 6.11.3 6.12.1 6.12.9999 6.9999: Module for displaying web content in a QML application using the Qt6 framework
+dev-qt/qtwebsockets 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Implementation of the WebSocket protocol for the Qt6 framework
+dev-qt/qtwebview 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Module for displaying web content in a QML application using the Qt6 framework
 dev-ruby/GeoRuby 2.5.2-r2: Ruby data holder for OGC Simple Features
 dev-ruby/abbrev 0.1.2: Calculates a set of unique abbreviations for a given set of strings
 dev-ruby/abstract 1.0.0-r5: Library which enable you to define abstract method in Ruby
@@ -11202,7 +11202,7 @@ dev-util/squashmerge 0.1: dev-util/squashdelta delta merge tool
 dev-util/src-cli 4.4.0 4.5.0 5.0.2-r1 5.1.2 5.2.0: command line interface for the Sourcegraph code search tool
 dev-util/statifier 1.7.4-r3: Statifier is a tool for creating portable, self-containing Linux executables
 dev-util/stressapptest 1.0.11: Stressful Application Test
-dev-util/stripe-mock 0.206.0 0.207.0: Mock HTTP server that responds like the real Stripe API
+dev-util/stripe-mock 0.206.0 0.207.0 0.208.0: Mock HTTP server that responds like the real Stripe API
 dev-util/sysprof 48.1 49.0 50.0-r1: System-wide Linux Profiler
 dev-util/sysprof-capture 3.36.0-r2 48.1 49.0 50.0: Static library for sysprof capture data generation
 dev-util/sysprof-common 48.1 49.0 50.0: Static library for sysprof capture data generation
@@ -11240,7 +11240,7 @@ dev-util/webhook 2.8.1: lightweight incoming webhook server to run shell command
 dev-util/weka 3.8.6: A Java data mining package
 dev-util/wiggle 1.0 1.2: Tool for applying patches that patch cannot apply because of conflicting changes
 dev-util/woke 0.19.0: check source code for non-inclusive language
-dev-util/xdelta 1.2.1 3.2.2 3.3.0: Computes changes between binary or text files and creates deltas
+dev-util/xdelta 1.2.1 1.2.2 3.2.2 3.3.0: Computes changes between binary or text files and creates deltas
 dev-util/xmlindent 0.2.17-r3: XML stream reformatter for ASCII text, but not UTF-8, written in ANSI C
 dev-util/xxd 2025.08.24-r1: Standalone version of Vim's xxd
 dev-util/xxdi 1.0.0: Simple alternative to vim's 'xxd -i' mode
@@ -12143,7 +12143,7 @@ gnome-extra/gnome-shell-extension-applications-overview-tooltip 24 24-r1: Show t
 gnome-extra/gnome-shell-extension-bing-wallpaper 53 54: Change your wallpaper daily to the bing.com background image
 gnome-extra/gnome-shell-extension-control-blur-effect-on-lock-screen 20241110: Control the blur effect on gnome-shell lock screen
 gnome-extra/gnome-shell-extension-dash-to-panel 73 74: An icon taskbar for the Gnome Shell
-gnome-extra/gnome-shell-extension-desktop-icons-ng 50.3.0 51.2.0 51.4.0: Desktop icon support for GNOME Shell
+gnome-extra/gnome-shell-extension-desktop-icons-ng 51.4.0 51.5.0: Desktop icon support for GNOME Shell
 gnome-extra/gnome-shell-extension-gsconnect 72 73 74: KDE Connect implementation for GNOME
 gnome-extra/gnome-shell-extension-lockscreen-studio 1.1.2 1.2.1 1.2.1-r1: Customization extension for the gnome-shell lock screen
 gnome-extra/gnome-shell-extension-no-screenshot-box 20260716: Customize the GNOME Shell screenshot area selector
@@ -13629,7 +13629,7 @@ media-libs/musicbrainz 5.1.0-r2: Client Library for accessing the latest XML bas
 media-libs/mutagen 1.47.0 1.48.0 1.48.1: Audio metadata tag reader and writer implemented in pure Python
 media-libs/nanosvg 20231202: Simple stupid single-header-file SVG parse
 media-libs/nas 1.9.5-r2: Network Audio System
-media-libs/netpbm 11.2.22 11.2.31 11.16.2 9999: A set of utilities for converting to/from the netpbm (and related) formats
+media-libs/netpbm 11.2.22 11.2.34 11.16.9 9999: A set of utilities for converting to/from the netpbm (and related) formats
 media-libs/noise-suppression-for-voice 1.10-r2 9999: A real-time noise suppression plugin for voice
 media-libs/nv-codec-headers 13.0.19.1 13.1.15.0: FFmpeg version of headers required to interface with Nvidias codec APIs
 media-libs/nvidia-vaapi-driver 0.0.18-r1 0.0.19: A VA-API implemention using NVIDIA's NVDEC
@@ -14825,7 +14825,7 @@ net-dialup/speedtouch-usb 3.0.1.2-r4: Firmware and configuration instructions fo
 net-dialup/wvdial 1.61-r1 1.61_p10: Excellent program to automatically configure PPP sessions
 net-dialup/xl2tpd 1.3.20-r2: A modern version of the Layer 2 Tunneling Protocol (L2TP) daemon
 net-dns/avahi 0.9_rc2-r3 0.9_rc3 0.9_rc5: System which facilitates service discovery on a local network
-net-dns/bind 9.20.27 9.20.29 9.20.30 9.20.31: Berkeley Internet Name Domain - Name Server
+net-dns/bind 9.20.27 9.20.29 9.20.30 9.20.31 9.20.32: Berkeley Internet Name Domain - Name Server
 net-dns/c-ares 1.34.8 1.34.9: C library that resolves names asynchronously
 net-dns/cares-tools 0.3 0.4: c-ares tools: host, nslookup
 net-dns/coredns 1.13.2 1.14.6 1.15.0 9999: CoreDNS is a DNS server that chains plugins
@@ -15149,7 +15149,7 @@ net-libs/libtrace 4.0.21 4.0.22 4.0.26 4.0.28: A library and tools for trace pro
 net-libs/libupnp 1.18.5 22.1.8 22.1.10 22.4.1: An Portable Open Source UPnP Development Kit
 net-libs/libupnpp 1.0.3 1.0.4: The libupnpp C++ library wraps libupnp for easier use by upmpdcli and upplay
 net-libs/libvncserver 0.9.15-r1: library for creating vnc servers
-net-libs/libwebsockets 5.1.0 5.1.0-r1: A flexible pure-C library for implementing network protocols
+net-libs/libwebsockets 5.1.0-r1: A flexible pure-C library for implementing network protocols
 net-libs/libyang 3.12.2: YANG data modeling language library
 net-libs/liquid-dsp 1.7.0 9999: digital signal processing library for software-defined radios
 net-libs/llhttp 9.4.3 9.4.4 9.5.0: Port of http_parser to llparse
@@ -15311,7 +15311,7 @@ net-misc/babeld 1.13.1: a loop-free distance-vector routing protocol
 net-misc/balance 3.57-r1: TCP Load Balancing Port Forwarder
 net-misc/batctl 2022.2: BATMAN advanced control and management tool
 net-misc/bgpq4 1.17: Generate access-lists for various routers, maintained fork of bgpq3
-net-misc/bird 2.17.2 2.17.4 2.18.1 2.19.0 2.20.0 3.1.6 3.2.1 3.3.0 3.4.0: A routing daemon implementing OSPF, RIPv2 & BGP for IPv4 & IPv6
+net-misc/bird 2.17.2 2.17.4 2.17.8 2.18.1 2.18.5 2.19.0 2.19.4 2.20.0 2.20.1 3.1.6 3.1.10 3.2.1 3.2.5 3.3.0 3.3.4 3.4.0 3.4.1: A routing daemon implementing OSPF, RIPv2 & BGP for IPv4 & IPv6
 net-misc/bopm 3.1.3-r7: Blitzed Open Proxy Monitor
 net-misc/bridge-utils 1.7.1-r1: Tools for configuring the Linux kernel 802.1d Ethernet Bridge
 net-misc/bsdwhois 1.43.2.1-r1: FreeBSD Whois Client
@@ -15370,7 +15370,7 @@ net-misc/gns3-gui 2.2.59 2.2.61: Graphical Network Simulator
 net-misc/gns3-server 2.2.59 2.2.61: GNS3 server to asynchronously manage emulators
 net-misc/gofish 1.2-r2: Gofish gopher server
 net-misc/gokrazy-rsync 0.3.3 0.3.10: rsync in Go!
-net-misc/gsasl 2.2.4: The GNU SASL client, server, and library
+net-misc/gsasl 2.2.4 2.2.5: The GNU SASL client, server, and library
 net-misc/gupnp-tools 0.12.2 0.12.4: Collection of developer-oriented UPnP tools
 net-misc/gvrpcd 1.3-r1: A program for announcing VLANs using GVRP
 net-misc/gwhois 20120626-r1: Generic whois
@@ -15429,7 +15429,7 @@ net-misc/midentd 2.3.1-r3: ident daemon with masquerading and fake replies suppo
 net-misc/mikutter 5.0.5 5.0.5-r1 9999: Simple, powerful and moeful twitter client
 net-misc/minidlna 1.3.3: DLNA/UPnP-AV compliant media server
 net-misc/minissdpd 1.6.0 1.6.1: MiniSSDP Daemon
-net-misc/miniupnpd 2.3.11 2.3.12: MiniUPnP IGD Daemon
+net-misc/miniupnpd 2.3.11 2.3.12 2.3.13: MiniUPnP IGD Daemon
 net-misc/mobile-broadband-provider-info 20251101 20261111: Database of mobile broadband service providers
 net-misc/modemmanager 1.20.6 1.24.0 1.24.2: Modem and mobile broadband management libraries
 net-misc/moonlight 6.2.0 9999: NVIDIA GameStream (and Sunshine) client
@@ -15629,7 +15629,7 @@ net-news/canto-curses 0.9.9-r1: The ncurses client for canto-daemon
 net-news/canto-daemon 0.9.8: Daemon part of Canto-NG RSS reader
 net-news/liferea 1.15.8-r2 1.16.12: News Aggregator for RDF/RSS/CDF/Atom/Echo feeds
 net-news/newsboat 2.43 2.44: An RSS/Atom feed reader for text terminals
-net-news/rssguard 5.2.5: Simple (yet powerful) news feed reader
+net-news/rssguard 5.2.5 5.3.1: Simple (yet powerful) news feed reader
 net-news/rsstail 2.2: A tail-like RSS-reader
 net-news/sfeed 2.2 2.3 2.4: Simple RSS and Atom parser
 net-news/snownews 1.9-r2: Command-line RSS feed reader
@@ -16384,7 +16384,7 @@ sci-libs/profnet 1.0.22: Neural network architecture for profacc
 sci-libs/profphd-utils 1.0.10-r1: Additional utils for profphd
 sci-libs/proj 9.4.1 9.6.2 9.7.0 9999: PROJ coordinate transformation software
 sci-libs/punc 1.5-r1: Portable Understructure for Numerical Computing
-sci-libs/pyshp 3.1.10 3.1.13 3.1.14: Pure Python read/write support for ESRI Shapefile format
+sci-libs/pyshp 3.1.14 3.2.0: Pure Python read/write support for ESRI Shapefile format
 sci-libs/qd 2.3.24: Quad-double and double-double float arithmetics
 sci-libs/qfits 6.2.0-r1: ESO stand-alone C library offering easy access to FITS files
 sci-libs/qrupdate 1.1.2-r2 1.1.5 1.2.0: Library for updating of QR and Cholesky decompositions
@@ -16455,7 +16455,7 @@ sci-mathematics/dataplot 20131220: Program for scientific visualization and stat
 sci-mathematics/dsfmt 2.2.4 2.2.5: Double precision SIMD-oriented Fast Mersenne Twister library
 sci-mathematics/dunshire 0.1.3-r3: Python library to solve linear games over symmetric cones
 sci-mathematics/easycrypt 2026.05-r1 2026.06-r1: Computer-Aided Cryptographic Proofs
-sci-mathematics/eclib 20250627 20261021: Programs for elliptic curves defined over the rational numbers
+sci-mathematics/eclib 20250627 20261210: Programs for elliptic curves defined over the rational numbers
 sci-mathematics/ent 101202: Random number sequence test and entropy calculation
 sci-mathematics/eprover 3.0.03 3.2.5: Automated theorem prover for full first-order logic with equality
 sci-mathematics/euler 1.61.0-r1: Mathematical programming environment
@@ -16613,7 +16613,7 @@ sci-physics/looptools 2.15-r1 2.16: Tools for evaluation of scalar and tensor on
 sci-physics/pythia 8.3.16-r1 8.3.17 9999: Lund Monte Carlo high-energy physics event generator
 sci-physics/reduze 2.4-r1: Program for reducing Feynman integrals
 sci-physics/rivet 3.1.11-r1 4.1.3 4.1.4 9999: Robust Independent Validation of Experiment and Theory toolkit
-sci-physics/root 6.40.06 9999: C++ data analysis framework and interpreter from CERN
+sci-physics/root 6.40.06-r1 9999: C++ data analysis framework and interpreter from CERN
 sci-physics/siscone 3.0.6 3.1.0 3.1.2 3.1.2-r1 9999: Hadron Seedless Infrared-Safe Cone jet algorithm
 sci-physics/thepeg 2.2.3-r3 2.3.0-r4: Toolkit for High Energy Physics Event Generation
 sci-physics/vgm 5.2-r1 5.4 9999: Virtual Geometry Model for High Energy Physics Experiments
@@ -17870,7 +17870,7 @@ sys-fs/autorun 3.17: auto cdrom mounter for the lazy user
 sys-fs/avfs 1.1.5: Virtual filesystem that allows browsing of compressed files
 sys-fs/bashmount 4.3.2-r2: Bash script that uses udisks to mount removable devices without GUI
 sys-fs/bcache-tools 1.1_p20230217-r2 9999: Tools for bcache
-sys-fs/bcachefs-tools 1.25.2 1.37.4-r1 1.38.2-r1 1.38.5 1.38.6 1.38.8 1.39.3 1.39.5 1.39.6 1.39.7 9999: Tools for bcachefs
+sys-fs/bcachefs-tools 1.25.2 1.37.4-r1 1.38.2-r1 1.38.5 1.38.6 1.38.8 1.39.3 1.39.5 1.39.6 1.39.7 1.40.2 9999: Tools for bcachefs
 sys-fs/bees 0.10-r1 0.11 9999: Best-Effort Extent-Same, a btrfs dedup agent
 sys-fs/bindfs 1.17.7 1.18.3 1.18.4: FUSE filesystem for bind mounting with altered permissions
 sys-fs/btrfs-progs 7.1-r1 7.3 9999: Btrfs filesystem utilities
@@ -17977,7 +17977,7 @@ sys-fs/ubi_reader 0.8.5-r2 0.8.13: Collection of Python scripts for extracting d
 sys-fs/udev-init-scripts 35 9999: udev startup scripts for openrc
 sys-fs/udftools 2.3: Ben Fennema's tools for packet writing and the UDF filesystem
 sys-fs/udiskie 2.6.2 2.7.0 2.8.1: An automatic disk mounting service using udisks
-sys-fs/udisks 2.11.2 2.12.0: Daemon providing interfaces to work with storage devices
+sys-fs/udisks 2.11.2 2.12.0 2.12.1: Daemon providing interfaces to work with storage devices
 sys-fs/unionfs-fuse 3.8 9999: Self-syncing tree-merging file system based on FUSE
 sys-fs/vhba 20260313: Virtual (SCSI) Host Bus Adapter kernel module for the CDEmu suite
 sys-fs/vzquota 3.1: OpenVZ VPS disk quota utility
@@ -18409,7 +18409,7 @@ www-apps/klaus 3.0.1: A simple, easy-to-set-up Git web viewer
 www-apps/lidarr-bin 3.1.3.4975-r1: Looks and smells like Sonarr but made for music
 www-apps/liquid_feedback_core 4.2.2: Internet platforms for proposition development and decision making
 www-apps/liquid_feedback_frontend 4.0.0: Internet platforms for proposition development and decision making
-www-apps/mediawiki 1.43.11 1.43.12 1.43.13 1.45.6 1.45.7 1.45.8 1.46.2 1.46.3 1.46.4 1.47.0: The MediaWiki wiki web application (as used on wikipedia.org)
+www-apps/mediawiki 1.43.11 1.43.14 1.45.6 1.45.9 1.46.2 1.46.5 1.47.1: The MediaWiki wiki web application (as used on wikipedia.org)
 www-apps/miniflux 2.2.17-r2 2.3.4-r1 2.3.5: Minimalist and opinionated feed reader
 www-apps/mirmon 2.11-r2: Simple webapp to monitor the status of mirrors
 www-apps/moodle 4.5.17 5.2.6 5.3.2: The Moodle Course Management System
@@ -18441,7 +18441,7 @@ www-apps/sfpg 4.11.0: A web gallery in one single PHP file
 www-apps/sonarr-bin 4.0.19.2979-r1: Sonarr is a Smart PVR for newsgroup and bittorrent users
 www-apps/trickster 1.1.5: Dashboard Accelerator for Prometheus
 www-apps/tt-rss 20250417 20251216 20261025 99999999: Tiny Tiny RSS - A web-based news feed (RSS/Atom) aggregator using AJAX
-www-apps/ttyd 1.7.7-r1 1.7.7-r3 1.7.7-r4 9999: ttyd, a simple command-line tool for sharing terminal over the web
+www-apps/ttyd 1.7.7-r1 1.7.7-r3 1.7.7-r4 1.7.7-r5 9999: ttyd, a simple command-line tool for sharing terminal over the web
 www-apps/vaultwarden-web 2026.6.4 2026.7.0 2026.10.1: Prebuilt web vault frontend for Vaultwarden
 www-apps/webdavcgi 1.1.2: A Perl CGI for accessing and sharing files, or calendar/addressbooks via WebDAV
 www-apps/webmcp 2.2.1: Web application framework written in Lua and C
@@ -18472,7 +18472,7 @@ www-client/netsurf 3.11-r1 9999: A free, open source web browser
 www-client/opera 142.0.6098.32: A fast and secure web browser
 www-client/opera-developer 141.0.6079.0 141.0.6087.0 143.0.6102.0: A fast and secure web browser
 www-client/opera-gx 140.0.6074.73 141.0.6089.56 142.0.6098.35: Opera, but for 'gamers'
-www-client/pybugz 0.14 0.15 9999: Command line interface to (Gentoo) Bugzilla
+www-client/pybugz 0.14 0.15 0.16 9999: Command line interface to (Gentoo) Bugzilla
 www-client/qutebrowser 3.7.0 9999: Keyboard-driven, vim-like browser based on Python and Qt
 www-client/seamonkey 2.53.23 2.53.24: Seamonkey Web Browser
 www-client/surf 2.1-r3 9999: A simple web browser based on WebKit/GTK+
@@ -19380,25 +19380,25 @@ x11-wm/wmii 3.9.2-r8: A dynamic window manager for X11
 x11-wm/xmonad 0.17.0 0.17.2 0.18.0 0.18.1: A tiling window manager
 x11-wm/xmonad-contrib 0.17.0 0.17.1 0.18.0 0.18.2: Community-maintained extensions for xmonad
 x11-wm/xpra 6.2.5-r1 6.4.4 6.9999 9999: X Persistent Remote Apps (xpra) and Partitioning WM (parti) based on wimpiggy
-xfce-base/exo 4.20.0-r1 4.21.0-r1: Extensions, widgets and framework library with session support for Xfce
-xfce-base/garcon 4.20.0 4.21.0: Xfce's freedesktop.org specification compatible menu implementation library
-xfce-base/libxfce4ui 4.20.2 4.21.9 4.21.10: Unified widget and session management libs for Xfce
-xfce-base/libxfce4util 4.20.1 4.21.1: A basic utility library for the Xfce desktop environment
-xfce-base/libxfce4windowing 4.20.7: Unified widget and session management libs for Xfce
-xfce-base/thunar 4.20.10 4.20.11 4.21.7-r1 4.21.8: File manager for the Xfce desktop environment
-xfce-base/thunar-volman 4.20.0: Daemon that enforces volume-related policies
-xfce-base/tumbler 4.20.2 4.21.1: A thumbnail service for Thunar
-xfce-base/xfce4-appfinder 4.20.0 4.21.1 4.21.2: A tool to find and launch installed applications for the Xfce desktop
-xfce-base/xfce4-meta 4.20: The Xfce Desktop Environment (meta package)
-xfce-base/xfce4-panel 4.20.8 4.21.3: Panel for the Xfce desktop environment
+xfce-base/exo 4.20.0-r1 4.21.0-r1 4.21.1: Extensions, widgets and framework library with session support for Xfce
+xfce-base/garcon 4.20.0 4.21.0 4.21.1: Xfce's freedesktop.org specification compatible menu implementation library
+xfce-base/libxfce4ui 4.20.2 4.20.3 4.21.10 4.21.11: Unified widget and session management libs for Xfce
+xfce-base/libxfce4util 4.20.1 4.21.1 4.21.2: A basic utility library for the Xfce desktop environment
+xfce-base/libxfce4windowing 4.20.7 4.21.0: Unified widget and session management libs for Xfce
+xfce-base/thunar 4.20.10 4.20.11 4.21.7-r1 4.21.8 4.21.9: File manager for the Xfce desktop environment
+xfce-base/thunar-volman 4.20.0 4.21.0: Daemon that enforces volume-related policies
+xfce-base/tumbler 4.20.2 4.21.1 4.21.2: A thumbnail service for Thunar
+xfce-base/xfce4-appfinder 4.20.0 4.21.2 4.21.3: A tool to find and launch installed applications for the Xfce desktop
+xfce-base/xfce4-meta 4.20 4.22_pre1: The Xfce Desktop Environment (meta package)
+xfce-base/xfce4-panel 4.20.8 4.20.9 4.21.3 4.21.4: Panel for the Xfce desktop environment
 xfce-base/xfce4-polkit 0: Polkit authentication autostart for xfce4
-xfce-base/xfce4-power-manager 4.20.1 4.21.1: Power manager for the Xfce desktop environment
-xfce-base/xfce4-session 4.20.4 4.20.4-r1 4.21.2-r1: A session manager for the Xfce desktop environment
-xfce-base/xfce4-settings 4.20.5 4.20.5-r1 4.21.3: Configuration system for the Xfce desktop environment
-xfce-base/xfconf 4.20.0 4.21.2: A configuration management system for Xfce
-xfce-base/xfdesktop 4.20.2 4.20.3 4.21.0 4.21.1: Desktop manager for the Xfce desktop environment
-xfce-base/xfwl4 4.21.0 4.21.1: Xfce's [experimental] Wayland Compositor
-xfce-base/xfwm4 4.20.0: Window manager for the Xfce desktop environment
+xfce-base/xfce4-power-manager 4.20.1 4.21.1 4.21.2: Power manager for the Xfce desktop environment
+xfce-base/xfce4-session 4.20.4 4.20.4-r1 4.20.5 4.21.2-r1 4.21.3: A session manager for the Xfce desktop environment
+xfce-base/xfce4-settings 4.20.5 4.20.5-r1 4.21.3 4.21.4: Configuration system for the Xfce desktop environment
+xfce-base/xfconf 4.20.0 4.21.2 4.21.3: A configuration management system for Xfce
+xfce-base/xfdesktop 4.20.2 4.20.3 4.21.0 4.21.1 4.21.2: Desktop manager for the Xfce desktop environment
+xfce-base/xfwl4 4.21.1 4.21.2: Xfce's [experimental] Wayland Compositor
+xfce-base/xfwm4 4.20.0 4.21.0: Window manager for the Xfce desktop environment
 xfce-extra/thunar-archive-plugin 0.6.0: Archive plug-in for the Thunar filemanager
 xfce-extra/thunar-media-tags-plugin 0.6.0: Adds special features for media files to the Thunar File Manager
 xfce-extra/thunar-shares-plugin 0.5.0: Thunar plugin to share files using Samba
@@ -19446,4 +19446,4 @@ xfce-extra/xfce4-weather-plugin 0.12.0: A weather plug-in for the Xfce desktop e
 xfce-extra/xfce4-whiskermenu-plugin 2.10.1-r1: Alternate application launcher for Xfce
 xfce-extra/xfce4-windowck-plugin 0.6.1: Panel plugin to put the maximized window title and window buttons on the panel
 xfce-extra/xfce4-xkb-plugin 0.9.0: XKB layout switching panel plug-in for the Xfce desktop environment
-xfce-extra/xfdashboard 1.1.0: Maybe a GNOME shell like dashboard for the Xfce desktop environment
+xfce-extra/xfdashboard 1.1.0 1.89.0: Maybe a GNOME shell like dashboard for the Xfce desktop environment
