@@ -3328,7 +3328,7 @@ app-text/hyperestraier 1.4.13-r2: a full-text search system for communities
 app-text/idnits 2.17.1: A tool to check internet-drafts (IDs) for submission nits
 app-text/iso-codes 4.18.0 4.19.0 4.20.1: ISO language, territory, currency, script codes and their translations
 app-text/itex2mml 1.6.1: LaTeX to XHTML/MathML converter
-app-text/jabref 5.15-r1: Graphical Java application for managing BibTeX and biblatex (.bib) databases
+app-text/jabref 5.15-r1 6.0: Graphical Java application for managing BibTeX and biblatex (.bib) databases
 app-text/jabref-bin 3.8.2-r1: Java GUI for managing BibTeX and other bibliographies
 app-text/jo 1.6 9999: JSON output from a shell
 app-text/katarakt 0.3: A simple PDF viewer designed to use as much available screen space as possible
@@ -5682,7 +5682,7 @@ dev-libs/libcdio-paranoia 2.0.1 2.0.2: Advanced CDDA reader with error correctio
 dev-libs/libcec 7.1.1 8.1.6 8.1.7: Library for communicating with the Pulse-Eight USB HDMI-CEC Adaptor
 dev-libs/libcgroup 3.1.0 3.2.0: Tools and libraries to configure and manage kernel control groups
 dev-libs/libclthreads 2.4.2: POSIX threads C++ access library
-dev-libs/libconfig 1.8.1 1.8.2: Libconfig is a simple library for manipulating structured configuration files
+dev-libs/libconfig 1.8.1 1.8.2 1.8.3: Libconfig is a simple library for manipulating structured configuration files
 dev-libs/libcpuid 0.8.1 0.8.2: A small C library for x86 (and x86_64) CPU detection and feature extraction
 dev-libs/libcroco 0.6.13-r2: Generic Cascading Style Sheet (CSS) parsing and manipulation toolkit
 dev-libs/libcss 0.9.2 9999: CSS parser and selection engine, written in C
@@ -12519,84 +12519,84 @@ kde-apps/sweeper 26.08.3 26.12.0: Privacy settings widget to clean unwanted trac
 kde-apps/thumbnailers 26.08.3 26.12.0: Metapackage for KIO thumbnail generators
 kde-apps/umbrello 26.08.3 26.12.0: KDE UML Modeller
 kde-apps/yakuake 26.08.3 26.12.0: Quake-style terminal emulator based on konsole
-kde-frameworks/attica 6.31.0 6.32.0 6.33.0: Framework providing access to Open Collaboration Services
-kde-frameworks/baloo 6.31.0-r2 6.32.0 6.33.0: Framework for searching and managing metadata
-kde-frameworks/bluez-qt 6.31.0 6.32.0 6.33.0: Qt wrapper for Bluez 5 DBus API
-kde-frameworks/breeze-icons 6.31.0-r1 6.32.0-r1 6.33.0: Breeze SVG icon theme
-kde-frameworks/extra-cmake-modules 6.31.0 6.32.0 6.33.0: Extra modules and scripts for CMake
-kde-frameworks/frameworkintegration 6.31.0 6.32.0 6.33.0: Framework for integrating Qt applications with KDE Plasma workspaces
-kde-frameworks/kapidox 6.31.0 6.32.0 6.33.0: Framework for building KDE API documentation in a standard format and style
-kde-frameworks/karchive 6.31.0 6.32.0 6.33.0: Framework for reading, creation, and manipulation of various archive formats
-kde-frameworks/kauth 6.31.0 6.32.0 6.33.0: Framework to let applications perform actions as a privileged user
-kde-frameworks/kbookmarks 6.31.0 6.32.0 6.33.0: Framework for managing bookmarks stored in XBEL format
-kde-frameworks/kcalendarcore 6.31.0 6.32.0 6.33.0: Library for interfacing with calendars
-kde-frameworks/kcmutils 6.31.0 6.32.0 6.33.0: Framework to work with KDE System Settings modules
-kde-frameworks/kcodecs 6.31.0 6.32.0 6.33.0: Framework for manipulating strings using various encodings
-kde-frameworks/kcolorscheme 6.31.0 6.32.0 6.33.0: Framework for downloading and sharing additional application data
-kde-frameworks/kcompletion 6.31.0 6.32.0 6.33.0: Framework for common completion tasks such as filename or URL completion
-kde-frameworks/kconfig 6.31.0 6.32.0 6.33.0: Framework for reading and writing configuration
-kde-frameworks/kconfigwidgets 6.31.0 6.32.0 6.33.0: Framework providing an assortment of configuration-related widgets
-kde-frameworks/kcontacts 6.31.0 6.32.0 6.33.0: Address book API based on KDE Frameworks
-kde-frameworks/kcoreaddons 6.31.0-r1 6.32.0-r1 6.33.0: Framework for solving common problems such as caching, randomisation, and more
-kde-frameworks/kcrash 6.31.0 6.32.0 6.33.0: Framework for intercepting and handling application crashes
-kde-frameworks/kdav 6.31.0 6.32.0 6.33.0: DAV protocol implemention with KJobs
-kde-frameworks/kdbusaddons 6.31.0 6.32.0 6.33.0: Framework for registering services and applications per freedesktop standards
-kde-frameworks/kdeclarative 6.31.0 6.32.0 6.33.0: Framework providing integration of QML and KDE work spaces
-kde-frameworks/kded 6.31.0 6.32.0 6.33.0: Central daemon of KDE workspaces
-kde-frameworks/kdesu 6.31.0 6.32.0 6.33.0: Framework to handle super user actions
-kde-frameworks/kdnssd 6.31.0 6.32.0 6.33.0: Framework for network service discovery using Zeroconf
-kde-frameworks/kdoctools 6.31.0 6.32.0 6.33.0: Tools to generate documentation in various formats from DocBook files
+kde-frameworks/attica 6.32.0 6.33.0: Framework providing access to Open Collaboration Services
+kde-frameworks/baloo 6.32.0 6.33.0: Framework for searching and managing metadata
+kde-frameworks/bluez-qt 6.32.0 6.33.0: Qt wrapper for Bluez 5 DBus API
+kde-frameworks/breeze-icons 6.32.0-r1 6.33.0: Breeze SVG icon theme
+kde-frameworks/extra-cmake-modules 6.32.0 6.33.0: Extra modules and scripts for CMake
+kde-frameworks/frameworkintegration 6.32.0 6.33.0: Framework for integrating Qt applications with KDE Plasma workspaces
+kde-frameworks/kapidox 6.32.0 6.33.0: Framework for building KDE API documentation in a standard format and style
+kde-frameworks/karchive 6.32.0 6.33.0: Framework for reading, creation, and manipulation of various archive formats
+kde-frameworks/kauth 6.32.0 6.33.0: Framework to let applications perform actions as a privileged user
+kde-frameworks/kbookmarks 6.32.0 6.33.0: Framework for managing bookmarks stored in XBEL format
+kde-frameworks/kcalendarcore 6.32.0 6.33.0: Library for interfacing with calendars
+kde-frameworks/kcmutils 6.32.0 6.33.0: Framework to work with KDE System Settings modules
+kde-frameworks/kcodecs 6.32.0 6.33.0: Framework for manipulating strings using various encodings
+kde-frameworks/kcolorscheme 6.32.0 6.33.0: Framework for downloading and sharing additional application data
+kde-frameworks/kcompletion 6.32.0 6.33.0: Framework for common completion tasks such as filename or URL completion
+kde-frameworks/kconfig 6.32.0 6.33.0: Framework for reading and writing configuration
+kde-frameworks/kconfigwidgets 6.32.0 6.33.0: Framework providing an assortment of configuration-related widgets
+kde-frameworks/kcontacts 6.32.0 6.33.0: Address book API based on KDE Frameworks
+kde-frameworks/kcoreaddons 6.32.0-r1 6.33.0: Framework for solving common problems such as caching, randomisation, and more
+kde-frameworks/kcrash 6.32.0 6.33.0: Framework for intercepting and handling application crashes
+kde-frameworks/kdav 6.32.0 6.33.0: DAV protocol implemention with KJobs
+kde-frameworks/kdbusaddons 6.32.0 6.33.0: Framework for registering services and applications per freedesktop standards
+kde-frameworks/kdeclarative 6.32.0 6.33.0: Framework providing integration of QML and KDE work spaces
+kde-frameworks/kded 6.32.0 6.33.0: Central daemon of KDE workspaces
+kde-frameworks/kdesu 6.32.0 6.33.0: Framework to handle super user actions
+kde-frameworks/kdnssd 6.32.0 6.33.0: Framework for network service discovery using Zeroconf
+kde-frameworks/kdoctools 6.32.0 6.33.0: Tools to generate documentation in various formats from DocBook files
 kde-frameworks/kf-env 6: Environment setting required for all KDE Frameworks apps to run
-kde-frameworks/kfilemetadata 6.31.0 6.32.0 6.33.0: Library for extracting file metadata
-kde-frameworks/kglobalaccel 6.31.0 6.32.0 6.33.0: Framework to handle global shortcuts
-kde-frameworks/kguiaddons 6.31.0 6.32.0 6.33.0: Framework providing assorted high-level user interface components
-kde-frameworks/kholidays 6.31.0 6.32.0 6.33.0: Library to determine holidays and other special events for a geographical region
-kde-frameworks/ki18n 6.31.0-r1 6.32.0-r1 6.33.0: Framework based on Gettext for internationalizing user interface text
-kde-frameworks/kiconthemes 6.31.0 6.32.0 6.33.0: Framework for icon theming and configuration
-kde-frameworks/kidletime 6.31.0 6.32.0 6.33.0: Framework for detection and notification of device idle time
-kde-frameworks/kimageformats 6.31.0 6.32.0 6.33.0: Framework providing additional format plugins for Qt's image I/O system
-kde-frameworks/kio 6.31.0 6.32.0-r1 6.33.0: Framework providing transparent file and data management
+kde-frameworks/kfilemetadata 6.32.0 6.33.0: Library for extracting file metadata
+kde-frameworks/kglobalaccel 6.32.0 6.33.0: Framework to handle global shortcuts
+kde-frameworks/kguiaddons 6.32.0 6.33.0: Framework providing assorted high-level user interface components
+kde-frameworks/kholidays 6.32.0 6.33.0: Library to determine holidays and other special events for a geographical region
+kde-frameworks/ki18n 6.32.0-r1 6.33.0: Framework based on Gettext for internationalizing user interface text
+kde-frameworks/kiconthemes 6.32.0 6.33.0: Framework for icon theming and configuration
+kde-frameworks/kidletime 6.32.0 6.33.0: Framework for detection and notification of device idle time
+kde-frameworks/kimageformats 6.32.0 6.33.0: Framework providing additional format plugins for Qt's image I/O system
+kde-frameworks/kio 6.32.0-r1 6.33.0: Framework providing transparent file and data management
 kde-frameworks/kio-trash-desktop-file 5.116.0: KIO Trash KCM service desktop file
-kde-frameworks/kirigami 6.31.0 6.32.0-r1 6.33.0: Lightweight user interface framework for mobile and convergent applications
-kde-frameworks/kitemmodels 6.31.0 6.32.0 6.33.0: Framework providing data models to help with tasks such as sorting and filtering
-kde-frameworks/kitemviews 6.31.0 6.32.0 6.33.0: Framework providing additional widgets for item models
-kde-frameworks/kjobwidgets 6.31.0 6.32.0 6.33.0: Framework providing assorted widgets for showing the progress of jobs
-kde-frameworks/kmime 6.31.0 6.32.0 6.33.0: Library for handling mail messages and newsgroup articles
-kde-frameworks/knewstuff 6.31.0 6.32.0 6.33.0: Framework for downloading and sharing additional application data
-kde-frameworks/knotifications 6.31.0 6.32.0 6.33.0: Framework for notifying the user of an event
-kde-frameworks/knotifyconfig 6.31.0 6.32.0 6.33.0: Framework for configuring desktop notifications
-kde-frameworks/kpackage 6.31.0 6.32.0 6.33.0: Framework to install and load packages of non binary content
-kde-frameworks/kparts 6.31.0 6.32.0 6.33.0: Framework providing elaborate user-interface components
-kde-frameworks/kpeople 6.31.0 6.32.0 6.33.0: KDE contact person abstraction library
-kde-frameworks/kplotting 6.31.0 6.32.0 6.33.0: Framework providing easy data-plotting functions
-kde-frameworks/kpty 6.31.0 6.32.0 6.33.0: Framework for pseudo terminal devices and running child processes
-kde-frameworks/kquickcharts 6.31.0 6.32.0 6.33.0: QtQuick plugin providing high-performance charts
-kde-frameworks/krunner 6.31.0 6.32.0 6.33.0: Framework for providing different actions given a string query
-kde-frameworks/ksecretd-services 6.31.0 6.32.0 6.33.0: D-Bus service files for ksecretd kwallet runtime component
-kde-frameworks/kservice 6.31.0 6.32.0 6.33.0: Advanced plugin and service introspection
-kde-frameworks/kstatusnotifieritem 6.31.0 6.32.0 6.33.0: Implementation of Status Notifier Items
-kde-frameworks/ksvg 6.31.0 6.32.0 6.33.0: Components for handling SVGs
-kde-frameworks/ktexteditor 6.31.0-r1 6.32.0-r1 6.33.0: Framework providing a full text editor component
-kde-frameworks/ktexttemplate 6.31.0 6.32.0 6.33.0: Library to allow separating the structure of documents from data they contain
-kde-frameworks/ktextwidgets 6.31.0 6.32.0 6.33.0: Framework providing an assortment of widgets for displaying and editing text
-kde-frameworks/kunitconversion 6.31.0 6.32.0 6.33.0: Framework for converting units
-kde-frameworks/kuserfeedback 6.31.0 6.32.0 6.33.0: Framework to collect user feedback for applications via telemetry and surveys
-kde-frameworks/kwallet 6.31.0 6.32.0 6.33.0: Interface to KWallet Framework providing desktop-wide storage for passwords
-kde-frameworks/kwallet-runtime 6.31.0 6.32.0 6.33.0: Framework providing desktop-wide storage for passwords
-kde-frameworks/kwidgetsaddons 6.31.0 6.32.0 6.33.0: Assortment of high-level widgets for common tasks
-kde-frameworks/kwindowsystem 6.31.0 6.32.0 6.33.0: Framework providing access to properties and features of the window manager
-kde-frameworks/kxmlgui 6.31.0 6.32.0 6.33.0: Framework for managing menu and toolbar actions in an abstract way
-kde-frameworks/modemmanager-qt 6.31.0 6.32.0 6.33.0: ModemManager bindings for Qt
-kde-frameworks/networkmanager-qt 6.31.0 6.32.0 6.33.0: NetworkManager bindings for Qt
-kde-frameworks/oxygen-icons 6.31.0 6.32.0-r1 6.33.0: Oxygen SVG icon theme
-kde-frameworks/prison 6.31.0 6.32.0 6.33.0: QRCode and data matrix barcode library
-kde-frameworks/purpose 6.31.0 6.32.0 6.33.0: Library for providing abstractions to get the developer's purposes fulfilled
-kde-frameworks/qqc2-desktop-style 6.31.0 6.32.0 6.33.0: Style for QtQuickControls 2 that uses QWidget's QStyle for painting
-kde-frameworks/solid 6.31.0 6.32.0 6.33.0: Provider for platform independent hardware discovery, abstraction and management
-kde-frameworks/sonnet 6.31.0 6.32.0 6.33.0: Framework for providing spell-checking through abstraction of popular backends
-kde-frameworks/syndication 6.31.0 6.32.0 6.33.0: Library for parsing RSS and Atom feeds
-kde-frameworks/syntax-highlighting 6.31.0 6.32.0-r1 6.33.0: Framework for syntax highlighting
-kde-frameworks/threadweaver 6.31.0-r1 6.32.0-r1 6.33.0: Framework for managing threads using job and queue-based interfaces
+kde-frameworks/kirigami 6.32.0-r1 6.33.0: Lightweight user interface framework for mobile and convergent applications
+kde-frameworks/kitemmodels 6.32.0 6.33.0: Framework providing data models to help with tasks such as sorting and filtering
+kde-frameworks/kitemviews 6.32.0 6.33.0: Framework providing additional widgets for item models
+kde-frameworks/kjobwidgets 6.32.0 6.33.0: Framework providing assorted widgets for showing the progress of jobs
+kde-frameworks/kmime 6.32.0 6.33.0: Library for handling mail messages and newsgroup articles
+kde-frameworks/knewstuff 6.32.0 6.33.0: Framework for downloading and sharing additional application data
+kde-frameworks/knotifications 6.32.0 6.33.0: Framework for notifying the user of an event
+kde-frameworks/knotifyconfig 6.32.0 6.33.0: Framework for configuring desktop notifications
+kde-frameworks/kpackage 6.32.0 6.33.0: Framework to install and load packages of non binary content
+kde-frameworks/kparts 6.32.0 6.33.0: Framework providing elaborate user-interface components
+kde-frameworks/kpeople 6.32.0 6.33.0: KDE contact person abstraction library
+kde-frameworks/kplotting 6.32.0 6.33.0: Framework providing easy data-plotting functions
+kde-frameworks/kpty 6.32.0 6.33.0: Framework for pseudo terminal devices and running child processes
+kde-frameworks/kquickcharts 6.32.0 6.33.0: QtQuick plugin providing high-performance charts
+kde-frameworks/krunner 6.32.0 6.33.0: Framework for providing different actions given a string query
+kde-frameworks/ksecretd-services 6.32.0 6.33.0: D-Bus service files for ksecretd kwallet runtime component
+kde-frameworks/kservice 6.32.0 6.33.0: Advanced plugin and service introspection
+kde-frameworks/kstatusnotifieritem 6.32.0 6.33.0: Implementation of Status Notifier Items
+kde-frameworks/ksvg 6.32.0 6.33.0: Components for handling SVGs
+kde-frameworks/ktexteditor 6.32.0-r1 6.33.0: Framework providing a full text editor component
+kde-frameworks/ktexttemplate 6.32.0 6.33.0: Library to allow separating the structure of documents from data they contain
+kde-frameworks/ktextwidgets 6.32.0 6.33.0: Framework providing an assortment of widgets for displaying and editing text
+kde-frameworks/kunitconversion 6.32.0 6.33.0: Framework for converting units
+kde-frameworks/kuserfeedback 6.32.0 6.33.0: Framework to collect user feedback for applications via telemetry and surveys
+kde-frameworks/kwallet 6.32.0 6.33.0: Interface to KWallet Framework providing desktop-wide storage for passwords
+kde-frameworks/kwallet-runtime 6.32.0 6.33.0: Framework providing desktop-wide storage for passwords
+kde-frameworks/kwidgetsaddons 6.32.0 6.33.0: Assortment of high-level widgets for common tasks
+kde-frameworks/kwindowsystem 6.32.0 6.33.0: Framework providing access to properties and features of the window manager
+kde-frameworks/kxmlgui 6.32.0 6.33.0: Framework for managing menu and toolbar actions in an abstract way
+kde-frameworks/modemmanager-qt 6.32.0 6.33.0: ModemManager bindings for Qt
+kde-frameworks/networkmanager-qt 6.32.0 6.33.0: NetworkManager bindings for Qt
+kde-frameworks/oxygen-icons 6.32.0-r1 6.33.0: Oxygen SVG icon theme
+kde-frameworks/prison 6.32.0 6.33.0: QRCode and data matrix barcode library
+kde-frameworks/purpose 6.32.0 6.33.0: Library for providing abstractions to get the developer's purposes fulfilled
+kde-frameworks/qqc2-desktop-style 6.32.0 6.33.0: Style for QtQuickControls 2 that uses QWidget's QStyle for painting
+kde-frameworks/solid 6.32.0 6.33.0: Provider for platform independent hardware discovery, abstraction and management
+kde-frameworks/sonnet 6.32.0 6.33.0: Framework for providing spell-checking through abstraction of popular backends
+kde-frameworks/syndication 6.32.0 6.33.0: Library for parsing RSS and Atom feeds
+kde-frameworks/syntax-highlighting 6.32.0-r1 6.33.0: Framework for syntax highlighting
+kde-frameworks/threadweaver 6.32.0-r1 6.33.0: Framework for managing threads using job and queue-based interfaces
 kde-misc/basket 2.49b_p20251207: Multiple information organizer - a DropDrawers clone
 kde-misc/colord-kde 26.08.3 26.12.0: Provides interfaces and session daemon to colord
 kde-misc/kclock 26.08.3 26.12.0: Convergent clock application for Plasma
@@ -14913,7 +14913,7 @@ net-fs/nfs4-acl-tools 0.3.7-r1 0.4.2 0.4.3_rc1: Commandline and GUI tools that d
 net-fs/openafs 1.8.13-r1 1.8.13-r2 1.8.13.1 1.8.13.1-r1 1.8.13.2 1.8.13.2-r1 1.8.14 1.8.15 1.8.16 1.8.17: The OpenAFS distributed file system
 net-fs/s3backer 2.1.3 2.1.6: A filesystem that contains a single file backed by Amazon S3
 net-fs/s3fs 1.95-r1 1.96: Amazon S3 mounting via fuse
-net-fs/samba 4.23.9 4.23.13 4.23.14 4.24.4 4.24.8-r1 4.24.9-r1 4.24.10 4.25.2 4.25.3: Samba Suite Version 4
+net-fs/samba 4.23.9 4.23.13 4.23.14 4.23.15 4.24.4 4.24.8-r1 4.24.9-r1 4.24.10 4.24.11 4.25.2 4.25.3 4.25.4: Samba Suite Version 4
 net-fs/smbnetfs 0.6.3: FUSE filesystem for SMB shares
 net-fs/sshfs 3.7.6 3.7.7: Fuse-filesystem utilizing the sftp service
 net-fs/wdfs 1.4.2-r4: WebDAV filesystem with special features for accessing subversion repositories
@@ -15188,7 +15188,7 @@ net-libs/shairplay 0_pre20180824-r1 9999: Apple airplay and raop protocol server
 net-libs/signon-oauth2 0.25_p20210102-r2: OAuth2 plugin for Signon daemon
 net-libs/signon-ui 0.15_p20231016-r2: Online accounts signon UI
 net-libs/signond 8.61-r102: Signon daemon for libaccounts-glib
-net-libs/socket_wrapper 1.4.0 1.5.0 1.5.2: Library passing all socket communications through unix sockets
+net-libs/socket_wrapper 1.4.0 1.5.0 1.5.2 1.5.3: Library passing all socket communications through unix sockets
 net-libs/srt 1.5.1 1.5.3 1.5.4 1.5.4-r1: Secure Reliable Transport (SRT) library and tools
 net-libs/tdlib 1.8.66 1.8.68 1.8.69: Cross-platform library for building Telegram clients
 net-libs/telepathy-glib 0.24.2-r1: GLib bindings for the Telepathy D-Bus protocol
@@ -15551,7 +15551,7 @@ net-misc/spiped 1.6.4: secure pipe daemon
 net-misc/ssh-askpass-fullscreen 1.2: A small SSH Askpass replacement written with GTK2
 net-misc/sshpass 1.10: Tool for non-interactively performing password authentication with ssh
 net-misc/sshrc 0.6.2: Bring your .bashrc, .vimrc, etc. from your local machine when you ssh
-net-misc/sslh 2.3.1-r1 9999: Port multiplexer - accept both HTTPS and SSH connections on the same port
+net-misc/sslh 2.3.1-r1 2.3.2 9999: Port multiplexer - accept both HTTPS and SSH connections on the same port
 net-misc/sstp-client 1.0.18-r2: Client implementation of Secure Socket Tunneling Protocol (SSTP)
 net-misc/streamlink 8.6.2 8.6.3 9999: CLI for extracting streams from websites to a video player of your choice
 net-misc/streamtuner 0.99.99-r8: Stream directory browser for browsing internet radio streams
@@ -15721,7 +15721,7 @@ net-proxy/haproxy 3.0.5 3.0.27 3.0.32 3.0.9999 3.2.23 3.2.28 3.2.9999 3.4.4 3.4.
 net-proxy/haproxy-dataplaneapi 3.0.3 3.1.5: haproxy dataplane api / sidecar
 net-proxy/hatop 0.8.2-r1: Ncurses client and real-time monitoring and displaying of HAProxy status
 net-proxy/havp 0.92a-r3: HTTP AntiVirus Proxy
-net-proxy/lyrebird 0.6.0 0.10.1: An obfuscating proxy supporting Tor's pluggable transport protocol obfs4
+net-proxy/lyrebird 0.6.0 0.10.1 0.10.2: An obfuscating proxy supporting Tor's pluggable transport protocol obfs4
 net-proxy/microsocks 1.0.2 1.0.3: Multithreaded, small, efficient SOCKS5 server
 net-proxy/mitmproxy 12.2.3 12.3.0 12.3.1 12.3.2: An interactive, SSL-capable, man-in-the-middle HTTP proxy
 net-proxy/mitmproxy-linux 0.12.11 0.12.15 0.12.16: mitmproxy's Rust bits (Linux-specific part)
@@ -17427,7 +17427,7 @@ sys-apps/man2html 1.6g-r2: Standard commands to read man pages
 sys-apps/mawk 1.3.4_p20260302: An (often faster than gawk) awk-interpreter
 sys-apps/mcstrans 3.11 3.12 9999: SELinux context translation to human readable names
 sys-apps/memtest86+ 6.20-r1 7.00 7.20 8.00 8.10 8.10-r1 9.00 9.10: Memory tester based on PCMemTest
-sys-apps/memtest86-bin 11.7: Stand alone memory testing software for x86 EFI hardware
+sys-apps/memtest86-bin 12: Stand alone memory testing software for x86 EFI hardware
 sys-apps/memtester 4.7.1: Userspace utility for testing the memory subsystem for faults
 sys-apps/merge-usr 6 7: Script to migrate from split-usr to merged-usr
 sys-apps/miller 5.10.2 6.20.2: Tool like sed, awk, cut, join, and sort for name-indexed data (CSV, JSON, ..)
@@ -17703,7 +17703,7 @@ sys-boot/dvhtool 1.0.1-r2: Tool to copy kernel(s) into the volume header on SGI 
 sys-boot/efibootmgr 17-r1 18-r2: User-space application to modify the EFI boot manager
 sys-boot/elilo 3.16-r6: Linux boot loader for EFI-based systems such as IA-64
 sys-boot/gnu-efi 3.0.19 4.0.4: Library for build EFI Applications
-sys-boot/grub 2.12-r12 2.14-r5 2.16-r2 2.18_rc1 9999: GNU GRUB boot loader
+sys-boot/grub 2.12-r12 2.14-r5 2.16-r2 2.18_rc1 2.18_rc2 9999: GNU GRUB boot loader
 sys-boot/grub-themes-gentoo 1.0-r2: Grub2 Themes for Gentoo
 sys-boot/lilo 24.2-r2 24.2-r3: LInux LOader, the original Linux bootloader
 sys-boot/limine 12.9.3: Modern, secure, portable, multiprotocol bootloader and boot manager
@@ -17997,9 +17997,9 @@ sys-kernel/dkms 3.4.3 3.4.4 3.4.5 3.5.1 9999: Dynamic Kernel Module Support
 sys-kernel/dracut 110-r5 111-r2 112 113-r1 9999: Generic initramfs generation tool
 sys-kernel/dracut-crypt-ssh 1.0.8-r2: Early unlocking of encrypted systems via ssh for dracut
 sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 4.3.18-r2 9999: Gentoo automatic kernel building scripts
-sys-kernel/gentoo-kernel 6.1.194 6.1.195 6.6.164 6.6.165 6.12.121 6.12.122 6.18.67 6.18.68 7.3.8 7.3.9: Linux kernel built with Gentoo patches
-sys-kernel/gentoo-kernel-bin 6.1.194 6.1.195 6.6.164 6.6.165 6.12.121 6.12.122 6.18.67 6.18.68 7.3.8 7.3.9: Pre-built Linux kernel with Gentoo patches
-sys-kernel/gentoo-kernel-modprep 6.1.194 6.1.195 6.6.164 6.6.165 6.12.121 6.12.122 6.18.67 6.18.68 7.3.8 7.3.9: Minimal subset of gentoo-kernel-bin for building modules, for containers
+sys-kernel/gentoo-kernel 6.1.195 6.6.165 6.12.122 6.18.68 7.3.9: Linux kernel built with Gentoo patches
+sys-kernel/gentoo-kernel-bin 6.1.195 6.6.165 6.12.122 6.18.68 7.3.9: Pre-built Linux kernel with Gentoo patches
+sys-kernel/gentoo-kernel-modprep 6.1.195 6.6.165 6.12.122 6.18.68 7.3.9: Minimal subset of gentoo-kernel-bin for building modules, for containers
 sys-kernel/gentoo-sources 6.1.194 6.1.195 6.6.164 6.6.165 6.12.121 6.12.122 6.18.67 6.18.68 7.3.8 7.3.9: Full sources including the Gentoo patchset for the 7.3 kernel tree
 sys-kernel/git-sources 7.4_rc1 7.4_rc2 7.4_rc3 7.4_rc4 7.4_rc5 7.4_rc6 7.4_rc7: The very latest -git version of the Linux kernel
 sys-kernel/gnumach 1.8_p20260224 1.8_p20260330 1.8_p20260630 9999: GNU Mach microkernel, for the Hurd
@@ -18022,7 +18022,7 @@ sys-kernel/scx 1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 1.1.5: sched_ext schedulers and too
 sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1 1.2.0: DBUS on-demand loader of sched-ext schedulers
 sys-kernel/udev-hid-bpf 2.2.0_p20251121 2.3.0_p20260703: Automatic HID-BPF loader based on udev events for device workarounds
 sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based POSIX initramfs generator with TOML definitions
-sys-kernel/vanilla-kernel 6.1.194 6.1.195 6.1.9999 6.6.164 6.6.165 6.6.9999 6.12.121 6.12.122 6.12.9999 6.18.67 6.18.68 6.18.9999 7.3.8 7.3.9: Linux kernel built from vanilla upstream sources
+sys-kernel/vanilla-kernel 6.1.195 6.1.9999 6.6.165 6.6.9999 6.12.122 6.12.9999 6.18.68 6.18.9999 7.3.9: Linux kernel built from vanilla upstream sources
 sys-kernel/vanilla-sources 6.1.195 6.6.165 6.12.122 6.18.68 7.3.9: Full sources for the Linux kernel
 sys-kernel/virtme-ng 1.41 1.42: Quickly build and run kernels inside a virtualized snapshot of your live system
 sys-kernel/zen-sources 7.3.6: The Zen Kernel Live Sources
@@ -18100,8 +18100,8 @@ sys-libs/rpmatch-standalone 1.0-r1: Standalone rpmatch library for use with musl
 sys-libs/scallop 5.3.9.20251212-r1 9999: Fork of bash enabling integration into pkgcraft
 sys-libs/slang 2.3.3-r1 2.3.3-r2: Multi-platform library designed to allow a developer to create robust software
 sys-libs/snapd-glib 1.67-r1 1.70 1.72: glib library for communicating with snapd
-sys-libs/talloc 2.4.2 2.4.3 2.4.3-r1 2.4.4 2.4.4-r1 2.5.0 2.5.0-r1: Samba talloc library
-sys-libs/tdb 1.4.12 1.4.13 1.4.14 1.4.14-r1 1.4.15 1.4.15-r1: Simple database API
+sys-libs/talloc 2.4.2 2.4.3 2.4.3-r1 2.4.4 2.4.4-r1 2.5.0 2.5.0-r1 2.6.0: Samba talloc library
+sys-libs/tdb 1.4.12 1.4.13 1.4.14 1.4.14-r1 1.4.15 1.4.15-r1 1.4.16: Simple database API
 sys-libs/tevent 0.16.1 0.16.2 0.17.1 0.17.1-r1 0.17.2 0.17.2-r1 0.17.4 0.17.4-r1: Samba tevent library
 sys-libs/timezone-data 2026e 2026f: Timezone data (/usr/share/zoneinfo) and utilities (tzselect/zic/zdump)
 sys-libs/uid_wrapper 1.3.2: Wrapper to fake privilege separation
@@ -18213,7 +18213,7 @@ virtual/commonlisp 0-r1: Virtual for Common Lisp
 virtual/cron 0-r3: Virtual for cron
 virtual/daemontools 0: Virtual for daemontools
 virtual/dev-manager 0-r2: Virtual for the device filesystem manager
-virtual/dist-kernel 6.1.194 6.1.195 6.6.164 6.6.165 6.12.121 6.12.122 6.18.67 6.18.68 7.3.8 7.3.9: Virtual to depend on any Distribution Kernel
+virtual/dist-kernel 6.1.195 6.6.165 6.12.122 6.18.68 7.3.9: Virtual to depend on any Distribution Kernel
 virtual/dotnet-sdk 6.0-r2 7.0-r1 8.0 9.0 10.0 10.0-r1 11.0: Virtual for .NET SDK
 virtual/editor 0-r8: Virtual for editor
 virtual/fam 0-r1: A virtual package to choose between gamin and fam
