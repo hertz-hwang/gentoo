@@ -11233,7 +11233,7 @@ dev-util/visualvm 2.2-r2: Integrates commandline JDK tools and profiling capabil
 dev-util/vmtouch 1.3.1: Virtual Memory Toucher, portable file system cache diagnostics and control
 dev-util/vtable-dumper 1.2-r1: A tool to list content of virtual tables in a shared library
 dev-util/vulkan-headers 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Vulkan Header files and API registry
-dev-util/vulkan-tools 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Official Vulkan Tools and Utilities for Windows, Linux, Android, and MacOS
+dev-util/vulkan-tools 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0-r1 9999: Official Vulkan Tools and Utilities for Windows, Linux, Android, and MacOS
 dev-util/vulkan-utility-libraries 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Share code across various Vulkan repositories
 dev-util/wachy 0.1.0_alpha6-r2: A dynamic tracing profiler for Linux
 dev-util/wasm3 0.9.0: A fast WebAssembly interpreter and the most universal WASM runtime
@@ -11964,7 +11964,7 @@ games-server/bedrock-server 1.26.71.1: The official bedrock (non-java) based ser
 games-server/crossfire-server 1.71.0-r2 1.75.0-r2: Server for the crossfire clients
 games-server/etqw-ded 1.5-r1: Enemy Territory: Quake Wars dedicated server
 games-server/mednafen-server 0.5.2-r3: Server for Mednafen emulator
-games-server/minecraft-server 26.4: The official server for the sandbox video game
+games-server/minecraft-server 26.4.1: The official server for the sandbox video game
 games-server/monopd 0.10.4: Server for the GtkAtlantic board game
 games-server/mtavc 0.5-r2: dedicated server for GTA3 multiplayer
 games-server/steamcmd 1.0-r4: This is the command-line version of the Steam client for dedicated servers
@@ -14961,7 +14961,7 @@ net-im/openmittsu 0.10.3.0: Open source chat client for Threema-style end-to-end
 net-im/pidgin 2.14.14-r2 2.14.14-r3: GTK Instant Messenger client
 net-im/poezio 0.15.1-r1 0.17 9999: Console XMPP client that looks like most famous IRC clients
 net-im/profanity 0.15.0 0.15.1 0.18.1: A console based XMPP client inspired by Irssi
-net-im/prosody 13.0.8: Prosody is a modern XMPP communication server
+net-im/prosody 13.0.9: Prosody is a modern XMPP communication server
 net-im/prosody-modules 0_pre20241231 9999: A collection of community-maintained modules for Prosody
 net-im/purple-events 0.99.2: Allows a fine-grained control over libpurple events
 net-im/qtox 1.18.4 1.18.5 1.18.6 9999: Instant messaging client using the encrypted p2p Tox protocol
@@ -15023,7 +15023,7 @@ net-irc/soju 0.10.1-r1 0.11.1-r1: soju is a user-friendly IRC bouncer
 net-irc/telepathy-idle 0.2.2: Full-featured IRC connection manager for Telepathy
 net-irc/unrealircd 6.2.7.1: An advanced Internet Relay Chat daemon
 net-irc/weechat 4.7.2-r1 4.9.3 4.9.4 4.10.0 9999: Portable and multi-interface IRC client
-net-irc/znc 1.10.3-r1 9999: An advanced IRC Bouncer
+net-irc/znc 1.10.3-r2 9999: An advanced IRC Bouncer
 net-irc/znc-clientbuffer 1.0.48-r1 1.0.53: ZNC module which provides client specific buffers
 net-irc/znc-igloo-push 20200520: A ZNC module which provides push notifications for Igloo client
 net-irc/znc-palaver 1.2.2: A ZNC module which provides push notifications to Palaver
