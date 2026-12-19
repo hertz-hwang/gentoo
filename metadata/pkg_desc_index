@@ -11023,7 +11023,7 @@ dev-util/gitlab-runner 18.6.6 18.7.2 18.8.0: The official GitLab Runner, written
 dev-util/glade 3.40.0-r3: A user interface designer for GTK+ and GNOME
 dev-util/glib-utils 2.88.2 2.88.3 2.88.4: Build utilities for GLib using projects
 dev-util/global 6.6.14 6.6.15: Tag system to find an object location in various sources
-dev-util/glslang 1.4.350.0 1.4.357.0 1.4.363.0 9999: Khronos reference front-end for GLSL and ESSL, and sample SPIR-V generator
+dev-util/glslang 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Khronos reference front-end for GLSL and ESSL, and sample SPIR-V generator
 dev-util/gnome-builder 50.0: An IDE for writing GNOME-based software
 dev-util/gnome-devel-docs 40.3: Documentation for developing for the GNOME desktop environment
 dev-util/gob 2.0.20-r1: Preprocessor for making GTK+ objects with inline C code
@@ -11197,9 +11197,9 @@ dev-util/shunit2 2.1.8: Unit-test framework for Bourne-based shell scripts
 dev-util/smem 1.5-r3: A tool that can give numerous reports on memory usage on Linux systems
 dev-util/snakeviz 2.2.2: A web-based viewer for Python profiler output
 dev-util/source-highlight 3.1.9-r2 9999: Generate highlighted source code as an (x)html document
-dev-util/spirv-headers 1.4.350.0 1.4.357.0 1.4.363.0 9999: Machine-readable files for the SPIR-V Registry
+dev-util/spirv-headers 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Machine-readable files for the SPIR-V Registry
 dev-util/spirv-llvm-translator 20.1.19 20.1.20 20.1.20-r1 21.1.13 21.1.14 21.1.14-r1 22.1.8 22.1.9 22.1.9-r1 23.1.3 23.1.4 23.1.4-r1 24.0.0_pre20260820 24.0.0_pre20260827 24.0.0_pre20261127: Bi-directional translator between SPIR-V and LLVM IR
-dev-util/spirv-tools 1.4.350.0 1.4.357.0 1.4.363.0 9999: Provides an API and commands for processing SPIR-V modules
+dev-util/spirv-tools 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Provides an API and commands for processing SPIR-V modules
 dev-util/splint 3.1.2-r3: Check C programs for vulnerabilities and programming mistakes
 dev-util/squashdelta 0.1.2: Efficient (partially uncompressed) SquashFS binary delta tool
 dev-util/squashmerge 0.1: dev-util/squashdelta delta merge tool
@@ -11232,9 +11232,9 @@ dev-util/visual-regexp 3.1: Type the regexp and visualize it on a sample of your
 dev-util/visualvm 2.2-r2: Integrates commandline JDK tools and profiling capabilities
 dev-util/vmtouch 1.3.1: Virtual Memory Toucher, portable file system cache diagnostics and control
 dev-util/vtable-dumper 1.2-r1: A tool to list content of virtual tables in a shared library
-dev-util/vulkan-headers 1.4.350.0 1.4.357.0 1.4.363.0 9999: Vulkan Header files and API registry
-dev-util/vulkan-tools 1.4.350.0 1.4.357.0 1.4.363.0 9999: Official Vulkan Tools and Utilities for Windows, Linux, Android, and MacOS
-dev-util/vulkan-utility-libraries 1.4.350.0 1.4.357.0 1.4.363.0 9999: Share code across various Vulkan repositories
+dev-util/vulkan-headers 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Vulkan Header files and API registry
+dev-util/vulkan-tools 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Official Vulkan Tools and Utilities for Windows, Linux, Android, and MacOS
+dev-util/vulkan-utility-libraries 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Share code across various Vulkan repositories
 dev-util/wachy 0.1.0_alpha6-r2: A dynamic tracing profiler for Linux
 dev-util/wasm3 0.9.0: A fast WebAssembly interpreter and the most universal WASM runtime
 dev-util/watchman 2024.11.04.00 2025.04.14.00: A file watching service
@@ -13489,7 +13489,7 @@ media-libs/libexif 0.6.26: Library for parsing, editing, and saving EXIF data
 media-libs/libfame 0.9.1-r4: MPEG-1 and MPEG-4 video encoding library
 media-libs/libffado 2.4.9-r1 2.5.0_p5: Driver for IEEE1394 (Firewire) audio interfaces
 media-libs/libfishsound 1.0.1 1.0.1-r1: Simple programming interface to decode and encode audio with vorbis or speex
-media-libs/libfpx 1.3.1_p10-r1: Library for manipulating FlashPIX images
+media-libs/libfpx 1.3.1_p10-r1 1.3.2_p1: Library for manipulating FlashPIX images
 media-libs/libfreeaptx 0.1.1-r1 9999: Reverse-engineered aptX and aptX HD library (fork of libopenaptx)
 media-libs/libfreehand 0.1.4 9999: Library for import of FreeHand drawings
 media-libs/libggi 2.2.2-r2: Provides an opaque interface to the display's acceleration function
@@ -13742,8 +13742,8 @@ media-libs/vo-aacenc 0.1.3 9999: VisualOn AAC encoder library
 media-libs/vo-amrwbenc 0.1.3 9999: VisualOn AMR-WB encoder library
 media-libs/volpack 1.0_p7-r2: Volume rendering library
 media-libs/vpl-gpu-rt 26.2.4 26.3.2 26.4.2: Intel Video Processing Library GPU Runtime
-media-libs/vulkan-layers 1.4.350.0 1.4.357.0 1.4.363.0 9999: Vulkan Validation Layers
-media-libs/vulkan-loader 1.4.350.0 1.4.357.0 1.4.363.0 9999: Vulkan Installable Client Driver (ICD) Loader
+media-libs/vulkan-layers 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Vulkan Validation Layers
+media-libs/vulkan-loader 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Vulkan Installable Client Driver (ICD) Loader
 media-libs/waffle 1.8.3 9999: Library that allows selection of GL API and of window system at runtime
 media-libs/webrtc-audio-processing 0.3.1-r1 1.3-r3 1.3-r4 1.3-r5 2.1: AudioProcessing library from the webrtc.org codebase
 media-libs/woff2 1.0.2-r7: Encode/decode WOFF2 font format
@@ -15561,7 +15561,7 @@ net-misc/streamtuner 0.99.99-r8: Stream directory browser for browsing internet 
 net-misc/stunnel 5.75 5.76 5.76-r1 5.77 5.78 5.79 5.81: TLS/SSL - Port Wrapper
 net-misc/stuntman 1.2.16: Open source implementation of the STUN protocol
 net-misc/suite3270 4.3_p6 4.4_p6 4.5_p5: Complete 3270 (S390) access package
-net-misc/sunshine 2026.516.143833-r2 2026.914.233613 9999: Self-hosted game stream host for Moonlight
+net-misc/sunshine 2026.914.233613 9999: Self-hosted game stream host for Moonlight
 net-misc/sysrepo 3.3.10: YANG-based configuration and operational state data store
 net-misc/taptap 1.0-r2: Program to link two /dev/net/tun to form virtual ethernet
 net-misc/taskchampion-sync-server 0.7.1: Sync server for Taskwarrior 3 / TaskChampion
@@ -16485,7 +16485,7 @@ sci-mathematics/gmm 5.4.2: Generic C++ template library for sparse, dense and sk
 sci-mathematics/gmp-ecm 7.0.6-r1 7.0.7: Elliptic Curve Method for Integer Factorization
 sci-mathematics/gp2c 0.0.12 0.0.15: A GP to C translator
 sci-mathematics/gretl 2021d: Regression, econometrics and time-series library
-sci-mathematics/highs 1.14.0-r3 1.16.0: Modern solver for linear, quadratic, and mixed-integer programs
+sci-mathematics/highs 1.14.0-r3 1.16.1: Modern solver for linear, quadratic, and mixed-integer programs
 sci-mathematics/jags 4.3.1-r1: Just Another Gibbs Sampler for Bayesian MCMC simulation
 sci-mathematics/kind2 1.9.0-r1: Multi-engine SMT-based automatic model checker
 sci-mathematics/kissat 3.1.1-r1 4.0.4: Keep-it-simple and clean bare metal SAT solver written in C
@@ -16581,7 +16581,7 @@ sci-ml/fastdownload 0.0.6-r1: Easily download, verify, and extract archives
 sci-ml/fastprogress 1.0.5 1.1.6: Simple and flexible progress bar for Jupyter Notebook and console
 sci-ml/foxi 2021.05.27: ONNXIFI with Facebook Extension
 sci-ml/gemmlowp 2021.12.20: Low-precision matrix multiplication
-sci-ml/ggml 1.0.0 1.1.1 1.2.0 1.3.0: Tensor library for machine learning
+sci-ml/ggml 1.0.0 1.1.1 1.2.0 1.3.0-r1: Tensor library for machine learning
 sci-ml/gloo 2023.12.03 2025.06.04-r2 2025.12.02-r1 2026.06.10: library of floating-point neural network inference operators
 sci-ml/hf_xet 1.2.0 1.5.2: xet client tech, used in huggingface_hub
 sci-ml/huggingface_hub 1.3.7-r1 1.26.1 1.31.0 2.1.1 2.4.0: a client library to interact with the Hugging Face Hub
@@ -16589,7 +16589,7 @@ sci-ml/ideep 3.10.2 3.12: Intel Optimization for Chainer
 sci-ml/jiwer 3.0.3-r1 3.0.5 3.1.0: Evaluate an automatic speech recognition system
 sci-ml/kernels 0.19.1: Build compute kernels and load them from the Hub
 sci-ml/kineto 0.4.0_p20260323 0.4.0_p20260603 0.4.0_p20260805-r1: part of the PyTorch Profiler
-sci-ml/ollama 0.40.24: Get up and running with Llama 3, Mistral, Gemma, and other language models
+sci-ml/ollama 0.40.24-r1: Get up and running with Llama 3, Mistral, Gemma, and other language models
 sci-ml/oneDNN 3.10.2 3.11.2 3.12: oneAPI Deep Neural Network Library
 sci-ml/onnx 1.18.0-r1 1.20.1 1.23.2: Open Neural Network Exchange (ONNX)
 sci-ml/pytorch 2.12.0 2.13.0-r3 2.14.1 2.15.0: Tensors and Dynamic neural networks in Python with strong GPU acceleration
@@ -18003,7 +18003,7 @@ sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 4.3.18-r2 9999: Gentoo automatic
 sys-kernel/gentoo-kernel 6.1.195 6.6.165 6.12.122 6.18.68 7.3.9: Linux kernel built with Gentoo patches
 sys-kernel/gentoo-kernel-bin 6.1.195 6.6.165 6.12.122 6.18.68 7.3.9: Pre-built Linux kernel with Gentoo patches
 sys-kernel/gentoo-kernel-modprep 6.1.195 6.6.165 6.12.122 6.18.68 7.3.9: Minimal subset of gentoo-kernel-bin for building modules, for containers
-sys-kernel/gentoo-sources 6.1.195 6.6.165 6.12.122 6.18.68 7.3.9: Full sources including the Gentoo patchset for the 7.3 kernel tree
+sys-kernel/gentoo-sources 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 7.3.9 7.3.10: Full sources including the Gentoo patchset for the 7.3 kernel tree
 sys-kernel/git-sources 7.4_rc1 7.4_rc2 7.4_rc3 7.4_rc4 7.4_rc5 7.4_rc6 7.4_rc7: The very latest -git version of the Linux kernel
 sys-kernel/gnumach 1.8_p20260224 1.8_p20260330 1.8_p20260630 9999: GNU Mach microkernel, for the Hurd
 sys-kernel/hurd 0.9_p20251029 0.9_p20260331 0.9_p20260630 9999: GNU Hurd is the GNU project's replacement for UNIX
@@ -18026,7 +18026,7 @@ sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1 1.2.0: DBUS on-demand loader of
 sys-kernel/udev-hid-bpf 2.2.0_p20251121 2.3.0_p20260703: Automatic HID-BPF loader based on udev events for device workarounds
 sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based POSIX initramfs generator with TOML definitions
 sys-kernel/vanilla-kernel 6.1.195 6.1.9999 6.6.165 6.6.9999 6.12.122 6.12.9999 6.18.68 6.18.9999 7.3.9: Linux kernel built from vanilla upstream sources
-sys-kernel/vanilla-sources 6.1.195 6.6.165 6.12.122 6.18.68 7.3.9: Full sources for the Linux kernel
+sys-kernel/vanilla-sources 6.1.196 6.6.166 6.12.123 6.18.69 7.3.10: Full sources for the Linux kernel
 sys-kernel/virtme-ng 1.41 1.42: Quickly build and run kernels inside a virtualized snapshot of your live system
 sys-kernel/zen-sources 7.3.6: The Zen Kernel Live Sources
 sys-libs/argp-standalone 1.5.0: Standalone argp library for use with musl
