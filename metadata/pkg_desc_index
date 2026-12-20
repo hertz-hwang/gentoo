@@ -4082,7 +4082,7 @@ dev-db/pg_track_settings 2.1.2-r1: Keeps track of PostgreSQL settings modificati
 dev-db/pg_wait_sampling 1.1.11: Sampling based statistics of wait events
 dev-db/pgagent 4.2.3-r1 4.2.3-r2: pgAgent is a job scheduler for PostgreSQL
 dev-db/pgbadger 12.4 13.1 13.2: pgBadger is a PostgreSQL log analyzer
-dev-db/pgbouncer 1.25.2 1.26.0-r1 1.26.1-r1 1.26.2-r1: Lightweight connection pooler for PostgreSQL
+dev-db/pgbouncer 1.26.2-r1: Lightweight connection pooler for PostgreSQL
 dev-db/pgcli 4.1.0: CLI for Postgres with auto-completion and syntax highlighting
 dev-db/pglogical 2.4.4: Logical replication for PostgreSQL
 dev-db/pgmemcache 2.3.0 2.3.0-r1: A PostgreSQL API based on libmemcached to interface with memcached
@@ -4139,7 +4139,7 @@ dev-debug/dtrace 2.0.7 9999: Dynamic BPF-based system-wide tracing tool
 dev-debug/duma 2.5.15-r3: DUMA (Detect Unintended Memory Access) is a memory debugging library
 dev-debug/gdb 18.1-r1 18.1-r3 18.1-r5 9999: GNU debugger
 dev-debug/gef 2023.08 2025.01 2026.01 9999: GDB Enhanced Features for exploit devs & reversers
-dev-debug/gfxreconstruct 1.4.350.0 1.4.357.0 9999: Graphics API Capture and Replay Tools
+dev-debug/gfxreconstruct 1.4.350.0 1.4.357.0 1.4.370.0 9999: Graphics API Capture and Replay Tools
 dev-debug/gprofng-gui 2.2 2.3 9999: Full-fledged graphical interface to operate gprofng
 dev-debug/hotspot 1.5.1_p20250907-r1 1.6.0 9999: Linux perf GUI for performance analysis
 dev-debug/kdbg 3.1.0_p20250406 3.1.0_p20250406-r1 3.2.0: Graphical debugger interface
@@ -5717,7 +5717,7 @@ dev-libs/libfastjson 1.2304.0-r1 1.2609.0: Fork of the json-c library, which is 
 dev-libs/libffi 3.4.8-r3 3.5.1 3.5.2 3.6.0 3.7.0 3.7.1 3.8.0 3.8.1 3.8.2 3.8.3 9999: Portable, high level programming interface to various calling conventions
 dev-libs/libffi-compat 3.2.1-r3 3.3-r2: a portable, high level programming interface to various calling conventions
 dev-libs/libfido2 1.17.0: Provides library functionality for FIDO 2.0
-dev-libs/libfilezilla 0.57.0 0.60.0: C++ library offering some basic functionality for platform-independent programs
+dev-libs/libfilezilla 0.57.0 0.60.0 0.60.1: C++ library offering some basic functionality for platform-independent programs
 dev-libs/libfmt 9.1.0-r2 11.1.4 12.1.0 12.2.1 9999: Small, safe and fast formatting library
 dev-libs/libfstrcmp 0.7-r3: Make fuzzy comparisons of strings and byte arrays
 dev-libs/libgamin 0.1.10-r7: Library providing the FAM File Alteration Monitor API
@@ -12607,7 +12607,6 @@ kde-misc/kclock 26.08.3 26.12.0: Convergent clock application for Plasma
 kde-misc/kdeconnect 26.08.3-r1 26.12.0: Adds communication between KDE Plasma and your smartphone
 kde-misc/kdiff3 1.12.6: Frontend to diff3 based on KDE Frameworks
 kde-misc/kio-fuse 5.1.1: FUSE interface for KIO
-kde-misc/kio-gdrive 26.08.3: KIO worker for Google Drive service
 kde-misc/kio-gopher 2.0.0: Gopher KIO worker for Konqueror
 kde-misc/kio-stash 1.0_p20240906: KIO worker and daemon to stash discontinuous file selections
 kde-misc/krename 5.0.60_pre20260606: Powerful batch file renamer
@@ -14056,7 +14055,7 @@ media-radio/unixcw 3.6.1-r2: Collection of programs that fit together to form a 
 media-radio/wsjtx_improved 3.2.0_p260818-r1 3.2.0_p20260908: Weak signal ham radio communication with improvements
 media-radio/xastir 2.2.4 2.2.6-r1: X Amateur Station Tracking and Information Reporting
 media-radio/xdx 2.91: a GTK+ TCP/IP DX-cluster and ON4KST chat client
-media-radio/xlog 2.0.25: An amateur radio logging program
+media-radio/xlog 2.0.25 3.0.1: An amateur radio logging program
 media-radio/xwxapt 3.4.3-r2: GTK+ linux weather satellite APT image decoder software
 media-sound/a2jmidid 12 9999: Daemon for exposing ALSA sequencer applications in JACK MIDI system
 media-sound/abcde 2.9.3-r6: Command line CD encoder
@@ -14868,7 +14867,7 @@ net-dns/pdns 5.1.7: The PowerDNS Daemon
 net-dns/pdns-recursor 5.4.9: The PowerDNS Recursor
 net-dns/pdnsd 1.2.9a-r2: Proxy DNS server with permanent caching
 net-dns/pihole 6.6-r2: A black hole for Internet advertisements
-net-dns/pihole-ftl 6.9-r2: The Pi-hole FTL engine
+net-dns/pihole-ftl 6.9-r3: The Pi-hole FTL engine
 net-dns/pihole-web 6.6.1: Pi-hole Dashboard for stats and more
 net-dns/rbldnsd 0.998b-r4: DNS server designed to serve blacklist zones
 net-dns/redis-knot 3.5.10 3.6.2 3.6.3: Redis module for Knot DNS
@@ -16590,7 +16589,7 @@ sci-ml/ideep 3.10.2 3.12: Intel Optimization for Chainer
 sci-ml/jiwer 3.0.3-r1 3.0.5 3.1.0: Evaluate an automatic speech recognition system
 sci-ml/kernels 0.19.1: Build compute kernels and load them from the Hub
 sci-ml/kineto 0.4.0_p20260323 0.4.0_p20260603 0.4.0_p20260805-r1: part of the PyTorch Profiler
-sci-ml/ollama 0.40.24-r1: Get up and running with Llama 3, Mistral, Gemma, and other language models
+sci-ml/ollama 0.40.25: Get up and running with Llama 3, Mistral, Gemma, and other language models
 sci-ml/oneDNN 3.10.2 3.11.2 3.12: oneAPI Deep Neural Network Library
 sci-ml/onnx 1.18.0-r1 1.20.1 1.23.2: Open Neural Network Exchange (ONNX)
 sci-ml/pytorch 2.12.0 2.13.0-r3 2.14.1 2.15.0: Tensors and Dynamic neural networks in Python with strong GPU acceleration
