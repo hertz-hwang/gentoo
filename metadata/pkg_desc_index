@@ -187,6 +187,7 @@ acct-group/kube-apiserver 0-r3: System group: kube-apiserver
 acct-group/kube-controller-manager 0-r3: System group: kube-controller-manager
 acct-group/kube-scheduler 0-r3: System group: kube-scheduler
 acct-group/kvm 0-r3: System group: kvm
+acct-group/languagetool 0: Group for Languagetool server
 acct-group/ldap 0-r2: System group: ldap
 acct-group/libreoffice 0-r1: System group: libreoffice
 acct-group/libvirt 0-r3: System group: libvirt
@@ -632,6 +633,7 @@ acct-user/knot-resolver 0-r1: System user: knot-resolver
 acct-user/kube-apiserver 0-r3: user for kube-apiserver
 acct-user/kube-controller-manager 0-r3: user for kube-controller-manager
 acct-user/kube-scheduler 0-r3: user for kube-scheduler
+acct-user/languagetool 0: User for Languagetool server
 acct-user/ldap 0-r2: A user for ldap
 acct-user/libreoffice 0-r1: A user for the headless LibreOffice server
 acct-user/lidarr 0-r1: User for lidarr
@@ -934,7 +936,7 @@ app-admin/authbind 2.1.3: Bind sockets to privileged ports without root
 app-admin/aws-session-manager-plugin 1.2.814.0 1.2.835.0 1.2.896.0: AWS Session Manager Plugin for aws-cli
 app-admin/awscli 1.46.3 1.46.4 2.39.3 2.39.6 2.40.3 2.42.1 2.42.5 2.43.3 2.43.7 2.44.5: Universal Command Line Environment for AWS
 app-admin/bitwarden-cli-bin 2026.8.0 2026.9.1: CLI client for Bitwarden compatible servers
-app-admin/bitwarden-desktop-bin 2026.10.4 2026.11.0: Bitwarden password manager desktop client
+app-admin/bitwarden-desktop-bin 2026.10.4 2026.11.0 2026.11.1: Bitwarden password manager desktop client
 app-admin/bpftune 0.4_p2: BPF driven auto-tuning
 app-admin/btrfs-assistant 2.3.1 2.3.2 3.0.0 3.1.0: GUI management tool to make managing a Btrfs filesystem easier
 app-admin/calamares 3.3.14-r1 3.3.14-r4 3.3.14-r8 3.4.2-r1 3.4.3: Distribution-independent installer framework
@@ -1254,7 +1256,7 @@ app-backup/backup-manager 0.7.14-r1: Backup Manager is a command line backup too
 app-backup/backupninja 1.2.2: lightweight, extensible meta-backup system
 app-backup/backuppc 3.3.1-r6 4.4.0-r1 4.4.0-r2 4.4.0-r3: High-performance backups to a server's disk
 app-backup/bacula 15.0.3-r5: Featureful client/server network backup suite
-app-backup/bareos 21.1.11 22.1.8 23.1.5 23.1.7 24.0.7 24.0.10 25.0.1 25.0.3 9999: Featureful client/server network backup suite
+app-backup/bareos 21.1.11 22.1.8 23.1.7 23.1.10 24.0.10 24.0.13 25.0.3 25.1.3 9999: Featureful client/server network backup suite
 app-backup/borgbackup 1.4.5 1.4.6_rc1: Deduplicating backup program with compression and authenticated encryption
 app-backup/borgmatic 2.1.5 2.1.10 2.2.0 2.2.2 2.2.3: Automatically create, prune and verify backups with borgbackup
 app-backup/btrbk 0.32.7 9999: Tool for creating snapshots and remote backups of btrfs subvolumes
@@ -2745,7 +2747,7 @@ app-misc/blink1 1.98-r3: blink(1) USB RGB LED status light control suite
 app-misc/bottlerocket 0.04c-r2: CLI interface to the X-10 Firecracker Kit
 app-misc/boxes 2.3.1: Draw any kind of boxes around your text
 app-misc/brewtarget 4.0.17-r1: Application to create and manage beer recipes
-app-misc/broot 1.59.0 1.61.0 1.62.0: A new way to see and navigate directory trees
+app-misc/broot 1.59.0 1.61.0 1.62.0 1.63.0: A new way to see and navigate directory trees
 app-misc/btail 0.3-r1: Bayesian logfile filter
 app-misc/byobu 5.133-r1: A set of profiles for the GNU Screen console window manager (app-misc/screen)
 app-misc/c_rehash 1.7-r1: c_rehash script from OpenSSL
@@ -3165,7 +3167,7 @@ app-shells/dash 0.5.12-r1 0.5.13.6-r1 9999: Debian Almquist Shell
 app-shells/dsh 0.25.10-r2: Distributed Shell
 app-shells/fish 4.5.0-r2 4.6.0 4.7.1 4.8.1 4.9.3 9999: Friendly Interactive SHell
 app-shells/fsh 1.0.0_p20220816-r2: F# Shell with integrated F# scripting
-app-shells/fzf 0.74.1 0.74.3 0.74.4 0.75.0: General-purpose command-line fuzzy finder, written in Golang
+app-shells/fzf 0.74.1 0.74.3 0.74.4 0.75.0 0.76.0: General-purpose command-line fuzzy finder, written in Golang
 app-shells/gash 0.3.0-r100: POSIX-compatible shell written in Guile Scheme
 app-shells/gentoo-bashcomp 20240625 20250620 20260905: Gentoo-specific bash command-line completions (emerge, ebuild, equery, etc)
 app-shells/gentoo-zsh-completions 20220112 20230117 20260628.1 99999999: Gentoo specific zsh completion support (includes emerge and ebuild commands)
@@ -3335,7 +3337,7 @@ app-text/katarakt 0.3: A simple PDF viewer designed to use as much available scr
 app-text/kbibtex 0.10.50_pre20260606: BibTeX editor to edit bibliographies used with LaTeX
 app-text/kramdown-rfc 1.7.22 1.7.38: An XML2RFC (RFC799x) backend for Thomas Leitner's kramdown markdown parser
 app-text/ktikz 0.13.2_p20250728-r1: editor for the TikZ drawing language
-app-text/languagetool 6.3-r2: A proof-reading tool for many languages
+app-text/languagetool 6.8: A proof-reading tool for many languages
 app-text/lcdf-typetools 2.110: Font utilities for eg manipulating OTF
 app-text/lesspipe 2.11-r1 2.12 2.13: Preprocessor for less
 app-text/letterize 1.4: Generate English-plausible alphabetic mnemonics for a phone number
@@ -3895,7 +3897,7 @@ dev-build/libtool 2.5.4 2.6.2 9999: A shared library tool for developers
 dev-build/mage 1.13.0 1.15.0: make/rake like tool using go
 dev-build/make 4.4.1-r100 4.4.1-r101 4.4.1-r102 9999: Standard tool to compile source trees
 dev-build/melange 0.18.3: Build APK packages from source code using declarative pipelines
-dev-build/meson 1.9.2 1.10.2 1.11.1 1.11.2 1.12.0 1.12.1 1.13.0_rc3 9999: Open source build system
+dev-build/meson 1.9.2 1.10.2 1.11.1 1.11.2 1.12.0 1.12.1 1.13.0 9999: Open source build system
 dev-build/meson-format-array 0: Format shell expressions into a meson array
 dev-build/muon 0.2.0-r2 0.3.0 0.4.0 0.5.0 0.6.0 0.7.0: A meson-compatible build system
 dev-build/netsurf-buildsystem 1.10 9999: Build system used for netsurf and its libraries
@@ -3918,7 +3920,7 @@ dev-cpp/aixlog 1.5.0-r1: Header-only C++ logging library
 dev-cpp/amqp-cpp 4.3.27: AMQP-CPP is a C++ library for communicating with a RabbitMQ message broker
 dev-cpp/antlr-cpp 2.7.7-r2 4.11.1 4.13.2-r1: The ANTLR 4 C++ Runtime
 dev-cpp/argparse 2.9 3.0 3.2: Argument Parser for Modern C++
-dev-cpp/asio 1.30.2 1.36.0 1.38.0 1.38.2: Asynchronous Network Library
+dev-cpp/asio 1.30.2 1.38.2 1.40.0: Asynchronous Network Library
 dev-cpp/atkmm 2.28.4 2.36.3: C++ interface for the ATK library
 dev-cpp/aws-crt-cpp 0.44.3 0.44.4 0.44.6 0.44.7 0.44.8: C++ wrapper around the aws-c-* libraries
 dev-cpp/aws-sdk-cpp 1.11.712 1.11.887 1.11.921 1.11.935-r1 1.11.949: AWS SDK for C++
@@ -3934,7 +3936,7 @@ dev-cpp/cld3 3.0.13_p20220331: Neural network model for language identification
 dev-cpp/clhpp 2024.10.24: Khronos OpenCL C++ bindings
 dev-cpp/cli11 2.6.2 2.7.1 2.7.2: Command line parser for C++11
 dev-cpp/clucene 2.3.3.4-r9 2.3.3.4-r10 2.3.3.4-r11: High-performance, full-featured text search engine based off of lucene in C++
-dev-cpp/cpp-httplib 0.51.0 0.60.1 0.66.0: C++ HTTP/HTTPS server and client library
+dev-cpp/cpp-httplib 0.66.0 0.72.0: C++ HTTP/HTTPS server and client library
 dev-cpp/cppdap 0_pre20230605-r1 0_pre20240802: C++ library for the Debug Adapter Protocol
 dev-cpp/cppgir 2.0_p20260321 2.0_p20260518: GObject-Introspection C++ binding wrapper generator
 dev-cpp/cpptoml 0.1.1-r1: Header-only library for parsing TOML
@@ -5218,7 +5220,7 @@ dev-java/jul-to-slf4j 2.0.3: JUL to SLF4J bridge
 dev-java/junit 3.8.2-r2 4.13.2_p20240222 5.10.3-r1: Simple framework to write repeatable tests
 dev-java/junit-clptr 1.2.2-r1: ClassLoader per Test runner for JUnit 4.12+
 dev-java/junit-dataprovider 2.9: The common core for a TestNG like dataprovider runner for JUnit
-dev-java/junit-pioneer 1.9.1-r2: JUnit 5 Extension Pack
+dev-java/junit-pioneer 1.9.1-r2 2.3.0: JUnit 5 Extension Pack
 dev-java/junit-quickcheck 1.0: Property-based testing, JUnit-style
 dev-java/junitparams 1.1.1-r2: Better parameterised tests for JUnit
 dev-java/jzlib 1.1.3-r3: JZlib is a re-implementation of zlib in pure Java
@@ -5252,6 +5254,7 @@ dev-java/openjdk 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27
 dev-java/openjdk-bin 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27.0.1.1_p4 28_beta27: Prebuilt Java JDK binaries provided by Eclipse Temurin
 dev-java/openjdk-jre-bin 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2: Prebuilt Java JRE binaries provided by Eclipse Temurin
 dev-java/openjfx 11.0.11_p1-r5: Java OpenJFX client application platform
+dev-java/openpdf 3.0.4: Open source Java library for PDF files
 dev-java/opentelemetry-java 1.49.0: OpenTelemetry Context (Incubator)
 dev-java/opentest4j 1.3.0-r1: Open Test Alliance for the JVM
 dev-java/osgi-annotation 8.1.0: OSGi Annotation Release 8, Annotations for use in compiling bundles
@@ -5302,6 +5305,7 @@ dev-java/swing-layout 1.0.4-r3: Professional cross platform layouts with Swing
 dev-java/swt 4.29-r1 4.38-r1: GTK based SWT Library
 dev-java/system-rules 1.19.0: A collection of JUnit rules for testing code which uses java.lang.System
 dev-java/tapestry-json 5.8.7-r1: Tapestry JSON
+dev-java/teavm 0.14.0: Compiles Java bytecode to JavaScript, Webassembly and C
 dev-java/testng 7.12.0: Testing framework inspired by JUnit and NUnit with new features
 dev-java/testparameterinjector 1.19: TestParameterInjector For JUnit4
 dev-java/tomcat-native 1.3.9-r2 1.3.10-r2 2.0.17-r2: Allows Tomcat to use certain native resources for better performance
@@ -6019,10 +6023,10 @@ dev-libs/tntnet 3.0: Modular, multithreaded web application server extensible wi
 dev-libs/tomsfastmath 0.13.1-r1: Fast public domain large integer arithmetic library
 dev-libs/totem-pl-parser 3.26.6-r2 3.26.7: Playlist parsing library
 dev-libs/tre 0.8.0_p20210321-r4 0.9.0-r1: Lightweight, robust, and efficient POSIX compliant regexp matching library
-dev-libs/tree-sitter 0.24.3 0.25.10 0.26.12 0.26.13 0.27.0 0.27.1 9999: Tree-sitter is a parser generator tool and an incremental parsing library
+dev-libs/tree-sitter 0.24.3 0.25.10 0.26.12 0.26.13 0.27.0 0.27.1 0.27.2 0.27.3 9999: Tree-sitter is a parser generator tool and an incremental parsing library
 dev-libs/tree-sitter-bash 0.21.0-r1 0.23.3 0.25.0 0.25.1: Bash grammar for Tree-sitter
 dev-libs/tree-sitter-c 0.23.3 0.23.4 0.23.5 0.24.1 0.24.2: C grammar for Tree-sitter
-dev-libs/tree-sitter-c-sharp 0.23.0 0.23.1 0.23.5: C# grammar for Tree-sitter
+dev-libs/tree-sitter-c-sharp 0.23.0 0.23.1 0.23.5-r1: C# grammar for Tree-sitter
 dev-libs/tree-sitter-clojure 0.0.13: Clojure programming language grammar for Tree-sitter
 dev-libs/tree-sitter-cmake 0.7.1 0.7.2 0.7.4: CMake grammar for tree-sitter
 dev-libs/tree-sitter-cpp 0.23.0 0.23.1 0.23.4: C++ grammar for Tree-sitter
@@ -6030,7 +6034,7 @@ dev-libs/tree-sitter-css 0.23.0 0.23.2 0.25.0-r1: CSS grammar for Tree-sitter
 dev-libs/tree-sitter-embedded-template 0.20.0 0.23.2 0.25.0: Embedded template languages (like ERB, EJS) grammar for Tree-sitter
 dev-libs/tree-sitter-erlang 0.21.0 0.22.0 0.23.0: Erlang programming language grammar for Tree-sitter
 dev-libs/tree-sitter-gleam 1.0.0 1.1.0-r1: Gleam grammar for Tree-sitter
-dev-libs/tree-sitter-go 0.23.1 0.23.4 0.25.0: Go grammar for Tree-sitter
+dev-libs/tree-sitter-go 0.23.1 0.23.4 0.25.0-r1: Go grammar for Tree-sitter
 dev-libs/tree-sitter-haskell 0.23.0 0.23.1-r1: Haskell grammar for Tree-sitter
 dev-libs/tree-sitter-html 0.23.0 0.23.2: HTML grammar for Tree-sitter
 dev-libs/tree-sitter-java 0.23.2 0.23.5-r1: Java grammar for Tree-sitter
@@ -6053,7 +6057,7 @@ dev-libs/tree-sitter-racket 0.24.7_p1: Racket programming language grammar for T
 dev-libs/tree-sitter-regex 0.21.0 1.0.0: Regular Expressions grammar for Tree-sitter
 dev-libs/tree-sitter-ruby 0.23.0 0.23.1: Ruby grammar for Tree-sitter
 dev-libs/tree-sitter-rust 0.23.0 0.23.2 0.24.0 0.24.2: Rust grammar for Tree-sitter
-dev-libs/tree-sitter-scala 0.23.0 0.23.2 0.23.4 0.24.0 0.26.0 0.26.2: Scala grammar for Tree-sitter
+dev-libs/tree-sitter-scala 0.23.0 0.23.2 0.23.4 0.24.0 0.26.0 0.26.2-r1: Scala grammar for Tree-sitter
 dev-libs/tree-sitter-tsq 0.19.0: Tree-sitter query language grammar for Tree-sitter
 dev-libs/tree-sitter-tsx 0.23.0 0.23.2: TSX grammar for Tree-sitter
 dev-libs/tree-sitter-typescript 0.23.0 0.23.2: TypeScript grammar for Tree-sitter
@@ -6167,7 +6171,7 @@ dev-lua/luasocket 3.1.0: Networking support for the Lua language
 dev-lua/luassert 1.9.0: Assertion library for Lua
 dev-lua/luasystem 0.7.1: Platform independent system calls for Lua
 dev-lua/lutok 0.6: Lightweight C++ API library for Lua
-dev-lua/luv 1.44.2.0 1.45.0.0 1.50.0.1 1.52.1.0: Bare libuv bindings for lua
+dev-lua/luv 1.44.2.0-r1 1.45.0.0-r1 1.50.0.1-r1 1.52.1.0-r1 1.53.0.1: Bare libuv bindings for lua
 dev-lua/md5 1.3-r1: Offers basic cryptographic facilities for Lua
 dev-lua/mediator_lua 1.1.2_p0-r1: Mediator pattern implementation for pub-sub management
 dev-lua/messagepack 0.5.4: pure Lua implementation of the MessagePack serialization format
@@ -8371,7 +8375,7 @@ dev-python/babelfish 0.6.1: Python library to work with countries and languages
 dev-python/backports-zstd 1.8.0 1.8.1 1.9.0: Backport of PEP-784: adding Zstandard to the standard library
 dev-python/backrefs 8.3.1 8.3.2 8.3.3: Wrapper around re or regex that adds additional back references
 dev-python/bandit 1.9.4: A security linter from OpenStack Security
-dev-python/bareos 25.0.1: python bindings for bareos network backup suite
+dev-python/bareos 25.1.3: python bindings for bareos network backup suite
 dev-python/base58 2.1.1 2.2.0: Base58 and Base58Check implementation
 dev-python/bashate 2.1.1: A pep8 equivalent for bash scripts
 dev-python/basho-erlastic 2.1.1-r1: Erlang binary term codec and port interface
@@ -8703,7 +8707,7 @@ dev-python/graph-tool 2.98 9999: An efficient python module for manipulation and
 dev-python/graphviz 0.21: Simple Python interface for Graphviz
 dev-python/greenlet 3.5.6: Lightweight in-process concurrent programming
 dev-python/greenstalk 2.1.1: Python 3 client for the beanstalkd work queue
-dev-python/grep-ast 20250508-r1: Grep source code and see useful code context about matching lines
+dev-python/grep-ast 20250508-r2: Grep source code and see useful code context about matching lines
 dev-python/griddataformats 1.2.0: Reading and writing of data on regular grids in Python
 dev-python/grpcio 1.85.1-r1 1.85.3 1.85.4 1.86.0 1.86.1: HTTP/2-based RPC framework
 dev-python/grpcio-status 1.85.1 1.85.3 1.85.4 1.86.0 1.86.1: Reference package for GRPC Python status proto mapping
@@ -9315,7 +9319,7 @@ dev-python/pyquery 2.1.0: A jQuery-like library for python
 dev-python/pyrate-limiter 4.5.1 4.6.0: Python Rate-Limiter using Leaky-Bucket Algorimth Family
 dev-python/pyrfc3339 2.1.1 2.1.2: Generates and parses RFC 3339 timestamps
 dev-python/pyro5 5.17: Distributed object middleware for Python (RPC)
-dev-python/pyroute2 0.9.6: A pure Python netlink and Linux network configuration library
+dev-python/pyroute2 0.9.6 0.9.8: A pure Python netlink and Linux network configuration library
 dev-python/pyrqlite 2.2.3: Python client for rqlite
 dev-python/pyrsistent 0.20.0: Persistent/Functional/Immutable data structures
 dev-python/pyrss2gen 1.1-r3: RSS feed generator written in Python
@@ -10885,7 +10889,7 @@ dev-util/bbe 0.2.2-r1: Sed-like editor for binary files
 dev-util/bcc 0.35.0-r1 0.35.0-r2 0.36.0 0.36.1 0.36.1-r1 0.37.0: Tools for BPF-based Linux IO analysis, networking, monitoring, and more
 dev-util/bcpp 20240917: Indents C/C++ source code
 dev-util/bdelta 0.3.1-r1: Binary Delta - Efficient difference algorithm and format
-dev-util/bear 3.1.6 4.2.2 4.2.4: A tool that generates a compilation database for clang tooling
+dev-util/bear 3.1.6 4.2.2 4.2.4 4.3.1: A tool that generates a compilation database for clang tooling
 dev-util/bindgen 0.72.0 0.72.1 0.73.2: Automatically generate Rust FFI bindings to C and C++ libraries
 dev-util/bingrep 0.11.0-r1: Binary file analysis tool
 dev-util/bloaty 1.1-r1 1.1-r2 9999: A size profiler for binaries
@@ -11217,7 +11221,7 @@ dev-util/tinlink 1.0.0-r2: Tool to create very small elf binary from pure binary
 dev-util/tkdiff 5.7 6.0: Graphical front end to the diff program
 dev-util/tmake 2.12-r2: Cross platform Makefile tool
 dev-util/trace-cmd 3.3.2 3.3.3 3.4 3.4-r1: User-space front-end for Ftrace
-dev-util/tree-sitter-cli 0.24.3-r1 0.25.10 0.26.12 0.27.0 0.27.1: Command-line tool for creating and testing tree-sitter grammars
+dev-util/tree-sitter-cli 0.24.3-r1 0.25.10 0.26.12 0.27.0 0.27.1 0.27.2 0.27.3: Command-line tool for creating and testing tree-sitter grammars
 dev-util/treecc 0.3.10-r2 0.3.10-r3: Compiler-compiler tool for aspect-oriented programming
 dev-util/txt2regex 0.9: A Regular Expression wizard that converts human sentences to regexs
 dev-util/ty 1.1.0 1.4.0: An extremely fast Python type checker and language server, written in Rust
@@ -11274,7 +11278,7 @@ dev-vcs/git-absorb 0.7.0 0.8.0 0.9.0: Automatically absorb staged changes into g
 dev-vcs/git-annex 10.20230802 10.20260601: manage files with git, without checking their contents into git
 dev-vcs/git-big-picture 1.3.0 1.3.0-r1 1.4.2: Visualization tool for Git repositories
 dev-vcs/git-cliff 2.10.1 2.11.0: A highly customizable changelog generator
-dev-vcs/git-cola 4.17.1 4.18.2 4.19.0: The highly caffeinated git GUI
+dev-vcs/git-cola 4.17.1 4.19.0 4.20.1: The highly caffeinated git GUI
 dev-vcs/git-credential-manager 3.0.2 3.1.0: Secure Git credential storage supporing GitHub, Azure Repos, and other services
 dev-vcs/git-crypt 0.7.0 0.8.0: Transparent file encryption in git
 dev-vcs/git-delete-merged-branches 7.5.1 7.6.0 7.6.1 7.7.0 7.7.1: Command-line tool to delete merged Git branches
@@ -13097,7 +13101,7 @@ media-fonts/vollkorn 4.105: Vollkorn, the free and healthy typeface for bread an
 media-fonts/webby-fonts 1: A small proportional bitmap font for use in webpages
 media-fonts/wqy-bitmapfont 1.0.0_rc1: WenQuanYi Bitmap Song CJK font
 media-fonts/wqy-microhei 0.2.0_beta-r1: Droid derived Sans-Serif style CJK font
-media-fonts/wqy-unibit 1.1.0_p1-r1: WenQuanYi Unibit CJK font
+media-fonts/wqy-unibit 1.1.0_p1-r1 1.1.0_p1-r2: WenQuanYi Unibit CJK font
 media-fonts/wqy-zenhei 0.9.46: WenQuanYi Hei-Ti Style (sans-serif) Chinese outline font
 media-fonts/x11fonts-jmk 3.0-r4: This package contains character-cell fonts for use with X
 media-fonts/zh-kcfonts 1.05-r3: Kuo Chauo Chinese Fonts collection in BIG5 encoding
@@ -13252,7 +13256,7 @@ media-gfx/photoqt 5.4.1: Simple but powerful Qt-based image viewer
 media-gfx/phototonic 3.2.0 3.3.0: Image viewer and organizer
 media-gfx/pinta 3.0 3.1.2: Pinta is a free, open source program for drawing and image editing
 media-gfx/pixels2pgf 0.1-r1 9999: Convert pixel images (e.g. QRCode) to PGF/Tikz rectangles
-media-gfx/plantuml 1.2026.1: Draw UML diagrams using a simple and human readable text description
+media-gfx/plantuml 1.2026.1 1.2026.10: Draw UML diagrams using a simple and human readable text description
 media-gfx/png2ico 2002.12.08: PNG to icon converter
 media-gfx/pngcheck 3.0.3 4.0.1: Verifies the integrity of PNG, JNG, and MNG files with internal checksums
 media-gfx/pngcrush 1.8.13: Portable Network Graphics (PNG) optimizing utility
@@ -14461,7 +14465,7 @@ media-video/gnome-video-effects 0.6.0: Effects for Cheese, the webcam video and 
 media-video/gpac 2.4.0-r1 2.4.0-r2: Implementation of the MPEG-4 Systems standard developed from scratch in ANSI C
 media-video/guvcview 2.2.1 2.2.2: Simple Qt6 or GTK+3 interface for capturing and viewing video from v4l2 devices
 media-video/h264enc 10.4.7-r1: Script to encode H.264/AVC/MPEG-4 Part 10 formats
-media-video/handbrake 1.11.2-r2 9999: Open-source, GPL-licensed, multiplatform, multithreaded video transcoder
+media-video/handbrake 1.11.2-r2 1.12.0 9999: Open-source, GPL-licensed, multiplatform, multithreaded video transcoder
 media-video/haruna 1.9.1: Video player built with Qt/QML and libmpv
 media-video/harvid 0.9.1: HTTP Ardour Video Daemon
 media-video/hevc-hm 17.0: HEVC HM reference software
@@ -14792,7 +14796,7 @@ net-analyzer/ttl 0.13.3 0.15.3 0.16.1 0.17.0 0.18.0 0.19.0: Modern traceroute/mt
 net-analyzer/upnpscan 0.4-r3: Scans the network for UPnP capable devices
 net-analyzer/vnstat 2.13-r2 2.13-r3 2.14 9999: Console-based network traffic monitor that keeps statistics of network usage
 net-analyzer/webfuzzer 0.2.0-r2: Poor man's web vulnerability scanner
-net-analyzer/wireshark 4.6.8 4.6.9 4.6.10 9999: Network protocol analyzer (sniffer)
+net-analyzer/wireshark 4.6.10 5.0.1 9999: Network protocol analyzer (sniffer)
 net-analyzer/wtfis 0.14.0 0.15.0 9999: Passive hostname, domain and IP lookup tool for non-robots
 net-analyzer/xnetload 1.11.3-r1: Displays a count and a graph of the traffic over a specified network connection
 net-analyzer/xprobe 0.3-r1 0.3-r2: Active OS fingerprinting tool - this is Xprobe2
@@ -15664,7 +15668,7 @@ net-p2p/go-ethereum 1.16.7: Official golang implementation of the Ethereum proto
 net-p2p/gtk-gnutella 1.2.2-r1 1.2.3: GTK+ Gnutella client
 net-p2p/gtorrentviewer 0.2b-r1: A GTK2-based viewer and editor for BitTorrent meta files
 net-p2p/ktorrent 26.08.3 26.12.0: Powerful BitTorrent client based on KDE Frameworks
-net-p2p/kubo 0.40.1 0.41.0 0.43.0 0.43.1: Main implementation of IPFS
+net-p2p/kubo 0.40.1 0.43.1 0.43.2: Main implementation of IPFS
 net-p2p/mktorrent 1.1_p20210130-r1: Simple command line utility to create BitTorrent metainfo files
 net-p2p/mldonkey 3.2.1: Multi-network P2P application written in Ocaml, with Gtk, web & telnet interface
 net-p2p/ncdc 1.25: Lightweight direct connect client with a friendly ncurses interface
@@ -15716,7 +15720,7 @@ net-print/pnm2ppa 1.13-r2: Print driver for Hp Deskjet 710, 712, 720, 722, 820, 
 net-print/poster 20060221-r4: Small utility for making a poster from an EPS file or a one-page PS document
 net-print/splix 2.0.1 2.0.2: A set of CUPS printer drivers for SPL (Samsung Printer Language) printers
 net-print/sshlpr 1-r2: ssh-lpr backend for cups -- print to remote systems over ssh
-net-proxy/3proxy 0.9.9.0 0.9.9.3 0.9.9.4 1.0.3 1.0.4: Really tiny cross-platform proxy servers set
+net-proxy/3proxy 0.9.9.0 0.9.9.3 0.9.9.4 0.9.9.6 1.0.3 1.0.4 1.0.6: Really tiny cross-platform proxy servers set
 net-proxy/adzapper 20110915-r2: Redirector for squid to intercept advertising, page counters and web bugs
 net-proxy/cntlm 0.93_beta5-r4: Cntlm is an NTLM/NTLMv2 authenticating HTTP proxy
 net-proxy/dante 1.4.1-r6 1.4.3 1.4.4: A free socks4,5 and msproxy implementation
@@ -16177,7 +16181,7 @@ sci-geosciences/gshhs 1.13-r1: Global Self-consistent, Hierarchical, High-resolu
 sci-geosciences/gshhs-data 2.2.0: Global Self-consistent, Hierarchical, High-resolution Shoreline programs data
 sci-geosciences/gtk-g-rays2 2.05-r1: GUI for accessing the Wintec WBT 201 / G-Rays 2 GPS device
 sci-geosciences/harmonics-dwf-free 20241229: Tidal harmonics database for libtcd
-sci-geosciences/josm-bin 19613 19678: Java-based editor for the OpenStreetMap project
+sci-geosciences/josm-bin 19613 19678 19700: Java-based editor for the OpenStreetMap project
 sci-geosciences/laszip 3.4.3: Library for free and lossless compression of the LAS LiDAR format
 sci-geosciences/librttopo 1.1.0: Exposes an API to create and manage standard (ISO 13249 aka SQL/MM) topologies
 sci-geosciences/libtcd 2.2.7_p3: Library for reading and writing Tide Constituent Database (TCD) files
@@ -17815,7 +17819,7 @@ sys-devel/distcc 3.4-r4 3.4-r6 3.4-r9: Distribute compilation of C code across s
 sys-devel/dwz 0.16 0.17 9999: DWARF optimization and duplicate removal tool
 sys-devel/elftoolchain 0.7.1_p20210319: Libraries/utilities to handle ELF objects (BSD drop in replacement for libelf)
 sys-devel/flex 2.6.4-r6: The Fast Lexical Analyzer
-sys-devel/gcc 8.5.0-r2 9.5.0 10.5.0 11.5.0 12.5.0 13.2.0 13.4.1_p20260603 13.5.0 14.3.1_p20260604 14.4.0 14.4.1_p20260716 14.4.1_p20261008 14.4.1_p20261029 14.4.1_p20261105 14.4.1_p20261112 14.4.1_p20261119 14.4.1_p20261126 14.4.1_p20261203 14.4.1_p20261210 14.5.9999 15.3.0 15.3.1_p20260717 15.3.1_p20261009 15.3.1_p20261030 15.3.1_p20261106 15.3.1_p20261113 15.3.1_p20261120 15.3.1_p20261127 15.3.1_p20261204 15.3.1_p20261211 15.3.9999 16.2.0 16.2.1_p20260926 16.2.1_p20261031 16.2.1_p20261107 16.2.1_p20261114 16.2.1_p20261121 16.2.1_p20261128 16.2.1_p20261205 16.2.1_p20261212 16.3.9999 17.0.0_p20261025 17.0.0_p20261101 17.0.0_p20261108 17.0.0_p20261115-r1 17.0.0_p20261122 17.0.0_p20261129 17.0.0_p20261206 17.0.0_p20261213 17.0.9999: The GNU Compiler Collection
+sys-devel/gcc 8.5.0-r2 9.5.0 10.5.0 11.5.0 12.5.0 13.2.0 13.4.1_p20260603 13.5.0 14.3.1_p20260604 14.4.0 14.4.1_p20260716 14.4.1_p20261008 14.4.1_p20261029 14.4.1_p20261105 14.4.1_p20261112 14.4.1_p20261119 14.4.1_p20261126 14.4.1_p20261203 14.4.1_p20261210 14.4.1_p20261217 14.5.9999 15.3.0 15.3.1_p20260717 15.3.1_p20261009 15.3.1_p20261030 15.3.1_p20261106 15.3.1_p20261113 15.3.1_p20261120 15.3.1_p20261127 15.3.1_p20261204 15.3.1_p20261211 15.3.1_p20261218 15.3.9999 16.2.0 16.2.1_p20260926 16.2.1_p20261031 16.2.1_p20261107 16.2.1_p20261114 16.2.1_p20261121 16.2.1_p20261128 16.2.1_p20261205 16.2.1_p20261212 16.2.1_p20261219 16.3.9999 17.0.0_p20261025 17.0.0_p20261101 17.0.0_p20261108 17.0.0_p20261115-r1 17.0.0_p20261122 17.0.0_p20261129 17.0.0_p20261206 17.0.0_p20261213 17.0.0_p20261220 17.0.9999: The GNU Compiler Collection
 sys-devel/gcc-config 2.12.1 2.12.2 9999: Utility to manage compilers
 sys-devel/gettext 0.21.1 0.22.5-r2 0.23.1-r1 0.23.2 0.25.1 0.26 1.0: GNU locale utilities
 sys-devel/gnuconfig 20260517 99999999: Updated config.sub and config.guess file from GNU
@@ -18029,7 +18033,7 @@ sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based PO
 sys-kernel/vanilla-kernel 6.1.195 6.1.196 6.1.9999 6.6.165 6.6.166 6.6.9999 6.12.122 6.12.123 6.12.9999 6.18.68 6.18.69 6.18.70 6.18.9999 7.3.9 7.3.10: Linux kernel built from vanilla upstream sources
 sys-kernel/vanilla-sources 6.1.196 6.6.166 6.12.123 6.18.70 7.3.10: Full sources for the Linux kernel
 sys-kernel/virtme-ng 1.41 1.42: Quickly build and run kernels inside a virtualized snapshot of your live system
-sys-kernel/zen-sources 7.3.6: The Zen Kernel Live Sources
+sys-kernel/zen-sources 7.3.10: The Zen Kernel Live Sources
 sys-libs/argp-standalone 1.5.0: Standalone argp library for use with musl
 sys-libs/basu 0.2.1: The sd-bus library, extracted from systemd
 sys-libs/binutils-libs 2.34-r2 2.35.2 2.36.1-r2 2.37_p1-r2 2.38-r2 2.39-r5 2.40-r7 2.41-r5 2.42-r2 2.43-r3 2.44-r2 2.45 2.45-r1 2.45.1 2.46.0 2.46.1 2.46.1-r1 2.47 9999: Core binutils libraries (libbfd, libopcodes, libiberty) for external packages
@@ -18379,7 +18383,7 @@ www-apache/pwauth 2.3.10-r2: A Unix Web Authenticator
 www-apps/Apache-Gallery 1.0_rc3-r2: Apache gallery for mod_perl
 www-apps/airdcpp-webui 2.12.1 2.13.1 2.14.0: Web interface for airdcpp-webclient
 www-apps/baikal 0.10.1-r1 0.12.1: Lightweight CalDAV+CardDAV server
-www-apps/bareos-webui 22.1.7 23.1.3 24.0.2 9999: Featureful client/server network backup suite
+www-apps/bareos-webui 22.1.7 23.1.10 24.0.13 25.1.3 9999: Featureful client/server network backup suite
 www-apps/blazeblogger 1.2.0-r1: Simple, capable content management system for producing static content
 www-apps/bugzilla 5.0.6-r2: Bugzilla is the Bug-Tracking System from the Mozilla project
 www-apps/cgisysinfo 0.4.1: A small cgi utility to show basic system information
