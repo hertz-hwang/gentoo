@@ -937,7 +937,7 @@ app-admin/bitwarden-cli-bin 2026.8.0 2026.9.1: CLI client for Bitwarden compatib
 app-admin/bitwarden-desktop-bin 2026.10.4 2026.11.0: Bitwarden password manager desktop client
 app-admin/bpftune 0.4_p2: BPF driven auto-tuning
 app-admin/btrfs-assistant 2.3.1 2.3.2 3.0.0 3.1.0: GUI management tool to make managing a Btrfs filesystem easier
-app-admin/calamares 3.3.14-r1 3.3.14-r4 3.3.14-r8 3.4.2-r1: Distribution-independent installer framework
+app-admin/calamares 3.3.14-r1 3.3.14-r4 3.3.14-r8 3.4.2-r1 3.4.3: Distribution-independent installer framework
 app-admin/cancd 0.1.0-r6: CA NetConsole Daemon receives output from the Linux netconsole driver
 app-admin/ccze 0.2.1-r5: A flexible and fast logfile colorizer
 app-admin/cdist 7.0.0-r1: A usable configuration management system
@@ -2804,7 +2804,7 @@ app-misc/enum 1.1-r1: Replacement for GNU seq and BSD jot
 app-misc/esekeyd 1.2.7-r2: Multimedia key daemon that uses the Linux event interface
 app-misc/evtest 1.35 1.36: Test program for capturing input device events
 app-misc/faq 0.0.7: Format agnostic jQ
-app-misc/fastfetch 0.1.9999 0.2.9999 2.70.0 2.72.0: Fast neofetch-like system information tool
+app-misc/fastfetch 0.1.9999 0.2.9999 2.70.0 2.72.0 2.73.1: Fast neofetch-like system information tool
 app-misc/fdupes 2.3.2 2.4.0 9999: Identify/delete duplicate files residing within specified directories
 app-misc/fdutils 5.6_p2: Utilities for configuring and debugging the Linux floppy driver
 app-misc/fhem 6.3: A GPL'd perl server for house automation
@@ -3182,7 +3182,7 @@ app-shells/loksh 7.8 8.0: Linux port of OpenBSD's ksh
 app-shells/mcfly 0.5.13-r1 0.9.0-r1 0.9.3: Context-aware bash history search replacement (ctrl-r)
 app-shells/mksh 59c 9999: MirBSD Korn Shell
 app-shells/mpibash 1.5 9999: Parallel scripting right from the Bourne-Again Shell (Bash)
-app-shells/nushell 0.110.0 0.114.0 0.115.1 0.116.0: A new type of shell, written in Rust
+app-shells/nushell 0.110.0 0.114.0 0.115.1-r1 0.116.0-r1: A new type of shell, written in Rust
 app-shells/pdmenu 1.3.6-r2: A simple console menu program
 app-shells/pdsh 2.34-r2 2.35 2.36: A high-performance, parallel remote shell utility
 app-shells/peco 0.5.10 9999: Simplistic interactive filtering tool
@@ -5740,7 +5740,7 @@ dev-libs/libgusb 0.4.9: GObject wrapper for libusb
 dev-libs/libgweather 4.4.4 4.6.0: Location and timezone database and weather-lookup library
 dev-libs/libhid 0.2.17-r1: Provides a generic and flexible way to access and interact with USB HID devices
 dev-libs/libical 3.0.20-r2 4.0.8: Implementation of basic iCAL protocols
-dev-libs/libiconv 1.17 1.18: GNU charset conversion library for libc which doesn't implement it
+dev-libs/libiconv 1.18 1.19.1: GNU charset conversion library for libc which doesn't implement it
 dev-libs/libigloo 0.9.5: Generic framework for C development - used by the Icecast project
 dev-libs/libinjection 3.10.0_p20250228: A SQL/SQLI tokenizer parser analyzer
 dev-libs/libinput 1.31.3 1.32.0 1.33.1: Library to handle input devices in Wayland
@@ -6112,7 +6112,7 @@ dev-lisp/clisp 2.49.92-r1 2.49.92-r3 2.49.92-r4: Portable, bytecode-compiled imp
 dev-lisp/clozurecl 1.12.2 1.13 1.14: Common Lisp implementation, derived from Digitool's MCL product
 dev-lisp/clx 0.7.5-r1: CLX is the Common Lisp interface to the X11 protocol primarily for SBCL
 dev-lisp/cmucl 21e: CMU Common Lisp is an implementation of ANSI Common Lisp
-dev-lisp/ecl 24.5.10 24.5.10-r1 26.3.27 26.5.5-r1: ECL is an embeddable Common Lisp implementation
+dev-lisp/ecl 26.5.5-r1: ECL is an embeddable Common Lisp implementation
 dev-lisp/flexi-streams 1.0.19: Flexible bivalent streams for Common Lisp
 dev-lisp/gcl 2.6.14 2.6.15_pre3: GNU Common Lisp
 dev-lisp/hyperspec 7.0-r3: Common Lisp ANSI-standard Hyperspec
@@ -8264,6 +8264,7 @@ dev-php/pecl-uploadprogress 2.0.2-r3: An extension to track progress of a file u
 dev-php/pecl-uuid 1.3.0: A wrapper around libuuid
 dev-php/pecl-xattr 1.4.0-r1 1.4.1-r1: Extended attributes for PHP
 dev-php/pecl-xdiff 2.1.1: PHP extension for generating diff files
+dev-php/pecl-xmlrpc 1.0.0_rc3-r2: Functions to write XML-RPC servers and clients
 dev-php/pecl-yaml 2.3.0: YAML 1.1 (YAML Ain't Markup Language) serialization for PHP
 dev-php/pecl-yaz 1.2.4-r1: This extension implements a Z39.50 client for PHP using the YAZ toolkit
 dev-php/pecl-zstd 0.18.0: PHP extension for compression and decompression with Zstandard library
@@ -8702,7 +8703,7 @@ dev-python/graph-tool 2.98 9999: An efficient python module for manipulation and
 dev-python/graphviz 0.21: Simple Python interface for Graphviz
 dev-python/greenlet 3.5.6: Lightweight in-process concurrent programming
 dev-python/greenstalk 2.1.1: Python 3 client for the beanstalkd work queue
-dev-python/grep-ast 20250508: Grep source code and see useful code context about matching lines
+dev-python/grep-ast 20250508-r1: Grep source code and see useful code context about matching lines
 dev-python/griddataformats 1.2.0: Reading and writing of data on regular grids in Python
 dev-python/grpcio 1.85.1-r1 1.85.3 1.85.4 1.86.0 1.86.1: HTTP/2-based RPC framework
 dev-python/grpcio-status 1.85.1 1.85.3 1.85.4 1.86.0 1.86.1: Reference package for GRPC Python status proto mapping
@@ -12775,7 +12776,7 @@ mail-client/geary 46.0-r1 46.0-r2 51.0: A lightweight, easy-to-use, feature-rich
 mail-client/hap 3.7-r1: A terminal mail notification program (replacement for biff)
 mail-client/mailx 8.1.2.20220412: The $ mail program, which is used to send mail via shell scripts
 mail-client/mailx-support 20060102-r3: Provides lockspool utility
-mail-client/mutt 2.3.2 2.4.3 2.5.0: A small but very powerful text-based mail client
+mail-client/mutt 2.4.3 2.5.0: A small but very powerful text-based mail client
 mail-client/mutt-wizard 3.3.1 9999: A system for automatically configuring neomutt and isync
 mail-client/neomutt 20260616-r1 99999999: A small but very powerful text-based mail client
 mail-client/roundcube 1.6.19 1.6.21 1.6.22 1.7.6 1.7.7 9999: Browser-based multilingual IMAP client with an application-like user interface
@@ -13633,7 +13634,7 @@ media-libs/musicbrainz 5.1.0-r2: Client Library for accessing the latest XML bas
 media-libs/mutagen 1.48.1: Audio metadata tag reader and writer implemented in pure Python
 media-libs/nanosvg 20231202: Simple stupid single-header-file SVG parse
 media-libs/nas 1.9.5-r2: Network Audio System
-media-libs/netpbm 11.2.22 11.2.34 11.16.9 9999: A set of utilities for converting to/from the netpbm (and related) formats
+media-libs/netpbm 11.2.22 11.2.35 11.16.9 9999: A set of utilities for converting to/from the netpbm (and related) formats
 media-libs/noise-suppression-for-voice 1.10-r2 9999: A real-time noise suppression plugin for voice
 media-libs/nv-codec-headers 13.0.19.1 13.1.15.0: FFmpeg version of headers required to interface with Nvidias codec APIs
 media-libs/nvidia-vaapi-driver 0.0.18-r1 0.0.19: A VA-API implemention using NVIDIA's NVDEC
@@ -14449,7 +14450,7 @@ media-video/dvdstyler 3.2.1-r2 3.2.1-r3: A cross-platform free DVD authoring app
 media-video/dvgrab 3.5-r2: Digital Video (DV) grabber for GNU/Linux
 media-video/ffcast 2.4.8: Record screencasts using ffmpeg
 media-video/ffmpeg 4.4.8 4.4.9 6.1.6-r1 6.1.7 7.1.5-r1 7.1.6 8.1.3-r1 8.1.4 9.1 9999: Complete solution to record/convert/stream audio and video
-media-video/ffmpeg-chromium 150.0.7871.124 151 152 153 154 155.0.8059.85 156.0.8078.35 157.0.8103.39 158.0.8105.1 159.0.8154.59 160.0.8157.0 160.0.8169.0 160.0.8181.0 160.0.8195.15 160.0.8195.42 9999: FFmpeg built specifically for codec support in Chromium-based browsers
+media-video/ffmpeg-chromium 152 156.0.8078.35 157.0.8103.39 158.0.8105.1 159.0.8154.59 160.0.8195.15 160.0.8195.42 9999: FFmpeg built specifically for codec support in Chromium-based browsers
 media-video/ffmpeg-compat 4.4.8 4.4.9 6.1.6-r1 6.1.7 7.1.5-r1 7.1.6 8.1.3-r1 8.1.4: Complete solution to record/convert/stream audio and video
 media-video/ffmpeg-soc-udev-rules 0: Common udev rules for ffmpeg and ffmpeg-compat with USE=soc
 media-video/ffmpegthumbnailer 2.2.3: Lightweight video thumbnailer that can be used by file managers
@@ -18498,7 +18499,7 @@ www-misc/monitorix 3.16.0 3.17.0-r1: A lightweight system monitoring tool
 www-misc/multisort 1.1-r2: Merges httpd logfiles in the Common Log Format
 www-misc/profile-sync-daemon 5.75 6.35 6.50 9999: Symlinks and syncs browser profile dirs to RAM
 www-misc/quixotic 0.12-r1: Feed fake content to bots and robots.txt-ignoring LLM scrapers
-www-misc/urlwatch 2.29: A tool for monitoring webpages for updates
+www-misc/urlwatch 2.29 2.30: A tool for monitoring webpages for updates
 www-misc/vdradmin-am 3.6.10-r2 3.6.14 3.6.15: WWW Admin for the Video Disk Recorder
 www-misc/visitors 0.7-r2: Fast web log analyzer
 www-nginx/ngx-acme 0.4.2: An NGINX module with the implementation of the ACMEv2 protocol
@@ -19207,7 +19208,7 @@ x11-terms/st-terminfo 0.9.2 0.9.3 9999: Terminfo for x11-terms/st
 x11-terms/terminator 2.1.6: Multiple GNOME terminals in one window
 x11-terms/terminology 1.14.0: Feature rich terminal emulator using the Enlightenment Foundation Libraries
 x11-terms/tilda 1.5.4 2.0.0: A drop down terminal, similar to the consoles found in first person shooters
-x11-terms/wezterm 20260616.002039 20260929.043349: A GPU-accelerated cross-platform terminal emulator and multiplexer
+x11-terms/wezterm 20260616.002039-r1 20260929.043349-r1: A GPU-accelerated cross-platform terminal emulator and multiplexer
 x11-terms/xfce4-terminal 1.1.5-r1 1.2.0-r1: A terminal emulator for the Xfce desktop environment
 x11-terms/xterm 406 407 409 410 411: Terminal Emulator for X Windows
 x11-terms/yeahconsole 0.3.4-r2: yeahconsole turns an xterm or rxvt-unicode into a game-like console
