@@ -1256,7 +1256,7 @@ app-backup/backuppc 3.3.1-r6 4.4.0-r1 4.4.0-r2 4.4.0-r3: High-performance backup
 app-backup/bacula 15.0.3-r5: Featureful client/server network backup suite
 app-backup/bareos 21.1.11 22.1.8 23.1.5 23.1.7 24.0.7 24.0.10 25.0.1 25.0.3 9999: Featureful client/server network backup suite
 app-backup/borgbackup 1.4.5 1.4.6_rc1: Deduplicating backup program with compression and authenticated encryption
-app-backup/borgmatic 2.1.5 2.1.10 2.2.0 2.2.2: Automatically create, prune and verify backups with borgbackup
+app-backup/borgmatic 2.1.5 2.1.10 2.2.0 2.2.2 2.2.3: Automatically create, prune and verify backups with borgbackup
 app-backup/btrbk 0.32.7 9999: Tool for creating snapshots and remote backups of btrfs subvolumes
 app-backup/burp 3.3.0-r1: Network backup and restore client and server for Unix and Windows
 app-backup/ccollect 0.8-r2 2.10: Pseudo incremental backup with different exclude lists using hardlinks and rsync
@@ -1402,7 +1402,7 @@ app-containers/img 0.5.11: Standalone daemon-less unprivileged Dockerfile and OC
 app-containers/incus 7.0.2-r2 7.6 7.7 9999: Modern, secure and powerful system container and virtual machine manager
 app-containers/k3d 5.8.3 5.9.0: k3d creates k3s clusters in docker
 app-containers/kompose 1.35.0 1.38.0: Tool to move from docker-compose to Kubernetes
-app-containers/lxc 7.0.0-r1: A userspace interface for the Linux kernel containment features
+app-containers/lxc 7.0.0-r1 7.0.0-r2: A userspace interface for the Linux kernel containment features
 app-containers/lxc-templates 3.0.4_p20260719: Old style template scripts for LXC
 app-containers/lxd 5.21.1-r1 5.21.1-r2 5.21.4 5.21.4-r1 6.3 6.3-r1 6.5 6.5-r1 6.9: Modern, secure and powerful system container and virtual machine manager
 app-containers/nerdctl 2.3.3 2.3.4 2.3.5: Docker-compatible CLI for containerd, with support for Compose
@@ -1433,7 +1433,7 @@ app-crypt/asedriveiiie-serial 3.5: ASEDriveIIIe Serial Card Reader
 app-crypt/asedriveiiie-usb 3.5: ASEDriveIIIe USB Card Reader
 app-crypt/asekey 3.7-r1: ASEKey USB SIM Card Reader
 app-crypt/autofirma-bin 1.9.0: Spanish government certificate and digital signature manager
-app-crypt/badkeys 0.0.21 0.0.22 0.0.23: Check cryptographic keys for known weaknesses
+app-crypt/badkeys 0.0.21 0.0.22 0.0.23 0.0.24: Check cryptographic keys for known weaknesses
 app-crypt/bcwipe 1.9.13: Secure file removal utility
 app-crypt/bsign 0.4.5-r1: embed secure hashes (SHA1) and digital signatures (GNU Privacy Guard) into files
 app-crypt/ccid 1.8.4: CCID free software driver
@@ -3315,7 +3315,7 @@ app-text/highlight 4.12: Converts source code to formatted text (HTML, LaTeX, et
 app-text/hnb 1.9.18-r1: A program to organize many kinds of data in one place
 app-text/htag 0.0.24-r1: random signature maker
 app-text/html-xml-utils 8.7-r1: A number of simple utilities for manipulating HTML and XML files
-app-text/html2text 2.2.3-r1 2.4.0: HTML to text converter, aimed at email for clients like Mutt
+app-text/html2text 2.2.3-r1 2.4.0 2.5.0: HTML to text converter, aimed at email for clients like Mutt
 app-text/html401 19991224-r4: DTDs for the HyperText Markup Language 4.01
 app-text/htmldoc 1.9.24: Convert HTML pages into a PDF document
 app-text/htmlinc 1.0_beta1-r2: HTML Include System by Ulli Meybohm
@@ -3999,7 +3999,7 @@ dev-cpp/rapidyaml 0.12.1 0.15.2: Library to parse and emit YAML, and do it fast
 dev-cpp/robin-map 1.3.0 1.4.0-r1 1.4.1 9999: C++ fast hash map and hash set using robin hood hashing
 dev-cpp/scitokens-cpp 1.4.1: C++ implementation of the SciTokens library with a C library interface
 dev-cpp/sdbus-c++ 2.4.0: High-level C++ D-Bus library
-dev-cpp/simdutf 9.3.2 9.3.3: Unicode validation and transcoding at billions of characters per second
+dev-cpp/simdutf 9.3.2 9.3.3 9.6.0: Unicode validation and transcoding at billions of characters per second
 dev-cpp/simpleini 4.27 4.28: C++ library providing a simple API to read and write INI-style files
 dev-cpp/sol2 3.5.0-r1: Header-only C++ <-> Lua API wrapper
 dev-cpp/sparsehash 2.0.4-r2: An extremely memory-efficient hash_map implementation
@@ -5622,9 +5622,9 @@ dev-libs/immer 0.8.1-r1: Library of persistent and immutable data structures wri
 dev-libs/inih 57-r1 58 59 60 62: inih (INI not invented here) simple .INI file parser
 dev-libs/iniparser 4.2.6 4.3.0 4.3.2: Free stand-alone ini file parsing library
 dev-libs/input-pad 1.0.99_pre20140916-r1: On-screen input pad to send characters with mouse
-dev-libs/intel-compute-runtime 24.35.30872.32-r3 24.35.30872.36-r1 26.40.40196.15 26.44.40734.11: Intel Graphics Compute Runtime for oneAPI Level Zero and OpenCL Driver
-dev-libs/intel-metrics-discovery 1.16.199: A user mode library that provides access to GPU performance data
-dev-libs/intel-metrics-library 1.0.248 1.0.249: User mode driver helper library that provides access to GPU performance counters
+dev-libs/intel-compute-runtime 24.35.30872.32-r3 24.35.30872.36-r1 26.40.40196.15 26.44.40734.11 26.48.41415.14: Intel Graphics Compute Runtime for oneAPI Level Zero and OpenCL Driver
+dev-libs/intel-metrics-discovery 1.16.199 1.16.200: A user mode library that provides access to GPU performance data
+dev-libs/intel-metrics-library 1.0.248 1.0.249 1.0.257: User mode driver helper library that provides access to GPU performance counters
 dev-libs/intel-vc-intrinsics 0.26.0 0.27.0: A set of new intrinsics on top of core LLVM IR instructions
 dev-libs/isa-l 2.32.1 2.32.1_p1: Intelligent Storage Acceleration Library
 dev-libs/isa-l_crypto 2.25.0: Intelligent Storage Acceleration Library - cryptographic components
@@ -5795,7 +5795,7 @@ dev-libs/libp11 0.4.17 0.4.21: Abstraction layer to simplify PKCS#11 API
 dev-libs/libparserutils 0.2.5 9999: C library for building efficient parsers
 dev-libs/libpcre 8.45-r4: Perl-compatible regular expression library
 dev-libs/libpcre-debian 8-r3: libpcre(posix).so.3 symlinks for compatibility with Debian
-dev-libs/libpcre2 10.47 10.48 10.49: Perl-compatible regular expression library
+dev-libs/libpcre2 10.47 10.48 10.49 10.50: Perl-compatible regular expression library
 dev-libs/libpeas 1.38.1 2.2.1: A GObject plugins library
 dev-libs/libpfm 4.13.0 4.13.0_p20260328 9999: Hardware-based performance monitoring interface for Linux
 dev-libs/libphonenumber 8.13.47-r1: Library for parsing, formatting, and validating international phone numbers
@@ -6029,11 +6029,11 @@ dev-libs/tree-sitter-cpp 0.23.0 0.23.1 0.23.4: C++ grammar for Tree-sitter
 dev-libs/tree-sitter-css 0.23.0 0.23.2 0.25.0-r1: CSS grammar for Tree-sitter
 dev-libs/tree-sitter-embedded-template 0.20.0 0.23.2 0.25.0: Embedded template languages (like ERB, EJS) grammar for Tree-sitter
 dev-libs/tree-sitter-erlang 0.21.0 0.22.0 0.23.0: Erlang programming language grammar for Tree-sitter
-dev-libs/tree-sitter-gleam 1.0.0 1.1.0: Gleam grammar for Tree-sitter
+dev-libs/tree-sitter-gleam 1.0.0 1.1.0-r1: Gleam grammar for Tree-sitter
 dev-libs/tree-sitter-go 0.23.1 0.23.4 0.25.0: Go grammar for Tree-sitter
-dev-libs/tree-sitter-haskell 0.23.0 0.23.1: Haskell grammar for Tree-sitter
+dev-libs/tree-sitter-haskell 0.23.0 0.23.1-r1: Haskell grammar for Tree-sitter
 dev-libs/tree-sitter-html 0.23.0 0.23.2: HTML grammar for Tree-sitter
-dev-libs/tree-sitter-java 0.23.2 0.23.5: Java grammar for Tree-sitter
+dev-libs/tree-sitter-java 0.23.2 0.23.5-r1: Java grammar for Tree-sitter
 dev-libs/tree-sitter-javascript 0.23.0 0.23.1 0.25.0: JavaScript grammar for Tree-sitter
 dev-libs/tree-sitter-jsdoc 0.19.0 0.25.0: JSDoc grammar for Tree-sitter
 dev-libs/tree-sitter-json 0.23.0 0.24.8: JSON grammar for Tree-sitter
@@ -7527,7 +7527,7 @@ dev-perl/Net-SSH-Any 0.100.0-r1: Use any SSH module
 dev-perl/Net-SSH-AuthorizedKeysFile 0.180.0-r3: Read and modify ssh's authorized_keys files
 dev-perl/Net-SSH-Perl 2.142.0 2.143.0: Perl client Interface to SSH
 dev-perl/Net-SSH2 0.730.0-r1 0.740.0: Support for the SSH 2 protocol via libssh2
-dev-perl/Net-SSLeay 1.940.0-r1 1.960.0 1.960.0-r1: Perl extension for using OpenSSL
+dev-perl/Net-SSLeay 1.960.0-r1 2.0.0: Perl extension for using OpenSSL
 dev-perl/Net-Server 2.14.0-r1 2.18.0: Extensible, general Perl server engine
 dev-perl/Net-Server-Coro 1.300.0-r2: A co-operative multithreaded server using Coro
 dev-perl/Net-Server-Mail 0.280.0-r1: Class to easily create a mail server
@@ -8621,7 +8621,7 @@ dev-python/fasteners 0.20: Python package that provides useful locks
 dev-python/fastexcel 0.21.0 0.22.0: A fast excel file reader for Python, written in Rust
 dev-python/fastimport 0.9.16: Library for parsing the fastimport VCS serialization format
 dev-python/fastjsonschema 2.22.3: Fast JSON schema validator for Python
-dev-python/fastpybase64 0.1.1: Fast Base64 encoding and decoding for Python, built on simdutf
+dev-python/fastpybase64 0.1.1 0.3.0: Fast Base64 encoding and decoding for Python, built on simdutf
 dev-python/fastsimdjson 2.2.0: fast JSON in Python
 dev-python/feedgenerator 2.2.1: Standalone version of django.utils.feedgenerator
 dev-python/feedparser 6.0.12 6.0.14: Parse RSS and Atom feeds in Python
@@ -9243,7 +9243,7 @@ dev-python/pygithub 2.10.0 2.11.0: Python library to access the Github API v3
 dev-python/pyglet 2.1.19: Cross-platform windowing and multimedia library for Python
 dev-python/pygments 2.21.0: Pygments is a syntax highlighting package written in Python
 dev-python/pygments-github-lexers 0.0.5-r2: Pygments Github custom lexers
-dev-python/pygobject 3.58.1: Python bindings for GObject Introspection
+dev-python/pygobject 3.58.1 3.58.2: Python bindings for GObject Introspection
 dev-python/pygraphviz 2.0.4: Python wrapper for the Graphviz Agraph data structure
 dev-python/pygresql 6.2.3: A Python interface for the PostgreSQL database
 dev-python/pyh2o 1-r1: Python API for sci-libs/libh2o
@@ -9359,7 +9359,7 @@ dev-python/pytest-describe 3.2.0: Describe-style plugin for pytest
 dev-python/pytest-django 4.14.0: A Django plugin for pytest
 dev-python/pytest-env 1.8.5 1.8.6 1.8.7 1.8.8 1.9.0 1.9.1 1.10.0 1.10.1 1.10.2 1.11.1 1.11.2: pytest plugin that allows you to add environment variables
 dev-python/pytest-expect 1.1.0-r3: pytest plugin that stores test expectations by saving the set of failing tests
-dev-python/pytest-fixture-classes 1.0.4: Fixtures as classes
+dev-python/pytest-fixture-classes 1.0.4 2.0.1: Fixtures as classes
 dev-python/pytest-flask 1.3.0: A set of pytest fixtures to test Flask applications
 dev-python/pytest-forked 1.7.5-r1: Run tests in isolated forked subprocesses
 dev-python/pytest-freezer 0.4.9: Pytest plugin providing a fixture interface for spulec/freezegun
@@ -9794,7 +9794,7 @@ dev-python/trustme 1.2.1-r1 1.2.1-r2: #1 quality TLS certs while you wait, for t
 dev-python/truststore 0.10.5: Verify certificates using native system trust stores
 dev-python/tubes 0.2.1: Flow control and backpressure for event-driven applications
 dev-python/tuf 7.0.1: A secure updater framework for Python
-dev-python/turbohtml 1.17.2 1.17.4 1.17.5: A fast, fully typed HTML toolkit for Python, powered by a C-accelerated core
+dev-python/turbohtml 1.17.5: A fast, fully typed HTML toolkit for Python, powered by a C-accelerated core
 dev-python/twine 7.0.0: Collection of utilities for publishing packages on PyPI
 dev-python/twisted 26.10.0: An asynchronous networking framework written in Python
 dev-python/twython 3.9.1-r1: An easy way to access Twitter data with Python
@@ -11054,7 +11054,7 @@ dev-util/icemon 3.3_p20250520: Monitor program for use with Icecream compile clu
 dev-util/imediff 1.1.2.1 3.4.0 3.4.1: 2-way/3-way merge tool (CLI, Ncurses)
 dev-util/include-what-you-use 0.26 0.27: Find unused include directives in C/C++ programs
 dev-util/indent 2.2.13-r1: Indent program source files
-dev-util/intel-graphics-compiler 2.43.2-r1 2.43.11: LLVM-based OpenCL compiler for OpenCL targetting Intel Gen graphics hardware
+dev-util/intel-graphics-compiler 2.43.2-r1 2.43.11 2.44.5: LLVM-based OpenCL compiler for OpenCL targetting Intel Gen graphics hardware
 dev-util/intel-graphics-compiler-bin 1.0.17791.9: LLVM-based OpenCL compiler for OpenCL targetting Intel Gen graphics hardware
 dev-util/intel-graphics-system-controller 1.3.2 1.4.2: Intel graphics system controller firmware update library
 dev-util/intel-ocl-sdk 18.1.0.015-r1: Intel's implementation of the OpenCL standard
@@ -12148,7 +12148,7 @@ gnome-extra/gnome-shell-extension-applications-overview-tooltip 24 24-r1: Show t
 gnome-extra/gnome-shell-extension-bing-wallpaper 53 54: Change your wallpaper daily to the bing.com background image
 gnome-extra/gnome-shell-extension-control-blur-effect-on-lock-screen 20241110: Control the blur effect on gnome-shell lock screen
 gnome-extra/gnome-shell-extension-dash-to-panel 73 74: An icon taskbar for the Gnome Shell
-gnome-extra/gnome-shell-extension-desktop-icons-ng 51.4.0 51.5.0: Desktop icon support for GNOME Shell
+gnome-extra/gnome-shell-extension-desktop-icons-ng 51.4.0 51.5.0 51.6.0: Desktop icon support for GNOME Shell
 gnome-extra/gnome-shell-extension-gsconnect 72 73 74: KDE Connect implementation for GNOME
 gnome-extra/gnome-shell-extension-lockscreen-studio 1.1.2 1.2.1 1.2.1-r1: Customization extension for the gnome-shell lock screen
 gnome-extra/gnome-shell-extension-no-screenshot-box 20260716: Customize the GNOME Shell screenshot area selector
@@ -12278,7 +12278,7 @@ gui-libs/greetd 0.10.0-r1 0.10.3-r1: ipc based login daemon
 gui-libs/gtk 4.18.6-r1 4.20.4-r1 4.22.5-r1: GTK is a multi-platform toolkit for creating graphical user interfaces
 gui-libs/gtk-layer-shell 0.10.1: Library to create desktop components for Wayland using the Layer Shell protocol
 gui-libs/gtk4-layer-shell 1.1.1-r1 1.3.0: A library for using the Layer Shell Wayland protocol with GTK4
-gui-libs/gtksourceview 5.18.0 5.20.0: A text widget implementing syntax highlighting and other features
+gui-libs/gtksourceview 5.20.0 5.22.1: A text widget implementing syntax highlighting and other features
 gui-libs/kddockwidgets 2.4.1 2.5.1: KDAB's Dock Widget Framework for Qt
 gui-libs/libadwaita 1.8.7 1.9.3 1.9.4: Building blocks for modern GNOME applications
 gui-libs/libdecor 0.2.5 9999: A client-side decorations library for Wayland clients
@@ -13180,7 +13180,7 @@ media-gfx/graphicsmagick 1.3.48 1.3.49 1.3.50 9999: Collection of tools and libr
 media-gfx/graphite2 1.3.14_p20210810-r5: Library providing rendering capabilities for complex non-Roman writing systems
 media-gfx/graphviz 15.1.0 16.1.0: Open Source Graph Visualization Software
 media-gfx/gscan2pdf 2.13.5: Scan documents, perform OCR, produce PDFs and DjVus
-media-gfx/gthumb 3.12.12: Image viewer and browser for Gnome
+media-gfx/gthumb 3.12.12 4.0.4: Image viewer and browser for Gnome
 media-gfx/gtkimageview 1.6.4: A simple image viewer widget for GTK
 media-gfx/hp2xx 3.4.4-r4: Convert Hewlett-Packard's HP-GL plotter language to other graphics formats
 media-gfx/hugin 2025.0.1 2026.0.0 9999: GUI for the creation & processing of panoramic images
@@ -15140,7 +15140,7 @@ net-libs/libsearpc 3.3.0-r5: Simple C language RPC framework
 net-libs/libsignal-protocol-c 2.3.3-r1: Signal Protocol C Library
 net-libs/libslirp 4.9.1 4.9.3: A TCP-IP emulator used to provide virtual networking services
 net-libs/libsmi 0.5.0-r5: A Library to Access SMI MIB Information
-net-libs/libsoup 2.74.3-r1 3.6.6: HTTP client/server library for GNOME
+net-libs/libsoup 2.74.3-r1 3.6.6 3.8.2: HTTP client/server library for GNOME
 net-libs/libsrsirc 0.0.14-r2 0.0.14.1: Lightweight, cross-platform IRC library
 net-libs/libsrtp 1.6.0-r1 2.4.2 2.6.0: Open-source implementation of the Secure Real-time Transport Protocol (SRTP)
 net-libs/libssh 0.11.5 0.12.2 9999: Access a working SSH implementation by means of a library
@@ -17352,7 +17352,7 @@ sys-apps/file 5.46-r3 5.47-r1 5.47-r2 5.47-r3 5.48 9999: Identify a file's forma
 sys-apps/findutils 4.10.0 4.11.0: GNU utilities for finding files
 sys-apps/firejail 0.9.76 0.9.80: Security sandbox for any type of processes
 sys-apps/fix-gnustack 0.1-r1: Utility to report and remove the executable flag from an ELF object's GNU_STACK
-sys-apps/flashrom 1.5.1 1.6.0 1.7.0: Utility for reading, writing, erasing and verifying flash ROM chips
+sys-apps/flashrom 1.5.1 1.7.0 1.8.0: Utility for reading, writing, erasing and verifying flash ROM chips
 sys-apps/flatpak 1.18.4 1.18.6: Linux application sandboxing and distribution framework
 sys-apps/fwts 22.03.00 23.11.00 24.03.00: Firmware Test Suite
 sys-apps/fwupd 2.1.7 2.1.8 2.1.9 2.1.10: Aims to make updating firmware on Linux automatic, safe and reliable
@@ -18001,10 +18001,10 @@ sys-kernel/dkms 3.4.3 3.4.4 3.4.5 3.5.1 9999: Dynamic Kernel Module Support
 sys-kernel/dracut 110-r5 111-r2 112 113-r1 9999: Generic initramfs generation tool
 sys-kernel/dracut-crypt-ssh 1.0.8-r2: Early unlocking of encrypted systems via ssh for dracut
 sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 4.3.18-r2 9999: Gentoo automatic kernel building scripts
-sys-kernel/gentoo-kernel 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 7.3.9 7.3.10: Linux kernel built with Gentoo patches
-sys-kernel/gentoo-kernel-bin 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 7.3.9 7.3.10: Pre-built Linux kernel with Gentoo patches
-sys-kernel/gentoo-kernel-modprep 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 7.3.9 7.3.10: Minimal subset of gentoo-kernel-bin for building modules, for containers
-sys-kernel/gentoo-sources 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 7.3.9 7.3.10: Full sources including the Gentoo patchset for the 7.3 kernel tree
+sys-kernel/gentoo-kernel 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 6.18.70 7.3.9 7.3.10: Linux kernel built with Gentoo patches
+sys-kernel/gentoo-kernel-bin 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 6.18.70 7.3.9 7.3.10: Pre-built Linux kernel with Gentoo patches
+sys-kernel/gentoo-kernel-modprep 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 6.18.70 7.3.9 7.3.10: Minimal subset of gentoo-kernel-bin for building modules, for containers
+sys-kernel/gentoo-sources 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.70 7.3.9 7.3.10: Full sources including the Gentoo patchset for the 7.3 kernel tree
 sys-kernel/git-sources 7.4_rc1 7.4_rc2 7.4_rc3 7.4_rc4 7.4_rc5 7.4_rc6 7.4_rc7: The very latest -git version of the Linux kernel
 sys-kernel/gnumach 1.8_p20260224 1.8_p20260330 1.8_p20260630 9999: GNU Mach microkernel, for the Hurd
 sys-kernel/hurd 0.9_p20251029 0.9_p20260331 0.9_p20260630 9999: GNU Hurd is the GNU project's replacement for UNIX
@@ -18026,8 +18026,8 @@ sys-kernel/scx 1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 1.1.5: sched_ext schedulers and too
 sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1 1.2.0: DBUS on-demand loader of sched-ext schedulers
 sys-kernel/udev-hid-bpf 2.2.0_p20251121 2.3.0_p20260703: Automatic HID-BPF loader based on udev events for device workarounds
 sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based POSIX initramfs generator with TOML definitions
-sys-kernel/vanilla-kernel 6.1.195 6.1.196 6.1.9999 6.6.165 6.6.166 6.6.9999 6.12.122 6.12.123 6.12.9999 6.18.68 6.18.69 6.18.9999 7.3.9 7.3.10: Linux kernel built from vanilla upstream sources
-sys-kernel/vanilla-sources 6.1.196 6.6.166 6.12.123 6.18.69 7.3.10: Full sources for the Linux kernel
+sys-kernel/vanilla-kernel 6.1.195 6.1.196 6.1.9999 6.6.165 6.6.166 6.6.9999 6.12.122 6.12.123 6.12.9999 6.18.68 6.18.69 6.18.70 6.18.9999 7.3.9 7.3.10: Linux kernel built from vanilla upstream sources
+sys-kernel/vanilla-sources 6.1.196 6.6.166 6.12.123 6.18.70 7.3.10: Full sources for the Linux kernel
 sys-kernel/virtme-ng 1.41 1.42: Quickly build and run kernels inside a virtualized snapshot of your live system
 sys-kernel/zen-sources 7.3.6: The Zen Kernel Live Sources
 sys-libs/argp-standalone 1.5.0: Standalone argp library for use with musl
@@ -18217,7 +18217,7 @@ virtual/commonlisp 0-r1: Virtual for Common Lisp
 virtual/cron 0-r3: Virtual for cron
 virtual/daemontools 0: Virtual for daemontools
 virtual/dev-manager 0-r2: Virtual for the device filesystem manager
-virtual/dist-kernel 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 7.3.9 7.3.10: Virtual to depend on any Distribution Kernel
+virtual/dist-kernel 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 6.18.70 7.3.9 7.3.10: Virtual to depend on any Distribution Kernel
 virtual/dotnet-sdk 6.0-r2 7.0-r1 8.0 9.0 10.0 10.0-r1 11.0: Virtual for .NET SDK
 virtual/editor 0-r8: Virtual for editor
 virtual/fam 0-r1: A virtual package to choose between gamin and fam
@@ -18247,7 +18247,7 @@ virtual/libcrypt 1-r2 2 2-r1: Virtual for libcrypt.so
 virtual/libelf 2-r1 3-r1: Virtual for libelf.so.1 provider dev-libs/elfutils
 virtual/libiconv 0-r2: Virtual for the GNU conversion library
 virtual/libintl 0-r2: Virtual for the GNU Internationalization Library
-virtual/libpcre2-internals 10.47 10.48 10.49: Virtual for dev-libs/libpcre2 internals
+virtual/libpcre2-internals 10.47 10.48 10.49 10.50: Virtual for dev-libs/libpcre2 internals
 virtual/libudev 251-r2 257: Virtual for libudev providers
 virtual/libusb 0-r2 1-r2: Virtual for libusb
 virtual/linux-sources 3-r8 3-r9: Virtual for Linux kernel sources
