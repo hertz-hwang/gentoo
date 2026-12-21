@@ -1003,7 +1003,7 @@ app-admin/hcloud 1.65.0 1.71.0: A command-line interface for Hetzner Cloud
 app-admin/hddtemp 0.3_beta15-r29: A simple utility to read the temperature of SMART capable hard drives
 app-admin/helm 3.17.2 3.18.6 3.19.0 3.19.2 4.2.4: Kubernetes Package Manager
 app-admin/ide-smart 1.4-r3: A tool to read SMART information from harddiscs
-app-admin/ig 0.58.1: Tools and framework for data collection and system inspection using eBPF
+app-admin/ig 0.59.1: Tools and framework for data collection and system inspection using eBPF
 app-admin/integrit 4.2_rc1: file integrity verification program
 app-admin/keepass 2.57 2.61 2.61.1: A free, open source, light-weight and easy-to-use password manager
 app-admin/keepassxc 2.8.0_beta1 2.8.0: KeePassXC - KeePass Cross-platform Community Edition
@@ -1384,7 +1384,7 @@ app-containers/cosign 2.5.0 2.6.1 3.0.3 3.1.0 3.1.3: container signing utility
 app-containers/cri-o 1.36.1-r1 1.36.5: OCI-based implementation of Kubernetes Container Runtime Interface
 app-containers/cri-tools 1.33.0 1.35.0 1.36.0 1.37.0: CLI and validation tools for Kubelet Container Runtime (CRI)
 app-containers/crun 1.19.1 1.20 1.21 1.25.1 1.28-r1 1.29.1-r1 1.30.1 1.31: Fast and low-memory footprint OCI Container Runtime fully written in C
-app-containers/devcontainer 0.90.0 0.91.0 0.92.0: Reference implementation of the Development Containers specification
+app-containers/devcontainer 0.91.0 0.92.0 0.93.0: Reference implementation of the Development Containers specification
 app-containers/distrobox 1.8.2.5 1.8.2.6 9999: Use any Linux distribution inside your terminal (powered by docker/podman)
 app-containers/distrobuilder 2.1 3.0-r1 3.1 3.2 3.3.1 3.4.0: System container image builder for LXC and incus
 app-containers/dive 0.13.1: terminal based UI to manage kubernetes clusters
@@ -1780,7 +1780,7 @@ app-doc/casting-spels-emacs 19-r4: Casting SPELs in Lisp - A Comic Book (Emacs L
 app-doc/cppman 0.6.0 0.6.3: C++ man pages for Linux, with source from cplusplus.com and cppreference.com
 app-doc/csound-manual 6.16: The Csound reference manual
 app-doc/devmanual 0_pre20260901 9999: The Gentoo Development Guide
-app-doc/dita-ot-bin 4.4.1 4.4.2: Darwin Information Typing Architecture - Open Toolkit publishing engine
+app-doc/dita-ot-bin 4.4.2: Darwin Information Typing Architecture - Open Toolkit publishing engine
 app-doc/diveintopython 3-r2: 'Dive Into Python' by Mark Pilgrim - Python 3
 app-doc/e16-docs 0.16.8.0.2-r2: The E16 online help
 app-doc/eclass-manpages 20260904 20261206 99999999: Collection of Gentoo eclass manpages
@@ -1907,7 +1907,7 @@ app-emacs/ace-window 0.10.0: Quickly switch windows in Emacs
 app-emacs/acp 0.18.1 0.20.2 0.20.3 0.21.1 9999: Agent Client Protocol implementation for GNU Emacs
 app-emacs/actionscript-mode 7.2.2_p20180527-r1: A major mode for GNU Emacs for editing Actionscript 3 files
 app-emacs/adaptive-wrap 0.8: Smart line-wrapping with wrap-prefix
-app-emacs/agent-shell 0.89.4 0.98.4 0.99.10 1.0.4 1.0.7 9999: Many native agentic integrations inside GNU Emacs
+app-emacs/agent-shell 0.89.4 0.98.4 0.99.10 1.0.4 1.0.7 1.0.9 9999: Many native agentic integrations inside GNU Emacs
 app-emacs/agitjo 2.0.0: Manage Forgejo PRs with AGit-Flow in Emacs
 app-emacs/alert 1.3_p20260316: Growl-style notification system for Emacs
 app-emacs/all-the-icons 5.0.0_p20230316: Various icon fonts propertized for Emacs
@@ -2601,7 +2601,7 @@ app-i18n/kakasi 2.3.6-r2: Converts Japanese text between kanji, kana, and romaji
 app-i18n/kanjipad 2.0.0-r1: Japanese handwriting recognition tool
 app-i18n/kcc 1.0: Kanji code converter
 app-i18n/libcangjie 1.4.0: Library implementing the Cangjie input method
-app-i18n/libchewing 0.5.1-r1 0.10.3: The intelligent phonetic input method library
+app-i18n/libchewing 0.5.1-r1 0.13.1: The intelligent phonetic input method library
 app-i18n/libhangul 0.1.0-r1 0.2.0: Library for hangul input method logic, hanja dictionary
 app-i18n/libime 1.1.14 1.1.15 1.1.16 1.1.17 1.1.18: Fcitx5 Next generation of fcitx
 app-i18n/libpinyin 2.8.1 2.10.3 9999: Libraries for handling of Hanyu Pinyin and Zhuyin Fuhao
@@ -3051,7 +3051,7 @@ app-office/gnumeric 1.12.61 1.12.62: The GNOME Spreadsheet
 app-office/grisbi 3.0.4-r1 3.90.1: Grisbi is a personal accounting application for Linux
 app-office/homebank 5.9.7 5.10.2: Free, easy, personal accounting for everyone
 app-office/impressive 0.13.2: Stylish way of giving presentations with Python
-app-office/joplin-desktop 3.7.22 3.7.24: Secure note taking and to-do app with synchronization capabilities
+app-office/joplin-desktop 3.7.24 3.7.27: Secure note taking and to-do app with synchronization capabilities
 app-office/kmymoney 5.2.2_p20260906: Personal finance manager based on KDE Frameworks
 app-office/kraft 2.0.0: Quotes and invoices manager for small enterprises
 app-office/ktimetracker 6.0.0: Todo management and time tracker
@@ -4219,7 +4219,7 @@ dev-embedded/platformio 6.1.19-r2 6.2.0-r1: An open source ecosystem for IoT dev
 dev-embedded/ponyprog 3.1.4_p20250501-r1: EEPROM and microcontroller programmer/flasher
 dev-embedded/powersoftplus-libftdi 0.1.8-r1: Library which includes a table of VIDs and PIDs of Ever UPS devices
 dev-embedded/raspberrypi-utils 0_p20261026: Raspberry Pi userspace utilities
-dev-embedded/rpi-eeprom 28.24_p1 28.32 28.36 28.41: Updater for Raspberry Pi 4/5 bootloader and the VL805 USB controller
+dev-embedded/rpi-eeprom 28.24_p1 28.36 28.41: Updater for Raspberry Pi 4/5 bootloader and the VL805 USB controller
 dev-embedded/sdcc 4.5.0 9999: Small device C compiler (for various microprocessors)
 dev-embedded/smdk-dltool 0.20-r4: Tool to communicate with Samsung SMDK boards
 dev-embedded/srecord 1.64-r1: A collection of powerful tools for manipulating EPROM load files
@@ -5367,7 +5367,7 @@ dev-lang/dafny-bin 4.11.0-r2: Verification-aware programming language
 dev-lang/deno-bin 2.9.8 2.9.9: Modern runtime for JavaScript and TypeScript
 dev-lang/duktape 2.7.0-r3: Embeddable Javascript engine
 dev-lang/dzaima-bqn 0.2.2 9999: A BQN language implementation written in Java, also know as dbqn
-dev-lang/eisl 5.69 5.80: Interpreter and compiler compatible with the ISLisp standard
+dev-lang/eisl 5.69 5.80 5.85: Interpreter and compiler compatible with the ISLisp standard
 dev-lang/elixir 1.16.3-r2 1.16.3-r3 1.17.3-r2 1.17.3-r3 1.18.5 1.18.6 1.19.6 1.19.7 1.20.4 1.20.5: Elixir programming language
 dev-lang/elpi 1.19.6-r2 2.0.7-r1: Embeddable Lambda Prolog Interpreter in OCaml
 dev-lang/erlang 26.2.1-r1 26.2.5.16 26.2.5.20 27.3.4.6 27.3.4.11 28.1 28.2 28.3 28.3.1 28.5.0.3 29.0: Erlang programming language, runtime environment and libraries (OTP)
@@ -5743,7 +5743,7 @@ dev-libs/libgudev 238-r2: GObject bindings for libudev
 dev-libs/libgusb 0.4.9: GObject wrapper for libusb
 dev-libs/libgweather 4.4.4 4.6.0: Location and timezone database and weather-lookup library
 dev-libs/libhid 0.2.17-r1: Provides a generic and flexible way to access and interact with USB HID devices
-dev-libs/libical 3.0.20-r2 4.0.8: Implementation of basic iCAL protocols
+dev-libs/libical 3.0.20-r2 4.0.8 4.0.9: Implementation of basic iCAL protocols
 dev-libs/libiconv 1.18 1.19.1: GNU charset conversion library for libc which doesn't implement it
 dev-libs/libigloo 0.9.5: Generic framework for C development - used by the Icecast project
 dev-libs/libinjection 3.10.0_p20250228: A SQL/SQLI tokenizer parser analyzer
@@ -8180,7 +8180,7 @@ dev-perl/YAML-PP 0.39.0-r1: YAML 1.2 processor in perl
 dev-perl/YAML-Syck 1.340.0 1.360.0: Fast, lightweight YAML loader and dumper
 dev-perl/YAML-Tiny 1.760.0-r1: Read/Write YAML files with as little code as possible
 dev-perl/ZMQ-Constants 1.40.0-r1: Constants for libzmq
-dev-perl/ZMQ-FFI 1.190.0: Version agnostic Perl bindings for zeromq using ffi
+dev-perl/ZMQ-FFI 1.190.0-r1: Version agnostic Perl bindings for zeromq using ffi
 dev-perl/aliased 0.340.0-r2: Use shorter versions of class names
 dev-perl/asa 1.40.0: Lets your class/object say it works like something else
 dev-perl/autobox 3.0.2: Call methods on native types
@@ -8763,7 +8763,7 @@ dev-python/identify 2.6.20: File identification library for Python
 dev-python/idna 3.20 3.21 3.22: Internationalized Domain Names in Applications (IDNA)
 dev-python/ifaddr 0.2.0: Enumerate IP addresses on the local network adapters
 dev-python/ijson 3.6.0: Iterative JSON parser with a Pythonic interface
-dev-python/imageio 2.38.2: Python library for reading and writing image data
+dev-python/imageio 2.38.2 2.39.0: Python library for reading and writing image data
 dev-python/imageio-ffmpeg 0.8.2: FFMPEG wrapper for Python
 dev-python/imagesize 2.0.1: Pure Python module for getting image size from png/jpeg/jpeg2000/gif files
 dev-python/imapclient 4.1.0 4.2.0 4.3.0: easy-to-use, pythonic, and complete IMAP client library
@@ -9311,7 +9311,7 @@ dev-python/pypugjs 7.0.0: Pug (Jade) syntax adapter for Django, Jinja2 and Mako 
 dev-python/pypy-exe 8.0.1 8.1.1: PyPy executable (build from source)
 dev-python/pypy-exe-bin 8.0.1 8.1.1: PyPy executable (pre-built version)
 dev-python/pyqt-builder 1.21.0 1.22.0: The PEP 517 compliant PyQt build system
-dev-python/pyqt6 6.12.1: Python bindings for the Qt framework
+dev-python/pyqt6 6.12.1 6.12.2: Python bindings for the Qt framework
 dev-python/pyqt6-pdf 6.140.1: Python bindings for QtPdf
 dev-python/pyqt6-sip 13.13.1 13.13.2: sip module support for PyQt6
 dev-python/pyqt6-webengine 6.140.1: Python bindings for QtWebEngine
@@ -9637,7 +9637,7 @@ dev-python/simpleeval 1.0.8: A simple, safe single expression evaluator library
 dev-python/simplejson 4.3.0: Simple, fast, extensible JSON encoder/decoder for Python
 dev-python/simplekml 1.3.6: Enables you to generate KML with as little effort as possible
 dev-python/simpy 4.1.2: Object-oriented, process-based discrete-event simulation language
-dev-python/sip 6.17.3 6.17.4: Python bindings generator for C/C++ libraries
+dev-python/sip 6.17.3 6.17.4 6.17.5: Python bindings generator for C/C++ libraries
 dev-python/siphash24 1.9: Streaming-capable SipHash-1-3 and SipHash-2-4 Implementation
 dev-python/six 1.17.0: Python 2 and 3 compatibility library
 dev-python/slixmpp 1.16.0 1.18.0: Python 3 library for XMPP
@@ -9946,42 +9946,42 @@ dev-python/zstandard 0.25.0-r1 0.26.0: Zstandard Bindings for Python
 dev-python/zxcvbn 4.5.0: Realistic password strength estimator
 dev-qt/qlementine 1.4.2: Modern QStyle for desktop Qt6 applications
 dev-qt/qt-creator 21.0.0 21.0.1 9999: Lightweight IDE for C++/QML development centering around Qt
-dev-qt/qt-docs 6.11.3_p202610220312 6.12.1_p202611180426: Qt6 documentation and examples for Qt Creator and other tools
-dev-qt/qt3d 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: 3D rendering module for the Qt6 framework
-dev-qt/qt5compat 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module containing the unsupported Qt 5 APIs
-dev-qt/qtbase 6.11.3-r2 6.12.1-r2 6.12.9999 6.13.9999 6.9999: Cross-platform application development framework
+dev-qt/qt-docs 6.12.1_p202611180426: Qt6 documentation and examples for Qt Creator and other tools
+dev-qt/qt3d 6.12.1 6.12.9999 6.13.9999 6.9999: 3D rendering module for the Qt6 framework
+dev-qt/qt5compat 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module containing the unsupported Qt 5 APIs
+dev-qt/qtbase 6.12.1-r2 6.12.9999 6.13.9999 6.9999: Cross-platform application development framework
 dev-qt/qtcanvaspainter 6.12.1 6.12.9999 6.13.9999 6.9999: Accelerated 2D painting solution for Qt Quick and QRhi-based render targets
-dev-qt/qtcharts 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Chart component library for the Qt6 framework
-dev-qt/qtconnectivity 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Bluetooth and NFC support library for the Qt6 framework
-dev-qt/qtdeclarative 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt Declarative (Quick 2)
-dev-qt/qtgraphs 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Graphs component library for the Qt6 framework
-dev-qt/qthttpserver 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: HTTP server functionality for the Qt6 framework
-dev-qt/qtimageformats 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Additional format plugins for the Qt image I/O system
-dev-qt/qtlanguageserver 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Implementation of the Language Server Protocol for Qt
-dev-qt/qtlocation 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Location (places, maps, navigation) library for the Qt6 framework
-dev-qt/qtmultimedia 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Multimedia (audio, video, radio, camera) library for the Qt6 framework
-dev-qt/qtnetworkauth 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Network authorization library for the Qt6 framework
+dev-qt/qtcharts 6.12.1 6.12.9999 6.13.9999 6.9999: Chart component library for the Qt6 framework
+dev-qt/qtconnectivity 6.12.1 6.12.9999 6.13.9999 6.9999: Bluetooth and NFC support library for the Qt6 framework
+dev-qt/qtdeclarative 6.12.1 6.12.9999 6.13.9999 6.9999: Qt Declarative (Quick 2)
+dev-qt/qtgraphs 6.12.1 6.12.9999 6.13.9999 6.9999: Graphs component library for the Qt6 framework
+dev-qt/qthttpserver 6.12.1 6.12.9999 6.13.9999 6.9999: HTTP server functionality for the Qt6 framework
+dev-qt/qtimageformats 6.12.1 6.12.9999 6.13.9999 6.9999: Additional format plugins for the Qt image I/O system
+dev-qt/qtlanguageserver 6.12.1 6.12.9999 6.13.9999 6.9999: Implementation of the Language Server Protocol for Qt
+dev-qt/qtlocation 6.12.1 6.12.9999 6.13.9999 6.9999: Location (places, maps, navigation) library for the Qt6 framework
+dev-qt/qtmultimedia 6.12.1 6.12.9999 6.13.9999 6.9999: Multimedia (audio, video, radio, camera) library for the Qt6 framework
+dev-qt/qtnetworkauth 6.12.1 6.12.9999 6.13.9999 6.9999: Network authorization library for the Qt6 framework
 dev-qt/qtpbfimageplugin 5.2-r1: Qt image plugin for displaying Mapbox vector tiles
-dev-qt/qtpositioning 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Physical position determination library for the Qt6 framework
-dev-qt/qtquick3d 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module and API for defining 3D content in Qt QuickTools
-dev-qt/qtquicktimeline 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module for keyframe-based timeline construction
-dev-qt/qtremoteobjects 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Inter-Process Communication (IPC) library for the Qt6 framework
-dev-qt/qtscxml 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: State Chart XML (SCXML) support library for the Qt6 framework
-dev-qt/qtsensors 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Hardware sensor access library for the Qt6 framework
-dev-qt/qtserialbus 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module to access CAN, ModBus, and other industrial serial buses and protocols
-dev-qt/qtserialport 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Serial port abstraction library for the Qt6 framework
-dev-qt/qtshadertools 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt APIs and Tools for Graphics Pipelines
-dev-qt/qtspeech 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Text-to-speech library for the Qt6 framework
-dev-qt/qtsvg 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: SVG rendering library for the Qt6 framework
-dev-qt/qttasktree 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Module to compose and execute asynchronous task workflows for the Qt6 framework
-dev-qt/qttools 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt Tools Collection
-dev-qt/qttranslations 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Translation files for the Qt6 framework
-dev-qt/qtvirtualkeyboard 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Customizable input framework and virtual keyboard for Qt
-dev-qt/qtwayland 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Toolbox for making Qt based Wayland compositors
-dev-qt/qtwebchannel 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Qt WebChannel
-dev-qt/qtwebengine 6.11.3 6.140.0 6.140.1 6.140.9999 6.9999: Library for rendering dynamic web content in Qt6 C++ and QML applications
-dev-qt/qtwebsockets 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Implementation of the WebSocket protocol for the Qt6 framework
-dev-qt/qtwebview 6.11.3 6.12.1 6.12.9999 6.13.9999 6.9999: Module for displaying web content in a QML application using the Qt6 framework
+dev-qt/qtpositioning 6.12.1 6.12.9999 6.13.9999 6.9999: Physical position determination library for the Qt6 framework
+dev-qt/qtquick3d 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module and API for defining 3D content in Qt QuickTools
+dev-qt/qtquicktimeline 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module for keyframe-based timeline construction
+dev-qt/qtremoteobjects 6.12.1 6.12.9999 6.13.9999 6.9999: Inter-Process Communication (IPC) library for the Qt6 framework
+dev-qt/qtscxml 6.12.1 6.12.9999 6.13.9999 6.9999: State Chart XML (SCXML) support library for the Qt6 framework
+dev-qt/qtsensors 6.12.1 6.12.9999 6.13.9999 6.9999: Hardware sensor access library for the Qt6 framework
+dev-qt/qtserialbus 6.12.1 6.12.9999 6.13.9999 6.9999: Qt module to access CAN, ModBus, and other industrial serial buses and protocols
+dev-qt/qtserialport 6.12.1 6.12.9999 6.13.9999 6.9999: Serial port abstraction library for the Qt6 framework
+dev-qt/qtshadertools 6.12.1 6.12.9999 6.13.9999 6.9999: Qt APIs and Tools for Graphics Pipelines
+dev-qt/qtspeech 6.12.1 6.12.9999 6.13.9999 6.9999: Text-to-speech library for the Qt6 framework
+dev-qt/qtsvg 6.12.1 6.12.9999 6.13.9999 6.9999: SVG rendering library for the Qt6 framework
+dev-qt/qttasktree 6.12.1 6.12.9999 6.13.9999 6.9999: Module to compose and execute asynchronous task workflows for the Qt6 framework
+dev-qt/qttools 6.12.1 6.12.9999 6.13.9999 6.9999: Qt Tools Collection
+dev-qt/qttranslations 6.12.1 6.12.9999 6.13.9999 6.9999: Translation files for the Qt6 framework
+dev-qt/qtvirtualkeyboard 6.12.1 6.12.9999 6.13.9999 6.9999: Customizable input framework and virtual keyboard for Qt
+dev-qt/qtwayland 6.12.1 6.12.9999 6.13.9999 6.9999: Toolbox for making Qt based Wayland compositors
+dev-qt/qtwebchannel 6.12.1 6.12.9999 6.13.9999 6.9999: Qt WebChannel
+dev-qt/qtwebengine 6.140.0 6.140.1 6.140.9999 6.9999: Library for rendering dynamic web content in Qt6 C++ and QML applications
+dev-qt/qtwebsockets 6.12.1 6.12.9999 6.13.9999 6.9999: Implementation of the WebSocket protocol for the Qt6 framework
+dev-qt/qtwebview 6.12.1 6.12.9999 6.13.9999 6.9999: Module for displaying web content in a QML application using the Qt6 framework
 dev-ruby/GeoRuby 2.5.2-r2: Ruby data holder for OGC Simple Features
 dev-ruby/abbrev 0.1.2: Calculates a set of unique abbreviations for a given set of strings
 dev-ruby/abstract 1.0.0-r5: Library which enable you to define abstract method in Ruby
@@ -11274,7 +11274,7 @@ dev-vcs/darcs 2.16.5-r6 2.18.5-r1: a distributed, interactive, smart revision co
 dev-vcs/easygit 1.7.5.2-r1: Easy GIT (eg), a frontend for git designed for former cvs and svn users
 dev-vcs/fossil 2.26 2.27 2.28: Simple, high-reliability, source control management, and more
 dev-vcs/gagit 4 5: Gentoo AGit workflow tool
-dev-vcs/git 2.52.0 2.53.0 2.54.0 2.55.0 2.56.0 2.56.0-r1 2.56.1 9999 9999-r1 9999-r2 9999-r3: Stupid content tracker: distributed VCS designed for speed and efficiency
+dev-vcs/git 2.52.0 2.53.0 2.54.0 2.55.0 2.56.0 2.56.0-r1 2.56.1 2.98.0 9999 9999-r1 9999-r2 9999-r3: Stupid content tracker: distributed VCS designed for speed and efficiency
 dev-vcs/git-absorb 0.7.0 0.8.0 0.9.0: Automatically absorb staged changes into git current branch
 dev-vcs/git-annex 10.20230802 10.20260601: manage files with git, without checking their contents into git
 dev-vcs/git-big-picture 1.3.0 1.3.0-r1 1.4.2: Visualization tool for Git repositories
@@ -12243,7 +12243,7 @@ gui-apps/grim 1.5.0 9999: Grab images from a Wayland compositor
 gui-apps/gtkgreet 0.8 9999: gtk based greeter for greetd
 gui-apps/kanshi 1.9.0: dynamic display configuration (autorandr for wayland)
 gui-apps/labwc-menu-generator 0.2.2 9999: Simple, lightweight, Labwc/Openbox XML-menu generator
-gui-apps/labwc-tweaks 0.2.0 9999: Qt configuration tool for labwc
+gui-apps/labwc-tweaks 0.2.0 0.3.0 9999: Qt configuration tool for labwc
 gui-apps/lavalauncher 2.1.1 9999: Simple launcher for wayland
 gui-apps/liquidshell 1.10.1: Basic desktop shell using QtWidgets
 gui-apps/lxqt-clip 2.5.0: Clipboard History Applet for X11 and Wayland
@@ -12772,9 +12772,9 @@ lxqt-base/lxqt-sudo 2.4.0 2.5.0: LXQt GUI frontend for sudo
 lxqt-base/lxqt-wayland-session 0.4.0 0.5.0: LXQt Wayland Session Support
 mail-client/aerc 0.20.1 0.21.0 9999: Email client for your terminal
 mail-client/alpine 2.26-r5 2.29.9 2.29.99_p20260616: An easy to use text-based based mail and news client
-mail-client/balsa 2.6.4-r2 2.6.4-r3 2.6.5: Email client for GNOME
+mail-client/balsa 2.6.5: Email client for GNOME
 mail-client/bower 1.0: Curses terminal client for the Notmuch email system
-mail-client/claws-mail 3.21.0-r2 4.4.0 9999: An email client (and news reader) based on GTK+
+mail-client/claws-mail 3.21.0-r2 4.4.0 4.4.1 9999: An email client (and news reader) based on GTK+
 mail-client/clawsker 1.4.0 1.4.1: Applet to edit Claws Mail's hidden preferences
 mail-client/evolution 3.60.2 3.62.1 3.62.2: Integrated mail, addressbook and calendaring functionality
 mail-client/geary 46.0-r1 46.0-r2 51.0: A lightweight, easy-to-use, feature-rich email client
@@ -13639,7 +13639,7 @@ media-libs/musicbrainz 5.1.0-r2: Client Library for accessing the latest XML bas
 media-libs/mutagen 1.48.1: Audio metadata tag reader and writer implemented in pure Python
 media-libs/nanosvg 20231202: Simple stupid single-header-file SVG parse
 media-libs/nas 1.9.5-r2: Network Audio System
-media-libs/netpbm 11.2.22 11.2.35 11.16.9 9999: A set of utilities for converting to/from the netpbm (and related) formats
+media-libs/netpbm 11.2.22 11.2.35 11.16.10 9999: A set of utilities for converting to/from the netpbm (and related) formats
 media-libs/noise-suppression-for-voice 1.10-r2 9999: A real-time noise suppression plugin for voice
 media-libs/nv-codec-headers 13.0.19.1 13.1.15.0: FFmpeg version of headers required to interface with Nvidias codec APIs
 media-libs/nvidia-vaapi-driver 0.0.18-r1 0.0.19: A VA-API implemention using NVIDIA's NVDEC
@@ -14045,7 +14045,7 @@ media-radio/dxcc 20191204-r1: A ham radio callsign DXCC lookup utility
 media-radio/flamp 2.2.07 2.2.14: Fldigi helper for transferring files
 media-radio/fldigi 4.2.13: Sound card based multimode software modem for Amateur Radio use
 media-radio/flmsg 4.0.23 4.0.24: Fldigi helper for creating radiograms
-media-radio/flrig 2.0.12: Transceiver control program for Amateur Radio use
+media-radio/flrig 2.0.12 2.0.13: Transceiver control program for Amateur Radio use
 media-radio/fsync-mdc1200-decode 1.0-r1 9999: Linux Fleetsync / MDC1200 decoder
 media-radio/gpredict 2.6 2.7 9999: Real-time satellite tracking and orbit prediction application
 media-radio/grig 0.9.0 0.9.1: A tool for controlling amateur radios
@@ -14799,7 +14799,7 @@ net-analyzer/ttl 0.13.3 0.15.3 0.16.1 0.17.0 0.18.0 0.19.0: Modern traceroute/mt
 net-analyzer/upnpscan 0.4-r3: Scans the network for UPnP capable devices
 net-analyzer/vnstat 2.13-r2 2.13-r3 2.14 9999: Console-based network traffic monitor that keeps statistics of network usage
 net-analyzer/webfuzzer 0.2.0-r2: Poor man's web vulnerability scanner
-net-analyzer/wireshark 4.6.10 5.0.1 9999: Network protocol analyzer (sniffer)
+net-analyzer/wireshark 4.6.10 4.6.11 5.0.1 9999: Network protocol analyzer (sniffer)
 net-analyzer/wtfis 0.14.0 0.15.0 9999: Passive hostname, domain and IP lookup tool for non-robots
 net-analyzer/xnetload 1.11.3-r1: Displays a count and a graph of the traffic over a specified network connection
 net-analyzer/xprobe 0.3-r1 0.3-r2: Active OS fingerprinting tool - this is Xprobe2
@@ -14874,9 +14874,9 @@ net-dns/openresolv 3.17.4: A framework for managing DNS information
 net-dns/pdns 5.1.7: The PowerDNS Daemon
 net-dns/pdns-recursor 5.4.9: The PowerDNS Recursor
 net-dns/pdnsd 1.2.9a-r2: Proxy DNS server with permanent caching
-net-dns/pihole 6.6-r2: A black hole for Internet advertisements
-net-dns/pihole-ftl 6.9-r3: The Pi-hole FTL engine
-net-dns/pihole-web 6.6.1: Pi-hole Dashboard for stats and more
+net-dns/pihole 6.6-r2 6.7: A black hole for Internet advertisements
+net-dns/pihole-ftl 6.9-r3 6.9.1: The Pi-hole FTL engine
+net-dns/pihole-web 6.6.1 6.6.2: Pi-hole Dashboard for stats and more
 net-dns/rbldnsd 0.998b-r4: DNS server designed to serve blacklist zones
 net-dns/redis-knot 3.5.10 3.6.2 3.6.3: Redis module for Knot DNS
 net-dns/resolv_wrapper 1.1.8: Wrapper for DNS name resolving or DNS faking
@@ -15176,8 +15176,8 @@ net-libs/neon 0.34.0 0.37.1: HTTP and WebDAV client library
 net-libs/net6 1.3.14-r2: Network access framework for IPv4/IPv6 written in C++
 net-libs/netwib 5.39.0-r1: Library of Ethernet, IP, UDP, TCP, ICMP, ARP and RARP protocols
 net-libs/nghttp2 1.70.0 1.71.0 9999: HTTP/2 C Library
-net-libs/nghttp3 1.18.0 1.19.0 9999: HTTP/3 library written in C
-net-libs/ngtcp2 1.25.0 1.26.0 9999: Implementation of the IETF QUIC Protocol
+net-libs/nghttp3 1.18.0 1.19.0 1.20.0 9999: HTTP/3 library written in C
+net-libs/ngtcp2 1.25.0 1.26.0 1.27.0 9999: Implementation of the IETF QUIC Protocol
 net-libs/nodejs 22.23.5-r1 22.24.0 24.22.3-r1 24.24.0 26.13.1-r1 26.15.0 26.15.1 99999999: A JavaScript runtime built on Chrome's V8 JavaScript engine
 net-libs/ntirpc 6.0.1: Transport Independent RPC library for nfs-ganesha
 net-libs/pacparser 1.4.6 1.5.4: Library to parse proxy auto-config files
@@ -15185,7 +15185,7 @@ net-libs/paho-mqtt-c 1.3.15 1.3.16: An Eclipse Paho C client library for MQTT fo
 net-libs/phodav 3.0-r1 3.2-r1: WebDav server implementation using libsoup
 net-libs/pjproject 2.17-r1 2.18: Open source SIP, Media, and NAT Traversal Library
 net-libs/ppp-defs 0: Shim header for net/ppp_defs.h on musl
-net-libs/quiche 0.30.0 0.30.1 9999: Implementation of the QUIC transport protocol and HTTP/3
+net-libs/quiche 0.30.0 0.30.1 0.30.2 9999: Implementation of the QUIC transport protocol and HTTP/3
 net-libs/qxmpp 1.16.3: Cross-platform C++ XMPP client and server library
 net-libs/rabbitmq-c 0.13.0 0.18.1: RabbitMQ C client
 net-libs/radcli 1.4.0: A simple RADIUS client library
@@ -15658,7 +15658,7 @@ net-p2p/amule 3.2.0 9999: aMule, the all-platform eMule p2p client
 net-p2p/arti 1.8.0 2.5.1 9999: Implementation of Tor in Rust
 net-p2p/automatic 0.9.0-r1: RSS downloader for Tranmission
 net-p2p/biglybt 4.0.0.0: Feature-filled Bittorrent client based on Azureus
-net-p2p/bitcoin-core 30.4 30.5 30.6_rc1 31.2 31.3 31.4_rc1 32.1 32.2_rc1: Reference implementation of the Bitcoin cryptocurrency
+net-p2p/bitcoin-core 30.4 30.5 30.6 31.2 31.3 31.4 32.1 32.2: Reference implementation of the Bitcoin cryptocurrency
 net-p2p/bitflu 1.52-r1: BitTorrent client, written in Perl and is designed to run as a daemon
 net-p2p/cpuminer-opt 26.1 9999: Optimized multi algo CPU miner
 net-p2p/ctorrent 3.3.2-r4: Enhanced CTorrent is a BitTorrent console client written in C and C++
@@ -18011,7 +18011,7 @@ sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 4.3.18-r2 9999: Gentoo automatic
 sys-kernel/gentoo-kernel 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 6.18.70 7.3.9 7.3.10: Linux kernel built with Gentoo patches
 sys-kernel/gentoo-kernel-bin 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 6.18.70 7.3.9 7.3.10: Pre-built Linux kernel with Gentoo patches
 sys-kernel/gentoo-kernel-modprep 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 6.18.70 7.3.9 7.3.10: Minimal subset of gentoo-kernel-bin for building modules, for containers
-sys-kernel/gentoo-sources 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.70 7.3.9 7.3.10: Full sources including the Gentoo patchset for the 7.3 kernel tree
+sys-kernel/gentoo-sources 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.70 7.3.9 7.3.10 7.4.0: Full sources including the Gentoo patchset for the 7.4 kernel tree
 sys-kernel/git-sources 7.4_rc1 7.4_rc2 7.4_rc3 7.4_rc4 7.4_rc5 7.4_rc6 7.4_rc7: The very latest -git version of the Linux kernel
 sys-kernel/gnumach 1.8_p20260224 1.8_p20260330 1.8_p20260630 9999: GNU Mach microkernel, for the Hurd
 sys-kernel/hurd 0.9_p20251029 0.9_p20260331 0.9_p20260630 9999: GNU Hurd is the GNU project's replacement for UNIX
@@ -18034,7 +18034,7 @@ sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1 1.2.0: DBUS on-demand loader of
 sys-kernel/udev-hid-bpf 2.2.0_p20251121 2.3.0_p20260703: Automatic HID-BPF loader based on udev events for device workarounds
 sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based POSIX initramfs generator with TOML definitions
 sys-kernel/vanilla-kernel 6.1.195 6.1.196 6.1.9999 6.6.165 6.6.166 6.6.9999 6.12.122 6.12.123 6.12.9999 6.18.68 6.18.69 6.18.70 6.18.9999 7.3.9 7.3.10: Linux kernel built from vanilla upstream sources
-sys-kernel/vanilla-sources 6.1.196 6.6.166 6.12.123 6.18.70 7.3.10: Full sources for the Linux kernel
+sys-kernel/vanilla-sources 6.1.196 6.6.166 6.12.123 6.18.70 7.3.10 7.4.0: Full sources for the Linux kernel
 sys-kernel/virtme-ng 1.41 1.42: Quickly build and run kernels inside a virtualized snapshot of your live system
 sys-kernel/zen-sources 7.3.10: The Zen Kernel Live Sources
 sys-libs/argp-standalone 1.5.0: Standalone argp library for use with musl
@@ -18401,7 +18401,7 @@ www-apps/element 1.12.33 1.12.36: A glossy Matrix collaboration client for the w
 www-apps/gitea 28.3.0 28.4.0 28.5.0: A painless self-hosted Git service
 www-apps/grafana-bin 12.4.17 13.1.12 13.2.8 13.3.3 13.4.0: Gorgeous metric viz, dashboards & editors for Graphite, InfluxDB & OpenTSDB
 www-apps/haunt 0.3.0: Haunt is a simple, functional, hackable static site generator
-www-apps/hugo 0.147.7 0.148.2 0.163.3: Fast static HTML and CSS website generator
+www-apps/hugo 0.147.7 0.148.2 0.163.3 0.170.1: Fast static HTML and CSS website generator
 www-apps/icingadb-web 1.2.2 1.5.0: UI for Icinga DB
 www-apps/icingaweb2 2.12.4 2.12.5 2.14.1 9999: Icinga Web 2 - Frontend for icinga2
 www-apps/icingaweb2-module-director 1.11.9 9999: Icinga Web 2 plugin for configuration
@@ -18466,7 +18466,7 @@ www-client/epiphany 49.8.1 50.6: GNOME webbrowser based on Webkit
 www-client/falkon 26.08.3 26.12.0: Cross-platform web browser using QtWebEngine
 www-client/fetch 1.0-r4: HTTP download tool built atop the HTTP fetcher library
 www-client/firefox 153.8.0 153.9.0 161.0 161.0.1 162.0 162.0.1: Firefox Web Browser
-www-client/firefox-bin 153.8.0 153.9.0 161.0 161.0.1 162.0 162.0.1: Firefox Web Browser
+www-client/firefox-bin 153.8.0 153.9.0 161.0 161.0.1 162.0 162.0.1 162.0.2: Firefox Web Browser
 www-client/firefox-l10n 153.8.0-r1 153.9.0 161.0-r1 161.0.1 162.0 162.0.1: Firefox Web Browser's translation files
 www-client/google-chrome 158.0.8127.107 159.0.8154.58 159.0.8154.107: The web browser from Google
 www-client/google-chrome-beta 160.0.8195.7 160.0.8195.19 161.0.8219.4: The web browser from Google
