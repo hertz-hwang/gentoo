@@ -1435,7 +1435,7 @@ app-crypt/asedriveiiie-serial 3.5: ASEDriveIIIe Serial Card Reader
 app-crypt/asedriveiiie-usb 3.5: ASEDriveIIIe USB Card Reader
 app-crypt/asekey 3.7-r1: ASEKey USB SIM Card Reader
 app-crypt/autofirma-bin 1.9.0: Spanish government certificate and digital signature manager
-app-crypt/badkeys 0.0.21 0.0.22 0.0.23 0.0.24: Check cryptographic keys for known weaknesses
+app-crypt/badkeys 0.0.24: Check cryptographic keys for known weaknesses
 app-crypt/bcwipe 1.9.13: Secure file removal utility
 app-crypt/bsign 0.4.5-r1: embed secure hashes (SHA1) and digital signatures (GNU Privacy Guard) into files
 app-crypt/ccid 1.8.4: CCID free software driver
@@ -1508,7 +1508,7 @@ app-crypt/md5deep 4.4: Expanded md5sum program with recursive and comparison opt
 app-crypt/md6sum 1.0-r3: A C implementation of MD6
 app-crypt/mhash 0.9.9.9-r4: Library providing a uniform interface to a large number of hash algorithms
 app-crypt/minisign 0.12 2.0.0 2.0.1: Dead simple tool to sign files and verify signatures
-app-crypt/mit-krb5 1.22.4 1.22.5: MIT Kerberos V
+app-crypt/mit-krb5 1.22.5: MIT Kerberos V
 app-crypt/mit-krb5-appl 1.0.3-r4 1.0.3-r5: Kerberized applications split from the main MIT Kerberos V distribution
 app-crypt/mkp224o 1.7.0: Vanity address generator for v3 Tor hidden service addresses
 app-crypt/monkeysphere 0.44-r2: Leverage the OpenPGP web of trust for OpenSSH and Web authentication
@@ -1895,7 +1895,7 @@ app-editors/vscode 1.150.0 1.151.0: Multiplatform Visual Studio Code from Micros
 app-editors/vscodium 1.140.06880-r1: A community-driven, freely-licensed binary distribution of Microsoft's VSCode
 app-editors/wily 1.0-r3: An emulation of ACME, Plan9's hybrid window system, shell and editor
 app-editors/wxhexeditor 0.24-r4: A cross-platform hex editor designed specially for large files
-app-editors/xemacs 21.5.36-r6 21.5.37-r2 21.5.37-r3 21.5.9999: highly customizable open source text editor and application development system
+app-editors/xemacs 21.5.36-r6 21.5.37-r2 21.5.37-r4 21.5.9999: highly customizable open source text editor and application development system
 app-editors/xmlcopyeditor 1.3.1.0-r4: XML Copy Editor is a fast, free, validating XML editor
 app-editors/xvile 9.8z 9.8z-r1: VI Like Emacs -- yet another full-featured vi clone
 app-editors/yudit 3.1.0: Free (Y)unicode text editor for all unices
@@ -2870,7 +2870,7 @@ app-misc/kanatest 0.4.8: Visual flashcard tool for memorizing the Japanese Hirag
 app-misc/khal 0.14.1: A CalDAV based calendar
 app-misc/khard 0.21.0 0.22.0: Console vCard address book
 app-misc/klavaro 3.14: Another free touch typing tutor program
-app-misc/koleo-cli 0.2.137.40 0.2.137.41: A simple CLI for koleo.pl railway planner
+app-misc/koleo-cli 0.2.137.42: A simple CLI for koleo.pl railway planner
 app-misc/kryoflux-dtc 2.6-r3 3.50_p4: KryoFlux Host Software
 app-misc/ktoblzcheck 1.49-r2: Library to check account numbers and bank codes of German banks
 app-misc/lcd4linux 0.11.0_pre20170527-r9: A small program that grabs information and displays it on an external LCD
@@ -3222,7 +3222,7 @@ app-text/a2ps 4.15.5-r1 4.15.6 4.15.7: Any to PostScript filter
 app-text/aha 0.5.1: Converts ANSI escape sequences of a unix terminal to HTML code
 app-text/aiksaurus 1.2.1-r3 1.2.1-r4: A thesaurus lib, tool, and database
 app-text/an 1.2_p6: Very fast anagram generator with dictionary lookup
-app-text/ansifilter 2.23 2.24: Handles text files containing ANSI terminal escape codes
+app-text/ansifilter 2.24 2.25: Handles text files containing ANSI terminal escape codes
 app-text/antiword 0.37-r2 0.38.2: free MS Word reader
 app-text/antixls 0.3b: Print out an XLS file with minimal formatting, or extract the data into CSV
 app-text/apvlv 0.4.0-r3: Alf's PDF/DJVU/EPUB Viewer like Vim
@@ -3423,7 +3423,7 @@ app-text/pspdftool 0.03: Tool for prepress preparation of PDF and PostScript doc
 app-text/pspresent 1.3-r2: A tool to display full-screen PostScript presentations
 app-text/pstotext 1.9-r5: Extract ASCII text from a PostScript or PDF file
 app-text/psutils 2.09 3.3.11 3.3.15 3.3.17: Utilities for manipulating PostScript documents
-app-text/qpdf 12.4.2-r1 12.4.3: Command-line tool for structural, content-preserving transformation of PDF files
+app-text/qpdf 12.4.2-r1 12.4.3 12.4.4: Command-line tool for structural, content-preserving transformation of PDF files
 app-text/qpdfview 0.5_p20240423 0.5_p20260701: Tabbed document viewer
 app-text/rarian 0.8.4 0.8.6-r1: A documentation metadata library
 app-text/recode 3.7.14: Convert files between various character sets
@@ -5403,7 +5403,7 @@ dev-lang/jsonnet 0.21.0 0.22.0: A data templating language for app and tool deve
 dev-lang/julia-bin 1.8.3-r2 1.8.5-r2 1.9.4-r2 1.10.0-r2 1.10.9-r1 1.11.5-r2 1.12.1-r1 9999: High-performance programming language for technical computing
 dev-lang/jwasm 2.19: MASM-compatible TASM-similar assembler (fork of Wasm)
 dev-lang/kotlin-bin 2.4.21 2.5.0: Statically typed language that targets the JVM and JavaScript
-dev-lang/lazarus 3.4-r1: feature rich visual programming environment emulating Delphi
+dev-lang/lazarus 3.4-r1 4.8: feature rich visual programming environment emulating Delphi
 dev-lang/lfe 2.2.0-r1 2.2.2: Lisp-flavoured Erlang, a lisp syntax front-end to the Erlang compiler
 dev-lang/lisaac 0.13.1-r2: An object prototype based language
 dev-lang/logtalk 3.47.0-r2: Open source object-oriented logic programming language
@@ -5812,7 +5812,7 @@ dev-libs/libpthread-stubs 0.5: Pthread functions stubs for platforms missing the
 dev-libs/libptytty 2.0-r1: A library for mostly OS-independent handling of pty/tty/utmp/wtmp/lastlog
 dev-libs/libpwquality 1.4.5-r2 1.4.5-r3 1.5.0: Library for password quality checking and generating random passwords
 dev-libs/libpy 0.2.5-r3: Utilities for writing C++ extension modules
-dev-libs/libqt6pas 6.2.7: Free Pascal Qt6 bindings library updated by lazarus IDE
+dev-libs/libqt6pas 6.2.7 6.2.10: Free Pascal Qt6 bindings library updated by lazarus IDE
 dev-libs/libqtxdg 4.4.0 4.5.0: Qt Implementation of XDG Standards
 dev-libs/libratbag 0.18 9999: Library to configure gaming mice
 dev-libs/librdkafka 2.10.0 2.11.1 2.12.1: Apache Kafka C/C++ client library
@@ -8331,7 +8331,7 @@ dev-python/apipkg 3.0.2: Namespace control and lazy-import mechanism
 dev-python/apispec 6.10.1: A pluggable API specification generator
 dev-python/appdirs 1.4.4-r3: Module for determining appropriate platform-specific dirs
 dev-python/apprise 2.2.0 2.3.0 2.4.0: Push Notifications that work with just about every platform
-dev-python/apscheduler 3.11.3: In-process task scheduler with Cron-like capabilities
+dev-python/apscheduler 3.11.3 3.11.4: In-process task scheduler with Cron-like capabilities
 dev-python/apsw 3.53.4.0 3.54.1.0 3.55.0.0: APSW - Another Python SQLite Wrapper
 dev-python/argcomplete 3.7.2 3.8.0 3.9.1 3.9.3: Bash tab completion for argparse
 dev-python/argh 0.31.3: A simple argparse wrapper
@@ -8445,7 +8445,7 @@ dev-python/cherrypy 18.10.0: CherryPy is a pythonic, object-oriented HTTP framew
 dev-python/cjkwrap 2.2-r2: A library for wrapping and filling UTF-8 CJK text
 dev-python/clang 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Python bindings for llvm-core/clang
 dev-python/cleo 2.1.0: Python tool for building testable command-line interfaces
-dev-python/cli-helpers 2.15.3 2.15.4 2.15.5 2.15.6 2.15.7 9999: Python helpers for common CLI tasks
+dev-python/cli-helpers 2.15.3 2.15.4 2.15.5 2.15.6 2.15.7 2.16.0 9999: Python helpers for common CLI tasks
 dev-python/cli-ui 0.19.0-r1: Python library for better command line interfaces
 dev-python/click 8.5.1: A Python package for creating beautiful command line interfaces
 dev-python/click-default-group 1.2.4: Extends click.Group to invoke a command without explicit subcommand name
@@ -8495,7 +8495,7 @@ dev-python/crcmod 1.7-r5: Python CRC Generator module
 dev-python/crispy-bootstrap3 2024.1: Bootstrap3 template pack for django-crispy-forms
 dev-python/crispy-bootstrap4 2026.2: Bootstrap4 template pack for django-crispy-forms
 dev-python/crispy-bootstrap5 2026.9: Bootstrap5 template pack for django-crispy-forms
-dev-python/croniter 7.0.0 8.0.0: Python module to provide iteration for datetime object
+dev-python/croniter 7.0.0 8.0.0 8.0.1: Python module to provide iteration for datetime object
 dev-python/cryptography 50.0.2 51.0.0 51.0.1: Library providing cryptographic recipes and primitives
 dev-python/cson 0.8-r4: A python parser for the Coffeescript Object Notation (CSON)
 dev-python/css-parser 1.1.1 1.1.2: A CSS Cascading Style Sheets library (fork of cssutils)
@@ -8627,7 +8627,7 @@ dev-python/fastexcel 0.21.0 0.22.0: A fast excel file reader for Python, written
 dev-python/fastimport 0.9.16: Library for parsing the fastimport VCS serialization format
 dev-python/fastjsonschema 2.22.3: Fast JSON schema validator for Python
 dev-python/fastpybase64 0.1.1 0.3.0: Fast Base64 encoding and decoding for Python, built on simdutf
-dev-python/fastsimdjson 2.2.0: fast JSON in Python
+dev-python/fastsimdjson 2.2.0 2.3.0: fast JSON in Python
 dev-python/feedgenerator 2.2.1: Standalone version of django.utils.feedgenerator
 dev-python/feedparser 6.0.12 6.0.14: Parse RSS and Atom feeds in Python
 dev-python/feedparser-sgmllib 2.1.0: sgmllib from Python 2.7 for feedparser use
@@ -8753,7 +8753,7 @@ dev-python/humanfriendly 10.0-r2 10.1: Human friendly output for text interfaces
 dev-python/humanize 4.17.0: Common humanization utilities
 dev-python/hvac 2.4.0: HashiCorp Vault API client
 dev-python/hypercorn 0.18.0: A ASGI Server based on Hyper libraries and inspired by Gunicorn
-dev-python/hyperframe 6.1.0: HTTP/2 framing layer for Python
+dev-python/hyperframe 6.1.0 6.2.0: HTTP/2 framing layer for Python
 dev-python/hyperlink 21.0.0-r1: A featureful, correct URL for Python
 dev-python/hypothesis 6.170.15 6.170.16 6.170.17 6.170.23 6.170.24 6.170.27 6.170.29 6.170.32 6.170.33 6.170.43 6.173.2 6.177.1: A library for property based testing
 dev-python/hypothesis-gentoo 4: Plugin to create 'gentoo' hypothesis profile, disabling health checks
@@ -9243,7 +9243,7 @@ dev-python/pygame 2.6.1: Python bindings for SDL multimedia library
 dev-python/pygccxml 3.0.2: A specialized XML reader to navigate C++ declarations
 dev-python/pygdbmi 0.11.0.0: Library to parse gdb mi output and interact with gdb subprocesses
 dev-python/pyghmi 1.6.19 1.6.20: A pure python implementation of IPMI protocol
-dev-python/pygit2 1.21.0: Python bindings for libgit2
+dev-python/pygit2 1.21.0 1.21.1: Python bindings for libgit2
 dev-python/pygithub 2.10.0 2.11.0: Python library to access the Github API v3
 dev-python/pyglet 2.1.19: Cross-platform windowing and multimedia library for Python
 dev-python/pygments 2.21.0: Pygments is a syntax highlighting package written in Python
@@ -9267,7 +9267,7 @@ dev-python/pylatexenc 2.11: Simple LaTeX parser providing latex-to-unicode and u
 dev-python/pylev 1.4.0-r1: Python Levenshtein implementation
 dev-python/pylibacl 0.7.3 0.8.0: POSIX ACLs (Access Control Lists) for Python
 dev-python/pylibmc 1.6.3-r3 1.7.1 1.8.0: Libmemcached wrapper written as a Python extension
-dev-python/pylint 4.1.3 4.1.4 4.1.5 4.2.0: Python code static checker
+dev-python/pylint 4.1.3 4.1.4 4.1.5 4.2.0 4.2.1: Python code static checker
 dev-python/pylint-venv 3.0.4: Init-hook to use the same Pylint with different virtual environments
 dev-python/pylru 1.3.3: A least recently used (LRU) cache for Python
 dev-python/pyls-spyder 0.4.0-r4: Spyder extensions for the python language server
@@ -9451,7 +9451,7 @@ dev-python/python-memcached 1.62: Pure python memcached client
 dev-python/python-mimeparse 2.0.0: Basic functions for handling mime-types in python
 dev-python/python-mpd2 3.1.1: Python MPD client library
 dev-python/python-mpv 1.0.8: Python interface to the mpv media player
-dev-python/python-multipart 0.0.33 0.0.34 0.0.36: A streaming multipart parser for Python
+dev-python/python-multipart 0.0.34 0.0.36 0.0.37: A streaming multipart parser for Python
 dev-python/python-neutronclient 14.0.0 14.1.0: A client for the OpenStack Quantum API
 dev-python/python-novaclient 18.13.1: A client for the OpenStack Nova API
 dev-python/python-openstackclient 10.1.0 10.5.0 10.6.0 10.7.0: A client for the OpenStack APIs
@@ -9853,7 +9853,7 @@ dev-python/uvloop 0.23.0 0.24.0: Ultra-fast implementation of asyncio event loop
 dev-python/validators 0.36.0: Python Data Validation for Humans
 dev-python/valkey 6.2.0: Python client for Valkey forked from redis-py
 dev-python/varlink 31.0.0: Python implementation of the Varlink protocol
-dev-python/vcrpy 9.4.2: Automatically mock your HTTP interactions to simplify and speed up testing
+dev-python/vcrpy 9.4.2 10.0.0: Automatically mock your HTTP interactions to simplify and speed up testing
 dev-python/vcs-versioning 2.6.0: Core VCS versioning functionality from setuptools-scm
 dev-python/vcsgraph 0.3.3: Graph algorithms for version control systems
 dev-python/vdf 4.0: A module for (de)serialization to and from VDF, Valve's key-value text format
@@ -13156,7 +13156,7 @@ media-gfx/exif 0.6.22-r1 0.6.22-r2: Small CLI util to show EXIF infos hidden in 
 media-gfx/exiv2 0.28.9: EXIF, IPTC and XMP metadata C++ library and command line utility
 media-gfx/farbfeld 4: Farbfeld simple image format tools
 media-gfx/fbgrab 1.5: Framebuffer screenshot utility
-media-gfx/fbida 2.14_p20241216-r1: Image viewers for the framebuffer console (fbi) and X11 (ida)
+media-gfx/fbida 2.14_p20241216-r2: Image viewers for the framebuffer console (fbi) and X11 (ida)
 media-gfx/feh 3.13.1 3.13.1_p20261206: A fast, lightweight imageviewer using imlib2
 media-gfx/fig2dev 3.2.9-r5 3.2.9a 3.2.9a-r1 9999: Set of tools for creating TeX documents with graphics
 media-gfx/flam3 3.1.1-r1: Tools and a library for creating flame fractal images
@@ -14038,7 +14038,7 @@ media-radio/adifmerg 9999 20250112: A small conversion and check utility for ADI
 media-radio/ax25-apps 0.0.8_rc5-r1: Basic AX.25 (Amateur Radio) user tools, additional daemons
 media-radio/ax25-tools 0.0.10_rc5-r2: Basic AX.25 (Amateur Radio) administrative tools and daemons
 media-radio/chirp 20240606-r1 20260417: A free, open-source tool for programming your radio
-media-radio/cqrlog 2.5.2: CQRLOG is an advanced ham radio logger based on MySQL database
+media-radio/cqrlog 2.5.2 3.4.0: CQRLOG is an advanced ham radio logger based on MySQL database
 media-radio/cwdaemon 0.13.0: A morse daemon for the parallel or serial port
 media-radio/direwolf 1.7-r2 1.8-r1 1.8.1-r1: Decoded Information from Radio Emissions for Windows Or Linux Fans
 media-radio/dxcc 20191204-r1: A ham radio callsign DXCC lookup utility
@@ -18753,7 +18753,7 @@ x11-libs/libxkbcommon 1.13.2: Keymap handling library for toolkits and window sy
 x11-libs/libxkbfile 1.2.0: X.Org xkbfile library
 x11-libs/libxklavier 5.4-r1: A library for the X Keyboard Extension (high-level API)
 x11-libs/libxshmfence 1.3.3: Shared memory fences using futexes
-x11-libs/motif 2.3.8-r6 2.5.2-r3: The Motif user interface component toolkit
+x11-libs/motif 2.3.8-r6 2.5.2-r3 2.6.0: The Motif user interface component toolkit
 x11-libs/neXtaw 0.15.1-r5: Athena Widgets with N*XTSTEP appearance
 x11-libs/pango 1.58.2 1.58.3: Internationalized text layout and rendering library
 x11-libs/pixman 0.46.4 9999: Low-level pixel manipulation routines
