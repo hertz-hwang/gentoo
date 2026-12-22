@@ -895,10 +895,10 @@ acct-user/zeppelin 0-r3: User for system-wide www-apps/zeppelin-bin
 acct-user/ziproxy 0-r2: System user: ziproxy
 acct-user/znc 0-r3: User for net-irc/znc
 acct-user/zookeeper 0-r2: A user for sys-cluster/zookeeper-bin
-app-accessibility/accerciser 3.46.2 3.48.0: Interactive Python accessibility explorer
+app-accessibility/accerciser 3.48.0 3.50.0: Interactive Python accessibility explorer
 app-accessibility/at-spi2-atk 2.46.0: Gtk module for bridging AT-SPI to Atk
-app-accessibility/at-spi2-core 2.60.7 2.60.8: D-Bus accessibility specifications and registration daemon
-app-accessibility/brltty 6.7 6.8 6.9 6.9.1: Daemon that provides access to the Linux/Unix console for a blind person
+app-accessibility/at-spi2-core 2.60.7 2.60.8 2.62.2: D-Bus accessibility specifications and registration daemon
+app-accessibility/brltty 6.9.1: Daemon that provides access to the Linux/Unix console for a blind person
 app-accessibility/caribou 0.4.21-r9: Input assistive technology intended for switch and pointer users
 app-accessibility/edbrowse 3.8.13 3.8.15 3.8.17 3.8.18: Combination editor, browser, and mail client that is 100% text based
 app-accessibility/emacspeak 56.0-r1 60.0-r1 9999: The emacspeak audio desktop
@@ -912,7 +912,7 @@ app-accessibility/kontrast 26.08.3 26.12.0: Tool to check contrast for colors to
 app-accessibility/mbrola 3.3-r1: Speech synthesizer based on the concatenation of diphones
 app-accessibility/mbrola-voices 0_pre20200331: mbrola speech synthesizer voices database
 app-accessibility/nfbtrans 7.74-r3: Braille translator from the National Federation of the Blind
-app-accessibility/orca 47.5 50.3: Extensible screen reader that provides access to the desktop
+app-accessibility/orca 47.5 50.3 51.2: Extensible screen reader that provides access to the desktop
 app-accessibility/sound-icons 0.1: Collection of Sound Icons for speech-dispatcher
 app-accessibility/speech-dispatcher 0.12.1: Speech synthesis interface
 app-accessibility/speech-tools 2.5.0-r2: Speech tools for Festival Text to Speech engine
@@ -1374,7 +1374,7 @@ app-containers/cadvisor 0.49.2 0.53.0 0.56.2 0.60.5: Analyzes resource usage and
 app-containers/catatonit 0.2.0 0.2.1 9999: A container init that is so simple it's effectively brain-dead
 app-containers/cni-plugins 1.3.0 1.5.1 1.6.1 1.6.2 1.9.1: Standard networking plugins for container networking
 app-containers/conmon 2.1.11 2.1.13 2.2.1 9999: An OCI container runtime monitor
-app-containers/container-libs 0.68.0-r1 0.69.0 0.70.0: Several utilities from the containers project
+app-containers/container-libs 0.70.0: Several utilities from the containers project
 app-containers/containerd 2.4.1 2.4.2 2.4.3: A daemon to control runC
 app-containers/containers-common 0.63.0 0.64.2 9999: Common config files and docs for Containers stack
 app-containers/containers-image 5.34.2 5.35.0 5.36.2 9999: Default config and docs related to Containers' images
@@ -1401,7 +1401,7 @@ app-containers/earthly 0.8.16-r1: Build automation tool that executes in contain
 app-containers/flannel 0.26.3: An etcd backed network fabric for containers
 app-containers/grype 0.59.1 0.61.0 0.72.0 0.73.0 0.79.3 0.86.1: A vulnerability scanner for container images and filesystems
 app-containers/img 0.5.11: Standalone daemon-less unprivileged Dockerfile and OCI container image builder
-app-containers/incus 7.0.2-r2 7.6 7.7 7.8 9999: Modern, secure and powerful system container and virtual machine manager
+app-containers/incus 7.0.2-r2 7.0.2_p20261218 7.6 7.7 7.8 9999: Modern, secure and powerful system container and virtual machine manager
 app-containers/k3d 5.8.3 5.9.0: k3d creates k3s clusters in docker
 app-containers/kompose 1.35.0 1.38.0: Tool to move from docker-compose to Kubernetes
 app-containers/lxc 7.0.0-r1 7.0.0-r2: A userspace interface for the Linux kernel containment features
@@ -1499,7 +1499,7 @@ app-crypt/lego 5.9.0 5.10.2 5.10.3 9999: Let's Encrypt/ACME client (like certbot
 app-crypt/libb2 0.98.1-r3: C library providing BLAKE2b, BLAKE2s, BLAKE2bp, BLAKE2sp
 app-crypt/libmd 1.2.0 1.3.0: Message Digest functions from BSD systems
 app-crypt/libscrypt 1.22-r3: Shared library to implement the scrypt algorithm
-app-crypt/libsecret 0.21.8.2-r1: GObject library for accessing the freedesktop.org Secret Service API
+app-crypt/libsecret 0.21.8.2-r2: GObject library for accessing the freedesktop.org Secret Service API
 app-crypt/libu2f-host 1.1.10-r1: Yubico Universal 2nd Factor (U2F) Host C Library
 app-crypt/libu2f-server 1.1.0-r2: Yubico Universal 2nd Factor (U2F) server C Library
 app-crypt/loop-aes-losetup 2.41.1 2.42.2: Loop-AES losetup utility
@@ -1826,7 +1826,7 @@ app-editors/diakonos 0.9.12: A Linux editor for the masses
 app-editors/e3 2.82: Very tiny editor in ASM with emacs, pico, wordstar, and vi keybindings
 app-editors/ecrire 0.2.0-r1: A simple Notepad-like text editor using EFL
 app-editors/ee 1.5.2-r1: An easy to use text editor. A subset of aee
-app-editors/emacs 18.59-r17 27.2-r26 27.2-r27 28.2-r24 28.2-r25 29.4-r12 29.4-r13 30.2-r8 30.2-r9 31.1-r4 31.1-r5 31.1.9999 31.2_rc1-r1 32.0.50_pre20261031 32.0.50_pre20261130 32.0.9999: The advanced, extensible, customizable, self-documenting editor
+app-editors/emacs 18.59-r17 27.2-r26 27.2-r27 27.2-r28 28.2-r24 28.2-r25 28.2-r26 29.4-r12 29.4-r13 29.4-r14 30.2-r8 30.2-r9 30.2-r10 31.1-r4 31.1-r5 31.1-r6 31.1.9999 31.2_rc1-r2 32.0.50_pre20261031 32.0.50_pre20261130 32.0.9999: The advanced, extensible, customizable, self-documenting editor
 app-editors/emact 2.58.0-r1: EmACT, a fork of Conroy's MicroEmacs
 app-editors/enter-tex 3.49.0: TeX/LaTeX text editor
 app-editors/ersatz-emacs 20060515-r1: A very minimal imitation of the famous GNU Emacs editor
@@ -1837,7 +1837,7 @@ app-editors/gedit 48.1 48.2 49.0-r1: A text editor for the GNOME desktop
 app-editors/gedit-plugins 48.1 48.2 49.0 49.0-r1: Collection of extra plugins for the gedit Text Editor
 app-editors/ghex 48.3 50.3 50.4 9999: GNOME hexadecimal editor
 app-editors/ghostwriter 26.08.3 26.12.0: Cross-platform, aesthetic, distraction-free markdown editor
-app-editors/gnome-text-editor 49.2 50.1: A simple text editor for the GNOME desktop
+app-editors/gnome-text-editor 50.1 51.0: A simple text editor for the GNOME desktop
 app-editors/gummi 0.8.3: Simple LaTeX editor for GTK+ users
 app-editors/gvim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9999: GUI version of the Vim text editor
 app-editors/gvim-classic 8.3.0 8.3.1 9999: GUI version of the Vim text editor
@@ -2825,10 +2825,10 @@ app-misc/geekcode 1.7.3-r1: Geek code generator
 app-misc/geneweb 7.1_beta-r2 7.1.0_beta2-r2: Genealogy software program with a Web interface
 app-misc/gentoo 0.20.7-r1: Graphical file manager for Unix-like systems, using GTK+
 app-misc/gentoo-elections 0_p20240831: Gentoo election control data and scripts
-app-misc/geoclue 2.7.2 2.8.0 2.8.1: Location information D-Bus service
+app-misc/geoclue 2.8.1 2.8.2: Location information D-Bus service
 app-misc/getopt 1.1.6-r1: getopt(1) replacement supporting GNU-style long options
 app-misc/glcdprocdriver 0.1.2-r1: A glue between the graphlcd-base library from the GraphLCD project
-app-misc/gnote 49.4 50.2: Desktop note-taking application
+app-misc/gnote 49.4 50.2 51.0: Desktop note-taking application
 app-misc/gnuit 4.9.5-r2: GNU Interactive Tools - increase speed and efficiency of most daily tasks
 app-misc/go-jira 1.0.28-r1: A simple JIRA commandline client in Go
 app-misc/gojq 0.12.17: Pure Go implementation of jq with yaml support
@@ -3048,7 +3048,7 @@ app-office/endeavour 43.0-r2: Personal task manager
 app-office/glabels 3.4.1-r2: Program for creating labels and business cards
 app-office/gnucash 5.14 5.17: Personal finance manager
 app-office/gnumeric 1.12.61 1.12.62: The GNOME Spreadsheet
-app-office/grisbi 3.0.4-r1 3.90.1: Grisbi is a personal accounting application for Linux
+app-office/grisbi 3.90.1 3.92.2: Grisbi is a personal accounting application for Linux
 app-office/homebank 5.9.7 5.10.2: Free, easy, personal accounting for everyone
 app-office/impressive 0.13.2: Stylish way of giving presentations with Python
 app-office/joplin-desktop 3.7.24 3.7.27: Secure note taking and to-do app with synchronization capabilities
@@ -3393,7 +3393,7 @@ app-text/pandoc 2.18-r2 3: Metapackage for pandoc version 3
 app-text/pandoc-bin 3.14 3.15: Conversion between markup formats (binary package)
 app-text/pandoc-cli 0.1.1-r1 3.10: Conversion between documentation formats
 app-text/paper-clip 5.5.2 9999: Edit the title, author, keywords and more details of PDF documents
-app-text/papers 50.2 50.3: A document viewer for the GNOME desktop
+app-text/papers 50.3 51.1: A document viewer for the GNOME desktop
 app-text/paperwork 2.2.5-r1: a personal document manager for scanned documents (and PDFs)
 app-text/paperwork-backend 2.2.5 2.2.5-r1: Backend part of Paperwork (Python API, no UI)
 app-text/paps 0.8.0 0.8.1: Unicode-aware text to PostScript converter
@@ -3886,7 +3886,7 @@ dev-build/cython-cmake 0.3.0: CMake helpers for building Cython modules
 dev-build/dagger 0.9.8: ci/cd as code that runs anywhere
 dev-build/dolphin-plugins-makefileactions 26.08.3 26.12.0: Dolphin plugin for Makefile targets integration
 dev-build/gn 0.2122 0.2217 0.2227 0.2235 0.2289 0.2318 0.2354 0.2374 9999: GN is a meta-build system that generates build files for Ninja
-dev-build/gtk-doc-am 1.34.0 1.36.1: Automake files from gtk-doc
+dev-build/gtk-doc-am 1.36.1 1.37.1: Automake files from gtk-doc
 dev-build/guildmaster 0_pre20250712 9999: FIFO-like jobserver node via CUSE
 dev-build/gyp 20200512145953-r1 99999999999999: GYP (Generate Your Projects) meta-build system
 dev-build/icmake 9.03.01-r1: Hybrid between a make utility and a shell scripting language
@@ -3987,7 +3987,7 @@ dev-cpp/mvfst 2024.11.04.00-r1 2025.04.14.00 2025.04.14.00-r1: An implementation
 dev-cpp/nlohmann_json 3.12.0-r1: JSON for Modern C++
 dev-cpp/notcurses 3.0.5-r1 3.0.8 3.0.8-r1: Blingful TUIs and character graphics
 dev-cpp/opentelemetry-cpp 1.6.0-r3 1.24.0 1.25.0: The OpenTelemetry C++ Client
-dev-cpp/pangomm 2.46.4 2.46.5 2.56.2: C++ interface for pango
+dev-cpp/pangomm 2.46.5 2.56.2 2.58.0: C++ interface for pango
 dev-cpp/parallel-hashmap 1.4.1 2.0.0: Family of header-only, fast and memory-friendly hashmap and btree containers
 dev-cpp/pcg-cpp 0.98.1_p20220408: Family of better random number generators
 dev-cpp/picojson 1.3.0: Header-file-only, JSON parser serializer in C++
@@ -5364,7 +5364,7 @@ dev-lang/cue 0.14.1: open-source data validation language and inference engine
 dev-lang/cxprolog 0.98.2-r3: A WAM based Prolog system
 dev-lang/dafny 4.11.0: Dafny is a verification-aware programming language
 dev-lang/dafny-bin 4.11.0-r2: Verification-aware programming language
-dev-lang/deno-bin 2.9.8 2.9.9: Modern runtime for JavaScript and TypeScript
+dev-lang/deno-bin 2.9.8 2.9.9 2.9.10: Modern runtime for JavaScript and TypeScript
 dev-lang/duktape 2.7.0-r3: Embeddable Javascript engine
 dev-lang/dzaima-bqn 0.2.2 9999: A BQN language implementation written in Java, also know as dbqn
 dev-lang/eisl 5.69 5.80 5.85: Interpreter and compiler compatible with the ISLisp standard
@@ -5488,7 +5488,7 @@ dev-libs/angelscript 2.38.0 2.39.0: A flexible, cross-platform scripting library
 dev-libs/antlr-c 3.5.2-r3: The ANTLR3 C Runtime
 dev-libs/apache-arrow 23.0.1 26.0.1 9999: A cross-language development platform for in-memory data
 dev-libs/appstream 1.0.6: Cross-distro effort for providing metadata for software in the Linux ecosystem
-dev-libs/appstream-glib 0.8.2 0.8.3: Provides GObjects and helper methods to read and write AppStream metadata
+dev-libs/appstream-glib 0.8.3 0.8.4: Provides GObjects and helper methods to read and write AppStream metadata
 dev-libs/apr 1.7.6-r1: Apache Portable Runtime Library
 dev-libs/apr-util 1.6.3 1.6.4 1.6.5 1.6.6: Apache Portable Runtime Utility Library
 dev-libs/argtable 2.13-r4: An ANSI C library for parsing GNU-style command-line options with minimal fuss
@@ -5586,7 +5586,7 @@ dev-libs/flatbuffers 25.12.19 26.12.11: Memory efficient serialization library
 dev-libs/folks 0.15.12: Library for aggregating people from multiple sources
 dev-libs/foma 0.10.0_p20220612-r2: Multi-purpose finite-state toolkit
 dev-libs/freexl 2.0.0-r1: Simple XLS data extraction library
-dev-libs/fribidi 1.0.13 1.0.16: A free implementation of the unicode bidirectional algorithm
+dev-libs/fribidi 1.0.16 1.0.18: A free implementation of the unicode bidirectional algorithm
 dev-libs/fstrm 0.6.1-r1: Frame Streams implementation in C
 dev-libs/fuzzylite 6.0: A fuzzy logic control library in C++
 dev-libs/gdl 3.40.0-r2: GNOME docking library
@@ -5825,7 +5825,7 @@ dev-libs/libscfg 0.1.1 0.2.0: C library for a simple configuration file format
 dev-libs/libsecp256k1 0.5.1 0.7.0 0.7.1: Optimized C library for EC operations on curve secp256k1
 dev-libs/libserdes 5.4.0-r2: Avro SerializationDeserialization w/ Confluent schema-registry support
 dev-libs/libserialport 0.1.2-r1 9999: Cross platform serial port access library
-dev-libs/libsigc++ 2.12.1 3.6.0 3.8.0: Typesafe callback system for standard C++
+dev-libs/libsigc++ 2.12.1 3.8.0 3.8.1: Typesafe callback system for standard C++
 dev-libs/libsigsegv 2.14-r1 2.15: Library for handling page faults in user mode
 dev-libs/libslz 1.2.0-r1 1.3.1 1.3.2 1.4.0: Stateless, zlib-compatible, and very fast compression library
 dev-libs/libsodium 1.0.21_p20260122 1.0.22 1.0.23: Portable fork of NaCl, a higher-level cryptographic library
@@ -11042,7 +11042,7 @@ dev-util/gpp 2.28: A generic preprocessor
 dev-util/gprof2dot 2025.4.14 2025.4.14-r1 2026.12.5: Converts profiling output to dot graphs
 dev-util/gtest-parallel 20250716-r1: Run Google Test suites in parallel
 dev-util/gtk-builder-convert 2.24.33: Converts Glade files to GtkBuilder XML format
-dev-util/gtk-doc 1.34.0-r2 1.36.1: GTK+ Documentation Generator
+dev-util/gtk-doc 1.36.1 1.37.1: GTK+ Documentation Generator
 dev-util/gtk-update-icon-cache 3.24.42: GTK update icon cache
 dev-util/heaptrack 1.5.80_pre20251017 9999: Fast heap memory profiler
 dev-util/herdtools7 7.51: The Herd toolsuite to deal with .cat memory models
@@ -11104,7 +11104,7 @@ dev-util/makeheaders 0_p20251008: Tool that automatically generates .h files for
 dev-util/makepp 2.0.99.2: GNU make replacement
 dev-util/marksman 2025.11.25 2026.02.08: LSP language server for editing Markdown files
 dev-util/massif-visualizer 26.08.3 26.12.0: Tool visualising massif data
-dev-util/maturin 1.15.0 1.16.0: Build and publish crates with pyo3, rust-cpython and cffi bindings
+dev-util/maturin 1.16.0 1.17.0: Build and publish crates with pyo3, rust-cpython and cffi bindings
 dev-util/maxcso 1.13.0 9999: Fast cso compressor
 dev-util/mdds 2.1.1-r1 3.0.0 9999: Collection of multi-dimensional data structure and indexing algorithm
 dev-util/meld 3.24.0 3.24.1: A graphical diff and merge tool
@@ -11460,7 +11460,7 @@ games-arcade/gav 0.9.0-r1: GPL Arcade Volleyball
 games-arcade/gish-demo 1.6-r1: Play as an amorphous ball of tar that rolls and squishes around
 games-arcade/gnake 0.94b-r3: ncurses-based Nibbles clone
 games-arcade/gnome-nibbles 4.4.2: Nibbles clone for GNOME
-games-arcade/gnome-robots 40.0: Avoid the robots and make them crash into each other
+games-arcade/gnome-robots 40.0 50.0: Avoid the robots and make them crash into each other
 games-arcade/gnujump 1.0.8-r2: Xjump clone with added features
 games-arcade/grande-KXL 0.6-r3: ZANAC type game
 games-arcade/gunocide2ex 1.0-r3: Fast-paced 2D shoot'em'up
@@ -11550,7 +11550,7 @@ games-board/gambit 1.0.6: Qt-based chess application + engine "gupta"
 games-board/gmchess 0.29.6-r3: Chinese chess with gtkmm and c++
 games-board/gnome-chess 49.2 50.1: Play the classic two-player boardgame of chess
 games-board/gnome-mahjongg 51.1 51.2: Disassemble a pile of tiles by removing matching pairs
-games-board/gnome-mines 48.1 49.0.1: Clear hidden mines from a minefield
+games-board/gnome-mines 49.0.1 50.0: Clear hidden mines from a minefield
 games-board/gnubg 1.08.003-r1: GNU BackGammon
 games-board/gnuchess 6.2.9-r1: Console based chess interface
 games-board/gnuchess-book 1.02-r1: Opening book for gnuchess
@@ -11560,7 +11560,7 @@ games-board/grhino 0.16.1-r2: Reversi game for GNOME, supporting the Go/Game Tex
 games-board/gtkatlantic 0.6.3: Monopoly-like game that works with the monopd server
 games-board/gtkboard 0.11_pre0-r2: Board games system
 games-board/hexxagon 1.0.2-r1: Clone of the original DOS game
-games-board/iagno 3.38.1-r1: Dominate the board in a classic version of Reversi
+games-board/iagno 3.38.1-r1 50.0: Dominate the board in a classic version of Reversi
 games-board/jja 0.9.1-r3 0.10.0: swiss army knife for chess file formats
 games-board/lc0 0.31.2 0.32.0 0.33.0_rc0: Neural-network chess engine
 games-board/mah-jong 1.17: A networked Mah Jong program, together with a computer player
@@ -12786,9 +12786,9 @@ mail-client/mutt-wizard 3.3.1 9999: A system for automatically configuring neomu
 mail-client/neomutt 20260616-r1 99999999: A small but very powerful text-based mail client
 mail-client/roundcube 1.6.19 1.6.21 1.6.22 1.7.6 1.7.7 9999: Browser-based multilingual IMAP client with an application-like user interface
 mail-client/s-nail 14.9.25 14.9.25-r1: Enhanced mailx-compatible mail client based on Heirloom mailx (nail)
-mail-client/thunderbird 153.8.0 153.9.0 161.0 162.0: Thunderbird Mail Client
-mail-client/thunderbird-bin 153.8.0 153.9.0 161.0 162.0: Thunderbird Mail Client
-mail-client/thunderbird-l10n 153.8.0-r1 153.9.0 161.0-r1 162.0: Thunderbird mail client's translation files
+mail-client/thunderbird 153.9.0 162.0: Thunderbird Mail Client
+mail-client/thunderbird-bin 153.9.0 162.0: Thunderbird Mail Client
+mail-client/thunderbird-l10n 153.9.0 162.0: Thunderbird mail client's translation files
 mail-filter/MailScanner 4.84.5.2-r1: Free Anti-Virus and Anti-Spam Filter
 mail-filter/amavisd-milter 1.7.2-r1: sendmail milter for amavisd-new
 mail-filter/amavisd-new 2.13.1-r1 2.14.0-r1 2.15.0: High-performance interface between the MTA and content checkers
@@ -18392,14 +18392,14 @@ www-apps/bugzilla 5.0.6-r2: Bugzilla is the Bug-Tracking System from the Mozilla
 www-apps/cgisysinfo 0.4.1: A small cgi utility to show basic system information
 www-apps/cgit 1.3 9999 9999-r1: A fast web-interface for Git repositories
 www-apps/cgp 1_p20190510-r2: A graphical web-based front-end for visualizing RRD collected by collectd
-www-apps/chromedriver-bin 159.0.8154.107: WebDriver for Chrome
+www-apps/chromedriver-bin 159.0.8154.112: WebDriver for Chrome
 www-apps/cvsweb 3.0.6-r2: WWW interface to a CVS tree
 www-apps/davical 1.1.12-r1: A CalDAV and CardDAV Server
 www-apps/dokuwiki 20260714c-r1 20260714d: DokuWiki is a simple to use Wiki aimed at a small company's documentation needs
 www-apps/drupal 10.6.18 11.2.14 11.3.17 11.4.8: PHP-based open-source platform and content management system
 www-apps/element 1.12.36 1.12.38: A glossy Matrix collaboration client for the web
 www-apps/gitea 28.3.0 28.4.0 28.5.0: A painless self-hosted Git service
-www-apps/grafana-bin 12.4.17 13.1.12 13.2.8 13.3.3 13.4.0: Gorgeous metric viz, dashboards & editors for Graphite, InfluxDB & OpenTSDB
+www-apps/grafana-bin 12.4.17 13.1.12 13.2.8 13.3.3 13.4.0-r1: Gorgeous metric viz, dashboards & editors for Graphite, InfluxDB & OpenTSDB
 www-apps/haunt 0.3.0: Haunt is a simple, functional, hackable static site generator
 www-apps/hugo 0.147.7 0.148.2 0.163.3 0.170.1: Fast static HTML and CSS website generator
 www-apps/icingadb-web 1.2.2 1.5.0: UI for Icinga DB
@@ -18465,23 +18465,23 @@ www-client/elinks 0.18.0 0.19.0 0.19.1 9999: Advanced and well-established text-
 www-client/epiphany 49.8.1 50.6: GNOME webbrowser based on Webkit
 www-client/falkon 26.08.3 26.12.0: Cross-platform web browser using QtWebEngine
 www-client/fetch 1.0-r4: HTTP download tool built atop the HTTP fetcher library
-www-client/firefox 153.8.0 153.9.0 161.0 161.0.1 162.0 162.0.1 162.0.2: Firefox Web Browser
-www-client/firefox-bin 153.8.0 153.9.0 161.0 161.0.1 162.0 162.0.1 162.0.2: Firefox Web Browser
-www-client/firefox-l10n 153.8.0-r1 153.9.0 161.0-r1 161.0.1 162.0 162.0.1 162.0.2: Firefox Web Browser's translation files
-www-client/google-chrome 158.0.8127.107 159.0.8154.58 159.0.8154.107: The web browser from Google
+www-client/firefox 153.9.0 162.0.2: Firefox Web Browser
+www-client/firefox-bin 153.9.0 162.0.2: Firefox Web Browser
+www-client/firefox-l10n 153.9.0 162.0.2: Firefox Web Browser's translation files
+www-client/google-chrome 158.0.8127.107 159.0.8154.58 159.0.8154.112: The web browser from Google
 www-client/google-chrome-beta 160.0.8195.7 160.0.8195.19 161.0.8219.4: The web browser from Google
-www-client/google-chrome-unstable 160.0.8171.0 161.0.8198.0 161.0.8212.0: The web browser from Google
+www-client/google-chrome-unstable 160.0.8171.0 161.0.8198.0 162.0.8222.0: The web browser from Google
 www-client/httrack 3.49.5: HTTrack Website Copier, Open Source Offline Browser
 www-client/jd 2.8.9_p150226-r2: gtk2 based 2ch browser written in C++
 www-client/links 2.30-r2 2.30-r3 2.30-r4: A fast and lightweight web browser running in both graphics and text mode
 www-client/luakit 2.3.6 2.4.0: A fast, extensible, and customizable web browser
 www-client/lynx 2.9.0 2.9.2: An excellent console-based web browser with ssl support
-www-client/microsoft-edge 159.0.4402.55: The web browser from Microsoft
-www-client/microsoft-edge-beta 160.0.4443.8 160.0.4443.13 160.0.4443.21: The web browser from Microsoft
+www-client/microsoft-edge 159.0.4402.72: The web browser from Microsoft
+www-client/microsoft-edge-beta 160.0.4443.13 160.0.4443.21 160.0.4443.27: The web browser from Microsoft
 www-client/microsoft-edge-dev 160.0.4435.0 161.0.4451.0 161.0.4465.0: The web browser from Microsoft
 www-client/netrik 1.16.1-r3: A text based web browser with no ssl support
 www-client/netsurf 3.11-r1 9999: A free, open source web browser
-www-client/opera 142.0.6098.45: A fast and secure web browser
+www-client/opera 142.0.6098.63: A fast and secure web browser
 www-client/opera-developer 141.0.6087.0 143.0.6102.0 143.0.6113.0: A fast and secure web browser
 www-client/opera-gx 140.0.6074.73 141.0.6089.56 142.0.6098.35: Opera, but for 'gamers'
 www-client/pybugz 0.14 0.15 0.16 9999: Command line interface to (Gentoo) Bugzilla
@@ -18538,7 +18538,7 @@ www-nginx/ngx-xss 0.06: Native support for cross-site scripting (XSS) in NGINX
 www-nginx/ngx_devel_kit 0.3.4: An NGINX module that adds generic tools for third-party modules
 www-nginx/njs 0.9.9 1.0.1 1.0.2 1.0.3: A subset of JavaScript language to use in NGINX
 www-plugins/browserpass 3.1.2-r1: WebExtension host binary for app-admin/pass, a UNIX password manager
-www-plugins/chrome-binary-plugins 158.0.8127.107 159.0.8154.58 159.0.8154.107 160.0.8171.0_alpha 160.0.8195.7_beta 160.0.8195.19_beta 161.0.8198.0_alpha 161.0.8212.0_alpha 161.0.8219.4_beta: Binary plugins from Google Chrome for use in Chromium
+www-plugins/chrome-binary-plugins 158.0.8127.107 159.0.8154.58 159.0.8154.112 160.0.8171.0_alpha 160.0.8195.7_beta 160.0.8195.19_beta 161.0.8198.0_alpha 161.0.8219.4_beta 162.0.8222.0_alpha: Binary plugins from Google Chrome for use in Chromium
 www-plugins/lightspark 0.9.0 0.10.0: High performance flash player
 www-plugins/passff-host 1.2.4 1.2.5: Host app for the PassFF WebExtension
 www-plugins/pdfjs 4.5.136 4.9.155 4.10.38 5.0.375: A PDF reader in JavaScript
