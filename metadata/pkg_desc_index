@@ -1828,7 +1828,7 @@ app-editors/ecrire 0.2.0-r1: A simple Notepad-like text editor using EFL
 app-editors/ee 1.5.2-r1: An easy to use text editor. A subset of aee
 app-editors/emacs 18.59-r17 27.2-r26 27.2-r28 28.2-r24 28.2-r26 29.4-r12 29.4-r14 30.2-r8 30.2-r10 31.1-r4 31.1-r6 31.1.9999 31.2_rc1-r2 31.2_rc2 32.0.50_pre20261031 32.0.50_pre20261130 32.0.9999: The advanced, extensible, customizable, self-documenting editor
 app-editors/emact 2.58.0-r1: EmACT, a fork of Conroy's MicroEmacs
-app-editors/enter-tex 3.49.0: TeX/LaTeX text editor
+app-editors/enter-tex 3.49.0 3.51.0: TeX/LaTeX text editor
 app-editors/ersatz-emacs 20060515-r1: A very minimal imitation of the famous GNU Emacs editor
 app-editors/fe 2.0-r1: A small and easy to use folding editor
 app-editors/featherpad 1.6.4 9999: Lightweight Qt6 Plain-Text Editor for Linux
@@ -2022,7 +2022,7 @@ app-emacs/dune-format 0.1: Reformat OCaml's dune files automatically
 app-emacs/dwarf-mode 2.40: Emacs mode to browse DWARF information
 app-emacs/earthfile-mode 0.1.0_p20230810: GNU Emacs major mode for editing Earthly Earthfiles
 app-emacs/ebib 2.53.1: BibTeX database manager for Emacs
-app-emacs/ebuild-mode 1.79 1.85 1.90: Emacs modes for editing ebuilds and other Gentoo specific files
+app-emacs/ebuild-mode 1.79 1.90 1.91: Emacs modes for editing ebuilds and other Gentoo specific files
 app-emacs/ebuild-run-mode 20221116: Major mode for Emacs buffers where ebuild commands run
 app-emacs/ecukes 0.6.18-r1: Cucumber for Emacs
 app-emacs/edb 1.34: EDB, The Emacs Database
@@ -3724,7 +3724,7 @@ app-xemacs/dictionary 1.18: Interface to RFC2229 dictionary servers
 app-xemacs/dired 1.22: Manage file systems
 app-xemacs/docbookide 0.10: DocBook editing support
 app-xemacs/easypg 1.05: GnuPG interface for Emacs
-app-xemacs/ebuild-mode 1.85 1.90: Emacs modes for editing ebuilds and other Gentoo specific files
+app-xemacs/ebuild-mode 1.90 1.91: Emacs modes for editing ebuilds and other Gentoo specific files
 app-xemacs/ecb 1.26: Emacs source code browser
 app-xemacs/ecrypto 0.23: Crypto functionality in Emacs Lisp
 app-xemacs/ede 1.07: Emacs Development Environment
@@ -3959,12 +3959,12 @@ dev-cpp/frugally-deep 0.15.30: Header-only library for using Keras models in C++
 dev-cpp/functional-plus 0.2.22: Functional Programming Library for C++
 dev-cpp/gflags 2.2.2-r1 9999: Google's C++ argument parsing library
 dev-cpp/glaze 5.2.1 5.5.4 6.5.1 8.1.0: Extremely fast, in memory, JSON and interface library for modern C++
-dev-cpp/glibmm 2.66.8 2.66.8-r1 2.84.0 2.88.0 2.88.1: C++ interface for glib2
+dev-cpp/glibmm 2.66.8 2.66.8-r1 2.84.0 2.88.0 2.88.1 2.90.0: C++ interface for glib2
 dev-cpp/glog 0.5.0 0.6.0 0.6.0-r1 0.7.1: Google Logging library
 dev-cpp/gpgmepp 2.2.0: GnuPG Made Easy is a library for making GnuPG easier to use (C++ bindings)
 dev-cpp/gstreamermm 1.10.0-r3: C++ interface for GStreamer
 dev-cpp/gtest 1.14.0-r2 1.17.0 9999: Google C++ Testing Framework
-dev-cpp/gtkmm 2.24.5-r2 3.24.11 4.20.0-r1 4.22.0: C++ interface for GTK+
+dev-cpp/gtkmm 2.24.5-r2 3.24.11 4.22.0 4.24.0: C++ interface for GTK+
 dev-cpp/gtksourceviewmm 3.18.0-r2: C++ bindings for gtksourceview
 dev-cpp/gulrak-filesystem 1.5.14 1.5.16: Header-only single-file std::filesystem compatible helper library
 dev-cpp/highway 1.2.0 1.3.0 1.4.0 9999: Performance-portable, length-agnostic SIMD with runtime dispatch
@@ -5595,7 +5595,7 @@ dev-libs/gf-complete 2.0.0_p20170410: Comprehensive Open Source Library for Galo
 dev-libs/gf2x 1.3.0-r1: C/C++ routines for fast arithmetic in GF(2)[x]
 dev-libs/girara 0.4.5 0.4.5-r1 2026.02.04 2026.07.18 9999: UI library that focuses on simplicity and minimalism
 dev-libs/gjs 1.88.1: Javascript bindings for GNOME
-dev-libs/glib 2.88.2 2.88.3 2.88.4-r1: The GLib library of C routines
+dev-libs/glib 2.88.4-r1 2.90.3: The GLib library of C routines
 dev-libs/gmime 2.6.23-r2 3.2.15-r1 3.2.15-r2 3.2.16: Library for creating and parsing MIME messages
 dev-libs/gmp 6.3.0-r2: Library for arbitrary-precision arithmetic on different type of numbers
 dev-libs/gnulib 2025.08.27.16.03.17 2026.01.14.22.26.00 9999-r1: Gnulib is a library of common routines intended to be shared at the source level
@@ -5733,7 +5733,7 @@ dev-libs/libgee 0.20.6-r1 0.20.8: GObject-based interfaces and classes for commo
 dev-libs/libghostty-vt 1.0.2 1.1.0: Zero-dependency C library for parsing terminal sequences and managing state
 dev-libs/libgit2 1.9.8 2.0.0: A linkable library for Git
 dev-libs/libgit2-glib 1.2.1-r1: Git library for GLib
-dev-libs/libglib-testing 0.1.1: Libglib-testing is a test library providing test harnesses and mock classes
+dev-libs/libglib-testing 0.1.1 0.2.0: Libglib-testing is a test library providing test harnesses and mock classes
 dev-libs/libgnome-games-support 1.8.2 2.0.1 2.0.2: Library for code common to GNOME games
 dev-libs/libgnt 2.14.3-r1: Pidgin's GLib Ncurses Toolkit
 dev-libs/libgpg-error 1.59 1.60 1.61: Contains error handling functions used by GnuPG software
@@ -6054,14 +6054,14 @@ dev-libs/tree-sitter-powershell 0.26.5: PowerShell programming language grammar 
 dev-libs/tree-sitter-python 0.23.6 0.25.0: Python grammar for Tree-sitter
 dev-libs/tree-sitter-ql 0.19.0 0.23.1: Semmle QL grammar for Tree-sitter
 dev-libs/tree-sitter-query 0.4.0 0.5.0 0.6.2 0.7.0 0.8.0: Tree-sitter query grammar for Tree-sitter
-dev-libs/tree-sitter-racket 0.24.7_p1: Racket programming language grammar for Tree-sitter
+dev-libs/tree-sitter-racket 0.24.7_p1 0.24.7_p1-r1: Racket programming language grammar for Tree-sitter
 dev-libs/tree-sitter-regex 0.21.0 1.0.0: Regular Expressions grammar for Tree-sitter
 dev-libs/tree-sitter-ruby 0.23.0 0.23.1: Ruby grammar for Tree-sitter
 dev-libs/tree-sitter-rust 0.23.0 0.23.2 0.24.0 0.24.2: Rust grammar for Tree-sitter
 dev-libs/tree-sitter-scala 0.23.0 0.23.2 0.23.4 0.24.0 0.26.0 0.26.2-r1: Scala grammar for Tree-sitter
 dev-libs/tree-sitter-tsq 0.19.0: Tree-sitter query language grammar for Tree-sitter
 dev-libs/tree-sitter-tsx 0.23.0 0.23.2: TSX grammar for Tree-sitter
-dev-libs/tree-sitter-typescript 0.23.0 0.23.2 0.23.2-r1: TypeScript grammar for Tree-sitter
+dev-libs/tree-sitter-typescript 0.23.0 0.23.2 0.23.2-r2: TypeScript grammar for Tree-sitter
 dev-libs/tree-sitter-unison 2.1.3: Unison programming language grammar for Tree-sitter
 dev-libs/tree-sitter-vim 0.4.0 0.5.0 0.6.0 0.7.0 0.8.1: Vimscript grammar for Tree-sitter
 dev-libs/tree-sitter-vimdoc 3.0.0 3.0.1 4.0.0 4.1.0: Vimdoc grammar for Tree-sitter
@@ -11014,7 +11014,7 @@ dev-util/ftjam 2.5.3_rc2-r3: A 100% compatible, enhanced implementation of the m
 dev-util/ftnchek 3.3.1-r2: Static analyzer a la 'lint' for Fortran 77
 dev-util/fuzz 0.6-r4: Stress-tests programs by giving them random input
 dev-util/gcovr 8.3-r1: Python script for summarizing gcov data
-dev-util/gdbus-codegen 2.88.2 2.88.3 2.88.4: GDBus code and documentation generator
+dev-util/gdbus-codegen 2.88.4 2.90.3: GDBus code and documentation generator
 dev-util/geany 2.1: GTK+ based fast and lightweight IDE
 dev-util/geany-plugins 2.1: A collection of different plugins for Geany
 dev-util/gengetopt 2.23-r1: Tool to write command line option parsing code for C programs
@@ -11029,7 +11029,7 @@ dev-util/gitlab-ci-linter 2.4.0: linter for .gitlab-ci.yml files
 dev-util/gitlab-cli 1.119.0 1.123.0 1.128.0 1.133.0: the official gitlab command line interface
 dev-util/gitlab-runner 18.6.6 18.7.2 18.8.0: The official GitLab Runner, written in Go
 dev-util/glade 3.40.0-r3: A user interface designer for GTK+ and GNOME
-dev-util/glib-utils 2.88.2 2.88.3 2.88.4: Build utilities for GLib using projects
+dev-util/glib-utils 2.88.4 2.90.3: Build utilities for GLib using projects
 dev-util/global 6.6.14 6.6.15: Tag system to find an object location in various sources
 dev-util/glslang 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Khronos reference front-end for GLSL and ESSL, and sample SPIR-V generator
 dev-util/gnome-builder 50.0: An IDE for writing GNOME-based software
@@ -11461,7 +11461,7 @@ games-arcade/funnyboat 1.5_p11-r3: Side scrolling shooter game starring a steamb
 games-arcade/gav 0.9.0-r1: GPL Arcade Volleyball
 games-arcade/gish-demo 1.6-r1: Play as an amorphous ball of tar that rolls and squishes around
 games-arcade/gnake 0.94b-r3: ncurses-based Nibbles clone
-games-arcade/gnome-nibbles 4.4.2: Nibbles clone for GNOME
+games-arcade/gnome-nibbles 4.4.2 4.6.2: Nibbles clone for GNOME
 games-arcade/gnome-robots 40.0 50.0: Avoid the robots and make them crash into each other
 games-arcade/gnujump 1.0.8-r2: Xjump clone with added features
 games-arcade/grande-KXL 0.6-r3: ZANAC type game
@@ -12106,7 +12106,7 @@ gnome-base/gnome-core-libs 45.2 48.0 49.10 50.5: Sub-meta package for the core l
 gnome-base/gnome-desktop 44.1-r300 44.1-r400 44.4-r300 44.4-r400 44.5-r300 44.5-r400: Library with common API for various GNOME modules
 gnome-base/gnome-extra-apps 45.2 45.2-r1 48.0 48.0-r1 49.10 50.5: Sub-meta package for the applications of GNOME
 gnome-base/gnome-flashback 3.54.0-r1 3.56.0 3.58.0 3.58.0-r1: GNOME Flashback session
-gnome-base/gnome-keyring 48.0-r1 50.0: Password and keyring managing daemon
+gnome-base/gnome-keyring 48.0-r1 50.0 51.1: Password and keyring managing daemon
 gnome-base/gnome-light 45.2 48.0 49.10 50.5: Meta package for GNOME-Light, merge this package to install
 gnome-base/gnome-menus 3.36.0-r1 3.38.1: Library and layout configuration for the Desktop Menu fd.o specification
 gnome-base/gnome-panel 3.58.1: The GNOME Flashback Panel
@@ -12121,7 +12121,7 @@ gnome-base/libgnomecanvas 2.30.3-r1: The Gnome 2 Canvas library
 gnome-base/libgnomekbd 3.28.1: Gnome keyboard configuration library
 gnome-base/libgtop 2.41.3 2.41.5: A library that provides top functionality to applications
 gnome-base/librsvg 2.40.21-r1 2.58.5-r1 2.62.3 2.62.4 2.63.5: Scalable Vector Graphics (SVG) rendering library
-gnome-base/nautilus 49.6-r2 50.4-r1 50.5: Default file manager for the GNOME desktop
+gnome-base/nautilus 49.6-r2 50.4-r1 50.5 51.2: Default file manager for the GNOME desktop
 gnome-extra/cinnamon 6.6.9 6.8.7: A fork of GNOME Shell with layout similar to GNOME 2
 gnome-extra/cinnamon-control-center 6.6.0 6.8.1: Cinnamons's main interface to configure various aspects of the desktop
 gnome-extra/cinnamon-desktop 6.6.2 6.8.4: A collection of libraries and utilites used by Cinnamon
@@ -12163,7 +12163,7 @@ gnome-extra/gnome-shell-extension-pop-shell 1.2.0_p20260331: Keyboard-driven lay
 gnome-extra/gnome-shell-extension-weather-oclock 50.4 50.5 51.0: Display the current weather inside the pill next to the clock
 gnome-extra/gnome-shell-extensions 48.3 50.4: JavaScript extensions for GNOME Shell
 gnome-extra/gnome-shell-frippery 49.1 50.0: Unofficial extension pack providing GNOME 2-like features
-gnome-extra/gnome-software 49.4 50.4: Gnome install & update software
+gnome-extra/gnome-software 50.4 51.1: Gnome install & update software
 gnome-extra/gnome-system-monitor 50.0 51.1: The Gnome System Monitor
 gnome-extra/gnome-tweaks 46.1-r1 49.0: Customize advanced GNOME options
 gnome-extra/gnome-user-docs 50.5 50.7 51.2: GNOME end user documentation
@@ -12182,7 +12182,7 @@ gnome-extra/nm-applet 1.36.0: NetworkManager connection editor and applet
 gnome-extra/office-runner 1.0.3: Lighthearted tool to temporarily inhibit GNOME's suspend on lid close behavior
 gnome-extra/pch-session 49.1 50.0 50.1: Unofficial gnome based session with different default settings and extensions
 gnome-extra/polkit-gnome 0.105-r2 0.105-r3: D-Bus session bus service that is used to bring up authentication dialogs
-gnome-extra/sushi 46.0 50.0: A quick previewer for Nautilus, the GNOME file manager
+gnome-extra/sushi 50.0 51.3: A quick previewer for Nautilus, the GNOME file manager
 gnome-extra/tecla 50.0 51.0: Tecla is a keyboard layout viewer
 gnome-extra/xenity 3.44.6: Tool to display dialogs from the commandline and shell scripts
 gnome-extra/yelp 49.1 49.2: Help browser for GNOME
@@ -12282,12 +12282,12 @@ gui-libs/egl-x11 1.0.6 1.0.7: NVIDIA X11/XCB EGL external platform library
 gui-libs/eglexternalplatform 1.2.1: EGL External Platform interface
 gui-libs/gdk-pixbuf-loader-webp 0.2.7: WebP GDK Pixbuf Loader library
 gui-libs/greetd 0.10.0-r1 0.10.3-r1: ipc based login daemon
-gui-libs/gtk 4.18.6-r1 4.20.4-r1 4.22.5-r1: GTK is a multi-platform toolkit for creating graphical user interfaces
+gui-libs/gtk 4.22.5-r1 4.24.2: GTK is a multi-platform toolkit for creating graphical user interfaces
 gui-libs/gtk-layer-shell 0.10.1: Library to create desktop components for Wayland using the Layer Shell protocol
 gui-libs/gtk4-layer-shell 1.1.1-r1 1.3.0: A library for using the Layer Shell Wayland protocol with GTK4
 gui-libs/gtksourceview 5.20.0 5.22.1: A text widget implementing syntax highlighting and other features
 gui-libs/kddockwidgets 2.4.1 2.5.1: KDAB's Dock Widget Framework for Qt
-gui-libs/libadwaita 1.8.7 1.9.3 1.9.4: Building blocks for modern GNOME applications
+gui-libs/libadwaita 1.9.4 1.10.0: Building blocks for modern GNOME applications
 gui-libs/libdecor 0.2.5 9999: A client-side decorations library for Wayland clients
 gui-libs/libgedit-amtk 5.10.0 5.11.0: Actions, Menus and Toolbars Kit for GTK applications
 gui-libs/libgedit-gfls 0.4.1 0.5.1: A module dedicated to file loading and saving
@@ -12316,7 +12316,7 @@ gui-terms/ghostty 1.3.1 1.4.0-r2: Fast, feature-rich, and cross-platform termina
 gui-terms/ghostty-terminfo 1.3.1 1.4.0: Terminfo for ghostty, a fast, feature-rich, and cross-platform terminal emulator
 gui-terms/ptyxis 48.5 49.3: A terminal for a container-oriented desktop
 gui-wm/dwl 0.5-r1 0.6 0.7 0.8 0.9 9999: dwm for Wayland
-gui-wm/gamescope 3.17.3: Efficient micro-compositor for running games
+gui-wm/gamescope 3.17.4: Efficient micro-compositor for running games
 gui-wm/labwc 0.20.2 0.20.3 9999: Openbox alternative for wayland
 gui-wm/sway 1.11-r2 1.12-r2 9999: i3-compatible Wayland window manager
 gui-wm/tinywl 0.17.4 0.18.0 0.18.1 0.19.2 0.20.0 9999: "minimum viable product" Wayland compositor based on wlroots
@@ -15058,7 +15058,7 @@ net-libs/enet 1.3.17 1.3.17-r1 1.3.18: Relatively thin, simple and robust networ
 net-libs/farstream 0.2.9-r2: Audio/video conferencing framework specifically designed for instant messengers
 net-libs/freaklabs-chibiarduino 1.0.8_p20190329 9999: freaklabs fork of the lightweight wireless sensor library for Arduino
 net-libs/fzssh 1.4.0 1.5.2: A SSH/SFTP library based on libfilezilla
-net-libs/glib-networking 2.80.1: Network-related giomodules for glib
+net-libs/glib-networking 2.80.1 2.90.1: Network-related giomodules for glib
 net-libs/gloox 1.0.24-r1 1.0.28: A portable high-level Jabber/XMPP client library for C++
 net-libs/gnome-online-accounts 3.56.5 3.58.1: GNOME framework for accessing online accounts
 net-libs/gnutls 3.8.12 3.8.12-r1 3.8.13 3.8.14: Secure communications library implementing the SSL, TLS and DTLS protocols
@@ -15730,7 +15730,7 @@ net-proxy/adzapper 20110915-r2: Redirector for squid to intercept advertising, p
 net-proxy/cntlm 0.93_beta5-r4: Cntlm is an NTLM/NTLMv2 authenticating HTTP proxy
 net-proxy/dante 1.4.1-r6 1.4.3 1.4.4: A free socks4,5 and msproxy implementation
 net-proxy/dnsproxy 1.17-r1: The dnsproxy daemon is a proxy for DNS queries
-net-proxy/haproxy 3.0.5 3.0.27 3.0.32 3.0.9999 3.2.23 3.2.28 3.2.9999 3.4.4 3.4.9 3.4.9999 3.5.0 3.5.9999 9999: A TCP/HTTP reverse proxy for high availability environments
+net-proxy/haproxy 3.0.5 3.0.27 3.0.32 3.0.35 3.0.9999 3.2.23 3.2.28 3.2.31 3.2.9999 3.4.4 3.4.9 3.4.11 3.4.9999 3.5.0 3.5.2 3.5.9999 9999: A TCP/HTTP reverse proxy for high availability environments
 net-proxy/haproxy-dataplaneapi 3.0.3 3.1.5: haproxy dataplane api / sidecar
 net-proxy/hatop 0.8.2-r1: Ncurses client and real-time monitoring and displaying of HAProxy status
 net-proxy/havp 0.92a-r3: HTTP AntiVirus Proxy
