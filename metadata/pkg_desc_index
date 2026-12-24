@@ -2548,7 +2548,7 @@ app-forensics/scalpel 2.1_pre20210326: A high performance file carver
 app-forensics/sleuthkit 4.12.1-r3: A collection of file system and media management forensic analysis tools
 app-forensics/unhide 20220611: Forensic tool to find hidden processes and TCP/UDP ports by rootkits/LKMs
 app-forensics/volatility3 2.28.0 2.28.2: Framework for analyzing volatile memory
-app-forensics/yara 4.5.5 4.5.8 4.6.0 9999: A malware identification and classification tool
+app-forensics/yara 4.5.5 4.5.8 4.6.0-r1 9999: A malware identification and classification tool
 app-forensics/yara-x 1.19.0 1.23.0 1.25.0: A malware identification and classification tool
 app-forensics/zzuf 0.15_p20190208 0.15_p20220529: Transparent application input fuzzer
 app-i18n/anthy 9100h-r3: Anthy -- free and secure Japanese input system
@@ -3959,7 +3959,7 @@ dev-cpp/frugally-deep 0.15.30: Header-only library for using Keras models in C++
 dev-cpp/functional-plus 0.2.22: Functional Programming Library for C++
 dev-cpp/gflags 2.2.2-r1 9999: Google's C++ argument parsing library
 dev-cpp/glaze 5.2.1 5.5.4 6.5.1 8.1.0: Extremely fast, in memory, JSON and interface library for modern C++
-dev-cpp/glibmm 2.66.8 2.66.8-r1 2.84.0 2.88.0 2.88.1 2.90.0: C++ interface for glib2
+dev-cpp/glibmm 2.66.8-r1 2.66.10 2.88.1 2.90.0: C++ interface for glib2
 dev-cpp/glog 0.5.0 0.6.0 0.6.0-r1 0.7.1: Google Logging library
 dev-cpp/gpgmepp 2.2.0: GnuPG Made Easy is a library for making GnuPG easier to use (C++ bindings)
 dev-cpp/gstreamermm 1.10.0-r3: C++ interface for GStreamer
@@ -6032,6 +6032,7 @@ dev-libs/tree-sitter-clojure 0.0.13: Clojure programming language grammar for Tr
 dev-libs/tree-sitter-cmake 0.7.1 0.7.2 0.7.4: CMake grammar for tree-sitter
 dev-libs/tree-sitter-cpp 0.23.0 0.23.1 0.23.4: C++ grammar for Tree-sitter
 dev-libs/tree-sitter-css 0.23.0 0.23.2 0.25.0-r1: CSS grammar for Tree-sitter
+dev-libs/tree-sitter-d 0.9.1: D Grammar for Tree Sitter
 dev-libs/tree-sitter-diff 0.2.0: Diff grammar for Tree-sitter
 dev-libs/tree-sitter-embedded-template 0.20.0 0.23.2 0.25.0: Embedded template languages (like ERB, EJS) grammar for Tree-sitter
 dev-libs/tree-sitter-erlang 0.21.0 0.22.0 0.23.0: Erlang programming language grammar for Tree-sitter
@@ -6087,7 +6088,7 @@ dev-libs/voikko-fi 2.6: Finnish dictionary for libvoikko based spell checkers (v
 dev-libs/volume_key 0.3.12-r4: Library for manipulating and storing storage volume encryption keys
 dev-libs/wayland 1.26.0 9999: Wayland protocol libraries
 dev-libs/wayland-protocols 1.49 1.50 9999: Wayland protocol files
-dev-libs/weston 14.0.2-r1 16.0.2 16.0.92 9999: Wayland reference compositor
+dev-libs/weston 14.0.2-r1 16.0.2 16.0.93 9999: Wayland reference compositor
 dev-libs/xalan-c 1.12-r4: XSLT processor for transforming XML into HTML, text, or other XML types
 dev-libs/xapian 1.4.32 2.1.0 2.2.1: Xapian Probabilistic Information Retrieval library
 dev-libs/xapian-bindings 1.4.32 2.1.0 2.2.1: SWIG and JNI bindings for Xapian
@@ -9918,7 +9919,7 @@ dev-python/xxhash 4.1.0: Python binding for the xxHash library
 dev-python/yapf 0.43.0-r1: A formatter for Python files
 dev-python/yappi 1.7.6: Yet Another Python Profiler
 dev-python/yapsy 1.12.2-r2: A fat-free DIY Python plugin management toolkit
-dev-python/yara-python 4.5.5 9999: Python interface for a malware identification and classification tool
+dev-python/yara-python 4.5.5-r1 9999: Python interface for a malware identification and classification tool
 dev-python/yarl 1.25.1: Yet another URL library
 dev-python/yaspin 3.5.1: Yet Another Terminal Spinner
 dev-python/yattag 1.16.1: Python library to generate HTML or XML in a readable, concise and pythonic way
@@ -12283,7 +12284,7 @@ gui-libs/egl-x11 1.0.6 1.0.7: NVIDIA X11/XCB EGL external platform library
 gui-libs/eglexternalplatform 1.2.1: EGL External Platform interface
 gui-libs/gdk-pixbuf-loader-webp 0.2.7: WebP GDK Pixbuf Loader library
 gui-libs/greetd 0.10.0-r1 0.10.3-r1: ipc based login daemon
-gui-libs/gtk 4.22.5-r1 4.24.2: GTK is a multi-platform toolkit for creating graphical user interfaces
+gui-libs/gtk 4.22.5-r2 4.24.2-r1: GTK is a multi-platform toolkit for creating graphical user interfaces
 gui-libs/gtk-layer-shell 0.10.1: Library to create desktop components for Wayland using the Layer Shell protocol
 gui-libs/gtk4-layer-shell 1.1.1-r1 1.3.0: A library for using the Layer Shell Wayland protocol with GTK4
 gui-libs/gtksourceview 5.20.0 5.22.1: A text widget implementing syntax highlighting and other features
@@ -16181,7 +16182,7 @@ sci-geosciences/gpsd 3.26.1-r1 3.27.5 9999: GPS daemon and library for USB/seria
 sci-geosciences/gpsprune-bin 23.2: An application for viewing, editing and converting GPS data
 sci-geosciences/gpx-viewer 0.4.0-r2: Simple program to visualize a gpx file
 sci-geosciences/gpxsee 16.17 16.19 16.20 16.21: Viewer and analyzer that supports gpx, tcx, kml, fit, igc and nmea files
-sci-geosciences/grass 8.4.1-r2 8.4.2 8.5.0_rc1 8.5.0-r1 9999: Free GIS with raster and vector functionality, as well as 3D vizualization
+sci-geosciences/grass 8.4.1-r2 8.4.2 8.5.0-r1 8.6.0 9999: Free GIS with raster and vector functionality, as well as 3D vizualization
 sci-geosciences/gshhg-gmt 2.3.7: Global Self-consistent, Hierarchical, High-resolution Geography Database
 sci-geosciences/gshhs 1.13-r1: Global Self-consistent, Hierarchical, High-resolution Shoreline programs
 sci-geosciences/gshhs-data 2.2.0: Global Self-consistent, Hierarchical, High-resolution Shoreline programs data
@@ -16262,7 +16263,7 @@ sci-libs/coinor-dylp 1.10.4-r1: COIN-OR dynamic simplex linear program solver
 sci-libs/coinor-flopcpp 1.2.5: COIN-OR algebraic modeling language for linear optimization
 sci-libs/coinor-mp 1.8.4: COIN-OR lightweight API for COIN-OR libraries CLP, CBC, and CGL
 sci-libs/coinor-netlib 1.2.9: COIN-OR netlib models
-sci-libs/coinor-osi 0.108.6 0.108.11: COIN-OR Open Solver Interface
+sci-libs/coinor-osi 0.108.6 0.108.11 0.108.12: COIN-OR Open Solver Interface
 sci-libs/coinor-sample 1.2.12 1.2.13: COIN-OR Sample models
 sci-libs/coinor-smi 0.96.1: COIN-OR Stochastic modelling interface
 sci-libs/coinor-symphony 5.6.17 5.6.19 5.7.3: COIN-OR solver for mixed-integer linear programs
