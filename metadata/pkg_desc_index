@@ -1027,7 +1027,7 @@ app-admin/lsyncd 2.3.1: Live Syncing (Mirror) Daemon
 app-admin/makepasswd 1.10-r1: Random password generator
 app-admin/mcelog 210 211 212 213 214: A tool to log and decode Machine Check Exceptions
 app-admin/mei-amt-check 0_p20170515: AMT status checker
-app-admin/metalog 20260811 20260902: Highly configurable replacement for syslogd/klogd
+app-admin/metalog 20260811 20260902 20261222: Highly configurable replacement for syslogd/klogd
 app-admin/mkosi 27.1: Build Bespoke OS Images
 app-admin/mktwpol 1.0.1-r1: Bash scripts to install tripwire and generate tripwire policy files
 app-admin/mongo-tools 100.9.4: A high-performance, open source, schema-free document-oriented database
@@ -1826,7 +1826,7 @@ app-editors/diakonos 0.9.12: A Linux editor for the masses
 app-editors/e3 2.82: Very tiny editor in ASM with emacs, pico, wordstar, and vi keybindings
 app-editors/ecrire 0.2.0-r1: A simple Notepad-like text editor using EFL
 app-editors/ee 1.5.2-r1: An easy to use text editor. A subset of aee
-app-editors/emacs 18.59-r17 27.2-r26 27.2-r28 28.2-r24 28.2-r26 29.4-r12 29.4-r14 30.2-r8 30.2-r10 31.1-r4 31.1-r6 31.1.9999 31.2_rc1-r2 31.2_rc2 32.0.50_pre20261031 32.0.50_pre20261130 32.0.9999: The advanced, extensible, customizable, self-documenting editor
+app-editors/emacs 18.59-r17 27.2-r26 27.2-r28 28.2-r24 28.2-r26 29.4-r12 29.4-r14 30.2-r8 30.2-r10 31.1-r4 31.1-r6 31.2_rc1-r2 31.2_rc2-r1 31.2.9999 32.0.50_pre20261031 32.0.50_pre20261130 32.0.9999: The advanced, extensible, customizable, self-documenting editor
 app-editors/emact 2.58.0-r1: EmACT, a fork of Conroy's MicroEmacs
 app-editors/enter-tex 3.49.0 3.51.0: TeX/LaTeX text editor
 app-editors/ersatz-emacs 20060515-r1: A very minimal imitation of the famous GNU Emacs editor
@@ -3335,7 +3335,7 @@ app-text/jabref-bin 3.8.2-r1: Java GUI for managing BibTeX and other bibliograph
 app-text/jo 1.6 9999: JSON output from a shell
 app-text/katarakt 0.3: A simple PDF viewer designed to use as much available screen space as possible
 app-text/kbibtex 0.10.50_pre20260606: BibTeX editor to edit bibliographies used with LaTeX
-app-text/kramdown-rfc 1.7.22 1.7.38: An XML2RFC (RFC799x) backend for Thomas Leitner's kramdown markdown parser
+app-text/kramdown-rfc 1.7.22 1.7.38 1.7.43: An XML2RFC (RFC799x) backend for Thomas Leitner's kramdown markdown parser
 app-text/ktikz 0.13.2_p20250728-r1: editor for the TikZ drawing language
 app-text/languagetool 6.8: A proof-reading tool for many languages
 app-text/lcdf-typetools 2.110: Font utilities for eg manipulating OTF
@@ -3496,7 +3496,7 @@ app-text/xlhtml 0.5.1_p6: Convert MS Excel and Powerpoint files to HTML
 app-text/xlsx2csv 0.8.6: Convert MS Office xlsx files to CSV
 app-text/xml2 0.5-r1: These tools are used to convert XML and HTML to and from a line-oriented format
 app-text/xml2doc 20030510-r4: Tool to convert simple XML to a variety of formats (pdf, html, txt, manpage)
-app-text/xml2rfc 3.26.0 3.33.0: Generates RFCs and IETF drafts from document source in XML
+app-text/xml2rfc 3.26.0 3.33.0 3.35.0: Generates RFCs and IETF drafts from document source in XML
 app-text/xmldiff 2.7.0: Tool that figures out the differences between two similar XML files
 app-text/xmlformat 1.04: Reformat XML documents to your custom style
 app-text/xmlstarlet 1.7.0: A set of tools to transform, query, validate, and edit XML documents
@@ -4309,7 +4309,7 @@ dev-gap/crisp 1.4.11: GAP algorithms for subgroups of finite soluble groups
 dev-gap/crypting 0.10.7: GAP implementation of SHA256 and HMAC for the Jupyter kernel
 dev-gap/cryst 4.1.32: GAP package for computing with crystallographic groups
 dev-gap/crystcat 1.1.13: The crystallographic groups catalog
-dev-gap/ctbllib 1.3.11: The GAP Character Table Library
+dev-gap/ctbllib 1.3.11 1.3.11-r1: The GAP Character Table Library
 dev-gap/cvec 2.8.5: Compact vectors over finite fields in GAP
 dev-gap/datastructures 0.4.3: Collection of standard data structures for GAP
 dev-gap/design 1.8.2: The Design Package for GAP
@@ -4337,6 +4337,7 @@ dev-gap/loops 3.4.5: Computing with quasigroups and loops in GAP
 dev-gap/mapclass 1.4.6: A GAP package to compute mapping-class group orbits
 dev-gap/nq 2.6.1: Nilpotent Quotients of finitely-presented groups
 dev-gap/orb 5.1.1: GAP methods to enumerate orbits
+dev-gap/perfgrp 1.0.0: The GAP Perfect Groups Library
 dev-gap/polenta 1.3.11: Polycyclic presentations for matrix groups
 dev-gap/polycyclic 2.18 2.19: Computation with polycyclic groups
 dev-gap/polymaking 0.8.9: GAP interface to sci-mathematics/polymake
@@ -6047,7 +6048,7 @@ dev-libs/tree-sitter-lua 0.3.0 0.4.0 0.4.1 0.5.0: Lua grammar for Tree-sitter
 dev-libs/tree-sitter-markdown 0.4.1 0.5.0 0.5.1 0.5.2 0.5.3 0.5.3-r1: Markdown grammar for Tree-sitter
 dev-libs/tree-sitter-markdown-inline 0.2.3 0.2.3-r1 0.3.2 0.3.2-r1 0.5.3: Markdown-inline grammar for Tree-sitter
 dev-libs/tree-sitter-meta 1-r5 1-r6: Metapackage for Tree Sitter packages
-dev-libs/tree-sitter-ocaml 0.20.4 0.23.2 0.24.0 0.24.2 0.25.0: OCaml grammar for Tree-sitter
+dev-libs/tree-sitter-ocaml 0.20.4 0.23.2 0.24.0 0.24.2 0.25.0 0.25.0-r1: OCaml grammar for Tree-sitter
 dev-libs/tree-sitter-php 0.23.2 0.23.12 0.24.2 0.24.2-r1: PHP grammar for Tree-sitter
 dev-libs/tree-sitter-phpdoc 0.1.8: PHPDoc grammar for Tree-sitter
 dev-libs/tree-sitter-powershell 0.26.5: PowerShell programming language grammar for Tree-sitter
@@ -8708,7 +8709,7 @@ dev-python/graph-tool 2.98 9999: An efficient python module for manipulation and
 dev-python/graphviz 0.21: Simple Python interface for Graphviz
 dev-python/greenlet 3.5.6: Lightweight in-process concurrent programming
 dev-python/greenstalk 2.1.1: Python 3 client for the beanstalkd work queue
-dev-python/grep-ast 20250508-r2: Grep source code and see useful code context about matching lines
+dev-python/grep-ast 20250508-r3: Grep source code and see useful code context about matching lines
 dev-python/griddataformats 1.2.0: Reading and writing of data on regular grids in Python
 dev-python/grpcio 1.85.1-r1 1.85.3 1.85.4 1.86.0 1.86.1: HTTP/2-based RPC framework
 dev-python/grpcio-status 1.85.1 1.85.3 1.85.4 1.86.0 1.86.1: Reference package for GRPC Python status proto mapping
@@ -11461,7 +11462,7 @@ games-arcade/funnyboat 1.5_p11-r3: Side scrolling shooter game starring a steamb
 games-arcade/gav 0.9.0-r1: GPL Arcade Volleyball
 games-arcade/gish-demo 1.6-r1: Play as an amorphous ball of tar that rolls and squishes around
 games-arcade/gnake 0.94b-r3: ncurses-based Nibbles clone
-games-arcade/gnome-nibbles 4.4.2 4.6.2: Nibbles clone for GNOME
+games-arcade/gnome-nibbles 4.4.2 4.6.2 4.6.3: Nibbles clone for GNOME
 games-arcade/gnome-robots 40.0 50.0: Avoid the robots and make them crash into each other
 games-arcade/gnujump 1.0.8-r2: Xjump clone with added features
 games-arcade/grande-KXL 0.6-r3: ZANAC type game
@@ -11636,7 +11637,7 @@ games-emulation/mednaffe 0.9.3: Front-end (GUI) for mednafen emulator
 games-emulation/mekanix 070-r1: SG-1000, SC-3000, SF-7000, SSC, SMS, GG, COLECO, and OMV emulator
 games-emulation/melonds 1.1-r2 9999: Nintendo DS emulator, sorta
 games-emulation/melonds-jg 1.1.0-r1 1.1.0.1 9999: Jolly Good Port of melonDS
-games-emulation/mgba 0.11.0_pre20260101 9999: Game Boy Advance Emulator
+games-emulation/mgba 0.11.0_pre20260101 0.11.0 9999: Game Boy Advance Emulator
 games-emulation/mgba-jg 0.10.5-r1 0.10.5.1 9999: Jolly Good Port of mGBA
 games-emulation/mupen64plus 2.6.0: A fork of Mupen64 Nintendo 64 emulator, meta-package
 games-emulation/mupen64plus-audio-sdl 2.6.0: A fork of Mupen64 Nintendo 64 emulator, SDL audio plugin
@@ -12103,7 +12104,7 @@ gnome-base/gnome-common 3.18.0-r2: Common files for development of Gnome package
 gnome-base/gnome-control-center 50.4 50.5: GNOME's main interface to configure various aspects of the desktop
 gnome-base/gnome-core-apps 45.2 48.0 49.10 50.5: Sub-meta package for the core applications integrated with GNOME
 gnome-base/gnome-core-libs 45.2 48.0 49.10 50.5: Sub-meta package for the core libraries of GNOME
-gnome-base/gnome-desktop 44.1-r300 44.1-r400 44.4-r300 44.4-r400 44.5-r300 44.5-r400: Library with common API for various GNOME modules
+gnome-base/gnome-desktop 44.5-r300 44.5-r400 51.0: Library with common API for various GNOME modules
 gnome-base/gnome-extra-apps 45.2 45.2-r1 48.0 48.0-r1 49.10 50.5: Sub-meta package for the applications of GNOME
 gnome-base/gnome-flashback 3.54.0-r1 3.56.0 3.58.0 3.58.0-r1: GNOME Flashback session
 gnome-base/gnome-keyring 48.0-r1 50.0 51.1: Password and keyring managing daemon
@@ -12114,7 +12115,7 @@ gnome-base/gnome-session 49.3 50.1: Gnome session manager
 gnome-base/gnome-session-openrc 49.2-r1 49.3 50.0: Gnome session leader for OpenRC
 gnome-base/gnome-settings-daemon 49.1-r1 50.1: Gnome Settings Daemon
 gnome-base/gnome-shell 48.8 50.6 50.7: Provides core UI functions for the GNOME desktop
-gnome-base/gsettings-desktop-schemas 49.1 50.1: Collection of GSettings schemas for GNOME desktop
+gnome-base/gsettings-desktop-schemas 50.1 51.0: Collection of GSettings schemas for GNOME desktop
 gnome-base/gvfs 1.58.5 1.60.3: Virtual filesystem implementation for GIO
 gnome-base/libglade 2.6.4-r5: Library to construct graphical interfaces at runtime
 gnome-base/libgnomecanvas 2.30.3-r1: The Gnome 2 Canvas library
@@ -12172,7 +12173,7 @@ gnome-extra/gnome-weather 48.0 49.0 50.0: A weather application for GNOME
 gnome-extra/gucharmap 17.0.2 18.0.0: Unicode character map viewer and library
 gnome-extra/krb5-auth-dialog 43.0-r1: An application to acquire and list Kerberos tickets
 gnome-extra/libgda 5.2.9-r3: GNOME database access library
-gnome-extra/libgsf 1.14.60 1.14.61: The GNOME Structured File Library
+gnome-extra/libgsf 1.14.60 1.14.61 1.14.62: The GNOME Structured File Library
 gnome-extra/mousetweaks 3.32.0-r1: Mouse accessibility enhancements for the GNOME desktop
 gnome-extra/nautilus-dropbox 2024.04.17: Dropbox Nautilus Extension
 gnome-extra/nautilus-sendto 3.8.6-r1: A nautilus extension for sending files to locations
@@ -14050,7 +14051,7 @@ media-radio/flmsg 4.0.23 4.0.24: Fldigi helper for creating radiograms
 media-radio/flrig 2.0.12 2.0.13: Transceiver control program for Amateur Radio use
 media-radio/fsync-mdc1200-decode 1.0-r1 9999: Linux Fleetsync / MDC1200 decoder
 media-radio/gpredict 2.6 2.7 9999: Real-time satellite tracking and orbit prediction application
-media-radio/grig 0.9.0 0.9.1: A tool for controlling amateur radios
+media-radio/grig 0.9.0 0.9.1 0.10.0: A tool for controlling amateur radios
 media-radio/ibp 0.21-r3: Shows currently transmitting beacons of the International Beacon Project (IBP)
 media-radio/js8call 3.0.3: Weak signal ham radio communication
 media-radio/kochmorse 3.5.1_p20250730: Morse-code tutor using the Koch method
@@ -14602,7 +14603,7 @@ net-analyzer/driftnet 1.3.0 1.5.0 1.6.0: Watches network traffic and displays me
 net-analyzer/dsniff 2.4_beta1_p34: A collection of tools for network auditing and penetration testing
 net-analyzer/etherape 0.9.20 0.9.21: A graphical network monitor for Unix modeled after etherman
 net-analyzer/ethloop 10-r4: Local simulator for testing Linux QoS disciplines
-net-analyzer/ettercap 0.8.4.1 0.8.5.2 9999: Suite for man in the middle attacks
+net-analyzer/ettercap 0.8.5.2 9999: Suite for man in the middle attacks
 net-analyzer/fail2ban 1.1.0-r6 1.1.0-r7 1.1.1 9999: Scans log files and bans IPs that show malicious signs
 net-analyzer/firewalk 5.0-r3: A tool for determining a firewall's rule set
 net-analyzer/flow-tools 0.68.6-r2: library and programs to process reports from NetFlow data
@@ -14806,7 +14807,7 @@ net-analyzer/wtfis 0.14.0 0.15.0 9999: Passive hostname, domain and IP lookup to
 net-analyzer/xnetload 1.11.3-r1: Displays a count and a graph of the traffic over a specified network connection
 net-analyzer/xprobe 0.3-r1 0.3-r2: Active OS fingerprinting tool - this is Xprobe2
 net-analyzer/yersinia 0.8.2_p20221119: A framework for layer 2 attacks
-net-analyzer/zabbix 6.0.49 7.0.32 7.4.16 8.0.0: ZABBIX is software for monitoring of your applications, network and servers
+net-analyzer/zabbix 6.0.49 7.0.32 7.0.33 7.4.16 7.4.17 8.0.0 8.0.1: ZABBIX is software for monitoring of your applications, network and servers
 net-analyzer/zmap 4.3.2: Fast network scanner designed for Internet-wide network surveys
 net-analyzer/zniper 1.0-r3: Displays and kill active TCP connections seen by the selected interface
 net-dialup/accel-ppp 1.12.0_p20230609 1.14.0 1.14.0-r2 9999: High performance PPTP/L2TP/SSTP/PPPoE/IPoE server
@@ -14984,7 +14985,7 @@ net-im/slack 4.53.287 4.53.292: Team collaboration tool
 net-im/spectrum2 2.2.1_p20260727-r1: An open source instant messaging transport
 net-im/swift 4.0.3-r3: Cross-platform C++ library for implementing XMPP applications
 net-im/synapse 1.152.1 1.155.0 1.156.0: Reference implementation of Matrix homeserver
-net-im/talk-desktop-bin 2.3.2 2.3.3 2.3.4 2.3.5 2.3.6: Nextcloud Talk Desktop client
+net-im/talk-desktop-bin 2.3.2 2.3.3 2.3.4 2.3.5 2.3.6 2.3.7: Nextcloud Talk Desktop client
 net-im/telegram-desktop 7.1.2-r1 7.3.1 7.3.5 7.4.7: Official desktop client for Telegram
 net-im/telegram-desktop-bin 7.4.7 7.5.0 7.5.3: Official desktop client for Telegram (binary package)
 net-im/telepathy-mission-control 5.16.6: An account manager and channel dispatcher for the Telepathy framework
@@ -16480,7 +16481,7 @@ sci-mathematics/form 5.0.0 5.0.2: Symbolic Manipulation System
 sci-mathematics/fricas 1.3.13 1.4.0: FriCAS is a fork of Axiom computer algebra system
 sci-mathematics/frobby 0.9.0-r4: Software system and project for computations with monomial ideals
 sci-mathematics/functions-matlab-colormaps 1.0_p20250328: Additional colormaps for octave by Ultralytics
-sci-mathematics/gap 4.16.1: System for computational discrete algebra (core functionality)
+sci-mathematics/gap 4.16.1 4.17.0_beta1: System for computational discrete algebra (core functionality)
 sci-mathematics/gappa 1.4.1 1.4.2: Tool for verifying floating-point or fixed-point arithmetic
 sci-mathematics/gappalib-coq 1.5.2-r1 1.5.3: Allows the certificates Gappa generates to be imported by the Coq
 sci-mathematics/genius 1.0.27-r1 1.0.29: Genius Mathematics Tool and the GEL Language
@@ -17321,7 +17322,7 @@ sys-apps/colorized-logs 2.6 2.7: Tools for logs with ANSI color
 sys-apps/config-site 0 99999999: config.site to load dropins from config.site.d
 sys-apps/consolation 0.0.7: libinput based console mouse daemon
 sys-apps/conspy 1.16: Remote control for Linux virtual consoles
-sys-apps/coreutils 9.9-r12 9.10 9.11 9.11-r1 9.12 9999: Standard GNU utilities (chmod, cp, dd, ls, sort, tr, head, wc, who,...)
+sys-apps/coreutils 9.12 9.13 9999: Standard GNU utilities (chmod, cp, dd, ls, sort, tr, head, wc, who,...)
 sys-apps/cpint 2.5.3: Linux/390 Interface to z/VM's Control Program
 sys-apps/cpu-x 5.3.1 5.4.0 5.4.1: A Free software that gathers information on CPU, motherboard and more
 sys-apps/cpuid 20260503: Linux tool to dump x86 CPUID information about the CPUs
@@ -18006,7 +18007,7 @@ sys-fs/zfs-auto-snapshot 1.2.4-r3: ZFS Automatic Snapshot Service for Linux
 sys-fs/zfs-kmod 2.2.11 2.3.9 2.3.10: Linux ZFS kernel module for sys-fs/zfs
 sys-kernel/asahi-sources 6.19.14_p2 7.0.9_p2: Asahi Linux kernel sources
 sys-kernel/cryptodev 1.14 9999: device that allows access to Linux kernel cryptographic drivers
-sys-kernel/dkms 3.4.3 3.4.4 3.4.5 3.5.1 9999: Dynamic Kernel Module Support
+sys-kernel/dkms 3.4.3 3.4.4 3.4.5 3.5.1 3.5.2 9999: Dynamic Kernel Module Support
 sys-kernel/dracut 110-r5 111-r2 112 113-r1 9999: Generic initramfs generation tool
 sys-kernel/dracut-crypt-ssh 1.0.8-r2: Early unlocking of encrypted systems via ssh for dracut
 sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 4.3.18-r2 9999: Gentoo automatic kernel building scripts
@@ -18423,7 +18424,7 @@ www-apps/klaus 3.0.1: A simple, easy-to-set-up Git web viewer
 www-apps/lidarr-bin 3.1.3.4975-r1: Looks and smells like Sonarr but made for music
 www-apps/liquid_feedback_core 4.2.2: Internet platforms for proposition development and decision making
 www-apps/liquid_feedback_frontend 4.0.0: Internet platforms for proposition development and decision making
-www-apps/mediawiki 1.43.14 1.45.9 1.46.5 1.47.1: The MediaWiki wiki web application (as used on wikipedia.org)
+www-apps/mediawiki 1.43.14 1.43.15 1.45.9 1.45.10 1.46.5 1.46.6 1.47.1 1.47.2: The MediaWiki wiki web application (as used on wikipedia.org)
 www-apps/miniflux 2.3.5 2.3.6: Minimalist and opinionated feed reader
 www-apps/mirmon 2.11-r2: Simple webapp to monitor the status of mirrors
 www-apps/moodle 4.5.17 5.2.6 5.3.2: The Moodle Course Management System
@@ -19258,7 +19259,7 @@ x11-themes/gentoo-xcursors 0.3.2-r3: A high quality set of animated mouse cursor
 x11-themes/gentoo10-backgrounds 20110309: Gentoo - 10 Years Compiling Background Artwork
 x11-themes/geramik 0.27-r1: GTK+1 and GTK+2 Geramik Themes
 x11-themes/gkrellm-themes 0.1-r2: A pack of ~200 themes for GKrellM
-x11-themes/gnome-backgrounds 45.0 49.0 50.0: A set of backgrounds packaged with the GNOME desktop
+x11-themes/gnome-backgrounds 45.0 50.0 51.0.1: A set of backgrounds packaged with the GNOME desktop
 x11-themes/gnome-colors-common 5.5.1-r1: Colorized icons shared between all gnome-colors iconsets
 x11-themes/gnome-colors-themes 5.5.1: Some gnome-colors iconsets including a Gentoo one
 x11-themes/gnome-icon-theme-extras 3.12.0-r1: Extra GNOME icons for specific devices and file types
