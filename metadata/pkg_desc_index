@@ -12112,7 +12112,7 @@ gnome-base/gnome-flashback 3.54.0-r1 3.56.0 3.58.0 3.58.0-r1: GNOME Flashback se
 gnome-base/gnome-keyring 48.0-r1 50.0 51.1: Password and keyring managing daemon
 gnome-base/gnome-light 45.2 48.0 49.10 50.5: Meta package for GNOME-Light, merge this package to install
 gnome-base/gnome-menus 3.36.0-r1 3.38.1: Library and layout configuration for the Desktop Menu fd.o specification
-gnome-base/gnome-panel 3.58.1: The GNOME Flashback Panel
+gnome-base/gnome-panel 3.58.1 3.58.1-r1: The GNOME Flashback Panel
 gnome-base/gnome-session 50.1 51.0: Gnome session manager
 gnome-base/gnome-session-openrc 49.2-r1 49.3 50.0: Gnome session leader for OpenRC
 gnome-base/gnome-settings-daemon 50.1 51.1: Gnome Settings Daemon
@@ -12843,7 +12843,7 @@ mail-filter/spamprobe 1.4d-r3: Fast, intelligent, automatic spam detector using 
 mail-filter/spf-engine 3.1.0-r1: Policy daemon for Postfix SPF verification
 mail-filter/sqlgrey 1.8.0: A postfix policy service implementing a grey-listing policy
 mail-filter/zdkimfilter 3.21 3.22 3.23 3.24: DKIM filter for Courier-MTA
-mail-mta/courier 2.0.9 2.0.10: An MTA designed specifically for maildirs
+mail-mta/courier 2.0.9 2.0.10 2.0.11: An MTA designed specifically for maildirs
 mail-mta/esmtp 1.2-r2: User configurable relay-only Mail Transfer Agent with a sendmail-like syntax
 mail-mta/exim 4.100.2 4.100.3: A highly configurable, drop-in replacement for sendmail
 mail-mta/msmtp 1.8.34: An SMTP client and SMTP plugin for mail user agents such as Mutt
@@ -13940,6 +13940,7 @@ media-plugins/live 2025.11.06 2026.07.23: Libraries for standards-based RTP/RTCP
 media-plugins/mcp-plugins 0.4.0-r1: MCP ladspa plugins package. Includes moogvcf, phaser & chorus
 media-plugins/mda-lv2 1.2.10-r1: LV2 port of the MDA plugins by Paul Kellett
 media-plugins/mpg123-output-plugins 1.32.10 1.33.0 1.33.1 1.33.3 1.33.4 1.33.5 1.33.6 1.33.7: Plugins for mpg123, the realtime MPEG 1.0/2.0/2.5 audio player
+media-plugins/mpv-mpris 1.3: MPRIS interface plugin for mpv
 media-plugins/noise-repellent 0.1.5: An lv2 plug-in for broadband noise reduction
 media-plugins/obs-3d-effect 0.1.4 9999: Plugin for OBS Studio adding 3D effect filter
 media-plugins/obs-composite-blur 1.5.1 1.5.2 9999: OBS plugin that provides different blur algorithms, and proper compositing
@@ -14944,7 +14945,7 @@ net-ftp/lftp 4.9.3 9999: A sophisticated ftp/sftp/http/https/torrent client and 
 net-ftp/linksys-tftp 1.2.1-r4: TFTP client suitable for uploading to the Linksys WRT54G Wireless Router
 net-ftp/ncftp 3.3.0: An extremely configurable ftp client
 net-ftp/proftpd 1.3.9b: An advanced and very configurable FTP server
-net-ftp/pure-ftpd 1.0.54 9999: Fast, production-quality, standard-conformant FTP server
+net-ftp/pure-ftpd 1.0.54 1.0.55 9999: Fast, production-quality, standard-conformant FTP server
 net-ftp/pureadmin 0.4-r3: GUI tool used to make the management of Pure-FTPd a little easier
 net-ftp/tftp-hpa 5.2-r4: Port of the OpenBSD TFTP server
 net-ftp/tnftp 20210827 20230507: NetBSD FTP client with several advanced features
@@ -15049,7 +15050,7 @@ net-libs/axtls 2.1.5-r102: Embedded client/server TLSv1 SSL library and small HT
 net-libs/biblesync 2.1.0-r1: A multicast protocol to support Bible software shared co-navigation
 net-libs/c-client 2007f_p7-r1 2007f_p7-r2: UW IMAP c-client library
 net-libs/canlock 3.3.0 3.3.1: A library for creating and verifying Usenet cancel locks
-net-libs/courier-authlib 0.72.3 0.72.4 0.72.6 0.72.7 0.73.0 0.73.1 0.73.2: Courier authentication library
+net-libs/courier-authlib 0.72.3 0.72.4 0.73.2 0.73.3: Courier authentication library
 net-libs/courier-unicode 2.3.0 2.3.1 2.3.2 2.4.0 2.5.0 2.6.0: Unicode library used by the courier mail server
 net-libs/cppzmq 4.9.0 4.10.0 4.11.0: High-level CPP Binding for ZeroMQ
 net-libs/cvm 0.97-r2: Credential Validation Modules by Bruce Guenter
@@ -15832,7 +15833,7 @@ net-wireless/bluez-tools 0_p20201025-r1: Set of tools to manage bluetooth device
 net-wireless/broadcom-sta 6.30.223.271-r11 6.30.223.271-r12: Broadcom's IEEE 802.11a/b/g/n hybrid Linux device driver
 net-wireless/bss 0.8-r2 0.8-r3: Bluetooth stack smasher / fuzzer
 net-wireless/crackle 0.1-r1: Crackle cracks BLE Encryption (AKA Bluetooth Smart)
-net-wireless/dump1090 11.1 9999: Simple Mode S decoder for RTLSDR devices
+net-wireless/dump1090 11.1 11.1-r1 9999: Simple Mode S decoder for RTLSDR devices
 net-wireless/gnome-bluetooth 47.1 47.2: Bluetooth graphical utilities integrated with GNOME
 net-wireless/gnuradio 3.10.12.0-r4 3.10.9999 3.11_pre20260615-r1 9999: Toolkit that provides signal processing blocks to implement software radios
 net-wireless/gobi_loader 0.7-r3: gobi_loader is a firmware loader for Qualcomm Gobi USB chipsets
@@ -16602,7 +16603,7 @@ sci-ml/ideep 3.10.2 3.12: Intel Optimization for Chainer
 sci-ml/jiwer 3.0.3-r1 3.0.5 3.1.0: Evaluate an automatic speech recognition system
 sci-ml/kernels 0.19.1: Build compute kernels and load them from the Hub
 sci-ml/kineto 0.4.0_p20260323 0.4.0_p20260603 0.4.0_p20260805-r1: part of the PyTorch Profiler
-sci-ml/ollama 0.40.25: Get up and running with Llama 3, Mistral, Gemma, and other language models
+sci-ml/ollama 0.40.26: Get up and running with Llama 3, Mistral, Gemma, and other language models
 sci-ml/oneDNN 3.10.2 3.11.2 3.12: oneAPI Deep Neural Network Library
 sci-ml/onnx 1.18.0-r1 1.20.1 1.23.2: Open Neural Network Exchange (ONNX)
 sci-ml/pytorch 2.12.0 2.13.0-r3 2.14.1 2.15.0: Tensors and Dynamic neural networks in Python with strong GPU acceleration
