@@ -3070,7 +3070,7 @@ app-office/multitalk 1.4-r1: New type of presentation program
 app-office/naps2 8.2.1 8.3.2: Document scanning application with a focus on simplicity and ease of use
 app-office/onlyoffice-bin 9.4.0 10.0.0: A free and open source office and productivity suite (binary version)
 app-office/orage 4.20.3 4.20.4 4.21.0: A calendar application for Xfce
-app-office/planner 0.14.91-r1 0.14.92-r1 9999: Project manager for Gnome
+app-office/planner 0.14.92-r1 9999: Project manager for Gnome
 app-office/projectlibre-bin 1.9.3: Open source desktop alternative to Microsoft Project
 app-office/sc-im 0.8.3-r2 0.8.5-r1: Ncurses based, vim-like spreadsheet calculator
 app-office/scribus 1.7.4 9999: Desktop publishing (DTP) and layout program
@@ -14297,7 +14297,7 @@ media-sound/podracer 1.4-r3: Simple podcast aggregator, designed for cron
 media-sound/ptabtools 0.5.0: Utilities for PowerTab Guitar files (.ptb)
 media-sound/puddletag 2.5.0_p1: Audio tag editor
 media-sound/pulseaudio-ctl 1.70-r1: CLI utility to control PulseAudio volume
-media-sound/pulseaudio-daemon 17.0-r1 17.0-r2: Daemon component of PulseAudio (networked sound server)
+media-sound/pulseaudio-daemon 17.0-r2: Daemon component of PulseAudio (networked sound server)
 media-sound/pulseeffects 4.8.7-r2: Limiter, compressor, reverberation, equalizer auto volume effects for PulseAudio
 media-sound/pulsemixer 1.5.1-r2 9999: CLI and curses mixer for PulseAudio
 media-sound/pwavecat 0.4.5-r1: Concatenates any number of audio files to stdout
@@ -14443,7 +14443,7 @@ media-video/blinkentools 2.9-r1: Provides a set of commandline utilities related
 media-video/bluray_info 1.10: Blu-ray utilities: bluray_info, bluray_copy, bluray_player
 media-video/ccextractor 0.89: Extract closed captioning subtitles from video to SRT
 media-video/cclive 0.9.3-r3: Command line tool for extracting videos from various websites
-media-video/celluloid 0.29 0.30-r1: Simple GTK+ frontend for mpv
+media-video/celluloid 0.30-r1: Simple GTK+ frontend for mpv
 media-video/chaplin 1.10-r3: This is a program to raw copy chapters from a dvd using libdvdread
 media-video/cheese 44.1-r1: A cheesy program to take pictures and videos from your webcam
 media-video/cpvts 1.2-r1: raw copy title sets from a DVD to your harddisc
@@ -14461,7 +14461,7 @@ media-video/dvdstyler 3.2.1-r2 3.2.1-r3: A cross-platform free DVD authoring app
 media-video/dvgrab 3.5-r2: Digital Video (DV) grabber for GNU/Linux
 media-video/ffcast 2.4.8: Record screencasts using ffmpeg
 media-video/ffmpeg 4.4.8 4.4.9 6.1.6-r1 6.1.7 7.1.5-r1 7.1.6 8.1.3-r1 8.1.4 9.1 9999: Complete solution to record/convert/stream audio and video
-media-video/ffmpeg-chromium 152 156.0.8078.35 157.0.8103.39 158.0.8105.1 159.0.8154.59 160.0.8195.15 160.0.8195.42 9999: FFmpeg built specifically for codec support in Chromium-based browsers
+media-video/ffmpeg-chromium 152 156.0.8078.35 157.0.8103.39 158.0.8105.1 159.0.8154.59 160.0.8195.15 160.0.8195.42 161.0.8214.1 9999: FFmpeg built specifically for codec support in Chromium-based browsers
 media-video/ffmpeg-compat 4.4.8 4.4.9 6.1.6-r1 6.1.7 7.1.5-r1 7.1.6 8.1.3-r1 8.1.4: Complete solution to record/convert/stream audio and video
 media-video/ffmpeg-soc-udev-rules 0: Common udev rules for ffmpeg and ffmpeg-compat with USE=soc
 media-video/ffmpegthumbnailer 2.2.3: Lightweight video thumbnailer that can be used by file managers
@@ -15204,7 +15204,7 @@ net-libs/signon-oauth2 0.25_p20210102-r2: OAuth2 plugin for Signon daemon
 net-libs/signon-ui 0.15_p20231016-r2: Online accounts signon UI
 net-libs/signond 8.61-r102: Signon daemon for libaccounts-glib
 net-libs/socket_wrapper 1.4.0 1.5.0 1.5.2 1.5.3: Library passing all socket communications through unix sockets
-net-libs/srt 1.5.1 1.5.3 1.5.4 1.5.4-r1: Secure Reliable Transport (SRT) library and tools
+net-libs/srt 1.5.4 1.5.4-r1: Secure Reliable Transport (SRT) library and tools
 net-libs/tdlib 1.8.66 1.8.68 1.8.69: Cross-platform library for building Telegram clients
 net-libs/telepathy-glib 0.24.2-r1: GLib bindings for the Telepathy D-Bus protocol
 net-libs/tox 0.2.22 0.2.23 0.2.24 0.2.25 9999: Encrypted P2P, messaging, and audio/video calling platform
@@ -17293,7 +17293,7 @@ sys-apps/arrayprobe 2.0-r3: Utility to report status of an HP (Compaq) array con
 sys-apps/asahi-bless 0.4.1 0.4.3: CLI boot disk selector for Apple Silicon Macs
 sys-apps/asahi-configs 1.0 2: Asahi Linux configurations
 sys-apps/asahi-nvram 0.2.3 0.2.4: Tool to read and write nvram variables on ARM Macs
-sys-apps/asahi-scripts 20240822 20250426.1: Apple Silicon support scripts
+sys-apps/asahi-scripts 20250426.1: Apple Silicon support scripts
 sys-apps/asahi-startup-disk 0.1.3-r1: Interface to choose the startup volume on Apple Silicon systems
 sys-apps/attr 2.6.0 9999: Extended attributes tools
 sys-apps/audio-entropyd 2.0.3-r2: Audio-entropyd generates entropy-data for the /dev/random device
@@ -18481,13 +18481,13 @@ www-client/links 2.30-r2 2.30-r3 2.30-r4: A fast and lightweight web browser run
 www-client/luakit 2.3.6 2.4.0: A fast, extensible, and customizable web browser
 www-client/lynx 2.9.0 2.9.2: An excellent console-based web browser with ssl support
 www-client/microsoft-edge 159.0.4402.72: The web browser from Microsoft
-www-client/microsoft-edge-beta 160.0.4443.13 160.0.4443.21 160.0.4443.27: The web browser from Microsoft
+www-client/microsoft-edge-beta 160.0.4443.21 160.0.4443.27 160.0.4443.35: The web browser from Microsoft
 www-client/microsoft-edge-dev 160.0.4435.0 161.0.4451.0 161.0.4465.0: The web browser from Microsoft
 www-client/netrik 1.16.1-r3: A text based web browser with no ssl support
 www-client/netsurf 3.11-r1 9999: A free, open source web browser
 www-client/opera 142.0.6098.63: A fast and secure web browser
-www-client/opera-developer 141.0.6087.0 143.0.6102.0 143.0.6113.0: A fast and secure web browser
-www-client/opera-gx 140.0.6074.73 141.0.6089.56 142.0.6098.35: Opera, but for 'gamers'
+www-client/opera-developer 143.0.6102.0 143.0.6113.0 144.0.6123.0: A fast and secure web browser
+www-client/opera-gx 142.0.6098.35 142.0.6098.52 142.0.6098.68: Opera, but for 'gamers'
 www-client/pybugz 0.14 0.15 0.16 9999: Command line interface to (Gentoo) Bugzilla
 www-client/qutebrowser 3.7.0 9999: Keyboard-driven, vim-like browser based on Python and Qt
 www-client/seamonkey 2.53.23 2.53.24: Seamonkey Web Browser
@@ -18496,7 +18496,7 @@ www-client/surfraw 2.3.0-r3 99999: A fast unix command line interface to WWW
 www-client/tangram 3.5-r1: Web browser designed to organize and run Web applications
 www-client/uget 2.2.3 2.2.3-r1 9999: Download manager using gtk+ and libcurl
 www-client/vivaldi 8.3.4191.57 8.3.4191.59: A browser for our friends
-www-client/vivaldi-snapshot 8.4.4254.33 8.4.4255.4: A browser for our friends
+www-client/vivaldi-snapshot 8.4.4255.4 8.4.4255.6: A browser for our friends
 www-client/w3m 0.5.6: Text based WWW browser, supports tables and frames
 www-client/w3mmee 0.3.2_p24-r13: A variant of w3m with support for multiple character encodings
 www-misc/awstats 7.8-r1: AWStats is short for Advanced Web Statistics
