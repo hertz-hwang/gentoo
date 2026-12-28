@@ -1178,7 +1178,7 @@ app-arch/lbzip2 2.5_p20181227-r3: Parallel bzip2 utility
 app-arch/lcab 1.0_beta12: CAB file creation tool
 app-arch/leangz 0.1.21: Lean 4 .olean file (de)compressor
 app-arch/lha 114i_p20250112 114i_p20260723: Utility for creating and opening lzh archives
-app-arch/libarchive 3.8.11: Multi-format archive and compression library
+app-arch/libarchive 3.8.11 3.8.12: Multi-format archive and compression library
 app-arch/libdeflate 1.23 1.24 1.25 9999: Heavily optimized DEFLATE/zlib/gzip (de)compression
 app-arch/libpar2 0.4-r1: A library for par2, extracted from par2cmdline
 app-arch/lrzip 0.7.4 0.651 0.651-r1: Long Range ZIP or Lzma RZIP optimized for compressing large files
@@ -11740,7 +11740,7 @@ games-fps/tribes2 25034: Tribes 2 - Team Combat on an Epic Scale
 games-fps/turtlearena 0.6.1-r2: A turtle featuring free and open source third-person action game (ioq3 engine)
 games-fps/unreal 227k_p15: Modern build of the original Unreal engine
 games-fps/unreal-gold-data 226b: Data files for Unreal and Return to Na Pali
-games-fps/unreal-tournament 469f_rc7: Modern build of the Unreal Tournament (99) engine
+games-fps/unreal-tournament 469f_rc8: Modern build of the Unreal Tournament (99) engine
 games-fps/unreal-tournament-data 436_p4: Data files for Unreal Tournament (99)
 games-fps/urbanterror 4.3.4_p20211208: Hollywood tactical shooter based on the ioquake3 engine
 games-fps/urbanterror-data 4.3.4: Data files for UrbanTerror
@@ -16352,7 +16352,7 @@ sci-libs/libpdb 991112-r2: PDB Record I/O Libraries -- c version
 sci-libs/libpdb++ 040728-r2: PDB Record I/O Libraries -- c++ version
 sci-libs/libqalculate 5.8.2 5.9.0 5.10.0 5.12.0: A modern multi-purpose calculator library
 sci-libs/libsc 2.8.6 2.8.7: Support for parallel scientific applications
-sci-libs/libsemigroups 3.6.4: C++ library for semigroups and monoids
+sci-libs/libsemigroups 3.7.0: C++ library for semigroups and monoids
 sci-libs/libsigrok 0.6.0_pre20241020 9999: Basic hardware drivers for logic analyzers and input/output file format support
 sci-libs/libsigrokdecode 0.6.0_pre20241001 9999: Provide (streaming) protocol decoding functionality
 sci-libs/libspatialindex 1.9.3-r2: C++ implementation of R*-tree, an MVR-tree and a TPR-tree with C API
