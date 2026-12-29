@@ -6039,6 +6039,7 @@ dev-libs/tree-sitter-d 0.9.1: D Grammar for Tree Sitter
 dev-libs/tree-sitter-dart 0.0.0_p20261018: Attempt to make a tree-sitter grammar for dart
 dev-libs/tree-sitter-diff 0.2.0: Diff grammar for Tree-sitter
 dev-libs/tree-sitter-elixir 0.3.5: Elixir grammar for tree-sitter
+dev-libs/tree-sitter-elm 5.9.4: Tree sitter implementation for elm
 dev-libs/tree-sitter-embedded-template 0.20.0 0.23.2 0.25.0: Embedded template languages (like ERB, EJS) grammar for Tree-sitter
 dev-libs/tree-sitter-erlang 0.21.0 0.22.0 0.23.0: Erlang programming language grammar for Tree-sitter
 dev-libs/tree-sitter-gleam 1.0.0 1.1.0-r1: Gleam grammar for Tree-sitter
@@ -15542,7 +15543,7 @@ net-misc/rdesktop 1.9.0-r4: A Remote Desktop Protocol Client
 net-misc/redir 3.3-r1: Redir is a port redirector
 net-misc/remmina 1.4.40-r2 1.4.40-r3 1.4.41 1.4.41-r1 1.4.42 1.4.43 1.4.44: A GTK+ RDP, SPICE, VNC and SSH client
 net-misc/rinetd 0.73-r1: redirects TCP connections from one IP address and port to another
-net-misc/rsync 3.5.2-r1 9999: File transfer program to keep remote files into sync
+net-misc/rsync 3.5.2-r1 3.5.3 9999: File transfer program to keep remote files into sync
 net-misc/rsync-bpc 3.1.3.0_p20250706 3.1.3.0_p20251201-r1: Rsync-bpc is a customized version of rsync that is used as part of BackupPC
 net-misc/rwbs 0.27-r2: Roger Wilco base station
 net-misc/rwhoisd 1.5.9.6_p2: ARIN rwhois daemon
