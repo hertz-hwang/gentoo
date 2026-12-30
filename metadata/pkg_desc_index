@@ -3902,7 +3902,7 @@ dev-build/melange 0.18.3: Build APK packages from source code using declarative 
 dev-build/meson 1.9.2 1.10.2 1.11.1 1.11.2 1.12.0 1.12.1 1.13.1 9999: Open source build system
 dev-build/meson-format-array 0: Format shell expressions into a meson array
 dev-build/muon 0.2.0-r2 0.3.0 0.4.0 0.5.0 0.6.0 0.7.0: A meson-compatible build system
-dev-build/netsurf-buildsystem 1.10 9999: Build system used for netsurf and its libraries
+dev-build/netsurf-buildsystem 1.10 1.11 9999: Build system used for netsurf and its libraries
 dev-build/ninja 1.13.1 1.13.2 1.13.2-r1 9999: A small build system similar to make
 dev-build/parmasan 0_pre20250221-r1: Parallel make sanitizer
 dev-build/parmasan-remake 4.3_p20240220: Patched dev-build/remake for dev-build/parmasan, a parallel make sanitizer
@@ -5693,7 +5693,7 @@ dev-libs/libclthreads 2.4.2: POSIX threads C++ access library
 dev-libs/libconfig 1.8.1 1.8.2 1.8.3: Libconfig is a simple library for manipulating structured configuration files
 dev-libs/libcpuid 0.8.1 0.8.2: A small C library for x86 (and x86_64) CPU detection and feature extraction
 dev-libs/libcroco 0.6.13-r2: Generic Cascading Style Sheet (CSS) parsing and manipulation toolkit
-dev-libs/libcss 0.9.2 9999: CSS parser and selection engine, written in C
+dev-libs/libcss 0.9.2 0.9.3 9999: CSS parser and selection engine, written in C
 dev-libs/libcsv 3.0.3_p20210820: Fast and flexible ANSI C library to read and write CSV data
 dev-libs/libdaemon 0.14-r4: Simple library for creating daemon processes in C
 dev-libs/libdatrie 0.2.14 0.2.14-r1: Double-Array Trie Library
@@ -5791,8 +5791,8 @@ dev-libs/libnatspec 0.3.0: library to smooth charset/localization issues
 dev-libs/libnfc 1.8.0-r1: Near Field Communications (NFC) library
 dev-libs/libnl 3.10.0 3.11.0 3.12.0 9999: Libraries providing APIs to netlink protocol based Linux kernel interfaces
 dev-libs/libnop 2021.11.03: C++ Native Object Protocols
-dev-libs/libnsfb 0.2.2-r1 9999: C library for framebuffer abstraction
-dev-libs/libnsutils 0.1.1 9999: C library for base64 and time
+dev-libs/libnsfb 0.2.2-r1 0.2.3 9999: C library for framebuffer abstraction
+dev-libs/libnsutils 0.1.1 0.1.2 9999: General utility library for NetSurf
 dev-libs/libofx 0.10.9 0.10.9-r1: Library to support the Open Financial eXchange XML format
 dev-libs/liboil 0.3.17-r5: Library of simple functions that are optimized for various CPUs
 dev-libs/libopenrazer 0.4.0-r1: Qt wrapper around the D-Bus API from OpenRazer
@@ -5800,7 +5800,7 @@ dev-libs/liborcus 0.19.2-r1 0.20.0 9999: Standalone file import filter library f
 dev-libs/libotf 0.9.16-r1: Library for handling OpenType fonts (OTF)
 dev-libs/libowfat 0.33-r1 0.34: reimplement libdjb - excellent libraries from Dan Bernstein
 dev-libs/libp11 0.4.17 0.4.21: Abstraction layer to simplify PKCS#11 API
-dev-libs/libparserutils 0.2.5 9999: C library for building efficient parsers
+dev-libs/libparserutils 0.2.5 0.2.6 9999: C library for building efficient parsers
 dev-libs/libpcre 8.45-r4: Perl-compatible regular expression library
 dev-libs/libpcre-debian 8-r3: libpcre(posix).so.3 symlinks for compatibility with Debian
 dev-libs/libpcre2 10.47 10.48 10.49 10.50: Perl-compatible regular expression library
@@ -5872,7 +5872,7 @@ dev-libs/libvformat 1.13-r3: Library to read and write vcard files
 dev-libs/libvoikko 4.3.3: Spell checking, hyphenation and morphological analysis tool for Finnish language
 dev-libs/libvterm 0.1.4 0.1.4-r1 0.3 0.3.1 0.3.2 0.3.2-r1 0.3.3: An abstract library implementation of a VT220/xterm/ECMA-48 terminal emulator
 dev-libs/libwacom 2.18.0 2.19.0: Library for identifying Wacom tablets and their model-specific features
-dev-libs/libwapcaplet 0.4.3-r1 9999: string internment library, written in C
+dev-libs/libwapcaplet 0.4.3-r1 0.4.4 9999: String internment library, written in C
 dev-libs/libwbxml 0.11.8 0.11.10: Library and tools to parse, encode and handle WBXML documents
 dev-libs/libx86 1.1-r6: A hardware-independent library for executing real-mode x86 code
 dev-libs/libx86emu 3.5-r1 3.7: A library for emulating x86
@@ -5925,7 +5925,7 @@ dev-libs/newt 0.52.25-r2: Redhat's Newt windowing toolkit development files
 dev-libs/nmeap 0.3-r2: Extensible NMEA-0183 (GPS) data parser in standard C
 dev-libs/nng 1.10.1 1.11: Light-weight brokerless messaging
 dev-libs/npth 1.8: New GNU Portable Threads Library
-dev-libs/nsgenbind 0.9 9999: Generate Javascript-to-DOM bindings from w3c webidl files
+dev-libs/nsgenbind 0.9 0.10 9999: Generate Javascript-to-DOM bindings from w3c webidl files
 dev-libs/nspr 4.38.2 4.39 4.40 4.41: Netscape Portable Runtime
 dev-libs/nss 3.125.1 3.133 3.134 3.135: Mozilla's Network Security Services library that implements PKI support
 dev-libs/nss-pem 1.1.1: PEM file reader for Network Security Services (NSS)
@@ -6132,7 +6132,7 @@ dev-lisp/flexi-streams 1.0.19: Flexible bivalent streams for Common Lisp
 dev-lisp/gcl 2.6.14 2.6.15_pre3: GNU Common Lisp
 dev-lisp/hyperspec 7.0-r3: Common Lisp ANSI-standard Hyperspec
 dev-lisp/roswell 21.10.14.111 22.12.14.113 23.10.14.114: A lisp installer and launcher for major environment
-dev-lisp/sbcl 2.5.4 2.6.9 2.6.10 2.6.11: Steel Bank Common Lisp (SBCL) is an implementation of ANSI Common Lisp
+dev-lisp/sbcl 2.6.9 2.6.11 2.7.0: Steel Bank Common Lisp (SBCL) is an implementation of ANSI Common Lisp
 dev-lisp/trivial-gray-streams 20170830-r1: A thin compatibility layer between Gray Stream Common Lisp implementations
 dev-lisp/uiop 3.3.5 3.3.7: UIOP is a portability layer spun off ASDF3
 dev-lua/LuaBitOp 1.0.3: Bit Operations Library for the Lua Programming Language
@@ -8332,7 +8332,7 @@ dev-python/ansible-pylibssh 1.4.0: Python bindings for libssh client specific to
 dev-python/ansicolor 0.3.3 9999: Produce ansi color output and colored highlighting and diffing
 dev-python/antlr4-python3-runtime 4.13.2: Python 3 runtime for ANTLR
 dev-python/anyascii 0.3.3: Unicode to ASCII transliteration
-dev-python/anyio 4.16.0: Compatibility layer for multiple asynchronous event loop implementations
+dev-python/anyio 4.16.0 4.17.0: Compatibility layer for multiple asynchronous event loop implementations
 dev-python/anyioutils 0.7.4: Utility classes and functions for AnyIO
 dev-python/anysqlite 0.0.5: sqlite3 for asyncio and trio
 dev-python/anytree 2.13.0: Tree data library
@@ -8476,7 +8476,7 @@ dev-python/cmd2 4.2.4 4.4.3 4.4.4 4.4.5 4.5.0: Extra features for standard libra
 dev-python/colorama 0.4.6: ANSI escape character sequences for colored terminal text & cursor positioning
 dev-python/colorclass 2.2.2-r1: Colorful worry-free console applications for multiple platforms
 dev-python/colored-traceback 0.4.2: Automatically color Python's uncaught exception tracebacks
-dev-python/coloredlogs 15.0.1-r2: Colored stream handler for the logging module
+dev-python/coloredlogs 15.0.1-r2 15.0.2: Colored stream handler for the logging module
 dev-python/colorful 0.5.8: Terminal string styling done right, in Python
 dev-python/colorlog 6.12.0: Log formatting with colors
 dev-python/colour 0.1.5-r1: Python color representations manipulation library
@@ -8486,7 +8486,7 @@ dev-python/configargparse 1.10.2: Drop-in replacement for argparse supporting co
 dev-python/configclass 0.2.0-r1: A Python to class to hold configuration values
 dev-python/configobj 5.0.9: Simple config file reader and writer
 dev-python/configshell-fb 2.0.3: A Python library for building configuration shells
-dev-python/configupdater 4.1.1 4.2: Parser like ConfigParser but for updating configuration files
+dev-python/configupdater 4.1.1 4.2 4.3: Parser like ConfigParser but for updating configuration files
 dev-python/confusable-homoglyphs 3.3.1: Detect confusable usage of unicode homoglyphs, prevent homograph attacks
 dev-python/confuse 2.3.1: Confuse is a configuration library for Python that uses YAML
 dev-python/cons 0.4.7: Implementation of Lisp/Scheme-like cons in Python
@@ -8630,7 +8630,7 @@ dev-python/eyed3 0.9.9 0.9.10 0.9.11: Module for manipulating ID3 (v1 + v2) tags
 dev-python/ezgb 0.2.2: A standalone Python library for working with git-bug repositories
 dev-python/faker 40.38.0 40.63.0 40.69.0 40.83.0: A Python package that generates fake data for you
 dev-python/fakeredis 2.41.0 2.42.0 2.42.1: Fake implementation of redis API for testing purposes
-dev-python/fastapi 0.168.5 0.169.1 0.170.1: High performance framework, easy to learn, fast to code, ready for production
+dev-python/fastapi 0.168.5 0.169.1 0.170.1 0.170.4: High performance framework, easy to learn, fast to code, ready for production
 dev-python/fastbencode 0.3.12: Implementation of bencode with Rust implementation
 dev-python/fasteners 0.20: Python package that provides useful locks
 dev-python/fastexcel 0.22.0: A fast excel file reader for Python, written in Rust
@@ -8659,7 +8659,7 @@ dev-python/flask-api 3.1-r2: Browsable web APIs for Flask
 dev-python/flask-babel 4.0.0 5.0.0 5.1.0: i18n and l10n support for Flask based on Babel and pytz
 dev-python/flask-caching 2.5.1: Adds caching support to Flask applications
 dev-python/flask-compress 1.26: Compress responses in your Flask app with gzip
-dev-python/flask-cors 6.0.5: A Flask extension for Cross Origin Resource Sharing (CORS)
+dev-python/flask-cors 6.0.5 6.1.0: A Flask extension for Cross Origin Resource Sharing (CORS)
 dev-python/flask-htmlmin 3.0.0 4.0.0 5.0.1: Minimize your flask rendered html
 dev-python/flask-login 0.6.3: Login session support for Flask
 dev-python/flask-paginate 2026.10.22: Pagination support for flask
@@ -8696,7 +8696,7 @@ dev-python/genshi 0.7.12: Python toolkit for stream-based generation of output f
 dev-python/genson 1.4.0: GenSON is a powerful, user-friendly JSON Schema generator built in Python
 dev-python/gentoo-common 1: Common files shared by Python implementations in Gentoo
 dev-python/genty 1.3.2-r3: Allows you to run a test with multiple data sets
-dev-python/geographiclib 2.1: Python implementation of the geodesic routines
+dev-python/geographiclib 2.1 2.2: Python implementation of the geodesic routines
 dev-python/gfloat 0.5.2-r2: Generic floating-point types in Python
 dev-python/gherkin-official 43.0.0 43.1.2: Gherkin parser/compiler for Python
 dev-python/git-review 2.5.0 9999: Tool to submit code to Gerrit
@@ -8763,7 +8763,7 @@ dev-python/huawei-lte-api 3.3.0 3.5.1: API For huawei LAN/WAN LTE Modems
 dev-python/humanfriendly 10.0-r2 10.1: Human friendly output for text interfaces using Python
 dev-python/humanize 4.17.0: Common humanization utilities
 dev-python/hvac 2.4.0: HashiCorp Vault API client
-dev-python/hypercorn 0.18.0: A ASGI Server based on Hyper libraries and inspired by Gunicorn
+dev-python/hypercorn 0.18.0 0.19.1: A ASGI Server based on Hyper libraries and inspired by Gunicorn
 dev-python/hyperframe 6.1.0 6.2.0 6.2.1: HTTP/2 framing layer for Python
 dev-python/hyperlink 21.0.0-r1: A featureful, correct URL for Python
 dev-python/hypothesis 6.170.23 6.170.24 6.170.27 6.170.29 6.170.32 6.170.33 6.170.43 6.173.2 6.177.1 6.177.3 6.179.0: A library for property based testing
@@ -9122,7 +9122,7 @@ dev-python/pbkdf2 1.3-r2: Implementation of PBKDF2, specified in RSA PKCS#5 v2.0
 dev-python/pbr 7.1.3: Inject some useful and sensible default behaviors into setuptools
 dev-python/pbs-installer 2026.11.24 2026.12.1 2026.12.8 2026.12.10 2026.12.11 2026.12.15: Installer for Python Build Standalone
 dev-python/pdfrw 0.4_p1-r1: PDF file reader/writer library
-dev-python/pdm 2.30.0: Python package and dependency manager supporting the latest PEP standards
+dev-python/pdm 2.30.0 2.30.1: Python package and dependency manager supporting the latest PEP standards
 dev-python/pdm-backend 2.5.0: A PEP 517 backend for PDM that supports PEP 621 metadata
 dev-python/peachpy 2022.11.13-r3: Portable Efficient Assembly Code-generator in Higher-level Python
 dev-python/pebble 5.2.3: Threading and multiprocessing eye-candy
@@ -9140,7 +9140,7 @@ dev-python/picobox 4.0.0: Dependency injection framework designed with Python in
 dev-python/pid 3.0.4-r1 3.0.5: Pidfile featuring stale detection and file-locking
 dev-python/piexif 1.1.3-r4: Exif manipulation with pure Python
 dev-python/pika 1.5.2: Pure-Python implementation of the AMQP
-dev-python/pikepdf 10.18.2 10.18.3 10.18.4 10.18.5 10.19.0 10.20.0: Python library to work with pdf files based on qpdf
+dev-python/pikepdf 10.18.2 10.18.3 10.18.4 10.18.5 10.19.0 10.20.0 10.20.1: Python library to work with pdf files based on qpdf
 dev-python/pillow 13.0.0: Python Imaging Library (fork)
 dev-python/pip 26.3-r1 26.3.1: The PyPA recommended tool for installing Python packages
 dev-python/pivy 0.6.11: Coin3D bindings for Python
@@ -9279,7 +9279,7 @@ dev-python/pylev 1.4.0-r1: Python Levenshtein implementation
 dev-python/pylibacl 0.7.3 0.8.0: POSIX ACLs (Access Control Lists) for Python
 dev-python/pylibmc 1.6.3-r3 1.8.0: Libmemcached wrapper written as a Python extension
 dev-python/pylint 4.1.4 4.1.5 4.2.0 4.2.1: Python code static checker
-dev-python/pylint-venv 3.0.4: Init-hook to use the same Pylint with different virtual environments
+dev-python/pylint-venv 3.0.4 3.0.5: Init-hook to use the same Pylint with different virtual environments
 dev-python/pylru 1.3.3: A least recently used (LRU) cache for Python
 dev-python/pyls-spyder 0.4.0-r4: Spyder extensions for the python language server
 dev-python/pylsqpack 0.3.24 1.1.3 1.2.0 1.2.1: Python wrapper for the ls-qpack QPACK library
@@ -9433,7 +9433,7 @@ dev-python/python-ctags3 1.6.0-r1: Exuberant Ctags indexing python bindings
 dev-python/python-daemon 3.1.2: Library to implement a well-behaved Unix daemon process
 dev-python/python-dateutil 3.0.0 4.0.0-r1: Extensions to the standard Python datetime module
 dev-python/python-dbusmock 0.38.1 0.38.2 0.39.0: Easily create mock objects on D-Bus for software testing
-dev-python/python-debian 1.1.1: Python modules to work with Debian-related data formats
+dev-python/python-debian 1.1.1 1.2.0: Python modules to work with Debian-related data formats
 dev-python/python-discovery 1.9.8 1.9.9 1.9.10 1.9.11 1.9.12 1.9.14 1.9.15 1.9.16: Python interpreter discovery
 dev-python/python-distutils-extra 2.47 3.3: Gettext support, themed icons and scrollkeeper-based documentation in distutils
 dev-python/python-dotenv 1.2.4 1.2.5: Manage .env files
@@ -9541,7 +9541,7 @@ dev-python/redis 8.2.0 8.2.1: Python client for Redis key-value store
 dev-python/reedsolo 2.1.1_beta1-r2: Python Reed Solomon encoder/decoder
 dev-python/referencing 0.37.0: Cross-specification JSON referencing (JSON Schema, OpenAPI...)
 dev-python/reflink 0.2.2: Python wrapper around the reflink system calls
-dev-python/regex 2026.11.25 2026.11.30 2026.12.2 2026.12.6 2026.12.8 2026.12.10 2026.12.19 2026.12.23 2026.12.25 2026.12.28 2026.12.31: Alternative regular expression module to replace re
+dev-python/regex 2026.11.25 2026.11.30 2026.12.2 2026.12.6 2026.12.8 2026.12.10 2026.12.19 2026.12.23 2026.12.25 2026.12.28 2026.12.31 2026.12.32: Alternative regular expression module to replace re
 dev-python/regress 2026.9.1: Python bindings to the Rust regress crate
 dev-python/rencode 1.0.9: Serialization similar to bencode from the BitTorrent project
 dev-python/reno 4.1.0 4.2.0: Release notes manager, storing release notes in a git repo and building docs
@@ -9643,7 +9643,7 @@ dev-python/sigstore-models 0.0.6 0.0.8: Pydantic based models for Sigstore's pro
 dev-python/sigstore-rekor-types 0.0.18: Python models for Rekor's API types
 dev-python/simber 0.2.6: Simple, minimal and powerful logging library for Python
 dev-python/simpervisor 1.0.0-r1: Simple Python3 Supervisor library
-dev-python/simple-websocket 1.3.1: Simple WebSocket server and client for Python
+dev-python/simple-websocket 1.3.1 1.3.2: Simple WebSocket server and client for Python
 dev-python/simpleeval 1.0.8: A simple, safe single expression evaluator library
 dev-python/simplejson 4.3.0: Simple, fast, extensible JSON encoder/decoder for Python
 dev-python/simplekml 1.3.6: Enables you to generate KML with as little effort as possible
@@ -9705,7 +9705,7 @@ dev-python/sphinxcontrib-plantuml 0.31: Sphinx extensions for PlantUML
 dev-python/sphinxcontrib-programoutput 0.20: Extension to sphinx to include program output
 dev-python/sphinxcontrib-qthelp 2.0.0-r1: Sphinx extension which outputs QtHelp documents
 dev-python/sphinxcontrib-serializinghtml 2.0.0-r1: Sphinx extension which outputs outputs serialized HTML files
-dev-python/sphinxcontrib-spelling 8.0.2 8.1.0 9.1.0 9.2.0 9.3.0: Sphinx spelling extension
+dev-python/sphinxcontrib-spelling 8.0.2 8.1.0 9.1.0 9.2.0 9.3.0 9.3.1: Sphinx spelling extension
 dev-python/sphinxcontrib-trio 1.2.0: Make Sphinx better at documenting Python functions and methods
 dev-python/sphinxcontrib-websupport 2.0.0: Sphinx websupport extension
 dev-python/sphinxemoji 0.3.2: Extension to use emoji codes in your Sphinx documentation
@@ -9812,7 +9812,7 @@ dev-python/truststore 0.10.5: Verify certificates using native system trust stor
 dev-python/tsp-client 1.3.0: An IETF Time-Stamp Protocol (TSP) (RFC 3161) client
 dev-python/tubes 0.2.1: Flow control and backpressure for event-driven applications
 dev-python/tuf 7.0.1: A secure updater framework for Python
-dev-python/turbohtml 1.18.1 1.18.2: A fast, fully typed HTML toolkit for Python, powered by a C-accelerated core
+dev-python/turbohtml 1.18.1 1.18.2 1.19.0: A fast, fully typed HTML toolkit for Python, powered by a C-accelerated core
 dev-python/twine 7.0.0: Collection of utilities for publishing packages on PyPI
 dev-python/twisted 26.10.0: An asynchronous networking framework written in Python
 dev-python/twython 3.9.1-r1: An easy way to access Twitter data with Python
@@ -9821,13 +9821,13 @@ dev-python/txredisapi 1.6.0: Non-blocking redis client for python
 dev-python/txrequests 0.9.6-r1: Asynchronous Python HTTP for Humans
 dev-python/txtorcon 26.6.0: Twisted-based Tor controller client, with state-tracking abstractions
 dev-python/type-lens 0.2.6: A library that allows for utilizing Python types at runtime
-dev-python/typeguard 4.6.1 4.7.0: Run-time type checker for Python
-dev-python/typer 0.29.3 0.29.4 0.29.5 0.30.1 0.30.3: Build great CLIs. Easy to code. Based on Python type hints
-dev-python/types-docutils 0.23.0.20261122 0.23.1.20261212 0.23.1.20261215 0.23.2.20261219: Typing stubs for docutils
+dev-python/typeguard 4.6.1 4.7.0 4.8.0: Run-time type checker for Python
+dev-python/typer 0.29.3 0.29.4 0.29.5 0.30.1 0.30.3 0.31.1: Build great CLIs. Easy to code. Based on Python type hints
+dev-python/types-docutils 0.23.0.20261122 0.23.1.20261212 0.23.1.20261215 0.23.2.20261219 0.23.2.20261229: Typing stubs for docutils
 dev-python/types-gdb 16.3.0.20261122: Typing stubs for gdb
 dev-python/types-psutil 7.2.2.20261122 7.2.2.20261206 7.2.2.20261216 7.2.2.20261217 7.2.2.20261223: Typing stubs for psutil
 dev-python/types-python-dateutil 2.9.0.20261122 2.9.0.20261215 2.9.0.20261216 2.9.0.20261217 2.9.0.20261218 2.9.0.20261223: Typing stubs for python-dateutil
-dev-python/types-setuptools 84.2.0.20261122 84.2.0.20261204: Typing stubs for setuptools
+dev-python/types-setuptools 84.2.0.20261122 84.2.0.20261204 84.2.0.20261229: Typing stubs for setuptools
 dev-python/typing-extensions 4.16.0: Backported and Experimental Type Hints for Python 3.7+
 dev-python/typing-inspection 0.4.4: Runtime typing introspection tools
 dev-python/typogrify 2.1.0: Filters for web typography, supporting Django & Jinja templates
@@ -11150,7 +11150,7 @@ dev-util/peg 0.1.19 0.1.20: Recursive-descent parser generators for C
 dev-util/perf 6.19.12 7.2-r1 7.3-r1 9999: Userland tools for Linux Performance Counters
 dev-util/pixi 0.87.0: A package management and workflow tool
 dev-util/pkgcheck 0.10.49 0.10.50 9999: pkgcore-based QA utility for ebuild repos
-dev-util/pkgconf 2.5.1 3.0.7 3.0.11 9999: pkg-config compatible replacement with no dependencies other than C99
+dev-util/pkgconf 2.5.1 3.0.7 3.0.11 3.0.12 9999: pkg-config compatible replacement with no dependencies other than C99
 dev-util/pkgcruft 0.0.18-r1 9999: QA library and tools based on pkgcraft
 dev-util/pkgdev 0.2.19 9999: Collection of tools for Gentoo development
 dev-util/pkgdiff 1.8 9999: Package Changes Analyzer (pkgdiff)
@@ -13565,9 +13565,9 @@ media-libs/libmygpo-qt 1.2.0: Qt/C++ library wrapping the gpodder.net webservice
 media-libs/libmypaint 1.6.1-r3: Library for making brushstrokes
 media-libs/libmysofa 1.3.5: Library for reading AES SOFA (Spatially Oriented Format for Acoustics) files
 media-libs/libnjb 2.2.7-r2: Library for communicating with the Creative Nomad JukeBox digital audio player
-media-libs/libnsbmp 0.1.7 9999: Decoding library for BMP and ICO image file formats, written in C
+media-libs/libnsbmp 0.1.7 0.1.8 9999: Decoding library for BMP and ICO image file formats, written in C
 media-libs/libnsgif 1.0.0-r1 1.0.1 9999: Decoding library for the GIF image file format, written in C
-media-libs/libnspsl 0.1.7 9999: Public Suffix List (PSL) for the NetSurf browser
+media-libs/libnspsl 0.1.7 0.1.8 9999: Public Suffix List (PSL) for the NetSurf browser
 media-libs/libogg 1.3.5-r1 1.3.5-r2 1.3.6: The Ogg media file format library
 media-libs/liboggz 1.1.1-r1 1.1.3: A simple programming interface for reading and writing Ogg files and streams
 media-libs/libopenaptx 0.2.0-r1 0.2.1-r1 9999: Reverse-engineered aptX and aptX HD library
@@ -13591,7 +13591,7 @@ media-libs/libquvi-scripts 0.9.20131130-r100 0.9.20131130-r101: Embedded lua scr
 media-libs/libraw 0.22.1-r1 0.22.3: LibRaw is a library for reading RAW files obtained from digital photo cameras
 media-libs/libreplaygain 483-r1: Replay Gain library from Musepack
 media-libs/libresidfp 1.0.2 1.1.1: Library to software emulation of the MOS 6581/8580 SID chip
-media-libs/librosprite 0.1.3-r2 9999: Framebuffer abstraction library, written in C
+media-libs/librosprite 0.1.3-r2 0.1.4 9999: Framebuffer abstraction library, written in C
 media-libs/librtprocess 0.12.0-r1: Algorithms for RAW processing from RawTherapee
 media-libs/libsamplerate 0.2.2 9999: Secret Rabbit Code (aka libsamplerate) is a Sample Rate Converter for audio
 media-libs/libsbsms 2.3.0: A library for high quality time and pitch scale modification
@@ -13610,7 +13610,7 @@ media-libs/libsoundio 2.0.0-r1: C library for cross-platform real-time audio inp
 media-libs/libsoundtouch 2.4.0-r1: Audio processing library for changing tempo, pitch and playback rates
 media-libs/libspng 0.7.4: Simple, modern libpng alternative
 media-libs/libsquish 1.15.1.4 1.15.2: Library for compressing images with the DXT/S3TC standard
-media-libs/libsvgtiny 0.1.8 9999: Small and portable C library to parse SVG
+media-libs/libsvgtiny 0.1.8 0.1.9 9999: Small and portable C library to parse SVG
 media-libs/libtgvoip 2.4.4_p20240706: VoIP library for Telegram clients
 media-libs/libtheora 1.2.0-r1: The Theora Video Compression Codec
 media-libs/libtiger 0.3.4-r1: A rendering library for Kate streams using Pango and Cairo
@@ -15098,7 +15098,7 @@ net-libs/libcork 0.15.0-r3: Simple, easily embeddable cross-platform C library
 net-libs/libcorkipset 1.1.1.20150311_p8-r1: A small C helper library for storing sets of IPv4 and IPv6 addresses
 net-libs/libcrafter 1.0-r1 9999: A high level C++ network packet sniffing and crafting library
 net-libs/libdmapsharing 3.9.13 3.9.14: A library that implements the DMAP family of protocols
-net-libs/libdom 0.4.3_pre20250301-r1 9999: implementation of the W3C DOM, written in C
+net-libs/libdom 0.4.3_pre20250301-r1 0.5.0 9999: Implementation of the W3C DOM in C
 net-libs/libecap 1.0.1: API for implementing ICAP content analysis and adaptation
 net-libs/libesmtp 1.1.0-r2 1.1.0-r3: Lib that implements the client side of the SMTP protocol
 net-libs/libetpan 1.9.4-r2 1.9.4-r3 1.10 1.10.1: A portable, efficient middleware for different kinds of mail access
@@ -15109,7 +15109,7 @@ net-libs/libgsasl 1.10.0: The GNU SASL library
 net-libs/libgssglue 0.9 0.9-r1: Exports a gssapi interface which calls other random gssapi libraries
 net-libs/libhackrf 2024.02.1-r1 2026.01.3 9999: library for communicating with HackRF SDR platform
 net-libs/libhtp 0.5.53: Security-aware parser for the HTTP protocol and the related bits and pieces
-net-libs/libhubbub 0.3.8 9999: HTML5 compliant parsing library, written in C
+net-libs/libhubbub 0.3.8 0.4.0 9999: HTML5 compliant parsing library, written in C
 net-libs/libident 0.32-r1 0.32-r2: Small library to interface to the Ident protocol server
 net-libs/libiio 0.26-r5 9999: Library for interfacing with IIO devices
 net-libs/libircclient 1.10-r1: Small but powerful library implementing the client-server IRC protocol
@@ -18498,7 +18498,7 @@ www-client/microsoft-edge 159.0.4402.72: The web browser from Microsoft
 www-client/microsoft-edge-beta 160.0.4443.21 160.0.4443.27 160.0.4443.35: The web browser from Microsoft
 www-client/microsoft-edge-dev 160.0.4435.0 161.0.4451.0 161.0.4465.0: The web browser from Microsoft
 www-client/netrik 1.16.1-r3: A text based web browser with no ssl support
-www-client/netsurf 3.11-r1 9999: A free, open source web browser
+www-client/netsurf 3.11-r1 3.13 9999: A free, open source web browser
 www-client/opera 142.0.6098.63: A fast and secure web browser
 www-client/opera-developer 143.0.6102.0 143.0.6113.0 144.0.6123.0: A fast and secure web browser
 www-client/opera-gx 142.0.6098.35 142.0.6098.52 142.0.6098.68: Opera, but for 'gamers'
