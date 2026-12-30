@@ -5565,7 +5565,7 @@ dev-libs/d0_blind_id 1.0_p20201124: Blind-ID library for user identification usi
 dev-libs/darts 0.32h_pre20181117064816 9999: Darts-clone (Double-ARray Trie System) C++ library
 dev-libs/date 3.0.3 3.0.6: Date and time library based on the C++11/14/17 <chrono> header
 dev-libs/dbus-c++ 0.9.0-r5: Provides a C++ API for D-BUS
-dev-libs/dbus-glib 0.114: D-Bus bindings for glib
+dev-libs/dbus-glib 0.114 0.116: D-Bus bindings for glib
 dev-libs/dietlibc 0.34 0.35: A libc optimized for small size
 dev-libs/ding-libs 0.6.2-r1: Set of utility libraries (mostly used by sssd)
 dev-libs/distorm3 3.5.2-r1: The ultimate disassembler library (X86-32, X86-64)
@@ -5871,7 +5871,7 @@ dev-libs/libverto 0.3.2 0.3.2-r1: Main event loop abstraction library
 dev-libs/libvformat 1.13-r3: Library to read and write vcard files
 dev-libs/libvoikko 4.3.3: Spell checking, hyphenation and morphological analysis tool for Finnish language
 dev-libs/libvterm 0.1.4 0.1.4-r1 0.3 0.3.1 0.3.2 0.3.2-r1 0.3.3: An abstract library implementation of a VT220/xterm/ECMA-48 terminal emulator
-dev-libs/libwacom 2.18.0 2.19.0: Library for identifying Wacom tablets and their model-specific features
+dev-libs/libwacom 2.18.0 2.19.0 2.20.1: Library for identifying Wacom tablets and their model-specific features
 dev-libs/libwapcaplet 0.4.3-r1 0.4.4 9999: String internment library, written in C
 dev-libs/libwbxml 0.11.8 0.11.10: Library and tools to parse, encode and handle WBXML documents
 dev-libs/libx86 1.1-r6: A hardware-independent library for executing real-mode x86 code
@@ -11047,7 +11047,7 @@ dev-util/gnome-builder 50.0: An IDE for writing GNOME-based software
 dev-util/gnome-devel-docs 40.3: Documentation for developing for the GNOME desktop environment
 dev-util/gob 2.0.20-r1: Preprocessor for making GTK+ objects with inline C code
 dev-util/godcc 1.0: Full-fledged command-line interface to Compiler Explorer instances
-dev-util/goland 2024.3.5 2025.1.4 2025.2.5 2025.3.4 2026.1.1 2026.1.4 2026.1.5.1 2026.2.0.1 2026.2.5.1 2026.3.0.1: Golang IDE by JetBrains
+dev-util/goland 2026.2.0.1 2026.2.7 2026.3.2: Golang IDE by JetBrains
 dev-util/google-perftools 2.15 2.19.2 2.19.3: Fast, multi-threaded malloc() and nifty performance analysis tools
 dev-util/gource 0.55: A software version control visualization tool
 dev-util/gperf 3.1-r2 3.2.1 3.3: A perfect hash function generator
@@ -11605,7 +11605,7 @@ games-board/xscrabble 2.10-r5: An X11 clone of the well-known Scrabble
 games-board/xskat 4.0-r2: Famous german card game
 games-emulation/advancemame 5.0: GNU/Linux port of the MAME emulator with GUI menu
 games-emulation/advancescan 1.16-r1: A command line rom manager for MAME, MESS, AdvanceMAME, AdvanceMESS and Raine
-games-emulation/atari800 7.3.1: Emulator of Atari 8-bit computer systems and 5200 game console
+games-emulation/atari800 7.3.1 7.3.2: Emulator of Atari 8-bit computer systems and 5200 game console
 games-emulation/bsnes-jg 2.1.0-r1 2.1.1 9999: Jolly Good Fork of bsnes
 games-emulation/cega-jg 0.6.1-r1 0.6.2 0.6.3 9999: Jolly Good SG-1000, SMS, and Game Gear Emulator
 games-emulation/cen64-jg 0.4.1 9999: Jolly Good fork of CEN64
@@ -12328,7 +12328,7 @@ gui-terms/ghostty-terminfo 1.3.1 1.4.0: Terminfo for ghostty, a fast, feature-ri
 gui-terms/ptyxis 48.5 49.3: A terminal for a container-oriented desktop
 gui-wm/dwl 0.5-r1 0.6 0.7 0.8 0.9 9999: dwm for Wayland
 gui-wm/gamescope 3.17.4: Efficient micro-compositor for running games
-gui-wm/labwc 0.20.2 0.20.3 9999: Openbox alternative for wayland
+gui-wm/labwc 0.20.3 0.20.4 9999: Openbox alternative for wayland
 gui-wm/sway 1.11-r2 1.12-r2 9999: i3-compatible Wayland window manager
 gui-wm/tinywl 0.17.4 0.18.0 0.18.1 0.19.2 0.20.0 9999: "minimum viable product" Wayland compositor based on wlroots
 gui-wm/wayfire 0.11.0-r1 9999: compiz like 3D wayland compositor
@@ -15150,7 +15150,7 @@ net-libs/libpcap 1.10.7 1.11.0 1.11.1 9999: System-independent library for user-
 net-libs/libprotoident 2.0.14_p1 2.0.15_p1 9999: A library that performs application layer protocol identification for flows
 net-libs/libproxy 0.5.9 0.5.11 0.5.12-r1: Library for automatic proxy configuration management
 net-libs/libpsl 0.21.5 0.23.3: C library for the Public Suffix List
-net-libs/libqmi 1.32.4-r1 1.36.0 9999: Qualcomm MSM (Mobile Station Modem) Interface (QMI) modem protocol library
+net-libs/libqmi 1.36.0 1.38.0 9999: Qualcomm MSM (Mobile Station Modem) Interface (QMI) modem protocol library
 net-libs/libqrtr-glib 1.2.2 1.4.0: Qualcomm IPC Router protocol helper library
 net-libs/libquotient 0.9.6.1: Qt-based SDK to develop applications for Matrix
 net-libs/libre-graph-api-cpp-qt-client 1.0.4: API for cloud collaboration inspired by the MS Graph API
@@ -17578,7 +17578,7 @@ sys-apps/ucspi-unix 1.0 1.0-r1: UCSPI implementation for Unix domain sockets
 sys-apps/udevil 0.4.4-r5 0.4.4-r6 0.4.4-r7: Mount and unmount removable devices without a password
 sys-apps/ugrep 7.5.0: A more powerful, ultra fast, user-friendly, compatible grep
 sys-apps/unscd 0.54-r1: simple & stable nscd replacement
-sys-apps/usb_modeswitch 2.6.1-r1 2.6.2: Tool for controlling 'flip flop' (multiple devices) USB gear like UMTS sticks
+sys-apps/usb_modeswitch 2.6.2 2.6.3: Tool for controlling 'flip flop' (multiple devices) USB gear like UMTS sticks
 sys-apps/usbguard 1.1.3-r3 1.1.4-r2 1.1.4-r3: Daemon protecting your computer against BadUSB
 sys-apps/usbmon 6.1-r1: Userland for USB monitoring framework
 sys-apps/usbredir 0.13.0-r1 0.14.0 0.15.0: TCP daemon and set of libraries for usbredir protocol (redirecting USB traffic)
@@ -18022,7 +18022,7 @@ sys-fs/zfs-auto-snapshot 1.2.4-r3: ZFS Automatic Snapshot Service for Linux
 sys-fs/zfs-kmod 2.2.11 2.3.9 2.3.10: Linux ZFS kernel module for sys-fs/zfs
 sys-kernel/asahi-sources 6.19.14_p2 7.0.9_p2: Asahi Linux kernel sources
 sys-kernel/cryptodev 1.14 9999: device that allows access to Linux kernel cryptographic drivers
-sys-kernel/dkms 3.4.3 3.4.4 3.4.5 3.5.1 3.5.2 9999: Dynamic Kernel Module Support
+sys-kernel/dkms 3.4.4 3.4.5 3.5.1 3.5.2 3.5.3 9999: Dynamic Kernel Module Support
 sys-kernel/dracut 110-r5 111-r2 112 113-r1 9999: Generic initramfs generation tool
 sys-kernel/dracut-crypt-ssh 1.0.8-r2: Early unlocking of encrypted systems via ssh for dracut
 sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 4.3.18-r2 9999: Gentoo automatic kernel building scripts
@@ -18052,7 +18052,7 @@ sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1 1.2.0: DBUS on-demand loader of
 sys-kernel/udev-hid-bpf 2.2.0_p20251121 2.3.0_p20260703: Automatic HID-BPF loader based on udev events for device workarounds
 sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based POSIX initramfs generator with TOML definitions
 sys-kernel/vanilla-kernel 6.1.196 6.1.9999 6.6.166 6.6.9999 6.12.123 6.12.9999 6.18.71 6.18.9999 7.3.11: Linux kernel built from vanilla upstream sources
-sys-kernel/vanilla-sources 6.1.196 6.6.166 6.12.123 6.18.71 7.3.11 7.4.0: Full sources for the Linux kernel
+sys-kernel/vanilla-sources 6.1.197 6.6.167 6.12.124 6.18.71 7.3.11 7.4.0: Full sources for the Linux kernel
 sys-kernel/virtme-ng 1.42: Quickly build and run kernels inside a virtualized snapshot of your live system
 sys-kernel/zen-sources 7.3.10: The Zen Kernel Live Sources
 sys-libs/argp-standalone 1.5.0: Standalone argp library for use with musl
@@ -18169,7 +18169,7 @@ sys-power/thermald 2.5.11 2.5.12-r1 2.5.13: Thermal daemon for Intel architectur
 sys-power/throttled 0.12.2-r1 0.13 0.14: Daemon to work around throttling issues on some Intel laptops
 sys-power/tlp 1.9.1 1.9.1-r1 1.10.1: Optimize laptop battery life
 sys-power/uhubctl 2.5.0: USB hub per-port power control
-sys-power/upower 1.90.9 1.91.2 1.91.3: D-Bus abstraction for enumerating power devices, querying history and statistics
+sys-power/upower 1.90.9 1.91.3 1.91.6: D-Bus abstraction for enumerating power devices, querying history and statistics
 sys-power/wluma 4.3.0-r3 4.4.0-r2 4.9.0: Automatic brightness adjustment based on screen contents and ALS
 sys-process/acct 6.6.4-r4: GNU system accounting utilities
 sys-process/anacron 2.3-r5 2.3-r6: A periodic command scheduler
@@ -19429,10 +19429,11 @@ xfce-base/xfconf 4.20.0 4.21.2 4.21.3: A configuration management system for Xfc
 xfce-base/xfdesktop 4.20.2 4.20.3 4.21.0 4.21.1 4.21.2: Desktop manager for the Xfce desktop environment
 xfce-base/xfwl4 4.21.4: Xfce's [experimental] Wayland Compositor
 xfce-base/xfwm4 4.20.0 4.21.0: Window manager for the Xfce desktop environment
-xfce-extra/thunar-archive-plugin 0.6.0: Archive plug-in for the Thunar filemanager
-xfce-extra/thunar-media-tags-plugin 0.6.0: Adds special features for media files to the Thunar File Manager
-xfce-extra/thunar-shares-plugin 0.5.0: Thunar plugin to share files using Samba
-xfce-extra/thunar-vcs-plugin 0.4.0: Adds Subversion and GIT actions to the context menu of thunar
+xfce-extra/thunar-archive-plugin 0.6.0 0.7.0: Archive plug-in for the Thunar filemanager
+xfce-extra/thunar-disk-usage-plugin 0.1.0: Disk usage visualization plug-in for the Thunar filemanager
+xfce-extra/thunar-media-tags-plugin 0.6.0 0.7.0: Adds special features for media files to the Thunar File Manager
+xfce-extra/thunar-shares-plugin 0.5.0 0.6.0: Thunar plugin to share files using Samba
+xfce-extra/thunar-vcs-plugin 0.4.0 0.5.0: Adds Subversion and GIT actions to the context menu of thunar
 xfce-extra/xfce4-alsa-plugin 0.4.0: Simple ALSA volume control for xfce4-panel
 xfce-extra/xfce4-battery-plugin 1.2.0 1.2.1: A battery monitor panel plugin for the Xfce desktop environment
 xfce-extra/xfce4-calculator-plugin 0.8.1: A calculator plugin for the Xfce4 panel
