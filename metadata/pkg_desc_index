@@ -11605,7 +11605,7 @@ games-board/xscrabble 2.10-r5: An X11 clone of the well-known Scrabble
 games-board/xskat 4.0-r2: Famous german card game
 games-emulation/advancemame 5.0: GNU/Linux port of the MAME emulator with GUI menu
 games-emulation/advancescan 1.16-r1: A command line rom manager for MAME, MESS, AdvanceMAME, AdvanceMESS and Raine
-games-emulation/atari800 7.3.1 7.3.2: Emulator of Atari 8-bit computer systems and 5200 game console
+games-emulation/atari800 7.3.1 7.3.2 7.3.3: Emulator of Atari 8-bit computer systems and 5200 game console
 games-emulation/bsnes-jg 2.1.0-r1 2.1.1 9999: Jolly Good Fork of bsnes
 games-emulation/cega-jg 0.6.1-r1 0.6.2 0.6.3 9999: Jolly Good SG-1000, SMS, and Game Gear Emulator
 games-emulation/cen64-jg 0.4.1 9999: Jolly Good fork of CEN64
@@ -12027,7 +12027,7 @@ games-strategy/darwinia 1.43: A digital dreamscape simulation game
 games-strategy/dominions2 2.16-r1: Dominions 2: The Ascension Wars is an epic turn-based fantasy strategy game
 games-strategy/dopewars 1.6.1 1.6.2 1.6.2-r1: Re-Write of the game Drug Wars
 games-strategy/dunelegacy 0.97.02: Updated clone of Westwood Studios' Dune II
-games-strategy/endless-sky 0.11.2: Space exploration, trading & combat in the tradition of Terminal Velocity
+games-strategy/endless-sky 0.11.2 0.11.4: Space exploration, trading & combat in the tradition of Escape Velocity
 games-strategy/freeciv 3.1.4 3.2.3-r1 3.2.5 3.2.6 9999: Multiplayer strategy game (Civilization Clone)
 games-strategy/freecol 1.2.0-r1: Open source clone of the game Colonization
 games-strategy/freeorion 0.5.1.2: Free turn-based space empire and galactic conquest game
@@ -12107,7 +12107,7 @@ games-util/xpadneo 0.10.5 0.10.6 9999: Advanced Linux Driver for Xbox One Wirele
 games-util/xqf 1.0.6.2: A server browser for many FPS games (frontend for qstat)
 gnome-base/dconf 0.49.0 51.0: Simple low-level configuration system
 gnome-base/dconf-editor 45.0.1 49.0: Graphical tool for editing the dconf configuration database
-gnome-base/gdm 48.0-r2 50.3-r2 51.2: GNOME Display Manager for managing graphical display servers and user logins
+gnome-base/gdm 48.0-r2 50.3-r2 51.2 51.2-r1: GNOME Display Manager for managing graphical display servers and user logins
 gnome-base/gnome 45.2 48.0 49.10 50.5: Meta package for GNOME, merge this package to install
 gnome-base/gnome-applets 3.54.0-r1 3.56.0 3.58.0: Applets for the GNOME Flashback Panel
 gnome-base/gnome-common 3.18.0-r2: Common files for development of Gnome packages
@@ -12225,7 +12225,7 @@ gnustep-apps/preview 0.9-r1: Simple image viewer
 gnustep-apps/price 1.3.0-r1: Precision Raster Image Convolution Engine
 gnustep-apps/projectcenter 0.7.0: An IDE for GNUstep
 gnustep-apps/simpleagenda 0.47 0.50-r1 0.51: Simple calendar and agenda application
-gnustep-apps/sogo 5.12.8 5.12.14: Groupware server built around OpenGroupware.org and the SOPE application server
+gnustep-apps/sogo 5.12.15: Groupware server built around OpenGroupware.org and the SOPE application server
 gnustep-apps/systempreferences 1.2.1: System Preferences is a clone of Apple OS X' System Preferences
 gnustep-apps/talksoup 1.1: IRC client for GNUstep
 gnustep-apps/terminal 0.9.9-r1: A terminal emulator for GNUstep
@@ -12248,7 +12248,7 @@ gnustep-libs/netclasses 1.1.0-r1: Asynchronous networking library for GNUstep
 gnustep-libs/pantomime 1.4.0: Set of Objective-C classes that model a mail system
 gnustep-libs/performance 0.6.0: Help improve the performance of GNUstep applications
 gnustep-libs/renaissance 0.9.0-r2: GNUstep Renaissance allows to describe user interfaces XML files
-gnustep-libs/sope 5.12.8 5.12.14: A set of frameworks forming a complete Web application server environment
+gnustep-libs/sope 5.12.15: A set of frameworks forming a complete Web application server environment
 gnustep-libs/sqlclient 1.9.0: GNUstep lightweight database abstraction layer
 gui-apps/deskflow 1.26.0 1.27.0-r1 9999: Share a mouse and keyboard between computers (FOSS version of Synergy)
 gui-apps/gnome-console 49.2 50.0 51.0: A simple user-friendly terminal emulator for the GNOME desktop
@@ -16218,7 +16218,7 @@ sci-geosciences/qgis 4.0.3 4.2.3 9999: User friendly Geographic Information Syst
 sci-geosciences/qmapshack 1.19.0 1.21.1-r1 1.22.0 1.23.0: GPS mapping utility
 sci-geosciences/rasterio 1.5.2-r2: Rasterio reads and writes geospatial raster datasets
 sci-geosciences/readosm 1.1.0a: Library to extract valid data from an Open Street Map input file
-sci-geosciences/routino 3.4.3: Routing application based on openstreetmap data
+sci-geosciences/routino 3.4.3 3.5: Routing application based on openstreetmap data
 sci-geosciences/s2geometry 0.13.1-r3: Computational geometry and spatial indexing on the sphere
 sci-geosciences/tcd-utils 20240222: Utilities for working with Tidal Constituent Databases
 sci-geosciences/viking 1.11-r1: GPS data editor and analyzer
@@ -17993,7 +17993,7 @@ sys-fs/reiserfsprogs 3.6.27-r2: Reiserfs Utilities
 sys-fs/safecopy 1.7-r1: Tool for fault-tolerant data recovery from damaged (IO-errors) devices or files
 sys-fs/sanoid 2.3.0-r1 2.3.0-r2 9999: Policy-driven snapshot management and replication tools for OpenZFS
 sys-fs/simple-mtpfs 0.4.0-r1: Simple MTP fuse filesystem driver
-sys-fs/snapraid 14.6: Backup program with disk array for cold data on existing filesystems
+sys-fs/snapraid 14.10: Backup program with disk array for cold data on existing filesystems
 sys-fs/squashfs-tools 4.7.5: Tools to create and extract Squashfs filesystems
 sys-fs/squashfs-tools-ng 1.3.2 9999: A new set of tools for working with SquashFS images
 sys-fs/squashfuse 0.6.0 0.6.1: FUSE filesystem to mount squashfs archives
@@ -18064,7 +18064,7 @@ sys-libs/fortify-headers 1.1 9999: Standalone implementation of fortify source
 sys-libs/freeipmi 1.6.19 1.6.20: Provides Remote-Console and System Management Software as per IPMI v1.5/2.0
 sys-libs/fts-standalone 1.2.7 1.2.7-r1: Standalone fts library for use with musl
 sys-libs/gdbm 1.24 1.25 1.26: Standard GNU database libraries
-sys-libs/glibc 2.19-r3 2.31-r7 2.32-r8 2.33-r14 2.34-r14 2.35-r11 2.36-r8 2.37-r10 2.38-r13 2.39-r11 2.40-r11 2.41-r10 2.42-r7 2.43-r7 2.43-r8 2.43-r9 2.43.9999 2.44-r6 2.44-r7 2.44-r8 2.44.9999 9999: GNU libc C library
+sys-libs/glibc 2.19-r3 2.31-r7 2.32-r8 2.33-r14 2.34-r14 2.35-r11 2.36-r8 2.37-r10 2.38-r13 2.39-r11 2.40-r11 2.41-r10 2.42-r7 2.43-r7 2.43-r8 2.43-r9 2.43.9999 2.44-r6 2.44-r7 2.44-r8 2.44-r9 2.44.9999 9999: GNU libc C library
 sys-libs/gpm 1.20.7-r6: Console-based mouse driver
 sys-libs/gwenhywfar 5.14.1: Multi-platform helper library for other libraries
 sys-libs/kpmcore 26.08.3 26.12.0: Library for managing partitions
@@ -18436,7 +18436,7 @@ www-apps/klaus 3.0.1: A simple, easy-to-set-up Git web viewer
 www-apps/lidarr-bin 3.1.3.4975-r1: Looks and smells like Sonarr but made for music
 www-apps/liquid_feedback_core 4.2.2: Internet platforms for proposition development and decision making
 www-apps/liquid_feedback_frontend 4.0.0: Internet platforms for proposition development and decision making
-www-apps/mediawiki 1.43.15 1.45.10 1.46.6 1.47.2: The MediaWiki wiki web application (as used on wikipedia.org)
+www-apps/mediawiki 1.43.15 1.46.6 1.47.2: The MediaWiki wiki web application (as used on wikipedia.org)
 www-apps/miniflux 2.3.5 2.3.6: Minimalist and opinionated feed reader
 www-apps/mirmon 2.11-r2: Simple webapp to monitor the status of mirrors
 www-apps/moodle 4.5.17 5.2.6 5.3.2: The Moodle Course Management System
