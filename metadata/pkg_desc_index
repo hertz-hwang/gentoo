@@ -1049,7 +1049,7 @@ app-admin/pass-import 3.5-r1: pass extension for importing data from most existi
 app-admin/pass-otp 1.2.0-r3: A pass extension for managing one-time-password (OTP) tokens
 app-admin/pass-update 2.2.1-r1: pass extension that provides an easy flow for updating passwords
 app-admin/passook 20121001: Password generator capable of generating pronounceable and/or secure passwords
-app-admin/passwordsafe 1.22.0-r1 1.23.0 1.26.0-r1 1.26.1: Password manager with wxGTK based frontend
+app-admin/passwordsafe 1.22.0-r1 1.26.0-r1 1.26.1 1.27.0: Password manager with wxGTK based frontend
 app-admin/paxtest 0.9.15-r2: PaX regression test suite
 app-admin/perl-cleaner 2.31-r3 9999: User land tool for cleaning up old perl installs
 app-admin/petrovich 1.0.0-r2: Filesystem Integrity Checker
@@ -1175,7 +1175,7 @@ app-arch/gtk-splitter 2.2.1-r2: Split files into smaller pieces and combine them
 app-arch/gxz 0.5.12: Pure golang package for reading and writing xz-compressed files
 app-arch/gzip 1.14 1.14-r1 1.15: Standard GNU compressor
 app-arch/hardlink 0.3.2: A tool which replaces copies of a file with hardlinks
-app-arch/innoextract 1.10_pre20250206-r1 1.13.0: A tool to unpack installers created by Inno Setup
+app-arch/innoextract 1.10_pre20250206-r1 1.13.0 1.15.0: A tool to unpack installers created by Inno Setup
 app-arch/lbzip2 2.5_p20181227-r3: Parallel bzip2 utility
 app-arch/lcab 1.0_beta12: CAB file creation tool
 app-arch/leangz 0.1.21: Lean 4 .olean file (de)compressor
@@ -1203,7 +1203,7 @@ app-arch/par2cmdline 0.8.1-r2 1.1.1: A PAR-2.0 file verification and repair tool
 app-arch/par2cmdline-turbo 1.3.0 1.4.0 1.5.0 9999: par2cmdline x ParPar: speed focused par2cmdline fork
 app-arch/patool 4.0.5 4.1.0: Portable archive file manager
 app-arch/pax 20201030 20240817: pax (Portable Archive eXchange) is the POSIX standard archive tool
-app-arch/pbzip2 1.1.13: Parallel bzip2 (de)compressor using libbz2
+app-arch/pbzip2 1.1.13 1.1.13-r1: Parallel bzip2 (de)compressor using libbz2
 app-arch/pdlzip 1.15: Public-domain version of lzip compressor
 app-arch/pdv 1.5.1-r5: build a self-extracting and self-installing binary package
 app-arch/pet2tgz 0.3-r1: Puppy Linux .pet to .tar.gz converter
@@ -1794,7 +1794,7 @@ app-doc/gnu-c-intro-ref 0.1 9999: GNU C Language Intro and Reference Manual
 app-doc/gnucash-docs 5.14 5.17: Documentation package for GnuCash
 app-doc/info-manual 31.1: Manual for the Info reader in GNU Emacs
 app-doc/jargon 4.4.7-r2: A compendium of hacker slang illuminating many aspects of hackish tradition
-app-doc/kicad-doc 9.0.9-r1 10.0.3 10.0.5 10.0.8: Electronic Schematic and PCB design tools manuals
+app-doc/kicad-doc 9.0.9-r1 10.0.5 10.0.8 10.0.9: Electronic Schematic and PCB design tools manuals
 app-doc/lapack-docs 3.1.1: Documentation reference and man pages for lapack implementations
 app-doc/linkers-and-loaders 1-r1: The Linkers and Loaders book
 app-doc/linux-device-drivers 2-r1 3-r1: Howto write linux device drivers (updated for Linux 2.6)
@@ -2531,7 +2531,7 @@ app-forensics/afflib 3.7.20-r1 3.7.22: Library that implements the AFF image sta
 app-forensics/afl 2.57b-r2: american fuzzy lop - compile-time instrumentation fuzzer
 app-forensics/aflplusplus 4.32c 4.35c: Fork of AFL, the popular compile-time instrumentation fuzzer
 app-forensics/aide 0.18.8: AIDE (Advanced Intrusion Detection Environment) is a file integrity checker
-app-forensics/chkrootkit 0.58b 0.59: Tool to locally check for signs of a rootkit
+app-forensics/chkrootkit 0.59 0.60: Tool to locally check for signs of a rootkit
 app-forensics/cmospwd 5.1-r1: CmosPwd decrypts password stored in cmos used to access BIOS SETUP
 app-forensics/dfxml 20170921-r2: Digital Forensics XML
 app-forensics/examiner 0.5-r3: Utilizes the objdump command to disassemble and comment foreign binaries
@@ -2663,7 +2663,7 @@ app-laptop/hdapsd 20141203-r3: IBM ThinkPad Hard Drive Active Protection System 
 app-laptop/i8kutils 1.43: Dell Inspiron and Latitude utilities
 app-laptop/ibam 0.5.2-r5: Intelligent Battery Monitor
 app-laptop/laptop-mode-tools 1.74-r1: Linux kernel laptop_mode user-space utilities
-app-laptop/mbpfan 2.4.0 9999: A simple daemon to control fan speed on all Macbook/Macbook Pros
+app-laptop/mbpfan 2.4.0 2.5.0 9999: A simple daemon to control fan speed on all Macbook/Macbook Pros
 app-laptop/msi-keyboard 1.0-r1: Control backlight of MSI laptop keyboards
 app-laptop/pbbuttonsd 0.8.1a-r1: Handles power management and special keys on laptops
 app-laptop/pommed 1.39-r2: Manage screen and keyboard backlight on Apple MacBook Pro/PowerBook
@@ -5374,7 +5374,7 @@ dev-lang/elixir 1.16.3-r2 1.16.3-r3 1.17.3-r2 1.17.3-r3 1.18.5 1.18.6 1.19.6 1.1
 dev-lang/elpi 1.19.6-r2 2.0.7-r1: Embeddable Lambda Prolog Interpreter in OCaml
 dev-lang/erlang 26.2.1-r1 26.2.5.16 26.2.5.20 27.3.4.6 27.3.4.11 28.1 28.2 28.3 28.3.1 28.5.0.3 29.0: Erlang programming language, runtime environment and libraries (OTP)
 dev-lang/esco 0.513: Combine interpreter of esoteric languages
-dev-lang/execline 2.9.7.0 2.9.8.0 2.9.8.1 2.9.9.1: A non-interactive scripting language
+dev-lang/execline 2.9.7.0 2.9.8.0 2.9.8.1 2.9.9.1 2.10.0.0: A non-interactive scripting language
 dev-lang/f2c 20240312: Fortran to C converter
 dev-lang/fennel 1.4.2-r1 1.6.1: Lisp-like language that compiles to Lua
 dev-lang/fpc 3.2.2: Free Pascal Compiler
@@ -5820,7 +5820,7 @@ dev-libs/libqtxdg 4.4.0 4.5.0: Qt Implementation of XDG Standards
 dev-libs/libratbag 0.18 9999: Library to configure gaming mice
 dev-libs/librdkafka 2.10.0 2.11.1 2.12.1: Apache Kafka C/C++ client library
 dev-libs/librelp 1.11.0: An easy to use library for the RELP protocol
-dev-libs/librepfunc 1.10.0 1.10.0-r1: A collection of functions, classes and so on, for vdr plugins
+dev-libs/librepfunc 1.10.0 1.10.0-r1 1.11.2: A collection of functions, classes and so on, for vdr plugins
 dev-libs/libretls 3.8.1: Port of libtls from LibreSSL to OpenSSL
 dev-libs/librevenge 0.0.6 0.0.7 9999: Helper library for REVerse ENGineered formats filters
 dev-libs/libsass 3.6.5-r1 3.6.6 9999: A C/C++ implementation of a Sass CSS compiler
@@ -6031,6 +6031,7 @@ dev-libs/tree-sitter-arduino 0.24.0: Arduino grammar for tree-sitter
 dev-libs/tree-sitter-bash 0.21.0-r1 0.23.3 0.25.0 0.25.1: Bash grammar for Tree-sitter
 dev-libs/tree-sitter-c 0.23.3 0.23.4 0.23.5 0.24.1 0.24.2: C grammar for Tree-sitter
 dev-libs/tree-sitter-c-sharp 0.23.0 0.23.1 0.23.5-r1: C# grammar for Tree-sitter
+dev-libs/tree-sitter-chatito 0.5.0: Chatito grammar for tree-sitter
 dev-libs/tree-sitter-clojure 0.0.13: Clojure programming language grammar for Tree-sitter
 dev-libs/tree-sitter-cmake 0.7.1 0.7.2 0.7.4: CMake grammar for tree-sitter
 dev-libs/tree-sitter-cpp 0.23.0 0.23.1 0.23.4: C++ grammar for Tree-sitter
@@ -6752,7 +6753,7 @@ dev-perl/Crypt-SmbHash 0.120.0-r3: LM/NT hashing, for Samba's smbpasswd entries
 dev-perl/Crypt-Twofish 2.180.0-r1: The Twofish Encryption Algorithm
 dev-perl/Crypt-URandom 0.540.0 0.550.0: Provide non blocking randomness
 dev-perl/Crypt-X509 0.550.0: Parse a X.509 certificate
-dev-perl/CryptX 0.87.0 0.90.0: Self-contained crypto toolkit
+dev-perl/CryptX 0.87.0 0.90.0 0.93.0: Self-contained crypto toolkit
 dev-perl/Curses 1.450.0 1.460.0: Curses interface modules for Perl
 dev-perl/Curses-UI 0.960.900-r3: Perl UI framework based on the curses library
 dev-perl/CursesWidgets 1.997.0-r3: Provide high level APIs for rapid user interface design on the console in Perl
@@ -12783,7 +12784,7 @@ lxqt-base/lxqt-runner 2.4.0 2.5.0: LXQt quick launcher
 lxqt-base/lxqt-session 2.4.0 2.5.0: LXQt Session Manager
 lxqt-base/lxqt-sudo 2.4.0 2.5.0: LXQt GUI frontend for sudo
 lxqt-base/lxqt-wayland-session 0.4.0 0.5.0: LXQt Wayland Session Support
-mail-client/aerc 0.20.1 0.21.0 9999: Email client for your terminal
+mail-client/aerc 0.21.0 0.22.1 9999: Email client for your terminal
 mail-client/alpine 2.26-r5 2.29.9 2.29.99_p20260616: An easy to use text-based based mail and news client
 mail-client/balsa 2.6.5: Email client for GNOME
 mail-client/bower 1.0: Curses terminal client for the Notmuch email system
@@ -12841,7 +12842,7 @@ mail-filter/procmail 3.24-r1: Mail delivery agent/filter
 mail-filter/pyzor 1.1.2: A distributed, collaborative spam detection and filtering network
 mail-filter/razor 2.85-r5: Distributed, collaborative spam detection and filtering network
 mail-filter/rblcheck 1.5-r3: Perform lookups in RBL-styles services
-mail-filter/rspamd 3.13.2 3.14.3 4.0.1-r1 4.1.1 4.3.3 4.3.4 9999: Rapid spam filtering system
+mail-filter/rspamd 3.13.2 3.14.3 4.0.1-r1 4.1.1 4.3.3 4.3.4 4.3.5 9999: Rapid spam filtering system
 mail-filter/scmail 1.3: a mail filter written in Scheme
 mail-filter/sieve-connect 0.90: Sieve Command Line Interface
 mail-filter/spamassassin 4.0.2 4.0.2-r1 4.0.3 4.0.3-r1: An extensible mail filter which can identify and tag spam
@@ -13973,7 +13974,7 @@ media-plugins/vdr-avards 0.2.6: VDR Plugin: Automatic Video Aspect Ratio Detecti
 media-plugins/vdr-beep 0.1.2: VDR plugin: Use the PC speaker to signalize some events (shutdown, cut done ...)
 media-plugins/vdr-calc 0.0.1_rc6: VDR Plugin: OSD Calculator
 media-plugins/vdr-cdplayer 1.2.2: VDR Plugin: CD-PLAYER
-media-plugins/vdr-cinebars 0.0.5: VDR Plugin: Show black bars to hide station logo
+media-plugins/vdr-cinebars 0.0.5 0.1.1: VDR Plugin: Show black bars to hide station logo
 media-plugins/vdr-clock 1.0.2: VDR Plugin: Tea clock, On-Screen clock
 media-plugins/vdr-ddci2 1.0.4 1.0.5 9999: VDR plugin: DDCI2 - Digital Devices CI support
 media-plugins/vdr-devstatus 0.5.0: VDR plugin: display the usage status of the available DVB devices
@@ -13984,7 +13985,7 @@ media-plugins/vdr-dvbhddevice 2.2.0_p20180420-r1: VDR Plugin: output device for 
 media-plugins/vdr-dvbsddevice 2.2.0-r2: VDR Plugin: output device for the 'Full Featured' SD DVB Card
 media-plugins/vdr-dvd 0.3.7: VDR Plugin: DVD-Player
 media-plugins/vdr-dvdswitch 0.2.4: VDR Plugin: to play dvds and dvd file structures
-media-plugins/vdr-epgsearch 2.4.5 2.4.6: VDR plugin: create timers from epg content based on saved search expressions
+media-plugins/vdr-epgsearch 2.4.5 2.4.6 2.4.7_p20261223: VDR plugin: create timers from epg content based on saved search expressions
 media-plugins/vdr-epgsync 1.0.2: VDR Plugin: Import the EPG of another VDR via vdr-svdrpservice
 media-plugins/vdr-exec 0.0.3: VDR plugin: Exec commands like timers at defined times
 media-plugins/vdr-extrecmenu 2.0.12-r1: VDR Plugin: Extended recordings menu (NG)
@@ -14010,7 +14011,7 @@ media-plugins/vdr-newsticker 0.0.4-r1: VDR plugin: Show rdf Newsticker on TV
 media-plugins/vdr-noepg 0.0.5: VDR Plugin: will replace the noepg-patch with the new cEpgHandler
 media-plugins/vdr-osdserver 0.1.3-r1: VDR plugin: VDR OSD access for ext. programs through a TCP/IP socket connection
 media-plugins/vdr-osdteletext 2.3.1_p20211217-r1 2.4.0: VDR Plugin: Osd-Teletext displays the teletext/videotext on the OSD
-media-plugins/vdr-permashift 1.0.4_pre20220818: VDR Plugin: permanent timeshift by recording live TV on RAM
+media-plugins/vdr-permashift 1.0.4_pre20220818-r1: VDR Plugin: permanent timeshift by recording live TV on RAM
 media-plugins/vdr-pin 0.1.18: VDR plugin: enable/disable parentalrating in records
 media-plugins/vdr-powermate 0.0.5: VDR PLUGIN: support the Powermate device
 media-plugins/vdr-pvr350 1.7.5 2.0.0: VDR plugin: use a PVR350 as output device
@@ -14035,7 +14036,7 @@ media-plugins/vdr-suspendoutput 2.1.0: VDR Plugin: Show still image instead of l
 media-plugins/vdr-svdrposd 1.0.0-r1: VDR plugin: export OSD via TCP to vdr-remoteosd
 media-plugins/vdr-svdrpservice 1.0.0-r2: VDR Plugin: offers SVDRP connections as a service to other plugins
 media-plugins/vdr-systeminfo 0.1.5: VDR Plugin: systeminfo
-media-plugins/vdr-ttxtsubs 0.3.0_p20160207: VDR Plugin: displaying, recording and replaying teletext based subtitles
+media-plugins/vdr-ttxtsubs 0.3.0_p20160207-r1: VDR Plugin: displaying, recording and replaying teletext based subtitles
 media-plugins/vdr-undelete 2.3.1_pre1-r1: VDR Plugin: Recover deleted recordings of VDR
 media-plugins/vdr-vcd 0.9-r5: VDR plugin: play video cds
 media-plugins/vdr-vdrmanager 0.15: VDR Plugin: remote programming VDR using VDR-Manager running on Android devices
@@ -14560,7 +14561,7 @@ media-video/v4l2loopback 0.13.1 0.15.0 0.15.1 0.15.3 0.15.4 9999: v4l2 loopback 
 media-video/vamps 0.99.2-r2: Very fast requantisizing tool for backup DVDs
 media-video/vcdimager 2.0.1-r1 2.0.1-r2: GNU VCDimager
 media-video/vcsi 7.0.17: Create thumbnail sheets from video files
-media-video/vdr 2.7.7 2.7.9 2.8.1 2.8.2: Video Disk Recorder - turns a pc into a powerful set top box for DVB
+media-video/vdr 2.7.9 2.8.1 2.8.2 2.8.4: Video Disk Recorder - turns a pc into a powerful set top box for DVB
 media-video/vdrsync 0.1.3_pre050322-r2: converting vdr-recordings to mpeg2, dvd or other similar formats
 media-video/vdrtools-genindex 0.1.3-r2: VDR: genindex Script
 media-video/videotrans 1.6.1-r2: A package to convert movies to DVD format and to build DVDs with
@@ -15044,7 +15045,7 @@ net-irc/sic 1.3: An extremely simple IRC client
 net-irc/soju 0.10.1-r1 0.11.1-r1: soju is a user-friendly IRC bouncer
 net-irc/telepathy-idle 0.2.2: Full-featured IRC connection manager for Telepathy
 net-irc/unrealircd 6.2.7.1: An advanced Internet Relay Chat daemon
-net-irc/weechat 4.7.2-r1 4.9.3 4.9.4 4.10.0 4.10.6 9999: Portable and multi-interface IRC client
+net-irc/weechat 4.7.2-r1 4.9.3 4.9.4 4.10.0 4.10.6 4.10.7 9999: Portable and multi-interface IRC client
 net-irc/znc 1.10.3-r2 9999: An advanced IRC Bouncer
 net-irc/znc-clientbuffer 1.0.48-r1 1.0.53: ZNC module which provides client specific buffers
 net-irc/znc-igloo-push 20200520: A ZNC module which provides push notifications for Igloo client
@@ -15192,7 +15193,7 @@ net-libs/net6 1.3.14-r2: Network access framework for IPv4/IPv6 written in C++
 net-libs/netwib 5.39.0-r1: Library of Ethernet, IP, UDP, TCP, ICMP, ARP and RARP protocols
 net-libs/nghttp2 1.71.0 1.72.0 9999: HTTP/2 C Library
 net-libs/nghttp3 1.18.0 1.19.0 1.20.0 9999: HTTP/3 library written in C
-net-libs/ngtcp2 1.25.0 1.26.0 1.27.0 9999: Implementation of the IETF QUIC Protocol
+net-libs/ngtcp2 1.25.0 1.26.0 1.27.0 1.27.1 9999: Implementation of the IETF QUIC Protocol
 net-libs/nodejs 22.23.5-r1 22.24.0 24.22.3-r1 24.24.0 26.13.1-r1 26.15.1 99999999: A JavaScript runtime built on Chrome's V8 JavaScript engine
 net-libs/ntirpc 6.0.1: Transport Independent RPC library for nfs-ganesha
 net-libs/pacparser 1.4.6 1.5.4: Library to parse proxy auto-config files
@@ -16151,12 +16152,12 @@ sci-electronics/gtkwave 3.3.125: Wave viewer for LXT, LXT2, VZT, GHW and standar
 sci-electronics/gwave 20190116-r100: Analog waveform viewer for SPICE-like simulations
 sci-electronics/irsim 9.7.93 9.7.93-r1: IRSIM is a "switch-level" simulator
 sci-electronics/iverilog 12.0-r1 13.0 9999: A Verilog simulation and synthesis tool
-sci-electronics/kicad 9.0.9-r1 10.0.3 10.0.5 10.0.8 9999: Electronic Schematic and PCB design tools
-sci-electronics/kicad-footprints 9.0.9 10.0.3 10.0.5 10.0.8 9999: Electronic Schematic and PCB design tools footprint libraries
-sci-electronics/kicad-meta 9.0.9 10.0.3 10.0.5 10.0.8: Electronic Schematic and PCB design tools (meta package)
-sci-electronics/kicad-packages3d 9.0.9 10.0.3 10.0.5 10.0.8 9999: Electronic Schematic and PCB design tools 3D package libraries
-sci-electronics/kicad-symbols 9.0.9 10.0.3 10.0.5 10.0.8 9999: Electronic Schematic and PCB design tools symbol libraries
-sci-electronics/kicad-templates 9.0.9 10.0.3 10.0.5 10.0.8 9999: Electronic Schematic and PCB design tools project templates
+sci-electronics/kicad 9.0.9-r1 10.0.5 10.0.8 10.0.9 9999: Electronic Schematic and PCB design tools
+sci-electronics/kicad-footprints 9.0.9 10.0.5 10.0.8 10.0.9 9999: Electronic Schematic and PCB design tools footprint libraries
+sci-electronics/kicad-meta 9.0.9 10.0.5 10.0.8 10.0.9: Electronic Schematic and PCB design tools (meta package)
+sci-electronics/kicad-packages3d 9.0.9 10.0.5 10.0.8 10.0.9 9999: Electronic Schematic and PCB design tools 3D package libraries
+sci-electronics/kicad-symbols 9.0.9 10.0.5 10.0.8 10.0.9 9999: Electronic Schematic and PCB design tools symbol libraries
+sci-electronics/kicad-templates 9.0.9 10.0.5 10.0.8 10.0.9 9999: Electronic Schematic and PCB design tools project templates
 sci-electronics/klayout 0.30.7-r1 0.30.8 9999: Viewer and editor for GDS and OASIS integrated circuit layouts
 sci-electronics/ktechlab 0.51.0_p20251122: IDE for microcontrollers and electronics
 sci-electronics/labone 21.08.20515-r2 23.02.42414: Platform independent instrument control for Zurich Instruments devices
@@ -16606,7 +16607,7 @@ sci-ml/fastdownload 0.0.6-r1: Easily download, verify, and extract archives
 sci-ml/fastprogress 1.0.5 1.1.6: Simple and flexible progress bar for Jupyter Notebook and console
 sci-ml/foxi 2021.05.27: ONNXIFI with Facebook Extension
 sci-ml/gemmlowp 2021.12.20: Low-precision matrix multiplication
-sci-ml/ggml 1.0.0 1.1.1 1.2.0 1.3.0-r1: Tensor library for machine learning
+sci-ml/ggml 1.0.0 1.1.1 1.2.0 1.3.0-r1 1.4.0: Tensor library for machine learning
 sci-ml/gloo 2023.12.03 2025.06.04-r2 2025.12.02-r1 2026.06.10: library of floating-point neural network inference operators
 sci-ml/hf_xet 1.2.0 1.5.2: xet client tech, used in huggingface_hub
 sci-ml/huggingface_hub 1.3.7-r1 1.26.1 1.31.0 2.1.1 2.4.0: a client library to interact with the Hugging Face Hub
@@ -17525,12 +17526,12 @@ sys-apps/rng-tools 6.17-r1: Daemon to use hardware random number generators
 sys-apps/roccat-tools 5.9.0-r102: Utility for advanced configuration of Roccat devices
 sys-apps/rootlesskit 2.0.2: Linux-native "fake root" for implementing rootless containers
 sys-apps/s390-tools 2.12.0-r1 2.27.0-r1 2.40.0-r1: User space utilities for the zSeries (s390) Linux kernel and device drivers
-sys-apps/s6 2.13.2.0 2.14.0.0 2.14.0.1 2.15.0.0: skarnet.org's small and secure supervision software suite
-sys-apps/s6-frontend 0.0.1.1-r1 0.0.1.2: Frontend to the s6 init system
-sys-apps/s6-linux-init 1.1.3.0-r1 1.2.0.0-r1 1.2.0.1: Generates an init binary for s6-based init systems
+sys-apps/s6 2.13.2.0 2.14.0.0 2.14.0.1 2.15.0.0 2.15.1.1: skarnet.org's small and secure supervision software suite
+sys-apps/s6-frontend 0.0.1.1-r1 0.0.1.2 0.2.0.0: Frontend to the s6 init system
+sys-apps/s6-linux-init 1.1.3.0-r1 1.2.0.0-r1 1.2.0.1 1.2.0.2: Generates an init binary for s6-based init systems
 sys-apps/s6-linux-utils 2.6.3.0 2.6.4.0 2.6.4.1: Set of tiny linux utilities
 sys-apps/s6-portable-utils 2.3.1.0 2.3.1.1 2.3.1.2: Set of tiny portable unix utilities
-sys-apps/s6-rc 0.5.6.0 0.5.6.0-r1 0.6.0.0 0.6.0.0-r1 0.6.1.1: Service manager for the s6 supervision suite
+sys-apps/s6-rc 0.5.6.0 0.5.6.0-r1 0.6.0.0 0.6.0.0-r1 0.6.1.1 0.8.0.2: Service manager for the s6 supervision suite
 sys-apps/sandbox 2.46 2.47 2.48 2.49 2.51 9999: sandbox'd LD_PRELOAD hack
 sys-apps/sdparm 1.12 1.12-r1: Utility to output and modify parameters on a SCSI device, like hdparm
 sys-apps/secilc 3.11 3.12 9999: SELinux Common Intermediate Language (CIL) Compiler
@@ -17837,7 +17838,7 @@ sys-devel/distcc 3.4-r4 3.4-r6 3.4-r9: Distribute compilation of C code across s
 sys-devel/dwz 0.16 0.17 9999: DWARF optimization and duplicate removal tool
 sys-devel/elftoolchain 0.7.1_p20210319: Libraries/utilities to handle ELF objects (BSD drop in replacement for libelf)
 sys-devel/flex 2.6.4-r6: The Fast Lexical Analyzer
-sys-devel/gcc 8.5.0-r2 9.5.0 10.5.0 11.5.0 12.5.0 13.2.0 13.4.1_p20260603 13.5.0 14.3.1_p20260604 14.4.0 14.4.1_p20260716 14.4.1_p20261008 14.4.1_p20261029 14.4.1_p20261105 14.4.1_p20261112 14.4.1_p20261119 14.4.1_p20261126 14.4.1_p20261203 14.4.1_p20261210 14.4.1_p20261217 14.4.1_p20261224 14.5.9999 15.3.0 15.3.1_p20260717 15.3.1_p20261009 15.3.1_p20261030 15.3.1_p20261106 15.3.1_p20261113 15.3.1_p20261120 15.3.1_p20261127 15.3.1_p20261204 15.3.1_p20261211 15.3.1_p20261218 15.3.1_p20261225 15.3.9999 16.2.0 16.2.1_p20260926 16.2.1_p20261031 16.2.1_p20261107 16.2.1_p20261114 16.2.1_p20261121 16.2.1_p20261128 16.2.1_p20261205 16.2.1_p20261212 16.2.1_p20261219 16.2.1_p20261226 16.3.9999 17.0.0_p20261025 17.0.0_p20261101 17.0.0_p20261108 17.0.0_p20261115-r1 17.0.0_p20261122 17.0.0_p20261129 17.0.0_p20261206 17.0.0_p20261213 17.0.0_p20261220 17.0.0_p20261227 17.0.9999: The GNU Compiler Collection
+sys-devel/gcc 8.5.0-r2 9.5.0 10.5.0 11.5.0 12.5.0 13.2.0 13.4.1_p20260603 13.5.0 14.3.1_p20260604 14.4.0 14.4.1_p20260716 14.4.1_p20261008 14.4.1_p20261029 14.4.1_p20261105 14.4.1_p20261112 14.4.1_p20261119 14.4.1_p20261126 14.4.1_p20261203 14.4.1_p20261210 14.4.1_p20261217 14.4.1_p20261224 14.4.1_p20261231 14.5.9999 15.3.0 15.3.1_p20260717 15.3.1_p20261009 15.3.1_p20261030 15.3.1_p20261106 15.3.1_p20261113 15.3.1_p20261120 15.3.1_p20261127 15.3.1_p20261204 15.3.1_p20261211 15.3.1_p20261218 15.3.1_p20261225 15.3.9999 16.2.0 16.2.1_p20260926 16.2.1_p20261031 16.2.1_p20261107 16.2.1_p20261114 16.2.1_p20261121 16.2.1_p20261128 16.2.1_p20261205 16.2.1_p20261212 16.2.1_p20261219 16.2.1_p20261226 16.3.9999 17.0.0_p20261025 17.0.0_p20261101 17.0.0_p20261108 17.0.0_p20261115-r1 17.0.0_p20261122 17.0.0_p20261129 17.0.0_p20261206 17.0.0_p20261213 17.0.0_p20261220 17.0.0_p20261227 17.0.9999: The GNU Compiler Collection
 sys-devel/gcc-config 2.12.1 2.12.2 9999: Utility to manage compilers
 sys-devel/gettext 0.21.1 0.22.5-r2 0.23.1-r1 0.23.2 0.25.1 0.26 1.0: GNU locale utilities
 sys-devel/gnuconfig 20260517 99999999: Updated config.sub and config.guess file from GNU
@@ -18216,7 +18217,7 @@ sys-process/psinfo 0.12-r1 0.12-r2: Process information and statistics using the
 sys-process/psmisc 23.7: A set of tools that use the proc filesystem
 sys-process/rtirq 20240220 20240905: Modify realtime scheduling policy and priority of IRQ handlers
 sys-process/runit 2.2.0-r2 2.2.0-r3 2.3.1: A UNIX init scheme with service supervision
-sys-process/rust-parallel 1.24.0 1.25.0: Fast command line app to run commands in parallel
+sys-process/rust-parallel 1.24.0 1.26.0: Fast command line app to run commands in parallel
 sys-process/schedtool 1.3.0-r2: A tool to query or alter a process' scheduling policy
 sys-process/supervise-scripts 4.0-r2: Starting and stopping daemontools managed services
 sys-process/systemd-cron 2.5.1: systemd units to create timers for cron directories and crontab
@@ -18522,7 +18523,7 @@ www-misc/multisort 1.1-r2: Merges httpd logfiles in the Common Log Format
 www-misc/profile-sync-daemon 5.75 6.35 6.50 9999: Symlinks and syncs browser profile dirs to RAM
 www-misc/quixotic 0.12-r1: Feed fake content to bots and robots.txt-ignoring LLM scrapers
 www-misc/urlwatch 2.29 2.30: A tool for monitoring webpages for updates
-www-misc/vdradmin-am 3.6.10-r2 3.6.14 3.6.15: WWW Admin for the Video Disk Recorder
+www-misc/vdradmin-am 3.6.15: WWW Admin for the Video Disk Recorder
 www-misc/visitors 0.7-r2: Fast web log analyzer
 www-nginx/ngx-acme 0.4.2: An NGINX module with the implementation of the ACMEv2 protocol
 www-nginx/ngx-auth-ldap 0.1_p20240424: LDAP authentication module for NGINX
