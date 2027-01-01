@@ -1029,7 +1029,7 @@ app-admin/lsyncd 2.3.1: Live Syncing (Mirror) Daemon
 app-admin/makepasswd 1.10-r1: Random password generator
 app-admin/mcelog 210 211 212 213 214: A tool to log and decode Machine Check Exceptions
 app-admin/mei-amt-check 0_p20170515: AMT status checker
-app-admin/metalog 20260811 20260902 20261222: Highly configurable replacement for syslogd/klogd
+app-admin/metalog 20260811 20260902 20261222 20261231: Highly configurable replacement for syslogd/klogd
 app-admin/mkosi 27.1: Build Bespoke OS Images
 app-admin/mktwpol 1.0.1-r1: Bash scripts to install tripwire and generate tripwire policy files
 app-admin/mongo-tools 100.9.4: A high-performance, open source, schema-free document-oriented database
@@ -2395,7 +2395,8 @@ app-emacs/yatex 1.84: Yet Another TeX mode for Emacs
 app-emacs/zenburn 20110907-r2: Zenburn color theme for Emacs
 app-emacs/zenburn-theme 2.10.0 2.11.0: Zenburn color theme for Emacs
 app-emacs/zenirc 2.112-r1: A full-featured scriptable IRC client for the Emacs text editor
-app-emulation/86Box 6.0-r1: Emulator of x86-based machines based on PCem
+app-emulation/86Box 6.0-r1 9999: Emulator of x86-based machines based on PCem
+app-emulation/86Box-roms 6.0 9999: 86Box roms for various systems
 app-emulation/aranym 1.1.0-r1 2.3.0: Atari Running on Any Machine, VM running Atari ST/TT/Falcon OS and TOS/GEM apps
 app-emulation/bochs 3.0 9999: LGPL-ed pc emulator
 app-emulation/cloud-init 24.4-r4 25.1 9999: Cloud instance initialisation magic
@@ -2406,7 +2407,7 @@ app-emulation/diskimage-builder 3.32.0 3.33.0 3.41.0 9999: Golden Disk Image bui
 app-emulation/dosemu 1.4.1_pre20130107-r7: DOS Emulator
 app-emulation/dxvk 2.7.1 3.0.2 3.1.1 3.2.1 9999: Vulkan-based implementation of D3D9, D3D10 and D3D11 for Linux / Wine
 app-emulation/dynamips 0.2.24 0.2.25: Cisco 7200/3600 Simulator
-app-emulation/faudio 26.11 26.12: Accuracy-focused XAudio reimplementation for open platforms
+app-emulation/faudio 26.12 27.01: Accuracy-focused XAudio reimplementation for open platforms
 app-emulation/fex-xtajit 2608 2612: A wine emulation dll for running x86 application on an arm64 host
 app-emulation/firecracker-bin 1.17.0 1.19.0: Secure and fast microVMs for serverless computing (static build)
 app-emulation/free42 3.1.9 3.5.1 3.5.6: An HP-42S Calculator Simulator
@@ -2749,7 +2750,7 @@ app-misc/blink1 1.98-r3: blink(1) USB RGB LED status light control suite
 app-misc/bottlerocket 0.04c-r2: CLI interface to the X-10 Firecracker Kit
 app-misc/boxes 2.3.1: Draw any kind of boxes around your text
 app-misc/brewtarget 4.0.17-r1: Application to create and manage beer recipes
-app-misc/broot 1.59.0 1.61.0 1.62.0 1.63.0: A new way to see and navigate directory trees
+app-misc/broot 1.59.0 1.61.0 1.62.0 1.63.0 1.64.0: A new way to see and navigate directory trees
 app-misc/btail 0.3-r1: Bayesian logfile filter
 app-misc/byobu 5.133-r1: A set of profiles for the GNU Screen console window manager (app-misc/screen)
 app-misc/c_rehash 1.7-r1: c_rehash script from OpenSSL
@@ -2931,7 +2932,7 @@ app-misc/piper 0.8 9999: GTK application to configure gaming devices
 app-misc/pipeworks 0.4-r2: Small utility that measures throughput between stdin and stdout
 app-misc/plod 1.9-r3: Tool to help administrators keep track of daily activities
 app-misc/presenterm 0.15.1: A terminal slideshow presentation tool
-app-misc/prog-express 3.8.9: A modern and intuitive control software for the Batronix USB programming devices
+app-misc/prog-express 3.8.9 3.9.5_p1: A modern and intuitive control software for the Batronix USB programming devices
 app-misc/ps3pf_utils 2.3: Utilities to set the ps3 specific features
 app-misc/pwsafe 0.2.0-r6: A Password Safe compatible command-line password manager
 app-misc/qlcplus 4.14.4: A software to control DMX or analog lighting systems
@@ -3129,7 +3130,7 @@ app-portage/gentle 1.0.2: Gentoo Lazy Entry - a metadata.xml generator
 app-portage/gentoodo 0.2.0: Generate reminder emails for Gentoo package maintainers
 app-portage/gentoolkit 0.8.1 0.8.2 0.8.3 9999: Collection of administration scripts for Gentoo
 app-portage/gentoopm 0.5.0 9999: A common interface to Gentoo package managers
-app-portage/getuto 1.18 1.19.1 2.0 9999: Standalone Gentoo gpg trust anchor generation tool for binpkgs
+app-portage/getuto 1.18 1.19.1 2.0 2.1 9999: Standalone Gentoo gpg trust anchor generation tool for binpkgs
 app-portage/golop 0.2.1-r1: A pure Go re-implementation of genlop
 app-portage/gpyutils 0.16.1: Utitilies for maintaining Python packages
 app-portage/gverify 2: gentoo.git signature verification tool
@@ -3327,7 +3328,7 @@ app-text/htmlmin 0.1.13: A configurable HTML Minifier with safety features (html
 app-text/htmlrecode 1.3.1-r2: Recodes HTML file using a new character set
 app-text/htmltidy 5.8.0-r2: Tidy the layout and correct errors in HTML and XML documents
 app-text/htp 1.19-r1: An HTML preprocessor
-app-text/hunspell 1.7.2 1.7.2-r1: Spell checker, morphological analyzer library and command-line tool
+app-text/hunspell 1.7.2-r1: Spell checker, morphological analyzer library and command-line tool
 app-text/hyperestraier 1.4.13-r2: a full-text search system for communities
 app-text/idnits 2.17.1: A tool to check internet-drafts (IDs) for submission nits
 app-text/iso-codes 4.18.0 4.19.0 4.20.1: ISO language, territory, currency, script codes and their translations
@@ -3880,7 +3881,7 @@ dev-build/automake-wrapper 20240607 20250528 20260920 20261107 99999999: Wrapper
 dev-build/b2 5.4.2 5.4.2-r1 5.5.3 5.6.1 5.6.2: A system for large project software construction, simple to use and powerful
 dev-build/bazel-buildtools 10.2.0 10.3.0: Tools for working with Google's Bazel BUILD files
 dev-build/bazelisk 1.30.0 1.31.0: A user-friendly launcher for Bazel written in Go
-dev-build/bmake 20251111 20260508 20260912 20261212: NetBSD's portable make
+dev-build/bmake 20260912 20261212: NetBSD's portable make
 dev-build/boost-m4 0.4_p20221019-r1 0.4_p20250404: Another set of autoconf macros for compiling against boost
 dev-build/cmake 4.3.6 4.4.5 4.5.2 9999: Cross platform Make
 dev-build/corrosion 0.5.2 0.6.1-r1: Marrying Rust and CMake - Easy Rust and C/C++ Integration!
@@ -3925,7 +3926,7 @@ dev-cpp/argparse 2.9 3.0 3.2: Argument Parser for Modern C++
 dev-cpp/asio 1.30.2 1.38.2 1.40.0: Asynchronous Network Library
 dev-cpp/atkmm 2.28.4 2.28.5 2.36.3: C++ interface for the ATK library
 dev-cpp/aws-crt-cpp 0.44.6 0.44.7 0.44.8: C++ wrapper around the aws-c-* libraries
-dev-cpp/aws-sdk-cpp 1.11.712 1.11.887 1.11.921 1.11.935-r1 1.11.949: AWS SDK for C++
+dev-cpp/aws-sdk-cpp 1.11.712 1.11.887 1.11.921 1.11.935-r1 1.11.949 1.11.957: AWS SDK for C++
 dev-cpp/azure-core 1.16.1 1.16.2 1.16.3: Azure SDK for C++
 dev-cpp/azure-identity 1.13.2 1.13.3: Azure SDK for C++
 dev-cpp/azure-security-keyvault-certificates 4.2.1: Azure SDK for C++
@@ -4122,7 +4123,7 @@ dev-db/sqldeveloper 23.1.1.345.2114: Oracle SQL Developer is a graphical tool fo
 dev-db/sqlite 3.53.4 3.54.1 3.55.0 9999: SQL database engine
 dev-db/sqlitebrowser 3.13.1_p20250502-r2 9999: Light GUI editor for SQLite databases
 dev-db/sqlitestudio 4.0.0_pre20251207: Powerful cross-platform SQLite database manager
-dev-db/sqlmap 1.10.6 1.10.8 1.10.9 1.10.12 9999: An automatic SQL injection and database takeover tool
+dev-db/sqlmap 1.10.9 1.10.12 2.0 9999: An automatic SQL injection and database takeover tool
 dev-db/textsearch_ja 9.0.0: Integrated Full-Text-Search for Japanese language using morphological analyze
 dev-db/timescaledb 2.30.2 2.31.0 2.32.3: Open-source time-series SQL database
 dev-db/tinycdb 0.81: A very fast and simple package for creating and reading constant data bases
@@ -4153,7 +4154,7 @@ dev-debug/peda 1.2-r1 9999: Python Exploit Development Assistance for GDB
 dev-debug/pwndbg 20250418-r1 20250530-r3 20251010-r3 20251020-r3 20261028 99999999: A GDB plug-in that makes debugging with GDB suck less
 dev-debug/rr 5.9.0-r1 5.10.0 9999: Record and Replay Framework
 dev-debug/scap-driver 0.20.0 0.21.0: Kernel module for dev-debug/sysdig
-dev-debug/strace 7.2 7.3 9999: Useful diagnostic, instructional, and debugging tool
+dev-debug/strace 7.2 7.3 7.4 9999: Useful diagnostic, instructional, and debugging tool
 dev-debug/sysdig 0.40.1-r1 0.41.4: A system exploration and troubleshooting tool
 dev-debug/systemtap 5.4 5.5 9999: Linux trace/probe tool
 dev-debug/valgrind 3.27.0_p1 3.27.1 3.28.1 3.28.1-r1 3.28.1_p2 9999: An open-source memory debugger for GNU/Linux
@@ -5519,7 +5520,7 @@ dev-libs/bitshuffle 0.5.2: Bitshuffle C library
 dev-libs/blake3 1.8.7 1.8.9: a fast cryptographic hash function
 dev-libs/blazesym_c 0.1.10 0.1.12: C bindings for blazesym, a library for address symbolization and related tasks
 dev-libs/boehm-gc 8.2.8 8.2.10 8.2.10-r1 8.2.12: The Boehm-Demers-Weiser conservative garbage collector
-dev-libs/boost 1.90.0-r3 1.91.0-r3 1.91.0-r4 1.92.0-r1 1.93.0: Boost Libraries for C++
+dev-libs/boost 1.90.0-r3 1.90.0-r4 1.91.0-r3 1.91.0-r5 1.92.0-r2 1.93.0-r1: Boost Libraries for C++
 dev-libs/boron 2.1.0: A scripting language similar to REBOL
 dev-libs/botan 3.14.1: C++ crypto library
 dev-libs/boxfort 0.1.4-r1 0.1.4-r2 0.1.5: Convenient & cross-platform sandboxing C library
@@ -5606,7 +5607,7 @@ dev-libs/gobject-introspection-common 1.82.0 1.84.0 1.86.0: Build infrastructure
 dev-libs/gom 0.5.4 0.5.5 0.5.6: GObject to SQLite object mapper library
 dev-libs/gost-engine 3.0.5 9999: Reference implementation of the Russian GOST crypto algorithms for OpenSSL
 dev-libs/granite 7.6.0 7.7.0 7.8.1-r1: Elementary OS library that extends GTK+
-dev-libs/gumbo 0.13.2-r1 0.14.0 0.14.1: The HTML5 parsing algorithm implemented as a pure C99 library
+dev-libs/gumbo 0.14.1 0.14.2: The HTML5 parsing algorithm implemented as a pure C99 library
 dev-libs/gweather-locations 2026.2: GWeather Locations Database
 dev-libs/half 1.12.0-r1: Half-precision floating-point library
 dev-libs/heatshrink 0.4.1: A data compression/decompression library for embedded/real-time systems
@@ -6067,6 +6068,7 @@ dev-libs/tree-sitter-properties 0.3.0: Java properties grammar for tree-sitter
 dev-libs/tree-sitter-python 0.23.6 0.25.0: Python grammar for Tree-sitter
 dev-libs/tree-sitter-ql 0.19.0 0.23.1: Semmle QL grammar for Tree-sitter
 dev-libs/tree-sitter-query 0.4.0 0.5.0 0.6.2 0.7.0 0.8.0: Tree-sitter query grammar for Tree-sitter
+dev-libs/tree-sitter-r 1.3.0: Tree-sitter grammar for R
 dev-libs/tree-sitter-racket 0.24.7_p1 0.24.7_p1-r1: Racket programming language grammar for Tree-sitter
 dev-libs/tree-sitter-regex 0.21.0 1.0.0: Regular Expressions grammar for Tree-sitter
 dev-libs/tree-sitter-ruby 0.23.0 0.23.1: Ruby grammar for Tree-sitter
@@ -11220,7 +11222,7 @@ dev-util/smem 1.5-r3: A tool that can give numerous reports on memory usage on L
 dev-util/snakeviz 2.2.2: A web-based viewer for Python profiler output
 dev-util/source-highlight 3.1.9-r2 9999: Generate highlighted source code as an (x)html document
 dev-util/spirv-headers 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Machine-readable files for the SPIR-V Registry
-dev-util/spirv-llvm-translator 20.1.19 20.1.20 20.1.20-r1 21.1.13 21.1.14 21.1.14-r1 22.1.8 22.1.9 22.1.9-r1 23.1.3 23.1.4 23.1.4-r1 24.0.0_pre20260820 24.0.0_pre20260827 24.0.0_pre20261127: Bi-directional translator between SPIR-V and LLVM IR
+dev-util/spirv-llvm-translator 20.1.19 20.1.20 20.1.20-r1 20.1.21 21.1.13 21.1.14 21.1.14-r1 21.1.15 22.1.8 22.1.9 22.1.9-r1 22.1.10 23.1.3 23.1.4 23.1.4-r1 23.1.5 24.0.0_pre20260820 24.0.0_pre20260827 24.0.0_pre20261127: Bi-directional translator between SPIR-V and LLVM IR
 dev-util/spirv-tools 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Provides an API and commands for processing SPIR-V modules
 dev-util/splint 3.1.2-r3: Check C programs for vulnerabilities and programming mistakes
 dev-util/squashdelta 0.1.2: Efficient (partially uncompressed) SquashFS binary delta tool
@@ -11566,7 +11568,7 @@ games-board/gambit 1.0.6: Qt-based chess application + engine "gupta"
 games-board/gmchess 0.29.6-r3: Chinese chess with gtkmm and c++
 games-board/gnome-chess 49.2 50.1: Play the classic two-player boardgame of chess
 games-board/gnome-mahjongg 51.1 51.2: Disassemble a pile of tiles by removing matching pairs
-games-board/gnome-mines 49.0.1 50.0: Clear hidden mines from a minefield
+games-board/gnome-mines 49.0.1 50.0 50.0-r1: Clear hidden mines from a minefield
 games-board/gnubg 1.08.003-r1: GNU BackGammon
 games-board/gnuchess 6.2.9-r1: Console based chess interface
 games-board/gnuchess-book 1.02-r1: Opening book for gnuchess
@@ -11680,7 +11682,7 @@ games-engines/box2d 2.4.2 2.4.2-r1: C++ engine for simulating rigid bodies in 2D
 games-engines/dMagnetic 0.37: A Magnetic Scrolls Interpreter for playing a collection of old text adventures
 games-engines/devilutionx 1.5.5: Diablo engine for modern operating systems
 games-engines/exult 1.12.0: Ultima 7 game engine that runs on modern operating systems
-games-engines/fheroes2 1.1.18: Recreation of HoMM2 game engine
+games-engines/fheroes2 1.1.19: Recreation of HoMM2 game engine
 games-engines/frotz 2.55-r1: Interpreter for Z-code based text games
 games-engines/gargoyle 2019.1.1: An Interactive Fiction (IF) player supporting all major formats
 games-engines/love 0.7.2-r100 0.8.0-r100 11.4 11.5-r1 9999: A framework for 2D games in Lua
@@ -14376,7 +14378,7 @@ media-sound/taginfo 1.2-r3: A simple ID3 tag reader for use in shell scripts
 media-sound/tagtool 0.12.3-r2 0.12.3-r3: Audio Tag Tool Ogg/Mp3 Tagger
 media-sound/tap-reverbed 0-r2: Standalone JACK counterpart of LADSPA plugin TAP Reverberator
 media-sound/teamspeak-client 6.0.0_beta5_p3-r1: A client software for quality voice communication via the internet
-media-sound/teamspeak-server 3.13.9: A server software for hosting quality voice communication via the internet
+media-sound/teamspeak-server 3.13.9 3.15.0: A server software for hosting quality voice communication via the internet
 media-sound/tempest_for_eliza 1.0.5-r2: Listen to music on the radio generated by images on your screen
 media-sound/terminatorx 4.2.0-r3: Realtime audio synthesizer allowing you to 'scratch' on sampled audio data
 media-sound/timemachine 0.3.4: JACK client record button remembering the last 10 seconds when pressed
@@ -15427,7 +15429,7 @@ net-misc/ip-sentinel 0.12-r3: Prevent unauthorized usage of IP addresses
 net-misc/ipcalc 0.42_p2-r1 0.51-r1: IP Calculator prints broadcast/network/etc for an IP address and netmask
 net-misc/ipcalc-ng 1.0.3: Modern IPv4/IPv6 ipcalc tool
 net-misc/iperf 2.2.1 2.9999 3.19.1 3.19.1-r1 3.20 3.21 3.22: TCP, UDP, and SCTP network bandwidth measurement tool
-net-misc/ipmiview 2.25.0.260812: A GUI application that allows to manage multiple target systems through BMC
+net-misc/ipmiview 2.26.0.261127: A GUI application that allows to manage multiple target systems through BMC
 net-misc/iprange 1.0.4: A tool capable of managing sets of IPs
 net-misc/ipsorcery 2.0.9-r2: Ipsorcery allows you to generate IP, TCP, UDP, ICMP, and IGMP packets
 net-misc/ipsvd 1.0.0-r3: Set of internet protocol service daemons for Unix
@@ -15595,7 +15597,7 @@ net-misc/taptap 1.0-r2: Program to link two /dev/net/tun to form virtual etherne
 net-misc/taskchampion-sync-server 0.7.1: Sync server for Taskwarrior 3 / TaskChampion
 net-misc/taylor-uucp 1.07-r7: Taylor UUCP
 net-misc/tcpsound 0.3.1-r1: Play sounds in response to network traffic
-net-misc/teamviewer 15.73.5 15.82.6-r1 15.84.7-r1: All-In-One Solution for Remote Access and Support over the Internet
+net-misc/teamviewer 15.73.5 15.82.6-r1 15.84.7-r2: All-In-One Solution for Remote Access and Support over the Internet
 net-misc/telnet-bsd 1.2-r6: Telnet and telnetd ported from OpenBSD with IPv6 support
 net-misc/throttle 1.2-r1 1.2-r3: Bandwidth limiting pipe
 net-misc/tiers 1.1: Random network topography generator
@@ -15956,7 +15958,7 @@ sci-astronomy/siril 1.2.6-r1 1.4.4 1.4.5 1.4.6 9999: A free astronomical image p
 sci-astronomy/sirilic 1.15.12: Preparing acquisition files for processing with the SiriL software
 sci-astronomy/skymaker 3.10.5: Program that simulates astronomical images
 sci-astronomy/sofa_c 20231011: Library for algorithms for models in fundamental astronomy
-sci-astronomy/stellarium 26.2 26.3: 3D photo-realistic skies in real time
+sci-astronomy/stellarium 26.3 26.4: 3D photo-realistic skies in real time
 sci-astronomy/stiff 2.4.0-r1: Converts astronomical FITS images to the TIFF format
 sci-astronomy/stuff 1.26.0: Tool for automatic generation of astronomical catalogs
 sci-astronomy/swarp 2.41.5: Resample and coadd astronomical FITS images
@@ -16297,7 +16299,7 @@ sci-libs/dmlc-core 0_p20170719-r1 0.5: Common bricks library for building distri
 sci-libs/dsdp 5.8-r4: Software for interior-point for semidefinite programming
 sci-libs/fetk 1.5: The Finite Element ToolKit - Meta package
 sci-libs/fflas-ffpack 2.5.0-r1: Library for dense linear algebra over word-size finite fields
-sci-libs/fftw 3.3.10-r1 9999: Fast C library for the Discrete Fourier Transform
+sci-libs/fftw 3.3.10-r1 3.3.10-r2 9999: Fast C library for the Discrete Fourier Transform
 sci-libs/flann 1.9.2_p20221027-r2: Fast approximate nearest neighbor searches in high dimensional spaces
 sci-libs/flexiblas 3.5.0 9999: A BLAS and LAPACK wrapper library with runtime exchangable backends
 sci-libs/fplll 5.5.0: Implementations of the floating-point LLL reduction algorithm
@@ -16830,6 +16832,7 @@ sec-keys/openpgp-keys-khali 20260204: OpenPGP key used by Jean Delvare (khali)
 sec-keys/openpgp-keys-knot 20260304: OpenPGP keys used by the Knot DNS developers
 sec-keys/openpgp-keys-knot-resolver 20260304: OpenPGP keys used by the Knot Resolver developers
 sec-keys/openpgp-keys-kovidgoyal 20220106: OpenPGP keys used by Kovid Goyal
+sec-keys/openpgp-keys-kurtgarloff 20270101: OpenPGP key used by Kurt Garloff
 sec-keys/openpgp-keys-lassecollin 20230213 20240529 20250313-r1 20260210: OpenPGP keys used by Lasse Collin
 sec-keys/openpgp-keys-ldbraun 20110127: OpenPGP keys used by Lars-Dominik Braun
 sec-keys/openpgp-keys-leancrypto 20260116: OpenPGP key used to sign leancrypto releases
@@ -17327,7 +17330,7 @@ sys-apps/busybox 1.36.1-r5 1.37.0 1.38.0 9999: Utilities for rescue and embedded
 sys-apps/byld 1.0.3-r1: Build a Linux distribution on a single floppy
 sys-apps/cciss_vol_status 1.12a-r1: Shows status of logical drives attached to HP SmartArray controllers
 sys-apps/ccs-tools 1.8.3_p20130214: TOMOYO Linux tools
-sys-apps/checkpolicy 3.11 3.12 9999: SELinux policy compiler
+sys-apps/checkpolicy 3.11 3.12 3.12.2 9999: SELinux policy compiler
 sys-apps/chname 1.1-r1: Run a command with a new system hostname
 sys-apps/cinit 0.2.1-r2: a fast, small and simple init with support for profiles
 sys-apps/ckbcomp 1.230: Compile an XKB keymap for loadkeys
@@ -17454,8 +17457,8 @@ sys-apps/man-pages 6.10 6.16-r2 6.17-r1 6.17-r2 6.19 9999: A somewhat comprehens
 sys-apps/man-pages-posix 2013a 2017a-r1: POSIX man-pages (0p, 1p, 3p)
 sys-apps/man2html 1.6g-r2: Standard commands to read man pages
 sys-apps/mawk 1.3.4_p20260302: An (often faster than gawk) awk-interpreter
-sys-apps/mcstrans 3.11 3.12 9999: SELinux context translation to human readable names
-sys-apps/memtest86+ 6.20-r1 7.00 7.20 8.00 8.10 8.10-r1 9.00 9.10: Memory tester based on PCMemTest
+sys-apps/mcstrans 3.11 3.12 3.12.2 9999: SELinux context translation to human readable names
+sys-apps/memtest86+ 6.20-r1 7.00 7.20 8.00 8.10 8.10-r1 9.00 9.10 9.20: Memory tester based on PCMemTest
 sys-apps/memtest86-bin 12: Stand alone memory testing software for x86 EFI hardware
 sys-apps/memtester 4.7.1: Userspace utility for testing the memory subsystem for faults
 sys-apps/merge-usr 6 7: Script to migrate from split-usr to merged-usr
@@ -17499,7 +17502,7 @@ sys-apps/pkgcraft-tools 0.0.31-r2 9999: pkgcraft-based tools for Gentoo
 sys-apps/plocate 1.1.23 1.1.24 1.1.25: Posting locate is a much faster locate
 sys-apps/pmount 0.9.99_alpha-r7 0.9.99_alpha-r8: Policy based mounter that gives the ability to mount removable devices as a user
 sys-apps/pnputils 0.1-r1: Plug and Play BIOS utilities
-sys-apps/policycoreutils 3.11 3.12 9999: SELinux core utilities
+sys-apps/policycoreutils 3.11 3.12 3.12.2 9999: SELinux core utilities
 sys-apps/polychromatic 0.9.7 0.9.8 9999: RGB lighting management software for GNU/Linux powered by OpenRazer
 sys-apps/portage 3.0.82.2-r2 3.0.83-r3 3.0.84-r2 3.0.85 9999: The package management and distribution system for Gentoo
 sys-apps/powerpc-utils 1.1.3.18-r4: PowerPC utilities and additional OldWorld apps
@@ -17520,7 +17523,7 @@ sys-apps/readahead-list 1.20060421.1016-r4: Preloads files into the page cache t
 sys-apps/rename 1.3-r3: Easily rename files
 sys-apps/renameutils 0.12.0: Use your favorite text editor to rename files
 sys-apps/restartd 0.2.2-r1: A daemon for checking your running and not running processes
-sys-apps/restorecond 3.11 3.12 9999: Daemon to watch for creation and set default SELinux fcontexts
+sys-apps/restorecond 3.11 3.12 3.12.2 9999: Daemon to watch for creation and set default SELinux fcontexts
 sys-apps/ripgrep 16.0.0: Search tool that combines the usability of ag with the raw speed of grep
 sys-apps/ripgrep-all 0.10.9-r1 0.10.10: Like ripgrep, but also search in PDFs, E-Books, Office documents, archives, etc.
 sys-apps/rkflashtool 6.1: Tool for flashing Rockchip devices
@@ -17536,11 +17539,11 @@ sys-apps/s6-portable-utils 2.3.1.0 2.3.1.1 2.3.1.2: Set of tiny portable unix ut
 sys-apps/s6-rc 0.5.6.0 0.5.6.0-r1 0.6.0.0 0.6.0.0-r1 0.6.1.1 0.8.0.2: Service manager for the s6 supervision suite
 sys-apps/sandbox 2.46 2.47 2.48 2.49 2.51 9999: sandbox'd LD_PRELOAD hack
 sys-apps/sdparm 1.12 1.12-r1: Utility to output and modify parameters on a SCSI device, like hdparm
-sys-apps/secilc 3.11 3.12 9999: SELinux Common Intermediate Language (CIL) Compiler
+sys-apps/secilc 3.11 3.12 3.12.2 9999: SELinux Common Intermediate Language (CIL) Compiler
 sys-apps/sed 4.10-r1: Super-useful stream editor
 sys-apps/seedfiles 1.5 1.5.1 1.6 1.7 9999: Portable drop-in reimplementation of systemd-tmpfiles
-sys-apps/selinux-python 3.11-r1 3.12 9999: SELinux core utilities
-sys-apps/semodule-utils 3.11 3.12 9999: SELinux policy module utilities
+sys-apps/selinux-python 3.11-r1 3.12 3.12.2 9999: SELinux core utilities
+sys-apps/semodule-utils 3.11 3.12 3.12.2 9999: SELinux policy module utilities
 sys-apps/sensei-raw-ctl 0.0_pre20180729-r1 0.0_pre20230801: SteelSeries Sensei Raw configuration tool
 sys-apps/servicelog 1.1.15 1.1.16: Provides utilities for logging service-related events
 sys-apps/setserial 2.17-r6: Configure your serial ports with it
@@ -17680,7 +17683,7 @@ sys-block/libfabric 1.11.2-r3 2.3.1-r1: The Open Fabrics Interfaces (OFI) framew
 sys-block/libzbc 5.9.0 5.13.0 5.13.0-r1: A library and tools for working with ZBC and ZAC disks
 sys-block/libzbd 1.2.0-r1 2.0.4: Zoned block device manipulation library and tools
 sys-block/lsiutil 1.62-r3: LSI Logic Fusion MPT Command Line Interface management tool
-sys-block/mbuffer 20241007 20250429 20251025 20260301: M(easuring)buffer is a replacement for buffer with additional functionality
+sys-block/mbuffer 20260301 20261024: M(easuring)buffer is a replacement for buffer with additional functionality
 sys-block/megacli 8.07.14-r4: LSI Logic MegaRAID Command Line Interface management tool
 sys-block/megactl 0.4.1-r3: LSI MegaRAID control utility
 sys-block/megarc 1.11-r3: LSI Logic MegaRAID Text User Interface management tool
@@ -17840,7 +17843,7 @@ sys-devel/distcc 3.4-r4 3.4-r6 3.4-r9: Distribute compilation of C code across s
 sys-devel/dwz 0.16 0.17 9999: DWARF optimization and duplicate removal tool
 sys-devel/elftoolchain 0.7.1_p20210319: Libraries/utilities to handle ELF objects (BSD drop in replacement for libelf)
 sys-devel/flex 2.6.4-r6: The Fast Lexical Analyzer
-sys-devel/gcc 8.5.0-r2 9.5.0 10.5.0 11.5.0 12.5.0 13.2.0 13.4.1_p20260603 13.5.0 14.3.1_p20260604 14.4.0 14.4.1_p20260716 14.4.1_p20261008 14.4.1_p20261029 14.4.1_p20261105 14.4.1_p20261112 14.4.1_p20261119 14.4.1_p20261126 14.4.1_p20261203 14.4.1_p20261210 14.4.1_p20261217 14.4.1_p20261224 14.4.1_p20261231 14.5.9999 15.3.0 15.3.1_p20260717 15.3.1_p20261009 15.3.1_p20261030 15.3.1_p20261106 15.3.1_p20261113 15.3.1_p20261120 15.3.1_p20261127 15.3.1_p20261204 15.3.1_p20261211 15.3.1_p20261218 15.3.1_p20261225 15.3.9999 16.2.0 16.2.1_p20260926 16.2.1_p20261031 16.2.1_p20261107 16.2.1_p20261114 16.2.1_p20261121 16.2.1_p20261128 16.2.1_p20261205 16.2.1_p20261212 16.2.1_p20261219 16.2.1_p20261226 16.3.9999 17.0.0_p20261025 17.0.0_p20261101 17.0.0_p20261108 17.0.0_p20261115-r1 17.0.0_p20261122 17.0.0_p20261129 17.0.0_p20261206 17.0.0_p20261213 17.0.0_p20261220 17.0.0_p20261227 17.0.9999: The GNU Compiler Collection
+sys-devel/gcc 8.5.0-r2 9.5.0 10.5.0 11.5.0 12.5.0 13.5.0 14.4.1_p20261210 14.4.1_p20261231 14.5.9999 15.3.1_p20261204 15.3.1_p20270101 15.3.9999 16.2.1_p20261212 16.2.1_p20261226 16.3.9999 17.0.0_p20261220 17.0.0_p20261227 17.0.9999: The GNU Compiler Collection
 sys-devel/gcc-config 2.12.1 2.12.2 9999: Utility to manage compilers
 sys-devel/gettext 0.21.1 0.22.5-r2 0.23.1-r1 0.23.2 0.25.1 0.26 1.0: GNU locale utilities
 sys-devel/gnuconfig 20260517 99999999: Updated config.sub and config.guess file from GNU
@@ -17915,7 +17918,7 @@ sys-fs/cryptmount 6.4.0: A utility for management and user-mode mounting of encr
 sys-fs/cryptsetup 2.8.6-r1 2.8.8 2.8.9: Tool to setup encrypted devices with dm-crypt
 sys-fs/ctmg 1.2: Simple wrapper around cryptsetup for encrypted containers
 sys-fs/davl 1.2.4-r2: Visualizes the fragmentation status of ext2/3 filesystems
-sys-fs/dd-rescue 1.99.22 1.99.26 9999: Similar to dd but can copy from source with errors
+sys-fs/dd-rescue 1.99.22 1.99.26 1.99.27 9999: Similar to dd but can copy from source with errors
 sys-fs/ddrescue 1.30: Copy data from one file or block device to another with read-error recovery
 sys-fs/dfc 3.1.1: A simple CLI tool that display file system usage, with colors
 sys-fs/diskdev_cmds 332.14_p1-r4: HFS and HFS+ utils ported from OSX, supplies mkfs and fsck
@@ -18090,9 +18093,9 @@ sys-libs/libosinfo 1.11.0-r1 1.12.0-r1: GObject library for managing information
 sys-libs/libraw1394 2.1.2-r1: Library that provides direct access to the IEEE 1394 bus
 sys-libs/librtas 2.0.3 2.0.6: A set of libraries for userspace access to RTAS on the PowerPC platform(s)
 sys-libs/libseccomp 2.6.0-r3 2.6.1 9999: High level interface to Linux seccomp filter
-sys-libs/libselinux 3.11-r1 3.12 9999: SELinux userland library
-sys-libs/libsemanage 3.11 3.12 9999: SELinux kernel and policy management library
-sys-libs/libsepol 3.11 3.12 9999: SELinux binary policy representation library
+sys-libs/libselinux 3.11-r1 3.12 3.12.2 9999: SELinux userland library
+sys-libs/libsemanage 3.11 3.12 3.12.2 9999: SELinux kernel and policy management library
+sys-libs/libsepol 3.11 3.12 3.12.2 9999: SELinux binary policy representation library
 sys-libs/libservicelog 1.1.19: Provides a library for logging service-related events
 sys-libs/libsmbios 2.4.3-r3: Provide access to (SM)BIOS information
 sys-libs/libstatgrab 0.92.1: A tool to provide access to statistics about the system on which it's run
@@ -18281,7 +18284,7 @@ virtual/mailx 4: Virtual for mail implementations
 virtual/man 0-r4: Virtual for man
 virtual/mda 0: Virtual for Message Delivery Agents
 virtual/minizip 1.3.1: Virtual for libminizip.so providers
-virtual/mpi 2.0-r8: Virtual for Message Passing Interface (MPI) v2.0 implementation
+virtual/mpi 2.0-r8 2.0-r9: Virtual for Message Passing Interface (MPI) v2.0 implementation
 virtual/mta 1-r2: Virtual for Message Transfer Agents
 virtual/mysql 8.0: Virtual for MySQL database server
 virtual/notification-daemon 0: Virtual for notification daemon dbus service
