@@ -1142,7 +1142,7 @@ app-antivirus/clamtk 6.18-r1 6.18-r2: A graphical front-end for ClamAV
 app-antivirus/fangfrisch 1.9.2-r1 1.9.3: Update and verify unofficial Clam Anti-Virus signatures
 app-antivirus/lkrg 0.9.8 0.9.9 9999: Linux Kernel Runtime Guard
 app-antivirus/mdatp 101.26101.0000-r1 101.26102.0001: Microsoft Defender Advanced Threat Protection for Endpoints
-app-arch/7zip 26.06: Free file archiver for extremely high compression
+app-arch/7zip 26.06 26.07: Free file archiver for extremely high compression
 app-arch/advancecomp 2.6-r1: Recompress ZIP, PNG and MNG, considerably improving compression
 app-arch/afio 2.5.2: CPIO-Archiver & backup program with fault tolerant compression
 app-arch/alien 8.95.6 8.95.9: Converts between the rpm, dpkg, stampede slp, and slackware tgz file formats
@@ -1268,7 +1268,7 @@ app-backup/cdbackup 0.7.1-r2: Allows streaming backup utilities to dump/restore 
 app-backup/cdbkup 1.0-r5: Performs full/incremental backups of local/remote filesystems onto CD-R(W)s
 app-backup/consul-backinator 1.6.6: consul backup and restore utility
 app-backup/cpdup 1.18-r1: Comprehensive filesystem mirroring program
-app-backup/dar 2.8.6: A full featured backup tool, aimed for disks
+app-backup/dar 2.8.6 2.8.7: A full featured backup tool, aimed for disks
 app-backup/deja-dup 44.2 48.4: Simple backup tool using duplicity back-end
 app-backup/dirvish 1.2.1-r1: Dirvish is a fast, disk based, rotating network backup system
 app-backup/duplicati 2.2.0.1.2025.11.09: Backup client that securely stores encrypted, incremental, compressed backups
@@ -1841,7 +1841,7 @@ app-editors/ghex 48.3 50.3 50.4 9999: GNOME hexadecimal editor
 app-editors/ghostwriter 26.08.3 26.12.0: Cross-platform, aesthetic, distraction-free markdown editor
 app-editors/gnome-text-editor 50.1 51.0: A simple text editor for the GNOME desktop
 app-editors/gummi 0.8.3: Simple LaTeX editor for GTK+ users
-app-editors/gvim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9999: GUI version of the Vim text editor
+app-editors/gvim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9.2.1653 9999: GUI version of the Vim text editor
 app-editors/gvim-classic 8.3.0 8.3.1 9999: GUI version of the Vim text editor
 app-editors/helix 25.07.1: A post-modern text editor
 app-editors/hexcurse 1.60.0: ncurses based hex editor
@@ -1888,13 +1888,13 @@ app-editors/ted 2.23-r3: X-based rich text editor
 app-editors/texworks 0.6.10 0.6.11: Simple interface for working with TeX documents
 app-editors/uemacs-pk 4.0.15_p20210330 4.0.15_p20260806: uEmacs/PK is an enhanced version of MicroEMACS
 app-editors/vile 9.8z 9.8z-r1: VI Like Emacs -- yet another full-featured vi clone
-app-editors/vim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9999: Vim, an improved vi-style text editor
+app-editors/vim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9.2.1653 9999: Vim, an improved vi-style text editor
 app-editors/vim-classic 8.3.0 8.3.1-r1 9999: Long term support Vim text editor
 app-editors/vim-classic-core 8.3.0 8.3.1-r1 9999: vim-classic and gvim-classic shared files
-app-editors/vim-core 9.1.1652-r3 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9999: vim and gvim shared files
+app-editors/vim-core 9.1.1652-r3 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9.2.1653 9999: vim and gvim shared files
 app-editors/vis 0.9-r2 9999: Modern, legacy free, simple yet efficient vim-like editor
 app-editors/vscode 1.150.0 1.151.0: Multiplatform Visual Studio Code from Microsoft
-app-editors/vscodium 1.140.06880-r1: A community-driven, freely-licensed binary distribution of Microsoft's VSCode
+app-editors/vscodium 1.140.06880-r1 1.143.17232: A community-driven, freely-licensed binary distribution of Microsoft's VSCode
 app-editors/wily 1.0-r3: An emulation of ACME, Plan9's hybrid window system, shell and editor
 app-editors/wxhexeditor 0.24-r4: A cross-platform hex editor designed specially for large files
 app-editors/xemacs 21.5.37-r2 21.5.37-r4 21.5.9999: highly customizable open source text editor and application development system
@@ -3180,7 +3180,7 @@ app-shells/irregular 0.7.8: PowerShell module that helps to understand, use, and
 app-shells/ksh 1.0.4 1.0.8 1.0.9 1.0.10 9999: The Original ATT Korn Shell
 app-shells/kshdb 1.1.0: Korn Shell Debugger
 app-shells/linuxinfo 1.1.0: Get useful linux system information using PowerShell
-app-shells/liquidprompt 2.2.1 2.3.0: Full-featured & carefully designed adaptive prompt for Bash & Zsh
+app-shells/liquidprompt 2.2.1 2.3.0 2.3.1: Full-featured & carefully designed adaptive prompt for Bash & Zsh
 app-shells/localshell 1.3.4-r1: Localshell allows per-user/group local control of shell execution
 app-shells/loksh 7.8 8.0: Linux port of OpenBSD's ksh
 app-shells/mcfly 0.5.13-r1 0.9.0-r1 0.9.3: Context-aware bash history search replacement (ctrl-r)
@@ -3287,7 +3287,7 @@ app-text/doxygen 1.16.1 1.17.0-r1 1.18.0-r1 9999: Documentation system for most 
 app-text/dvipng 1.18: Translate DVI files into PNG or GIF graphics
 app-text/dvipsk 2023.03.11_p66203 2024.03.11_p70015 2026.03.01_p77830: DVI-to-PostScript translator
 app-text/dvisvgm 2.14-r1 3.0.4 3.1 3.1.2 3.2 3.3 3.4 3.6: Converts DVI files to SVG
-app-text/ebook-tools 0.2.2-r4: Tools for accessing and converting various ebook file formats
+app-text/ebook-tools 0.2.2-r4 0.2.3: Tools for accessing and converting various ebook file formats
 app-text/ebook2cw 0.8.5: Convert ebooks to Morse MP3s/OGGs
 app-text/editorconfig-core-c 0.12.6 0.12.9 0.12.11 0.12.11-r1: EditorConfig core library written in C
 app-text/enchant 1.6.1-r2 2.8.16 2.8.22 2.8.23: Spellchecker wrapping library
@@ -3444,7 +3444,7 @@ app-text/scrollkeeper-dtd 1.0-r2: DTD from the Scrollkeeper package
 app-text/sdcv 0.5.5: Console version of Stardict program
 app-text/sgml-common 0.6.3-r8: Base ISO character entities and utilities for SGML
 app-text/sgrep 1.94a-r2: Use structural criteria to grep and index text, SGML, XML and HTML and filter
-app-text/sigil 2.8.1 2.8.6: Multi-platform WYSIWYG ebook editor for ePub format
+app-text/sigil 2.8.1 2.8.6 2.8.7: Multi-platform WYSIWYG ebook editor for ePub format
 app-text/sloccount 2.26-r3: Tools for counting Source Lines of Code (SLOC) for a large number of languages
 app-text/spellutils 0.7-r1: spellutils includes 'newsbody' (useful for spellchecking in mails, etc.)
 app-text/sword 1.9.0-r2: Library for Bible reading software
@@ -4057,7 +4057,7 @@ dev-db/mariadb 10.11.18 10.11.19 10.11.20 11.4.9-r1 11.4.13-r1 11.4.14 11.8.5-r1
 dev-db/mariadb-connector-c 3.3.8 3.3.15 3.3.17 3.4.5-r1 3.4.7 3.4.9-r2 3.4.12 9999: C client library for MariaDB/MySQL
 dev-db/mariadb-connector-odbc 3.1.18 3.1.23 3.1.24 3.1.25 3.2.8 3.2.9 3.2.10 3.2.11: MariaDB Connector/ODBC
 dev-db/mongodb 5.0.32 6.0.27 7.0.28 8.0.29 8.0.34 8.3.8 8.3.13: A high-performance, open source, schema-free document-oriented database
-dev-db/mongodb-compass-bin 1.50.0-r1 1.53.2: GUI for MongoDB
+dev-db/mongodb-compass-bin 1.53.2 1.55.0: GUI for MongoDB
 dev-db/mycli 2.31.1 2.33.2: CLI for MySQL Database with auto-completion and syntax highlighting
 dev-db/mydumper 0.20.1.2 0.21.2.2 0.21.3.1: A high-performance multi-threaded backup (and restore) toolset for MySQL
 dev-db/myodbc 8.0.32: ODBC driver for MySQL
@@ -5265,7 +5265,7 @@ dev-java/osgi-core 8.0.0: OSGi Service Platform Core API (Companion Code)
 dev-java/osgi-service-log 1.3.0: OSGi Companion Code for org.osgi.service.log
 dev-java/osgi-service-subsystem 1.1.0: OSGi Companion Code for org.osgi.service.subsystem
 dev-java/owasp-java-encoder 1.6.0: OWASP Java Encoder
-dev-java/parboiled 1.4.1 1.4.1-r1: Elegant parsing in Java and Scala - lightweight, easy-to-use, powerful
+dev-java/parboiled 1.4.1-r1: Elegant parsing in Java and Scala - lightweight, easy-to-use, powerful
 dev-java/pdfbox 3.0.6: Java library and utilities for working with PDF documents
 dev-java/pebble 3.1.6-r1 4.1.3: Templating engine for Java
 dev-java/picocli 4.6.3-r1: Java command line parser with both an annotations API and a programmatic API
@@ -5318,7 +5318,7 @@ dev-java/txw2 2.3.8-r1: TXW is a library that allows you to write XML documents
 dev-java/typesafe-config 1.4.5: A library of arguably useful Java utilities
 dev-java/unbescape 1.1.8: Advanced yet easy-to-use escape/unescape library for Java
 dev-java/univocity-parsers 2.9.1: A collection of extremely fast and reliable parsers for Java
-dev-java/velocity 2.4.1 2.5: Apache Velocity is a general purpose template engine
+dev-java/velocity 2.5: Apache Velocity is a general purpose template engine
 dev-java/waffle-jna 3.5.1: Enable drop-in Windows Single Sign On for popular Java web servers
 dev-java/woodstox-core 7.1.0 7.3.0: An XML processor that implements Stax (JSR-173), SAX2 and Stax2 APIs
 dev-java/wsdl4j 1.6.3-r1: Web Services Description Language for Java Toolkit (WSDL4J)
@@ -5385,7 +5385,7 @@ dev-lang/ghc 9.0.2-r4 9.2.8 9.8.4-r1: The Glasgow Haskell Compiler
 dev-lang/gleam 1.13.0 1.14.0: A friendly language for building type-safe, scalable systems!
 dev-lang/gnucobol 3.2-r2: A free/libre COBOL compiler
 dev-lang/gnuprologjava 0.2.6-r2: GNU Prolog for Java is an implementation of ISO Prolog as a Java library
-dev-lang/go 1.25.14 1.26.10 1.26.11 1.26.12 1.27.3 1.27.4 1.27.5 9999: A concurrent garbage collected and typesafe programming language
+dev-lang/go 1.25.14 1.26.12 1.27.5 9999: A concurrent garbage collected and typesafe programming language
 dev-lang/go-bootstrap 1.20.14 1.22.12 1.24.6: Binary bootstrap package for dev-lang/go
 dev-lang/gprolog 1.5.0-r1: Native Prolog compiler with constraint solving over finite domains (FD)
 dev-lang/grass 0.13.4: A Sass compiler written purely in Rust
@@ -5544,7 +5544,7 @@ dev-libs/cl 1.2.4-r2: OpenCL bindings for Erlang
 dev-libs/clog 2023.11.04: C-style (a-la printf) logging library
 dev-libs/collada-dom 2.5.0-r2 2.5.0-r3: COLLADA Document Object Model (DOM) C++ Library
 dev-libs/concurrencykit 0.7.2-r1: A library with concurrency related algorithms and data structures in C
-dev-libs/confuse 3.3-r3 3.4: a configuration file parser library
+dev-libs/confuse 3.3-r3 3.4 3.5: a configuration file parser library
 dev-libs/cowsql 1.15.9 1.15.10: Embeddable, replicated and fault tolerant SQL engine (fork of dqlite)
 dev-libs/cpuinfo 2026.04.13: CPU INFOrmation library
 dev-libs/crc32c 1.1.2-r2: CRC32C implementation with support for CPU-specific acceleration instructions
@@ -5575,7 +5575,7 @@ dev-libs/dynolog 0.5.0-r1: Performance monitoring daemon for heterogeneous CPU-G
 dev-libs/eb 4.4.3 4.4.3-r1: EB is a C library and utilities for accessing CD-ROM books
 dev-libs/editline 2.1.0: line editing library for UNIX call compatible with the FSF readline
 dev-libs/eekboard 1.0.8_p20121001-r2: An easy to use virtual keyboard toolkit
-dev-libs/efl 1.27.0-r1 1.28.1 1.29.0: Enlightenment Foundation Libraries all-in-one package
+dev-libs/efl 1.27.0-r1 1.28.1 1.29.0 1.29.1: Enlightenment Foundation Libraries all-in-one package
 dev-libs/elfutils 0.195 0.196-r1 0.196-r2 0.197 9999: Libraries/utilities to handle ELF objects (drop in replacement for libelf)
 dev-libs/ell 0.77 0.78 0.79 0.80 0.81 0.82 0.83 9999: Embedded Linux Library provides core, low-level functionality for system daemons
 dev-libs/expat 2.10.0 2.11.0: Stream-oriented XML parser library
@@ -5807,7 +5807,7 @@ dev-libs/libpeas 1.38.1 2.2.1: A GObject plugins library
 dev-libs/libpfm 4.13.0 4.13.0_p20260328 9999: Hardware-based performance monitoring interface for Linux
 dev-libs/libphonenumber 8.13.47-r1: Library for parsing, formatting, and validating international phone numbers
 dev-libs/libpipeline 1.5.8: Pipeline manipulation library
-dev-libs/libplatform 2.1.0.1-r2 2.1.0.1-r3 2.2.0 9999: Platform support library used by libCEC and binary add-ons for Kodi
+dev-libs/libplatform 2.1.0.1-r3 2.2.0 9999: Platform support library used by libCEC and binary add-ons for Kodi
 dev-libs/libportal 0.9.1 0.11.0: Flatpak portal library
 dev-libs/libpqxx 7.7.5 7.10.6 7.10.7 8.0.1: Standard front-end for writing C++ programs that use PostgreSQL
 dev-libs/libpsl-native 7.4.0: Functionality missing from .NET Core via system calls
@@ -5825,7 +5825,7 @@ dev-libs/libretls 3.8.1: Port of libtls from LibreSSL to OpenSSL
 dev-libs/librevenge 0.0.6 0.0.7 9999: Helper library for REVerse ENGineered formats filters
 dev-libs/libsass 3.6.5-r1 3.6.6 9999: A C/C++ implementation of a Sass CSS compiler
 dev-libs/libscfg 0.1.1 0.2.0: C library for a simple configuration file format
-dev-libs/libsecp256k1 0.5.1 0.7.0 0.7.1: Optimized C library for EC operations on curve secp256k1
+dev-libs/libsecp256k1 0.7.1 0.8.0: Optimized C library for EC operations on curve secp256k1
 dev-libs/libserdes 5.4.0-r2: Avro SerializationDeserialization w/ Confluent schema-registry support
 dev-libs/libserialport 0.1.2-r1 9999: Cross platform serial port access library
 dev-libs/libsigc++ 2.12.1 2.12.1-r1 3.8.0 3.8.1 3.8.1-r1: Typesafe callback system for standard C++
@@ -5881,7 +5881,7 @@ dev-libs/libxls 1.6.3: Library which can read Excel (xls) files
 dev-libs/libxlsxwriter 1.1.5-r1 1.1.6: C library for creating Excel XLSX files
 dev-libs/libxml2 2.13.9 2.14.6 2.15.0-r1 2.15.1 2.15.2 2.15.2-r1 2.15.3 2.15.4 9999: XML C parser and toolkit
 dev-libs/libxml2-compat 2.13.9: XML C parser and toolkit
-dev-libs/libxmlb 0.3.26 0.3.27 0.3.28 0.3.29 0.3.30: Library to help create and query binary XML blobs
+dev-libs/libxmlb 0.3.28 0.3.29 0.3.30: Library to help create and query binary XML blobs
 dev-libs/libxslt 1.1.45 1.1.45-r1 9999: XSLT libraries and tools
 dev-libs/libyaml 0.2.2 0.2.5 0.2.7: YAML 1.1 parser and emitter written in C
 dev-libs/libzia 4.73 4.74 4.75: Platform abstraction code for tucnak package
@@ -5935,7 +5935,7 @@ dev-libs/olm 3.2.16-r1: Implementation of the Double Ratchet cryptographic ratch
 dev-libs/onigmo 6.2.0-r1: Onigmo is a regular expressions library forked from Oniguruma
 dev-libs/oniguruma 6.9.9 6.9.9-r1 6.9.10 9999: Regular expression library for different character encodings
 dev-libs/opencl-clang 20.1.7 20.1.8 21.1.7 21.1.8 22.1.4 22.1.5 23.1.0: OpenCL-oriented thin wrapper library around clang
-dev-libs/opencl-icd-loader 2024.10.24 2025.07.22 2026.05.29 2026.05.29-r1: Official Khronos OpenCL ICD Loader
+dev-libs/opencl-icd-loader 2025.07.22 2026.05.29 2026.05.29-r1: Official Khronos OpenCL ICD Loader
 dev-libs/opencryptoki 3.6.1-r1: PKCS#11 provider cryptographic hardware
 dev-libs/openct 0.6.20-r6: library for accessing smart card terminals
 dev-libs/openobex 1.7.2-r3: Implementation of the OBEX protocol used for transferring data to mobile devices
@@ -6034,6 +6034,7 @@ dev-libs/tree-sitter-c-sharp 0.23.0 0.23.1 0.23.5-r1: C# grammar for Tree-sitter
 dev-libs/tree-sitter-chatito 0.5.0: Chatito grammar for tree-sitter
 dev-libs/tree-sitter-clojure 0.0.13: Clojure programming language grammar for Tree-sitter
 dev-libs/tree-sitter-cmake 0.7.1 0.7.2 0.7.4: CMake grammar for tree-sitter
+dev-libs/tree-sitter-commonlisp 0.4.1: Common List grammar for tree-sitter
 dev-libs/tree-sitter-cpp 0.23.0 0.23.1 0.23.4: C++ grammar for Tree-sitter
 dev-libs/tree-sitter-css 0.23.0 0.23.2 0.25.0-r1: CSS grammar for Tree-sitter
 dev-libs/tree-sitter-d 0.9.1: D Grammar for Tree Sitter
@@ -6057,11 +6058,12 @@ dev-libs/tree-sitter-kotlin 0.3.8_p20250428: Kotlin grammar for Tree-sitter
 dev-libs/tree-sitter-lua 0.3.0 0.4.0 0.4.1 0.5.0: Lua grammar for Tree-sitter
 dev-libs/tree-sitter-markdown 0.4.1 0.5.0 0.5.1 0.5.2 0.5.3 0.5.3-r1: Markdown grammar for Tree-sitter
 dev-libs/tree-sitter-markdown-inline 0.2.3 0.2.3-r1 0.3.2 0.3.2-r1 0.5.3: Markdown-inline grammar for Tree-sitter
-dev-libs/tree-sitter-meta 1-r5 1-r6: Metapackage for Tree Sitter packages
+dev-libs/tree-sitter-meta 1-r5 1-r6 1-r7: Metapackage for Tree Sitter packages
 dev-libs/tree-sitter-ocaml 0.20.4 0.23.2 0.24.0 0.24.2 0.25.0 0.25.0-r1: OCaml grammar for Tree-sitter
 dev-libs/tree-sitter-php 0.23.2 0.23.12 0.24.2 0.24.2-r1: PHP grammar for Tree-sitter
 dev-libs/tree-sitter-phpdoc 0.1.8: PHPDoc grammar for Tree-sitter
 dev-libs/tree-sitter-powershell 0.26.5: PowerShell programming language grammar for Tree-sitter
+dev-libs/tree-sitter-properties 0.3.0: Java properties grammar for tree-sitter
 dev-libs/tree-sitter-python 0.23.6 0.25.0: Python grammar for Tree-sitter
 dev-libs/tree-sitter-ql 0.19.0 0.23.1: Semmle QL grammar for Tree-sitter
 dev-libs/tree-sitter-query 0.4.0 0.5.0 0.6.2 0.7.0 0.8.0: Tree-sitter query grammar for Tree-sitter
@@ -10894,7 +10896,7 @@ dev-util/anjuta 3.34.0-r3: Base library of defunct IDE for GNOME to run applicat
 dev-util/archdiff 1.1.6-r1: Utility to view the differences between two source code archives
 dev-util/argouml 0.34-r1: Modelling tool that helps you do your design using UML
 dev-util/aruba 2.2.0 2.3.2 2.3.3: Cucumber steps for driving out command line applications
-dev-util/astyle 3.1-r2 3.4.9 3.4.9-r1 3.6.1 3.6.7 3.6.18: Artistic Style is a re-indenter and reformatter for C, C++ and Java source code
+dev-util/astyle 3.1-r2 3.6.7 3.6.18: Artistic Style is a re-indenter and reformatter for C, C++ and Java source code
 dev-util/autodia 2.140.0-r2: Parses source code, XML or data and produces an XML document in Dia format
 dev-util/autoproject 0.20_p15: Start a programming project using autotools and a command line parser generator
 dev-util/azuredatastudio 1.52.0-r1: Data management and development tool from Microsoft
@@ -11274,7 +11276,7 @@ dev-util/yamllint 1.38.0: A linter for YAML files
 dev-util/ydiff 1.4.2 1.5: Colored, side-by-side diff terminal viewer (ex. cdiff)
 dev-vcs/bfg 1.14.0: A faster alternative to git-filter-branch for removing bad data from git repos
 dev-vcs/blackbox 1.20220610: Safely store secrets in a VCS repo
-dev-vcs/breezy 3.3.20 3.3.21 3.3.22-r2 3.3.23: Distributed Version Control System with a Friendly UI
+dev-vcs/breezy 3.3.23 3.3.26: Distributed Version Control System with a Friendly UI
 dev-vcs/colorcvs 1.4-r3: A tool based on colorgcc to beautify cvs output
 dev-vcs/colorsvn 0.3.3-r1: Subversion output colorizer
 dev-vcs/cssc 1.4.1: The GNU Project's replacement for SCCS
@@ -11683,7 +11685,7 @@ games-engines/frotz 2.55-r1: Interpreter for Z-code based text games
 games-engines/gargoyle 2019.1.1: An Interactive Fiction (IF) player supporting all major formats
 games-engines/love 0.7.2-r100 0.8.0-r100 11.4 11.5-r1 9999: A framework for 2D games in Lua
 games-engines/minetest 5.9.1 5.11.0: A free open-source voxel game engine with easy modding and game creation
-games-engines/odamex 12.4.0: Online multiplayer free software engine for DOOM
+games-engines/odamex 12.4.0-r1: Online multiplayer free software engine for DOOM
 games-engines/openmw 0.51.0 0.52.0 9999: Open source reimplementation of TES III: Morrowind
 games-engines/openxcom 1.0.0_p20250905 9999: Open-source reimplementation of the popular UFO: Enemy Unknown
 games-engines/scummvm 2026.4.0 9999: Reimplementation of various game engines for adventures and role-playing games
@@ -12859,7 +12861,7 @@ mail-mta/msmtp 1.8.34: An SMTP client and SMTP plugin for mail user agents such 
 mail-mta/netqmail 1.06-r14 1.06-r16 1.06-r17 1.06-r18: qmail -- a secure, reliable, efficient, simple message transfer agent
 mail-mta/notqmail 1.08-r6 9999: Collaborative open-source successor to qmail
 mail-mta/nullmailer 2.2-r2: Simple relay-only local mail transport agent
-mail-mta/opensmtpd 7.5.0_p0 7.6.0_p1 7.7.0_p0 7.8.0_p1 7.9.0_p0: Lightweight but featured SMTP daemon from OpenBSD
+mail-mta/opensmtpd 7.8.0_p1 7.9.0_p0 8.0.0_p0: Lightweight but featured SMTP daemon from OpenBSD
 mail-mta/postfix 3.11.8 3.12_pre20261223: A fast and secure drop-in replacement for sendmail
 mail-mta/proton-mail-bridge 3.21.2: Serves Proton Mail to IMAP/SMTP clients
 mail-mta/qpsmtpd 0.95-r1 9999: qpsmtpd is a flexible smtpd daemon written in Perl
@@ -15818,7 +15820,7 @@ net-vpn/ovpn-dco 0.2.20230426 0.2.20231117 0.2.20241216 0.2.20251017 9999: OpenV
 net-vpn/pptpd 1.4.0-r5: Linux Point-to-Point Tunnelling Protocol Server
 net-vpn/riseup-vpn 0.24.5 0.24.8 0.24.10 0.25.8: Anonymous encrypted VPN client powered by Bitmask
 net-vpn/strongswan 6.0.3 6.0.4 6.0.4-r1 6.0.6 6.0.7: IPsec-based VPN solution, supporting IKEv1/IKEv2 and MOBIKE
-net-vpn/tailscale 1.104.4 1.104.5 1.106.1 1.106.4: Tailscale vpn client
+net-vpn/tailscale 1.104.4 1.104.5 1.106.1 1.106.4 1.106.8: Tailscale vpn client
 net-vpn/tinc 1.0.36-r1 1.0.37 1.1_pre18-r2: tinc is an easy to configure VPN implementation
 net-vpn/tor 0.4.9.18 9999: Anonymizing overlay network for TCP
 net-vpn/vopono 1.0.1: Launch applications via VPN tunnels using temporary network namespaces
@@ -16081,8 +16083,8 @@ sci-calculators/hexcalc 1.11-r4: Simple hex calculator for X
 sci-calculators/keurocalc 1.3.0_p20241225: Universal currency converter and calculator
 sci-calculators/orpie 1.6.1-r1: A fullscreen RPN calculator for the console
 sci-calculators/pcalc 4 5: the programmers calculator
-sci-calculators/qalculate-gtk 5.8.2 5.9.0 5.10.0 5.12.0 5.13.0: Modern multi-purpose calculator
-sci-calculators/qalculate-qt 5.8.2 5.9.0 5.10.0 5.12.0 5.13.0: Qt-based UI for libqalculate
+sci-calculators/qalculate-gtk 5.12.0 5.13.0: Modern multi-purpose calculator
+sci-calculators/qalculate-qt 5.12.0 5.13.0: Qt-based UI for libqalculate
 sci-calculators/speedcrunch 0.12.0_p20241202: Fast and usable calculator for power users
 sci-calculators/tiemu 3.03-r2: Texas Instruments hand-helds emulator
 sci-calculators/tilp2 1.18-r1: Communication program for Texas Instruments calculators
@@ -16359,7 +16361,7 @@ sci-libs/libnova 0.16.0: Celestial Mechanics and Astronomical Calculation Librar
 sci-libs/liborigin 3.0.1_p20210828-r1 3.0.4: Library for reading OriginLab OPJ project files
 sci-libs/libpdb 991112-r2: PDB Record I/O Libraries -- c version
 sci-libs/libpdb++ 040728-r2: PDB Record I/O Libraries -- c++ version
-sci-libs/libqalculate 5.8.2 5.9.0 5.10.0 5.12.0 5.13.1: A modern multi-purpose calculator library
+sci-libs/libqalculate 5.12.0 5.13.1: A modern multi-purpose calculator library
 sci-libs/libsc 2.8.6 2.8.7: Support for parallel scientific applications
 sci-libs/libsemigroups 3.7.0: C++ library for semigroups and monoids
 sci-libs/libsigrok 0.6.0_pre20241020 9999: Basic hardware drivers for logic analyzers and input/output file format support
@@ -17480,7 +17482,7 @@ sys-apps/nvme-cli 2.16: NVM-Express user space tooling for Linux
 sys-apps/onerng 3.7-r1: Software for the Open Hardware Random Number Generator called OneRNG
 sys-apps/opal-utils 7.0 7.1: OPAL firmware utilities
 sys-apps/openrazer 3.12.4 3.12.5: Drivers and user-space daemon to control Razer devices on GNU/Linux
-sys-apps/openrc 0.63.3 0.64 0.64.1 0.64.1-r1 0.64.4 9999: OpenRC manages the services, startup and shutdown of a host
+sys-apps/openrc 0.63.3 0.64 0.64.1 0.64.1-r1 0.64.4 0.64.5 9999: OpenRC manages the services, startup and shutdown of a host
 sys-apps/osinfo-db 20251212 20260812: Osinfo database for virtualization provisioning tools
 sys-apps/osinfo-db-tools 1.11.0-r1 1.12.0-r1: Tools for managing the osinfo database
 sys-apps/pandora_box 0.22.0 0.24.0: Syd's log inspector & profile writer
@@ -17499,7 +17501,7 @@ sys-apps/pmount 0.9.99_alpha-r7 0.9.99_alpha-r8: Policy based mounter that gives
 sys-apps/pnputils 0.1-r1: Plug and Play BIOS utilities
 sys-apps/policycoreutils 3.11 3.12 9999: SELinux core utilities
 sys-apps/polychromatic 0.9.7 0.9.8 9999: RGB lighting management software for GNU/Linux powered by OpenRazer
-sys-apps/portage 3.0.82.2-r2 3.0.83-r3 3.0.84-r2 9999: The package management and distribution system for Gentoo
+sys-apps/portage 3.0.82.2-r2 3.0.83-r3 3.0.84-r2 3.0.85 9999: The package management and distribution system for Gentoo
 sys-apps/powerpc-utils 1.1.3.18-r4: PowerPC utilities and additional OldWorld apps
 sys-apps/ppc64-diag 2.7.9: Diagnostic tools for PowerLinux
 sys-apps/prctl 1.6-r1: Tool to query and modify process behavior
@@ -18189,7 +18191,7 @@ sys-process/daemontools 0.76-r12: Collection of tools for managing UNIX services
 sys-process/daemontools-encore 1.11-r2: Collection of tools for managing UNIX services
 sys-process/dcron 4.6: Dillon's lightweight and minimalist cron daemon
 sys-process/dumb-init 1.2.5-r1: A minimal init system for Linux containers
-sys-process/evisum 2.0.12 2.0.19 2.0.21: System and process monitor written with EFL
+sys-process/evisum 2.0.12 2.0.19 2.0.21 3.0.0: System and process monitor written with EFL
 sys-process/fcron 3.4.1: A command scheduler with extended capabilities over cron and anacron
 sys-process/ftop 1.0-r2: Monitor open files and filesystems
 sys-process/glances 4.1.2.1 4.3.1-r1 4.5.4 4.5.6: CLI curses based monitoring tool
@@ -18203,7 +18205,7 @@ sys-process/lsof 4.99.6 4.99.7: Lists open files for running Unix processes
 sys-process/memwatch 0.3.3-r1: Interactive memory viewer
 sys-process/minicoredumper 2.0.8 2.1.0: Core dump file processor
 sys-process/minit 0.10-r2: a small yet feature-complete init
-sys-process/nmon 16q: Nigel's performance MONitor for CPU, memory, network, disks, etc
+sys-process/nmon 16q 16t: Nigel's performance MONitor for CPU, memory, network, disks, etc
 sys-process/numactl 2.0.19 9999: Utilities and libraries for NUMA systems
 sys-process/numad 0.5-r4 0.5_p20180531-r2 9999: The NUMA daemon that manages application locality
 sys-process/nvtop 3.1.0 3.2.0 3.3.2 9999: (h)top like task monitor for AMD, NVIDIA, Intel and other GPUs
@@ -19367,7 +19369,7 @@ x11-wm/cwm 7.4 7.9 9999: OpenBSD fork of calmwm, a clean and lightweight window 
 x11-wm/dwm 6.6 6.7 6.8 9999: a dynamic window manager for X11
 x11-wm/e16 1.0.32-r1: Enlightenment Window Manager (E16)
 x11-wm/echinus 0.4.9: A window manager for X in the spirit of dwm
-x11-wm/enlightenment 0.27.1 0.28.0: Enlightenment window manager
+x11-wm/enlightenment 0.27.1 0.28.0 0.28.1: Enlightenment window manager
 x11-wm/evilwm 1.4.2 1.4.3 1.5: A minimalist, no frills window manager for X
 x11-wm/fluxbox 1.3.7-r5: X11 window manager featuring tabs and an iconbar
 x11-wm/fvwm3 1.1.4 1.1.5 9999: A multiple large virtual desktop window manager derived from fvwm
