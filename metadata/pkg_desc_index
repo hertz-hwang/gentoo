@@ -3407,7 +3407,7 @@ app-text/pdfgrep 2.1.2 2.2.0: A tool similar to grep which searches text in PDFs
 app-text/pdfio 1.6.7 9999: Simple C library for reading and writing PDFs
 app-text/pdfjam 3.12 4.1 4.3.1: Tool for manipulatiing PDF files
 app-text/pdfminer 20240706 20260107: Python tool for extracting information from PDF documents
-app-text/pdfpc 4.7.0-r2: Presenter console with multi-monitor support for PDF files
+app-text/pdfpc 4.7.0-r2 4.8.0: Presenter console with multi-monitor support for PDF files
 app-text/pdfsandwich 0.1.7-r1: generator of sandwich OCR pdf files
 app-text/pdftk 3.3.3_p20231025 3.3.3_p20231025-r1 9999: A port of pdftk into java
 app-text/pelican 4.11.0 4.12.0: A tool to generate a static blog, with restructured text or markdown input files
@@ -3432,7 +3432,7 @@ app-text/recode 3.7.14: Convert files between various character sets
 app-text/refbase 0.9.6_p20180223: Web-based solution for managing scientific literature, references and citations
 app-text/restview 3.0.1: reStructuredText viewer
 app-text/rman 3.2-r2: PolyGlotMan man page translator AKA RosettaMan
-app-text/rnc2rng 2.7.0: RELAX NG Compact to regular syntax conversion library
+app-text/rnc2rng 2.7.0 2.9.0: RELAX NG Compact to regular syntax conversion library
 app-text/rnv 1.7.11-r2 1.7.11-r3 1.7.11-r4 1.7.11-r5: A lightweight Relax NG Compact Syntax validator
 app-text/robodoc 4.99.43-r1: Automating Software Documentation
 app-text/ronn-ng 0.10.1: Builds manuals in HTML and Unix man page format from Markdown
@@ -3998,7 +3998,7 @@ dev-cpp/prometheus-cpp 1.2.4: Prometheus Client Library for Modern C++
 dev-cpp/pystring 1.1.4-r1 1.1.4-r2: C++ functions matching the interface and behavior of python string methods
 dev-cpp/random123 1.14.0: library of counter-based random number generators (CBRNGs)
 dev-cpp/range-v3 0.12.0-r1: Range library for C++14/17/20, basis for C++20's std::ranges
-dev-cpp/rapidfuzz-cpp 3.3.4 3.3.5 3.4.0 4.0.0 4.1.0 4.2.0: Rapid fuzzy string matching in C++
+dev-cpp/rapidfuzz-cpp 3.3.4 3.3.5 3.4.0 4.0.0 4.1.0 4.2.0 4.3.0: Rapid fuzzy string matching in C++
 dev-cpp/rapidyaml 0.12.1 0.15.2: Library to parse and emit YAML, and do it fast
 dev-cpp/robin-map 1.3.0 1.4.0-r1 1.4.1 9999: C++ fast hash map and hash set using robin hood hashing
 dev-cpp/scitokens-cpp 1.4.1: C++ implementation of the SciTokens library with a C library interface
@@ -4055,7 +4055,7 @@ dev-db/lmdb++ 1.0.0-r1: C++11 wrapper for the LMDB database library
 dev-db/m17n-db 1.8.16 1.8.17 1.8.19 1.8.20: Database for the m17n library
 dev-db/mariadb 10.11.18 10.11.19 10.11.20 11.4.9-r1 11.4.13-r1 11.4.14 11.8.5-r1 11.8.6 11.8.9-r1 11.8.10 12.3.3-r1 12.3.4: An enhanced, drop-in replacement for MySQL
 dev-db/mariadb-connector-c 3.3.8 3.3.15 3.3.17 3.4.5-r1 3.4.7 3.4.9-r2 3.4.12 9999: C client library for MariaDB/MySQL
-dev-db/mariadb-connector-odbc 3.1.18 3.1.23 3.1.24 3.2.8 3.2.9 3.2.10: MariaDB Connector/ODBC
+dev-db/mariadb-connector-odbc 3.1.18 3.1.23 3.1.24 3.1.25 3.2.8 3.2.9 3.2.10 3.2.11: MariaDB Connector/ODBC
 dev-db/mongodb 5.0.32 6.0.27 7.0.28 8.0.29 8.0.34 8.3.8 8.3.13: A high-performance, open source, schema-free document-oriented database
 dev-db/mongodb-compass-bin 1.50.0-r1 1.53.2: GUI for MongoDB
 dev-db/mycli 2.31.1 2.33.2: CLI for MySQL Database with auto-completion and syntax highlighting
@@ -8456,7 +8456,7 @@ dev-python/cherrypy 18.10.0: CherryPy is a pythonic, object-oriented HTTP framew
 dev-python/cjkwrap 2.2-r2: A library for wrapping and filling UTF-8 CJK text
 dev-python/clang 20.1.8 21.1.8 22.1.8 23.1.6 23.1.7 23.1.8 24.0.0_pre20261128 24.0.0_pre20261203 24.0.0.9999: Python bindings for llvm-core/clang
 dev-python/cleo 2.1.0: Python tool for building testable command-line interfaces
-dev-python/cli-helpers 2.15.5 2.15.6 2.15.7 2.16.0 3.0.1 3.1.0 9999: Python helpers for common CLI tasks
+dev-python/cli-helpers 2.15.5 2.15.6 2.15.7 2.16.0 3.0.1 3.1.0 3.2.0 9999: Python helpers for common CLI tasks
 dev-python/cli-ui 0.19.0-r1: Python library for better command line interfaces
 dev-python/click 8.5.1: A Python package for creating beautiful command line interfaces
 dev-python/click-default-group 1.2.4: Extends click.Group to invoke a command without explicit subcommand name
@@ -8612,7 +8612,7 @@ dev-python/ensurepip-setuptools 79.0.1 84.2.1: Shared setuptools wheel for ensur
 dev-python/ensurepip-wheel 0.48.0: Shared wheel wheel for use in pip tests
 dev-python/entrypoint2 1.1: Easy to use command-line interface for python modules
 dev-python/environs 15.3.1: Python library for simplified environment variable parsing
-dev-python/enzyme 0.5.2: Python video metadata parser
+dev-python/enzyme 0.5.2 0.6.0: Python video metadata parser
 dev-python/ephemeral-port-reserve 1.1.4: Bind to an ephemeral port, force it into the TIME_WAIT state, and unbind it
 dev-python/eradicate 3.0.1: Removes commented-out code from Python files
 dev-python/esp-pylib 1.2.1: library for logging, utils and constants for Espressif Systems' Python projects
@@ -9050,7 +9050,7 @@ dev-python/notebook-shim 0.2.4: A shim layer for notebook traits and config
 dev-python/notify2 0.3.1-r3: Python interface to DBus notifications
 dev-python/nox 2026.12.24: Flexible test automation for Python
 dev-python/ntplib 0.4.0-r1: Python NTP library
-dev-python/nuitka 4.4.4 4.5: Python to native compiler
+dev-python/nuitka 4.4.4 4.5 4.5.1: Python to native compiler
 dev-python/numexpr 2.14.2: Fast numerical array expression evaluator for Python and NumPy
 dev-python/numpy 2.4.6 2.5.1 2.5.5 2.6.0: Fast array and numerical python library
 dev-python/numpydoc 1.11.0: Sphinx extension to support docstrings in Numpy format
@@ -9103,7 +9103,7 @@ dev-python/parameterized 0.9.0: Parameterized testing with any Python test frame
 dev-python/paramiko 5.1.0: SSH2 protocol library
 dev-python/parse 1.22.4: Parse strings using a specification based on the Python format() syntax
 dev-python/parse-type 0.6.6: Extension to the parse module
-dev-python/parsedatetime 2.6-r1 2.7 2.8: Parse human-readable date/time strings
+dev-python/parsedatetime 2.6-r1 2.7 2.8 2.8.1: Parse human-readable date/time strings
 dev-python/parso 0.8.7 0.8.8: A python parser that supports error recovery and round-trip parsing
 dev-python/parver 1.0.1_p0: Parse and manipulate version numbers
 dev-python/passlib 1.9.5 1.9.6 1.10.0: Comprehensive password hashing framework supporting over 30 schemes
@@ -9364,7 +9364,7 @@ dev-python/pytest 9.1.1 9.2.0-r1: Simple powerful testing with Python
 dev-python/pytest-aiohttp 1.1.1: pytest plugin for aiohttp support
 dev-python/pytest-asyncio 1.5.0: Library for testing asyncio code with pytest
 dev-python/pytest-bdd 9.0.1: BDD library for the pytest runner
-dev-python/pytest-check 3.1.0 3.2.0 3.2.1: pytest plugin that allows multiple failures per test
+dev-python/pytest-check 3.1.0 3.2.0 3.2.1 3.3.0: pytest plugin that allows multiple failures per test
 dev-python/pytest-click 2.0.0: Pytest plugin for Click
 dev-python/pytest-codeblocks 0.18.0: Extract code blocks from markdown
 dev-python/pytest-console-scripts 1.4.1: Pytest plugin for testing console scripts
@@ -9620,7 +9620,7 @@ dev-python/segno 1.6.6: Python QR Code and Micro QR Code encoder
 dev-python/selenium 4.34.2 4.35.0 4.52.0 4.53.0 4.54.0 4.55.0: Python language binding for Selenium Remote Control
 dev-python/semantic-version 2.10.0: Python library providing a few tools handling SemVer in Python
 dev-python/semver 3.2.0 3.2.1 3.2.2: A Python module for semantic versioning
-dev-python/send2trash 2.2.0: Sends files to the Trash (or Recycle Bin)
+dev-python/send2trash 2.2.0 2.3.0: Sends files to the Trash (or Recycle Bin)
 dev-python/sense-hat 2.6.0: Raspberry Pi Sense HAT python library
 dev-python/serpent 1.43: A simple serialization library based on ast.literal_eval
 dev-python/serverfiles 0.3.1-r1: Utility for accessing HTTP server and storing files locally for reuse
@@ -11683,7 +11683,7 @@ games-engines/frotz 2.55-r1: Interpreter for Z-code based text games
 games-engines/gargoyle 2019.1.1: An Interactive Fiction (IF) player supporting all major formats
 games-engines/love 0.7.2-r100 0.8.0-r100 11.4 11.5-r1 9999: A framework for 2D games in Lua
 games-engines/minetest 5.9.1 5.11.0: A free open-source voxel game engine with easy modding and game creation
-games-engines/odamex 12.3.0: Online multiplayer free software engine for DOOM
+games-engines/odamex 12.4.0: Online multiplayer free software engine for DOOM
 games-engines/openmw 0.51.0 0.52.0 9999: Open source reimplementation of TES III: Morrowind
 games-engines/openxcom 1.0.0_p20250905 9999: Open-source reimplementation of the popular UFO: Enemy Unknown
 games-engines/scummvm 2026.4.0 9999: Reimplementation of various game engines for adventures and role-playing games
@@ -12795,7 +12795,7 @@ mail-client/geary 46.0-r1 46.0-r2 51.0: A lightweight, easy-to-use, feature-rich
 mail-client/hap 3.7-r1: A terminal mail notification program (replacement for biff)
 mail-client/mailx 8.1.2.20220412: The $ mail program, which is used to send mail via shell scripts
 mail-client/mailx-support 20060102-r3: Provides lockspool utility
-mail-client/mutt 2.4.3 2.5.0: A small but very powerful text-based mail client
+mail-client/mutt 2.4.3 2.5.1: A small but very powerful text-based mail client
 mail-client/mutt-wizard 3.3.1 9999: A system for automatically configuring neomutt and isync
 mail-client/neomutt 20260616-r1 99999999: A small but very powerful text-based mail client
 mail-client/roundcube 1.6.19 1.6.21 1.6.22 1.7.6 1.7.7 9999: Browser-based multilingual IMAP client with an application-like user interface
@@ -14767,7 +14767,7 @@ net-analyzer/shodan 1.31.0 9999: The official Python library for Shodan
 net-analyzer/siphon 666-r2: A portable passive network mapping suite
 net-analyzer/slurm 0.4.4: Realtime network interface monitor based on FreeBSD's pppstatus
 net-analyzer/snallygaster 0.0.14 0.0.15: Finds file leaks and other security problems on HTTP servers
-net-analyzer/sngrep 1.8.2 1.9.0 1.10.0: Ncurses SIP Messages flow viewer
+net-analyzer/sngrep 1.8.2 1.10.0 1.10.1: Ncurses SIP Messages flow viewer
 net-analyzer/sniffit 0.5-r1 0.6_p20240924: Interactive Packet Sniffer
 net-analyzer/snmpclitools 0.7.2: Pure-Python SNMP management tools
 net-analyzer/snmptt 1.4.2: SNMP Trap Translator
@@ -14826,7 +14826,7 @@ net-dialup/accel-ppp 1.12.0_p20230609 1.14.0 1.14.0-r2 9999: High performance PP
 net-dialup/cutecom 0.60.0_rc1-r1: Serial terminal, like minicom, written in Qt
 net-dialup/dial 1.2-r2: A simple client for DWUN
 net-dialup/dwun 0.96e-r6: Dialer Without a Useful Name (DWUN)
-net-dialup/freeradius 3.2.8-r1 3.2.10-r1: Highly configurable free RADIUS server
+net-dialup/freeradius 3.2.8-r1 3.2.10-r1 3.2.11: Highly configurable free RADIUS server
 net-dialup/freeradius-client 1.1.8: FreeRADIUS Client framework
 net-dialup/isdn-firmware 2011.8.29.8.37: ISDN firmware for active ISDN cards (AVM, Eicon, etc.)
 net-dialup/kpnadsl4linux 1.11: ADSL4Linux, a PPTP start/stop/etc. program especially for Dutch users
@@ -15324,13 +15324,13 @@ net-misc/aria2 1.37.0-r1: A download utility with segmented downloading with Bit
 net-misc/arpsponge 3.17.11-r1: Sweeps up stray ARP queries from a peering LAN
 net-misc/asahi-btsync 0.2.5: Bluetooth pairing data handoff from macOS for Apple Silicon Macs
 net-misc/asahi-wifisync 0.2.3: WiFi network handoff from macOS for Apple Silicon Macs
-net-misc/asterisk 20.20.1 20.21.0 20.22.0 22.11.0 22.12.0 23.5.0 23.6.0 24.0.0: Asterisk: A Modular Open Source PBX System
-net-misc/asterisk-base 4 5: Gentoo Asterisk init scripts
+net-misc/asterisk 20.22.0 22.12.0 23.6.0 24.0.0: Asterisk: A Modular Open Source PBX System
+net-misc/asterisk-base 5: Gentoo Asterisk init scripts
 net-misc/asterisk-core-sounds 1.6.1-r1: Core sounds for asterisk
 net-misc/asterisk-extra-sounds 1.5.2: Extra sounds for asterisk
 net-misc/asterisk-g729 20.0.3.1.10-r2 20.0.3.1.11-r1 20.0.3.1.12 22.0.3.1.11-r1 22.0.3.1.12 23.0.3.1.12: G.729 codec and supporting files for asterisk
 net-misc/asterisk-moh-opsound 2.03-r1: asterisk moh music
-net-misc/asterisk-opus 20.0.1.3.0 20.0.1.3.0-r1 22.0.1.3.0-r1 23.0.1.3.0-r1: OPUS codec and supporting files for asterisk
+net-misc/asterisk-opus 20.0.1.3.0-r1 22.0.1.3.0-r1 23.0.1.3.0-r1: OPUS codec and supporting files for asterisk
 net-misc/astmanproxy 1.30.0-r1: Proxy for the Asterisk manager interface
 net-misc/autossh 1.4g-r2: Automatically restart SSH sessions and tunnels
 net-misc/autoupnp 0.5.1: Automatic open port forwarder using UPnP
@@ -15563,7 +15563,7 @@ net-misc/sgopherd 18.08: Small Gopher Server written in GNU Bash
 net-misc/shigofumi 0.9-r1 9999: Command line client for ISDS
 net-misc/shmux 1.0.3: run the same command across many hosts in parallel
 net-misc/sipcalc 1.1.6-r1: Advanced console-based IPv4/IPv6 subnet calculator
-net-misc/sipp 3.7.7 3.7.9 3.8.0: A free Open Source test tool / traffic generator for the SIP protocol
+net-misc/sipp 3.8.0 3.8.1: A free Open Source test tool / traffic generator for the SIP protocol
 net-misc/sipsak 0.9.8.1_p20230215: Small command line tool for testing SIP applications and devices
 net-misc/sitecopy 0.16.6-r4 0.17-r1: Maintain remote web sites with ease
 net-misc/sks 1.1.6_p20200624-r3: An OpenPGP keyserver which is decentralized with highly reliable synchronization
@@ -19451,8 +19451,8 @@ xfce-extra/xfce4-indicator-plugin 2.5.1: A panel plugin that uses indicator-appl
 xfce-extra/xfce4-kbdleds-plugin 0.3.0: A panel plug-in to show state of Caps, Num and Scroll Lock keys
 xfce-extra/xfce4-mailwatch-plugin 1.4.0 1.4.1: An mail notification panel plug-in for the Xfce desktop environment
 xfce-extra/xfce4-mixer 4.20.1: A volume control application and panel plugin for Xfce
-xfce-extra/xfce4-mount-plugin 1.2.0: An mount plug-in for the Xfce panel
-xfce-extra/xfce4-mpc-plugin 0.6.0: Music Player Daemon (mpd) panel plugin
+xfce-extra/xfce4-mount-plugin 1.2.0 1.2.1: An mount plug-in for the Xfce panel
+xfce-extra/xfce4-mpc-plugin 0.6.0 0.6.1: Music Player Daemon (mpd) panel plugin
 xfce-extra/xfce4-netload-plugin 1.5.0 1.5.1: A network load plug-in for the Xfce panel
 xfce-extra/xfce4-notes-plugin 1.12.0 1.12.1: Xfce4 panel sticky notes plugin
 xfce-extra/xfce4-notifyd 0.9.7: Notification daemon for the Xfce desktop environment
