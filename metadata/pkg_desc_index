@@ -1482,7 +1482,7 @@ app-crypt/gpgstats 0.5-r3: GPGstats calculates statistics on the keys in your ke
 app-crypt/hashalot 0.3-r3: Reads a passphrase and prints a hash
 app-crypt/hashcat 7.1.2-r2 8.1.0 9999: World's fastest and most advanced password recovery utility
 app-crypt/hashcat-utils 1.10: a set of small utilities that are useful in advanced password cracking
-app-crypt/heimdal 7.8.0-r3: Kerberos 5 implementation from KTH
+app-crypt/heimdal 7.8.0-r3 7.9.0 8.0.0: Kerberos 5 implementation from KTH
 app-crypt/ima-evm-utils 1.7 9999: Supporting tools for IMA and EVM
 app-crypt/jacksum 4.0.2: Java utility for working with checksums, CRCs, and message digests (hashes)
 app-crypt/jetring 0.31 0.32: GPG keyring maintenance using changesets
@@ -1821,9 +1821,9 @@ app-doc/zsh-lovers 0.11.0: Tips, tricks and examples for the Z shell
 app-editors/aee 2.2.22: An easy to use text editor
 app-editors/bluefish 2.2.19 2.4.0 2.4.1 2.4.2: GTK HTML editor for the experienced web designer or programmer
 app-editors/bvi 1.4.2 1.5.0: Display-oriented editor for binary files, based on the vi texteditor
-app-editors/curses-hexedit 0.9.7-r1 0.9.7-r2: full screen curses hex editor (with insert/delete support)
+app-editors/curses-hexedit 0.9.7-r2: full screen curses hex editor (with insert/delete support)
 app-editors/dav 0.9.0: Minimal console text editor
-app-editors/dhex 0.69 0.69-r1: ncurses-based hex-editor with diff mode
+app-editors/dhex 0.69-r1: ncurses-based hex-editor with diff mode
 app-editors/diakonos 0.9.12: A Linux editor for the masses
 app-editors/e3 2.82: Very tiny editor in ASM with emacs, pico, wordstar, and vi keybindings
 app-editors/ecrire 0.2.0-r1: A simple Notepad-like text editor using EFL
@@ -1839,7 +1839,7 @@ app-editors/gedit 49.0-r1 51.1: A text editor for the GNOME desktop
 app-editors/gedit-plugins 49.0-r1: Collection of extra plugins for the gedit Text Editor
 app-editors/ghex 48.3 50.3 50.4 9999: GNOME hexadecimal editor
 app-editors/ghostwriter 26.08.3 26.12.0: Cross-platform, aesthetic, distraction-free markdown editor
-app-editors/gnome-text-editor 50.1 51.0: A simple text editor for the GNOME desktop
+app-editors/gnome-text-editor 50.1 51.0 51.1: A simple text editor for the GNOME desktop
 app-editors/gummi 0.8.3: Simple LaTeX editor for GTK+ users
 app-editors/gvim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9.2.1653 9999: GUI version of the Vim text editor
 app-editors/gvim-classic 8.3.0 8.3.1 9999: GUI version of the Vim text editor
@@ -2559,7 +2559,7 @@ app-i18n/anthy-unicode 1.0.0.20260213: Another Anthy - Japanese character set in
 app-i18n/bidiv 1.5_p4: A commandline tool displaying logical Hebrew/Arabic
 app-i18n/cstools 3.44: A charset conversion tool cstocs and two Perl modules for Czech language
 app-i18n/dbskkd-cdb 3.00-r1: SKK dictionary server based on cdb
-app-i18n/enca 1.19-r3 1.19-r4: Detect and convert encoding of text files
+app-i18n/enca 1.19-r4: Detect and convert encoding of text files
 app-i18n/fbterm 1.7_p20190503: Fast terminal emulator for the Linux framebuffer
 app-i18n/fcitx 5.1.17 5.1.21 5.1.22 5.1.23 5.1.25: Fcitx 5 is a generic input method framework
 app-i18n/fcitx-anthy 5.1.6 5.1.8 5.1.10: Japanese Anthy input methods for Fcitx5
@@ -3001,7 +3001,7 @@ app-misc/transfolio 1.0.1-r2: Enables data transfer between the PC and the Atari
 app-misc/trash-cli 0.23.11.10 0.24.5.26: Python scripts to manipulate trash cans via the command line
 app-misc/tty-clock 2.3: Displays a simple digital clock on the terminal
 app-misc/ttyload 0.5.3-r1: color-coded graph of load averages over time
-app-misc/ttyrec 1.2.0.0 1.2.0.1: ttyrec provides tools to record and replay a terminal session
+app-misc/ttyrec 1.2.0.1: ttyrec provides tools to record and replay a terminal session
 app-misc/tzupdate 3.1.0-r1: Set the system timezone based on IP geolocation
 app-misc/unfoo 1.0.8-r2: Simple bash driven frontend to simplify decompression of files
 app-misc/upterm 0.37.0 0.41.0: Instant Terminal Sharing
@@ -3050,7 +3050,7 @@ app-office/drawio-desktop-bin 26.2.2 29.6.6: draw.io diagramming and whiteboardi
 app-office/endeavour 43.0-r2: Personal task manager
 app-office/glabels 3.4.1-r2: Program for creating labels and business cards
 app-office/gnucash 5.14 5.17: Personal finance manager
-app-office/gnumeric 1.12.62 1.12.63-r1: The GNOME Spreadsheet
+app-office/gnumeric 1.12.62 1.12.63-r1 1.12.65: The GNOME Spreadsheet
 app-office/grisbi 3.90.1 3.92.2: Grisbi is a personal accounting application for Linux
 app-office/homebank 5.9.7 5.10.2: Free, easy, personal accounting for everyone
 app-office/impressive 0.13.2: Stylish way of giving presentations with Python
@@ -3154,7 +3154,7 @@ app-portage/pycargoebuild 0.17.2: A generator for Rust/Cargo ebuilds written in 
 app-portage/recover-broken-vdb 1.0.0-r2 9999: Check Portage's VDB for internal inconsistency on ELF metadata
 app-portage/repo-commit 0.4.1-r1 9999: A repository commit helper
 app-portage/smart-live-rebuild 1.4.1-r2 9999: Check live packages for updates and emerge them as necessary
-app-portage/tatt 0.11-r1 0.12 9999: Arch testing tool
+app-portage/tatt 0.12 9999: Arch testing tool
 app-portage/time64-prep 1: A tool to prepare for (comparatively) safe time64 transition
 app-portage/ufed 0.96 9999: Gentoo Linux USE flags editor
 app-portage/unsymlink-lib 20: Convert your system to SYMLINK_LIB=no
@@ -4004,7 +4004,7 @@ dev-cpp/rapidyaml 0.12.1 0.15.2: Library to parse and emit YAML, and do it fast
 dev-cpp/robin-map 1.3.0 1.4.0-r1 1.4.1 9999: C++ fast hash map and hash set using robin hood hashing
 dev-cpp/scitokens-cpp 1.4.1: C++ implementation of the SciTokens library with a C library interface
 dev-cpp/sdbus-c++ 2.4.0: High-level C++ D-Bus library
-dev-cpp/simdutf 9.3.2 9.3.3 9.6.0: Unicode validation and transcoding at billions of characters per second
+dev-cpp/simdutf 9.3.3 9.6.0 9.7.0: Unicode validation and transcoding at billions of characters per second
 dev-cpp/simpleini 4.28: C++ library providing a simple API to read and write INI-style files
 dev-cpp/sol2 3.5.0-r1: Header-only C++ <-> Lua API wrapper
 dev-cpp/sparsehash 2.0.4-r2: An extremely memory-efficient hash_map implementation
@@ -5537,7 +5537,7 @@ dev-libs/cdk 5.0.20230201 5.0.20230201-r2 5.0.20240331-r1 5.0.20240619-r2 5.0.20
 dev-libs/cereal 1.3.2-r4: Header-only C++11 serialization library
 dev-libs/cgilib 0.7-r2: Simple and lightweight interface to the CGI for C and C++ programs
 dev-libs/cglm 0.9.6 0.9.7: OpenGL Mathematics (glm) for C
-dev-libs/cgreen 1.6.4 1.7.0: Unit test and mocking framework for C and C++
+dev-libs/cgreen 1.7.0: Unit test and mocking framework for C and C++
 dev-libs/check 0.15.2-r2: A unit test framework for C
 dev-libs/chmlib 0.40-r2: Library for MS CHM (compressed html) file format
 dev-libs/cjose 0.6.2.8: C library implementing the Javascript Object Signing and Encryption (JOSE)
@@ -5702,7 +5702,7 @@ dev-libs/libdbh 5.0.22: A small library to create and manage 64-bit disk based h
 dev-libs/libdbusmenu 16.04.0-r4: Library to pass menu structure across DBus
 dev-libs/libdbusmenu-lxqt 0.4.0 0.5.0-r1: LXQt DBusMenu Implementation
 dev-libs/libdex 1.2.0 1.2.1: Dex provides Future-based programming for GLib-based applications
-dev-libs/libdispatch 5.8 6.1.1 6.4.2 6.4.3: Library for concurrent code execution on multicore hardware
+dev-libs/libdispatch 6.4.3: Library for concurrent code execution on multicore hardware
 dev-libs/libdivecomputer 0.6.0-r1 9999: Library for communication with dive computers from various manufacturers
 dev-libs/libdivsufsort 2.0.1-r3: Suffix-sorting library (for BWT)
 dev-libs/libdnet 1.18.0-r1 1.18.0-r2 1.18.0-r3 1.18.2: Simplified, portable interface to several low-level networking routines
@@ -5799,7 +5799,7 @@ dev-libs/libopenrazer 0.4.0-r1: Qt wrapper around the D-Bus API from OpenRazer
 dev-libs/liborcus 0.19.2-r1 0.20.0 9999: Standalone file import filter library for spreadsheet documents
 dev-libs/libotf 0.9.16-r1: Library for handling OpenType fonts (OTF)
 dev-libs/libowfat 0.33-r1 0.34: reimplement libdjb - excellent libraries from Dan Bernstein
-dev-libs/libp11 0.4.17 0.4.21: Abstraction layer to simplify PKCS#11 API
+dev-libs/libp11 0.4.21: Abstraction layer to simplify PKCS#11 API
 dev-libs/libparserutils 0.2.5 0.2.6 9999: C library for building efficient parsers
 dev-libs/libpcre 8.45-r4: Perl-compatible regular expression library
 dev-libs/libpcre-debian 8-r3: libpcre(posix).so.3 symlinks for compatibility with Debian
@@ -5808,7 +5808,7 @@ dev-libs/libpeas 1.38.1 2.2.1: A GObject plugins library
 dev-libs/libpfm 4.13.0 4.13.0_p20260328 9999: Hardware-based performance monitoring interface for Linux
 dev-libs/libphonenumber 8.13.47-r1: Library for parsing, formatting, and validating international phone numbers
 dev-libs/libpipeline 1.5.8: Pipeline manipulation library
-dev-libs/libplatform 2.1.0.1-r3 2.2.0 9999: Platform support library used by libCEC and binary add-ons for Kodi
+dev-libs/libplatform 2.2.0 9999: Platform support library used by libCEC and binary add-ons for Kodi
 dev-libs/libportal 0.9.1 0.11.0: Flatpak portal library
 dev-libs/libpqxx 7.7.5 7.10.6 7.10.7 8.0.1: Standard front-end for writing C++ programs that use PostgreSQL
 dev-libs/libpsl-native 7.4.0: Functionality missing from .NET Core via system calls
@@ -5857,7 +5857,7 @@ dev-libs/libucl 0.9.2 9999: Universal configuration library parser
 dev-libs/libudfread 1.2.0-r1 9999: Library for reading UDF from raw devices and image files
 dev-libs/libuev 2.4.1: Lightweight event loop library for Linux epoll() family APIs
 dev-libs/libugpio 0.0.7-r1: Lib for the use of linux kernel's sysfs gpio interface from C programs
-dev-libs/libunibreak 6.1 7.0 8.0 8.0.1: Line and word breaking library
+dev-libs/libunibreak 7.0 8.0 8.0.1: Line and word breaking library
 dev-libs/libuninum 2.7-r3: A library for converting unicode strings to numbers and vice versa
 dev-libs/libunique 1.1.6-r3 3.0.2-r2: A library for writing single instance application
 dev-libs/libunistring 0.9.10-r1 1.0 1.3 1.4.2: Library for manipulating Unicode and C strings according to Unicode standard
@@ -5882,10 +5882,10 @@ dev-libs/libxls 1.6.3: Library which can read Excel (xls) files
 dev-libs/libxlsxwriter 1.1.5-r1 1.1.6: C library for creating Excel XLSX files
 dev-libs/libxml2 2.13.9 2.14.6 2.15.0-r1 2.15.1 2.15.2 2.15.2-r1 2.15.3 2.15.4 9999: XML C parser and toolkit
 dev-libs/libxml2-compat 2.13.9: XML C parser and toolkit
-dev-libs/libxmlb 0.3.28 0.3.29 0.3.30: Library to help create and query binary XML blobs
+dev-libs/libxmlb 0.3.30: Library to help create and query binary XML blobs
 dev-libs/libxslt 1.1.45 1.1.45-r1 9999: XSLT libraries and tools
 dev-libs/libyaml 0.2.2 0.2.5 0.2.7: YAML 1.1 parser and emitter written in C
-dev-libs/libzia 4.73 4.74 4.75: Platform abstraction code for tucnak package
+dev-libs/libzia 4.75: Platform abstraction code for tucnak package
 dev-libs/libzip 1.12.1: Library for manipulating zip archives
 dev-libs/light 1.2.2-r2: A program to control backlights (and other hardware lights)
 dev-libs/link-grammar 5.12.5 5.13.0: A Syntactic English parser
@@ -5936,7 +5936,7 @@ dev-libs/olm 3.2.16-r1: Implementation of the Double Ratchet cryptographic ratch
 dev-libs/onigmo 6.2.0-r1: Onigmo is a regular expressions library forked from Oniguruma
 dev-libs/oniguruma 6.9.9 6.9.9-r1 6.9.10 9999: Regular expression library for different character encodings
 dev-libs/opencl-clang 20.1.7 20.1.8 21.1.7 21.1.8 22.1.4 22.1.5 23.1.0: OpenCL-oriented thin wrapper library around clang
-dev-libs/opencl-icd-loader 2025.07.22 2026.05.29 2026.05.29-r1: Official Khronos OpenCL ICD Loader
+dev-libs/opencl-icd-loader 2026.05.29-r1: Official Khronos OpenCL ICD Loader
 dev-libs/opencryptoki 3.6.1-r1: PKCS#11 provider cryptographic hardware
 dev-libs/openct 0.6.20-r6: library for accessing smart card terminals
 dev-libs/openobex 1.7.2-r3: Implementation of the OBEX protocol used for transferring data to mobile devices
@@ -6008,7 +6008,7 @@ dev-libs/skalibs 2.14.4.0 2.14.5.0 2.14.5.1 2.15.0.0 2.16.0.0: General-purpose l
 dev-libs/sleef 3.8 3.9.0: Implements vectorized versions of C standard math functions
 dev-libs/sltdl 0.5.1 0.5.2 9999: A surrogate ltdl implementation
 dev-libs/snowball-stemmer 3.1.1 3.2.0: Snowball compiler and stemming algorithms
-dev-libs/softhsm 2.6.1-r3 2.7.0 2.7.0-r1: Software PKCS#11 implementation
+dev-libs/softhsm 2.7.0-r1: Software PKCS#11 implementation
 dev-libs/sord 0.16.16-r1 0.16.18 9999: Library for storing RDF data in memory
 dev-libs/spdlog 1.15.3 1.15.3-r1 1.16.0 1.17.0 9999: Fast C++ logging library
 dev-libs/spsdeclib 5.21: Kryoflux SPS Decoder Library
@@ -10892,7 +10892,7 @@ dev-util/act 0.2.59 0.2.64: run github workflows locally
 dev-util/amdsmi 7.0.2 7.1.1 7.2.0 10.1.0: AMD System Management Interface for managing and monitoring GPUs
 dev-util/amtterm 1.6-r1: A nice tool to manage amt-enabled machines
 dev-util/android-sdk-cmdline-tools 0_p14742923 0_p14742923-r1 0_p17093898: Android SDK command-line tools
-dev-util/android-studio 2026.2.3.6: Android development environment based on IntelliJ IDEA
+dev-util/android-studio 2026.2.3.7: Android development environment based on IntelliJ IDEA
 dev-util/android-tools 35.0.2 36.0.1: Android platform tools (adb, fastboot, and mkbootimg)
 dev-util/android-udev-rules 20260423 20260922: Android udev rules list aimed to be the most comprehensive on the net
 dev-util/anjuta 3.34.0-r3: Base library of defunct IDE for GNOME to run applications
@@ -10928,7 +10928,7 @@ dev-util/byacc 20241231 20260126: The best variant of the Yacc parser generator
 dev-util/cargo-audit 0.22.0 0.22.1 0.22.2: Audit Cargo.lock for crates with security vulnerabilities
 dev-util/cargo-c 0.10.16 0.10.26 0.10.28: Helper program to build and install c-like libraries
 dev-util/cargo-license 0.6.1-r1 0.7.0: Cargo subcommand to see license of dependencies
-dev-util/cargo-nextest 0.9.140 0.9.143 0.9.144 0.9.148: Next-generation test runner for Rust
+dev-util/cargo-nextest 0.9.148: Next-generation test runner for Rust
 dev-util/cargo-pgrx 0.19.3: pgrx: A Rust framework for creating Postgres extensions
 dev-util/cargo-tarpaulin 0.35.0 0.35.1 0.35.2 0.37.0 0.37.5: Cargo-Tarpaulin is a tool to determine code coverage achieved via tests
 dev-util/cargo-vendor-filterer 0.5.18: Tool to 'cargo vendor' with filtering
@@ -11044,7 +11044,7 @@ dev-util/gitchangelog 3.2.0: Creates a nicely formatted changelog from git log h
 dev-util/github-cli 2.102.0 2.103.3 2.106.0 2.108.0 9999: GitHub CLI
 dev-util/gitlab-ci-linter 2.4.0: linter for .gitlab-ci.yml files
 dev-util/gitlab-cli 1.119.0 1.123.0 1.128.0 1.133.0 1.141.0: the official gitlab command line interface
-dev-util/gitlab-runner 18.6.6 18.7.2 18.8.0: The official GitLab Runner, written in Go
+dev-util/gitlab-runner 18.8.0-r1 19.7.0: The official GitLab Runner, written in Go
 dev-util/glade 3.40.0-r3: A user interface designer for GTK+ and GNOME
 dev-util/glib-utils 2.88.4 2.90.3: Build utilities for GLib using projects
 dev-util/global 6.6.14 6.6.15: Tag system to find an object location in various sources
@@ -11335,7 +11335,7 @@ dev-vcs/pkgcruft-git 0.0.5-r3 9999: QA support for verifying git commits via pkg
 dev-vcs/pram 16: Tool to ease merging Pull Requests and git patches
 dev-vcs/pre-commit 4.5.1 4.7.0: A framework for managing and maintaining multi-language Git pre-commit hooks
 dev-vcs/pwclient 2.6.2: The command-line client for the patchwork patch tracking tool
-dev-vcs/python-gitlab 5.6.0: Python command line interface to gitlab API
+dev-vcs/python-gitlab 5.6.0 8.6.0 9.1.0: Python command line interface to gitlab API
 dev-vcs/qgit 2.12 2.13: Qt-based GUI for Git repositories
 dev-vcs/rcs 5.10.1-r1: Revision Control System
 dev-vcs/rcsi 0.5: A program to give information about RCS files
@@ -11612,8 +11612,8 @@ games-board/xskat 4.0-r2: Famous german card game
 games-emulation/advancemame 5.0: GNU/Linux port of the MAME emulator with GUI menu
 games-emulation/advancescan 1.16-r1: A command line rom manager for MAME, MESS, AdvanceMAME, AdvanceMESS and Raine
 games-emulation/atari800 7.3.1 7.3.2 7.3.3: Emulator of Atari 8-bit computer systems and 5200 game console
-games-emulation/bsnes-jg 2.1.0-r1 2.1.1 9999: Jolly Good Fork of bsnes
-games-emulation/cega-jg 0.6.1-r1 0.6.2 0.6.3 9999: Jolly Good SG-1000, SMS, and Game Gear Emulator
+games-emulation/bsnes-jg 2.1.1 2.1.3 9999: Jolly Good Fork of bsnes
+games-emulation/cega-jg 0.6.3 0.7.0 9999: Jolly Good Sega Game Systems Emulator
 games-emulation/cen64-jg 0.4.1 9999: Jolly Good fork of CEN64
 games-emulation/desmume 0.9.13-r1: Nintendo DS emulator
 games-emulation/dgen-sdl 1.33-r1: Linux/SDL-Port of the famous DGen MegaDrive/Genesis-Emulator
@@ -11623,17 +11623,17 @@ games-emulation/dosbox-staging 0.82.2-r2 0.83.0 0.83.1 0.83.1-r1: Modernized DOS
 games-emulation/emutos 1.4: Single-user single-tasking operating system for 32-bit Atari computer emulators
 games-emulation/fbzx 4.8.0-r1: Full Screen Sinclair Spectrum emulator
 games-emulation/fceux 2.7.0: Portable Famicom/NES emulator, an evolution of the original FCE Ultra
-games-emulation/gambatte-jg 0.6.0-r1 0.6.1 9999: Jolly Good Fork of Gambatte
+games-emulation/gambatte-jg 0.6.1 9999: Jolly Good Fork of Gambatte
 games-emulation/generator 0.35_p4-r1: Sega Genesis / Mega Drive emulator
 games-emulation/gens 2.15.5-r2: Sega Genesis/CD/32X emulator
-games-emulation/geolith-jg 0.3.0-r1 0.4.1-r2 0.4.2 0.5.0 9999: Jolly Good Neo Geo AES/MVS/CD/CDZ Emulator
+games-emulation/geolith-jg 0.5.0 0.5.1 9999: Jolly Good Neo Geo AES/MVS/CD/CDZ Emulator
 games-emulation/gngb 20060309-r2: Gameboy / Gameboy Color emulator
 games-emulation/gnuboy 1.0.3-r4: Gameboy emulator with multiple renderers
 games-emulation/hatari 2.6.0 2.6.1: Atari ST emulator
 games-emulation/higan 116_pre20210818-r2: Multi-system emulator focused on accuracy, preservation, and configurability
 games-emulation/jgemu 1.0.0-r1 1.0.0-r2: Meta ebuild for the Jolly Good API
-games-emulation/jgrf 1.4.0-r2 2.0.1 9999: The Jolly Good Reference Frontend
-games-emulation/jollycv-jg 2.0.0-r1 2.0.1 2.1.0 9999: Jolly Good ColecoVision, CreatiVision and My Vision Emulator
+games-emulation/jgrf 2.0.1 2.0.2 9999: The Jolly Good Reference Frontend
+games-emulation/jollycv-jg 2.1.0 9999: Jolly Good ColecoVision, CreatiVision and My Vision Emulator
 games-emulation/jrommanager 1.8_p27-r1: A Mame and Retrogaming Rom Manager, Java alternative to ClrMamePro
 games-emulation/libretro-bnes 0.0.1_pre20180723 9999: bNES libretro port
 games-emulation/libretro-dosbox 0.0.1_pre20180723 9999: DOSBox libretro port
@@ -11648,13 +11648,13 @@ games-emulation/mame 0.289-r3: Multiple Arcade Machine Emulator
 games-emulation/mamory 0.2.25-r1: ROM management tools and library
 games-emulation/mastergear-bin 4.9-r1: SEGA Master System / Game Gear emulator
 games-emulation/mednafen 1.32.1-r1: Argument-driven multi-system emulator utilizing OpenGL and SDL
-games-emulation/mednafen-jg 1.32.1.1-r1 1.32.1.2 9999: Jolly Good Port of Mednafen
+games-emulation/mednafen-jg 1.32.1.2 9999: Jolly Good Port of Mednafen
 games-emulation/mednaffe 0.9.3: Front-end (GUI) for mednafen emulator
 games-emulation/mekanix 070-r1: SG-1000, SC-3000, SF-7000, SSC, SMS, GG, COLECO, and OMV emulator
 games-emulation/melonds 1.1-r2 9999: Nintendo DS emulator, sorta
-games-emulation/melonds-jg 1.1.0-r1 1.1.0.1 9999: Jolly Good Port of melonDS
+games-emulation/melonds-jg 1.1.0.1 9999: Jolly Good Port of melonDS
 games-emulation/mgba 0.11.0_pre20260101 0.11.0 9999: Game Boy Advance Emulator
-games-emulation/mgba-jg 0.10.5-r1 0.10.5.1 9999: Jolly Good Port of mGBA
+games-emulation/mgba-jg 0.10.5.1 9999: Jolly Good Port of mGBA
 games-emulation/mupen64plus 2.6.0: A fork of Mupen64 Nintendo 64 emulator, meta-package
 games-emulation/mupen64plus-audio-sdl 2.6.0: A fork of Mupen64 Nintendo 64 emulator, SDL audio plugin
 games-emulation/mupen64plus-core 2.6.0: A fork of Mupen64 Nintendo 64 emulator, core library
@@ -11664,18 +11664,18 @@ games-emulation/mupen64plus-ui-console 2.6.0: A fork of Mupen64 Nintendo 64 emul
 games-emulation/mupen64plus-video-glide64mk2 2.6.0: A fork of Mupen64 Nintendo 64 emulator, glide64mk2 video plugin
 games-emulation/mupen64plus-video-rice 2.6.0: A fork of Mupen64 Nintendo 64 emulator, rice video plugin
 games-emulation/nestopia 1.53.2: Portable Nintendo Entertainment System emulator written in C++
-games-emulation/nestopia-jg 1.53.2-r1 1.54.0 2.0.0 9999: Jolly Good Fork of Nestopia
+games-emulation/nestopia-jg 2.0.0 9999: Jolly Good Fork of Nestopia
 games-emulation/openmsx 20.0-r2: MSX emulator that aims for perfection
 games-emulation/pcsx2 2.8.1 9999: PlayStation 2 emulator
 games-emulation/pcsx2_patches 0_p20260810 9999: Collection of game patches for use with PCSX2 (e.g. widescreen hacks)
 games-emulation/ppsspp 1.20.4-r1 2.0-r1 2.0.1 2.0.2: A PSP emulator written in C++
-games-emulation/prosystem-jg 1.5.3-r1 1.5.4 9999: Jolly Good Fork of ProSystem
+games-emulation/prosystem-jg 1.5.4 9999: Jolly Good Fork of ProSystem
 games-emulation/rmg 0.8.9 0.9.0 9999: Rosalie's Mupen GUI
-games-emulation/sameboy-jg 1.0.3-r1 1.0.3.1 9999: Jolly Good Port of SameBoy
+games-emulation/sameboy-jg 1.0.3.1 1.0.5 9999: Jolly Good Port of SameBoy
 games-emulation/snes9x 1.63: Super Nintendo Entertainment System (SNES) emulator
 games-emulation/stella 7.0: Multi-platform Atari 2600 VCS Emulator
 games-emulation/vbam 2.1.11-r1 9999: Game Boy, GBC, and GBA emulator forked from VisualBoyAdvance
-games-emulation/vecx-jg 1.2.3-r1 1.2.4 9999: Jolly Good Fork of vecx
+games-emulation/vecx-jg 1.2.4 9999: Jolly Good Fork of vecx
 games-emulation/vgba 4.8-r1: Gameboy Advance (GBA) emulator for Linux
 games-emulation/zinc 1.1-r1: An x86 binary-only emulator for Sony ZN-1, ZN-2, and Namco System 11 arcades
 games-emulation/zsnes 2.3.12 2.3.15: Fork of the classic Super Nintendo emulator
@@ -13052,7 +13052,7 @@ media-fonts/mplus-fonts 2.2.4-r1: M+ Japanese bitmap fonts
 media-fonts/mplus-outline-fonts 0_pre063_p1: M+ Japanese outline fonts
 media-fonts/nanum 3.0: Korean fonts distributed by Naver
 media-fonts/nanumfont 2.5: Korean monospace font distributed by Naver
-media-fonts/noto 20261101 20261201: Google's font family that aims to support all the world's languages
+media-fonts/noto 20261101 20261201 20270101: Google's font family that aims to support all the world's languages
 media-fonts/noto-cjk 20190416: Google's CJK font family
 media-fonts/noto-emoji 20250912 20250912-r1 20260924: Google Noto Emoji fonts
 media-fonts/nunito 1.0-r1: Sans Serif font with rounded terminals
@@ -13454,7 +13454,7 @@ media-libs/jasper 4.2.2 4.2.4 9999: Implementation of the codec specified in the
 media-libs/jbig2dec 0.20: A decoder implementation of the JBIG2 image compression format
 media-libs/jbig2enc 0.29-r1: JBIG2 Encoder and libs
 media-libs/jbigkit 2.1: data compression algorithm for bi-level high-resolution images
-media-libs/jg 1.0.0-r1 2.0.0 9999: Reference Implementation of The Jolly Good API
+media-libs/jg 2.0.0 9999: Reference Implementation of The Jolly Good API
 media-libs/kcolorpicker 0.3.1-r1: Qt based color picker with popup menu
 media-libs/kimageannotator 0.7.1 0.7.2: Tool for annotating images
 media-libs/kquickimageeditor 0.7.0.1: QtQuick components providing basic image editing capabilities
@@ -14065,9 +14065,9 @@ media-radio/dxcc 20191204-r1: A ham radio callsign DXCC lookup utility
 media-radio/flamp 2.2.07 2.2.14: Fldigi helper for transferring files
 media-radio/fldigi 4.2.13-r1: Sound card based multimode software modem for Amateur Radio use
 media-radio/flmsg 4.0.23 4.0.24: Fldigi helper for creating radiograms
-media-radio/flrig 2.0.12-r1 2.0.13-r1: Transceiver control program for Amateur Radio use
+media-radio/flrig 2.0.12-r1 2.0.13-r1 2.1.00: Transceiver control program for Amateur Radio use
 media-radio/fsync-mdc1200-decode 1.0-r1 9999: Linux Fleetsync / MDC1200 decoder
-media-radio/gpredict 2.6 2.7 9999: Real-time satellite tracking and orbit prediction application
+media-radio/gpredict 2.7 2.8 9999: Real-time satellite tracking and orbit prediction application
 media-radio/grig 0.9.0 0.9.1 0.10.0: A tool for controlling amateur radios
 media-radio/ibp 0.21-r3: Shows currently transmitting beacons of the International Beacon Project (IBP)
 media-radio/js8call 3.0.3: Weak signal ham radio communication
@@ -14078,7 +14078,7 @@ media-radio/qsstv 9.5.11_pre20250212: Amateur radio SSTV software
 media-radio/svxlink 26.05.2-r1: Multi Purpose Voice Services System, including Qtel for EchoLink
 media-radio/tlf 1.4.1-r6: Console-mode amateur radio contest logger
 media-radio/tqsl 2.7.3 2.8.6: ARRL Logbook of the World
-media-radio/tucnak 4.73 4.74 4.75: Amateur Radio VHF Contest Logbook
+media-radio/tucnak 4.75: Amateur Radio VHF Contest Logbook
 media-radio/unixcw 3.6.1-r2: Collection of programs that fit together to form a morse code tutor program
 media-radio/wsjtx_improved 3.2.0_p260818-r1 3.2.0_p20260908: Weak signal ham radio communication with improvements
 media-radio/xastir 2.2.4 2.2.6-r2: X Amateur Station Tracking and Information Reporting
@@ -15902,7 +15902,7 @@ net-wireless/soapyremote 0.5.2 0.5.3 9999: Soapy SDR remote module
 net-wireless/soapyrtlsdr 0.3.3-r3 0.3.4 9999: SoapySDR RTL-SDR Support Module
 net-wireless/soapysdr 0.8.1-r3 0.9.0 9999: vendor and platform neutral SDR support library
 net-wireless/soapysdrplay 0.5.3 9999: Soapy SDR plugin for SDRPlay
-net-wireless/soapyuhd 0.4.1_p20251220-r1 0.4.2 9999: Soapy SDR plugins for UHD supported SDR devices
+net-wireless/soapyuhd 0.4.1_p20251220-r1 0.4.2 0.4.3 9999: Soapy SDR plugins for UHD supported SDR devices
 net-wireless/suscan 0.3.0_p20251029-r1: a realtime DSP processing library
 net-wireless/suwidgets 0.3.0_p20251029: graphical library containing all SigDigger's custom widgets
 net-wireless/tempestsdr 0.0_p20260404 9999: Remote video eavesdropping using a software-defined radio platform
@@ -16221,7 +16221,7 @@ sci-geosciences/osmctools 0.9-r2: A few really fast tools to convert, filter and
 sci-geosciences/owntracks-recorder 1.0.7: Stores and accesses location data published by the OwnTracks apps
 sci-geosciences/pymap3d 3.2.0: Python 3-D coordinate conversions
 sci-geosciences/qgis 4.0.3 4.2.3 9999: User friendly Geographic Information System
-sci-geosciences/qmapshack 1.19.0 1.21.1-r1 1.22.0 1.23.0: GPS mapping utility
+sci-geosciences/qmapshack 1.22.0 1.23.0 1.24.0: GPS mapping utility
 sci-geosciences/rasterio 1.5.2-r2: Rasterio reads and writes geospatial raster datasets
 sci-geosciences/readosm 1.1.0a: Library to extract valid data from an Open Street Map input file
 sci-geosciences/routino 3.4.3 3.5: Routing application based on openstreetmap data
@@ -16267,7 +16267,7 @@ sci-libs/clblast 1.5.2 1.5.2-r1 1.5.3 1.6.3: Tuned OpenCL BLAS
 sci-libs/cln 1.3.7: Class library (C++) for numbers
 sci-libs/cmpfit 1.4: MINPACK-1 Least Squares Fitting Library in C
 sci-libs/coinasl 2.0.1-r1 2.1.0: Ampl Solver Library (ASL)
-sci-libs/coinor-alps 1.5.7: COIN-OR Framework for implementing parallel graph search algorithms
+sci-libs/coinor-alps 1.5.7-r1: COIN-OR Framework for implementing parallel graph search algorithms
 sci-libs/coinor-bcp 1.4.4: COIN-OR Branch-Cut-Price Framework
 sci-libs/coinor-bcps 0.94.5: COIN-OR BiCePS data handling library
 sci-libs/coinor-blis 0.94.8: COIN-OR BiCePS Linear Integer Solver
@@ -16419,7 +16419,7 @@ sci-libs/profnet 1.0.22: Neural network architecture for profacc
 sci-libs/profphd-utils 1.0.10-r1: Additional utils for profphd
 sci-libs/proj 9.4.1 9.6.2 9.7.0 9999: PROJ coordinate transformation software
 sci-libs/punc 1.5-r1: Portable Understructure for Numerical Computing
-sci-libs/pyshp 3.1.14 3.2.0: Pure Python read/write support for ESRI Shapefile format
+sci-libs/pyshp 3.2.0: Pure Python read/write support for ESRI Shapefile format
 sci-libs/qd 2.3.24: Quad-double and double-double float arithmetics
 sci-libs/qfits 6.2.0-r1: ESO stand-alone C library offering easy access to FITS files
 sci-libs/qrupdate 1.1.2-r2 1.1.5 1.2.0: Library for updating of QR and Cholesky decompositions
@@ -18041,7 +18041,7 @@ sys-kernel/installkernel 68-r1 70-r1 9999: Gentoo fork of installkernel script f
 sys-kernel/kci-dev 0.1.11: Stand alone tool to interact with KernelCI
 sys-kernel/kpatch 0.9.10 9999: Dynamic kernel patching for Linux
 sys-kernel/linux-docs 6.18.33: Developer documentation generated from the Linux kernel
-sys-kernel/linux-firmware 20260622 20260810 20260910 20260916 20261019 20261124 20261224 99999999: Linux firmware files
+sys-kernel/linux-firmware 20260910 20260916 20261019 20261124 20261224 99999999: Linux firmware files
 sys-kernel/linux-headers 3.18-r1 4.4-r1 4.9-r1 4.14-r2 4.19-r1 5.4-r2 5.10-r2 5.15-r3 6.1 6.6-r1 6.8-r1 6.9 6.10 6.11 6.12 6.13 6.14 6.15 6.16 6.16-r2 6.17-r1 6.18 6.19 7.0 7.1: Linux system headers
 sys-kernel/linux-next 9999: Linux kernel and patches aimed at the next kernel merge window
 sys-kernel/mips-sources 4.19.325 5.4.294: Kernel.org sources for MIPS-based machines
@@ -18711,7 +18711,7 @@ x11-libs/fox-wrapper 3-r1: Wrapper for fox-config to manage multiple versions
 x11-libs/gdk-pixbuf 2.42.12 2.44.7 2.44.8: Image loading library for GTK+
 x11-libs/gdk-pixbuf-xlib 2.40.2: Deprecated Xlib integration for GdkPixbuf
 x11-libs/gl2ps 1.4.2-r1: OpenGL to PostScript printing library
-x11-libs/goffice 0.10.61-r1 0.10.62 0.10.63: A library of document-centric objects and utilities
+x11-libs/goffice 0.10.61-r1 0.10.62 0.10.63 0.10.65: A library of document-centric objects and utilities
 x11-libs/goocanvas 2.0.4-r2 3.0.0: Canvas widget for GTK+ using the cairo 2D library for drawing
 x11-libs/gtk+ 2.24.33-r3 2.24.33-r4 3.24.52: Gimp ToolKit +
 x11-libs/gtk-mac-integration 2.0.5-r1: Menubar, doc and app bundle integration for GTK+
